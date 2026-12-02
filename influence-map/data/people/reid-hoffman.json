@@ -355,6 +355,29 @@
         { "url": "https://en.wikipedia.org/wiki/Mark_Cuban", "title": "Mark Cuban — Wikipedia" },
         { "url": "https://thehill.com/homenews/administration/4915645-cuban-hoffman-business-leaders-harris/", "title": "Cuban, Hoffman launch Business Leaders for Harris — The Hill" }
       ]
+    },
+    {
+      "name": "John Doerr",
+      "slug": "john-doerr",
+      "relationship_type": "co-founder",
+      "description": "Co-founded FWD.us with John Doerr and Mark Zuckerberg.",
+      "start_year": 2013,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.politico.com/story/2013/04/zuckerberg-immigration-group-puts-big-pieces-in-place-089929", "title": "Zuckerberg group lines up pieces — Politico" }
+      ]
+    },
+    {
+      "name": "Ron Conway",
+      "slug": "ron-conway",
+      "relationship_type": "ally",
+      "description": "Funded the pro-Airbnb campaign with Ron Conway.",
+      "start_year": 2014,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Conway", "title": "Ron Conway — Wikipedia" },
+        { "url": "http://www.sfweekly.com/thesnitch/2015/07/27/pro-airbnb-campaign-racks-up-political-endorsements", "title": "Pro-Airbnb Campaign Racks Up Political Endorsements — SF Weekly" }
+      ]
     }
   ],
   "source_conflicts": [

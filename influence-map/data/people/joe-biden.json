@@ -459,6 +459,42 @@
         { "url": "https://www.politico.com/news/2022/03/28/google-billionaire-joe-biden-science-office-00020712", "title": "A Google billionaire's fingerprints are all over Biden's science office — Politico" },
         { "url": "https://www.politico.com/newsletters/digital-future-daily/2024/05/09/dcs-new-ai-matchmaker-eric-schmidt-00157117", "title": "DC's new AI matchmaker: Eric Schmidt — Politico" }
       ]
+    },
+    {
+      "name": "Karla Jurvetson",
+      "slug": "karla-jurvetson",
+      "relationship_type": "donor",
+      "description": "Received $1 million for a pro-Biden PAC from Karla Jurvetson in 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://bluetent.us/api/content/d618da5e-2b88-11eb-91de-1244d5f7c7c6/", "title": "Ever Heard of Karla Jurvetson? She Was One of the Biggest Democratic Donors in 2020 — Blue Tent" }
+      ]
+    },
+    {
+      "name": "Reed Hastings",
+      "slug": "reed-hastings",
+      "relationship_type": "rival",
+      "description": "Was urged to withdraw by Democratic donor Reed Hastings in July 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.4,
+      "sources": [
+        { "url": "https://www.nytimes.com/2024/07/03/us/politics/reed-hastings-netflix-biden-withdraw.html", "title": "Netflix Co-founder Becomes One of the Biggest Democratic Donors to Call for Biden to Step Aside — The New York Times" }
+      ]
+    },
+    {
+      "name": "Jeffrey Katzenberg",
+      "slug": "jeffrey-katzenberg",
+      "relationship_type": "ally",
+      "description": "Had Jeffrey Katzenberg as his 2024 campaign co-chair.",
+      "start_year": 2020,
+      "end_year": 2024,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.politico.com/news/2023/07/16/joe-biden-campaign-funding-00106503", "title": "Joe Biden is redefining presidential campaign frugality — POLITICO" }
+      ]
     }
   ],
   "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. Health matters are left out under the research rules.",

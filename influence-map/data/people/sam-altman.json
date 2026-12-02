@@ -364,6 +364,18 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ALTMAN%2C+SAM&committee_id=C00484642&two_year_transaction_period=2022", "title": "FEC receipts: ALTMAN, SAM to SMP" }
       ]
+    },
+    {
+      "name": "Vinod Khosla",
+      "slug": "vinod-khosla",
+      "relationship_type": "ally",
+      "description": "Was backed by investor Vinod Khosla during his 2023 ouster.",
+      "start_year": 2018,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vinod_Khosla", "title": "Vinod Khosla — Wikipedia" },
+        { "url": "https://fortune.com/2023/12/04/khosla-ventures-openai-sam-altman/", "title": "Vinod Khosla details how much his venture firm had on the line before Sam Altman's reinstatement at OpenAI — Fortune" }
+      ]
     }
   ],
   "source_conflicts": [

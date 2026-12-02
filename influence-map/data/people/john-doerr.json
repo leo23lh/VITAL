@@ -1,0 +1,158 @@
+{
+  "name": "John Doerr",
+  "aliases": [
+    "L. John Doerr"
+  ],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A longtime Democratic backer; Obama appointed him to the Economic Recovery Advisory Board and he sits on the Obama Foundation board.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Doerr",
+          "title": "John Doerr — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Chairman of Kleiner Perkins",
+  "summary": "John Doerr of Kleiner Perkins backed Google, Amazon and Intuit and helped install Eric Schmidt as Google's CEO. A Democrat, he served on Obama's Economic Recovery Advisory Board, joined the Obama Foundation board and co-founded the immigration lobby FWD.us with Mark Zuckerberg and Reid Hoffman. In 2022 he gave $1.1 billion to found Stanford's climate school.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Doerr",
+      "title": "John Doerr — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1980,
+      "end_year": null,
+      "role": "Partner, later chairman",
+      "org": "Kleiner Perkins",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Doerr",
+          "title": "John Doerr — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "ally",
+      "description": "Was named to Obama's Economic Recovery Advisory Board in 2009 and later to the Obama Foundation board.",
+      "start_year": 2009,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://venturebeat.com/business/obama-appoints-john-doerr-to-economic-advisory-board",
+          "title": "Obama appoints John Doerr to economic advisory board — VentureBeat"
+        }
+      ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "co-founder",
+      "description": "Co-founded the immigration-reform lobby FWD.us with Zuckerberg and Reid Hoffman.",
+      "start_year": 2013,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.politico.com/story/2013/04/zuckerberg-immigration-group-puts-big-pieces-in-place-089929",
+          "title": "Zuckerberg group lines up pieces — Politico"
+        }
+      ]
+    },
+    {
+      "name": "Reid Hoffman",
+      "slug": "reid-hoffman",
+      "relationship_type": "co-founder",
+      "description": "Co-founded FWD.us with Hoffman and Zuckerberg.",
+      "start_year": 2013,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.politico.com/story/2013/04/zuckerberg-immigration-group-puts-big-pieces-in-place-089929",
+          "title": "Zuckerberg group lines up pieces — Politico"
+        }
+      ]
+    },
+    {
+      "name": "Sergey Brin",
+      "slug": "sergey-brin",
+      "relationship_type": "colleague",
+      "description": "Backed Google in 1999 and sat on its board.",
+      "start_year": 1999,
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Doerr",
+          "title": "John Doerr — Wikipedia"
+        }
+      ]
+    },
+    {
+      "name": "Vinod Khosla",
+      "slug": "vinod-khosla",
+      "relationship_type": "colleague",
+      "description": "Kleiner Perkins partner of Vinod Khosla.",
+      "start_year": 1986,
+      "end_year": 2004,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "http://www.computerhistory.org/events/bio/Vinod,Khosla",
+          "title": "Vinod Khosla — Computer History Museum"
+        }
+      ]
+    },
+    {
+      "name": "Eric Schmidt",
+      "slug": "eric-schmidt",
+      "relationship_type": "colleague",
+      "description": "Was recruited to Google under the guidance of investor John Doerr.",
+      "start_year": 2001,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eric_Schmidt",
+          "title": "Eric Schmidt — Wikipedia"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504142742/ds1a.htm",
+          "title": "Google Form S-1 Registration Statement — SEC"
+        }
+      ]
+    },
+    {
+      "name": "Reed Hastings",
+      "slug": "reed-hastings",
+      "relationship_type": "ally",
+      "description": "Teamed up with Doerr to fund California's Proposition 39 in 2000.",
+      "start_year": 2000,
+      "end_year": 2000,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.wsj.com/articles/SB972950370919002713",
+          "title": "Silicon Valley Moguls Spend On Education Ballot Battles — Wall Street Journal"
+        },
+        {
+          "url": "http://www.stanfordalumni.org/news/magazine/2006/janfeb/features/netflix.html",
+          "title": "Home Movies — Stanford Magazine"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

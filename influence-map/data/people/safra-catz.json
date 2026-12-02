@@ -1,0 +1,126 @@
+{
+  "name": "Safra Catz",
+  "aliases": [
+    "Safra Ada Catz"
+  ],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [
+    "tech-right"
+  ],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": 2016,
+      "end_year": null,
+      "basis": "Gave to Marco Rubio in the 2016 primaries and joined Trump's 2016 transition team.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Safra_Catz",
+          "title": "Safra Catz — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Executive vice chair of Oracle; director of Paramount Skydance",
+  "summary": "Safra Catz ran Oracle as CEO for a decade, alongside founder Larry Ellison, until moving to executive vice chair in September 2025. A Rubio donor in 2016, she joined Trump's transition team and was considered for a cabinet post. She sits on the board of Paramount Skydance, run by Ellison's son David.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Safra_Catz",
+      "title": "Safra Catz — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1999,
+      "end_year": null,
+      "role": "Executive; CEO 2014–2025, then executive vice chair",
+      "org": "Oracle",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Safra_Catz",
+          "title": "Safra Catz — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Director",
+      "org": "Paramount Skydance",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Safra_Catz",
+          "title": "Safra Catz — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Served on Trump's 2016 transition team.",
+      "start_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "http://fortune.com/2016/11/17/donald-trump-safra-catz/",
+          "title": "Trump Is Considering This High-Tech Exec for Cabinet Post — Fortune"
+        }
+      ]
+    },
+    {
+      "name": "Marco Rubio",
+      "slug": "marco-rubio",
+      "relationship_type": "funded_by",
+      "description": "Gave to Rubio's 2016 presidential campaign.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "http://fortune.com/2016/11/17/donald-trump-safra-catz/",
+          "title": "Trump Is Considering This High-Tech Exec for Cabinet Post — Fortune"
+        }
+      ]
+    },
+    {
+      "name": "David Ellison",
+      "slug": "david-ellison",
+      "relationship_type": "colleague",
+      "description": "Sits on the board of Paramount Skydance, which David Ellison runs.",
+      "start_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.latimes.com/entertainment-arts/business/story/2025-08-05/paramount-skydance-board-to-include-david-ellison-sherry-lansing-and-redbirds-gerry-cardinale",
+          "title": "Paramount Skydance board to include David Ellison, Sherry Lansing, Oracle's Safra Catz — Los Angeles Times"
+        }
+      ]
+    },
+    {
+      "name": "Larry Ellison",
+      "slug": "larry-ellison",
+      "relationship_type": "employer",
+      "description": "Catz joined Oracle in 1999 and rose to co-CEO (2014, with Mark Hurd) and sole CEO (2019) under Ellison as chairman. In September 2025 she became executive vice chair; Ellison cited their 26-year partnership.",
+      "start_year": 1999,
+      "end_year": null,
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.theregister.com/2025/09/22/oracle_leadership_changes",
+          "title": "Oracle leadership changes — The Register"
+        },
+        {
+          "url": "https://www.constellationr.com/insights/news/oracle-names-magouyrk-and-sicilia-co-ceos-catz-moves-vice-chair",
+          "title": "Oracle names Magouyrk and Sicilia co-CEOs as Catz moves to Vice Chair — Constellation Research"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

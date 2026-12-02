@@ -1,0 +1,129 @@
+{
+  "name": "Reed Hastings",
+  "aliases": [
+    "Wilmot Reed Hastings Jr."
+  ],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A major Democratic donor: Clinton in 2016, $3 million against the 2021 Newsom recall, Harris in 2024.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Reed_Hastings",
+          "title": "Reed Hastings — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Co-founder and chairman of Netflix",
+  "summary": "Reed Hastings co-founded Netflix and ran it until 2023; he is now its chairman and a leading funder of charter schools. A major Democratic donor, he backed Hillary Clinton in 2016, gave $3 million to defeat the 2021 recall of Gavin Newsom, called on Biden to withdraw in July 2024 and then backed Kamala Harris. In 2025 he gave $250,000 to try to stop Zohran Mamdani becoming mayor of New York.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reed_Hastings",
+      "title": "Reed Hastings — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1997,
+      "end_year": null,
+      "role": "Co-founder; CEO until 2023, then chairman",
+      "org": "Netflix",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Reed_Hastings",
+          "title": "Reed Hastings — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Gavin Newsom",
+      "slug": "gavin-newsom",
+      "relationship_type": "funded_by",
+      "description": "Gave $3 million to defeat the 2021 recall of Newsom.",
+      "start_year": 2021,
+      "end_year": 2021,
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://calmatters.org/politics/2021/05/gavin-newsom-recall-money/",
+          "title": "Follow the money: Gavin Newsom recall edition — CalMatters"
+        }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Backed Harris in July 2024 and gave millions to a super PAC supporting her.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://deadline.com/2024/07/reed-hastings-harris-biden-2024-election-1236019546/",
+          "title": "Reed Hastings Says It's \"Time To Win\" With Kamala Harris As Democratic Megadonor Contributes To SuperPAC — Deadline Hollywood"
+        }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "rival",
+      "description": "Called on Biden to withdraw from the 2024 race on July 3, 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.4,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2024/07/03/us/politics/reed-hastings-netflix-biden-withdraw.html",
+          "title": "Netflix Co-founder Becomes One of the Biggest Democratic Donors to Call for Biden to Step Aside — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Zohran Mamdani",
+      "slug": "zohran-mamdani",
+      "relationship_type": "rival",
+      "description": "Gave $250,000 to try to stop Mamdani becoming mayor of New York.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.forbes.com/sites/kylemullins/2025/10/24/anyone-but-mamdani-these-billionaires-are-spending-big-to-stop-him-from-becoming-nycs-mayor/",
+          "title": "These Are The Billionaires Cutting Checks To Stop Zohran Mamdani — Forbes"
+        }
+      ]
+    },
+    {
+      "name": "John Doerr",
+      "slug": "john-doerr",
+      "relationship_type": "ally",
+      "description": "Teamed up with Doerr to fund California's Proposition 39 in 2000.",
+      "start_year": 2000,
+      "end_year": 2000,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.wsj.com/articles/SB972950370919002713",
+          "title": "Silicon Valley Moguls Spend On Education Ballot Battles — Wall Street Journal"
+        },
+        {
+          "url": "http://www.stanfordalumni.org/news/magazine/2006/janfeb/features/netflix.html",
+          "title": "Home Movies — Stanford Magazine"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

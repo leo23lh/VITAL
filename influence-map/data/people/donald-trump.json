@@ -3659,6 +3659,51 @@
         { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Michael Milken — Wikipedia" },
         { "url": "https://www.cnbc.com/2020/02/18/trump-pardons-michael-milken-face-of-1980s-financial-scandals.html", "title": "Trump pardons Michael Milken, face of 1980s financial scandals — CNBC" }
       ]
+    },
+    {
+      "name": "Ron Conway",
+      "slug": "ron-conway",
+      "relationship_type": "enemy",
+      "description": "Has been sharply criticized by investor Ron Conway.",
+      "start_year": 2016,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Conway", "title": "Ron Conway — Wikipedia" },
+        { "url": "https://www.recode.net/2018/8/20/17693048/silicon-valley-tech-donors-midterms-2018-democrats-donald-trump-list", "title": "Ten big Silicon Valley money players behind this November's U.S. midterm elections — Recode" }
+      ]
+    },
+    {
+      "name": "Marc Benioff",
+      "slug": "marc-benioff",
+      "relationship_type": "ally",
+      "description": "Gained Salesforce's Marc Benioff as a supporter in 2025.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/10/10/us/marc-benioff-san-francisco-guard.html?smid=nytcore-ios-share&referringSource=articleShare", "title": "Salesforce CEO Marc Benioff Says Trump Should Send National Guard to San Francisco — New York Times" }
+      ]
+    },
+    {
+      "name": "Sergey Brin",
+      "slug": "sergey-brin",
+      "relationship_type": "ally",
+      "description": "Named Google co-founder Sergey Brin to PCAST in 2026.",
+      "start_year": 2025,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/", "title": "President Trump Announces Appointments to President's Council of Advisors on Science and Technology — The White House" }
+      ]
+    },
+    {
+      "name": "Safra Catz",
+      "slug": "safra-catz",
+      "relationship_type": "ally",
+      "description": "Put Oracle CEO Safra Catz on his 2016 transition team.",
+      "start_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "http://fortune.com/2016/11/17/donald-trump-safra-catz/", "title": "Trump Is Considering This High-Tech Exec for Cabinet Post — Fortune" }
+      ]
     }
   ],
   "source_conflicts": [

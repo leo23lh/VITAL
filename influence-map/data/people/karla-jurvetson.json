@@ -1,0 +1,112 @@
+{
+  "name": "Karla Jurvetson",
+  "aliases": [
+    "Karla Tinklenberg"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": 2008,
+      "end_year": null,
+      "basis": "A major Democratic donor since 2008; gave $6.9 million to Democrats after Trump's 2016 win and $1 million to Biden's PAC in 2020.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karla_Jurvetson",
+          "title": "Karla Jurvetson — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Physician; major Democratic donor in Silicon Valley",
+  "summary": "Karla Jurvetson, a Silicon Valley psychiatrist, became one of the Democratic Party's largest individual donors after Trump's 2016 win, focusing on women and minority candidates and voting rights. She was the main funder of Persist PAC backing Elizabeth Warren in 2020, gave $1 million to Joe Biden's Unite the Country PAC, backed governors Whitmer and Shapiro in 2022 and supported Jasmine Crockett in the 2026 Texas Senate primary.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Karla_Jurvetson",
+      "title": "Karla Jurvetson — Wikipedia"
+    }
+  ],
+  "timeline": [],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Elizabeth Warren",
+      "slug": "elizabeth-warren",
+      "relationship_type": "funded_by",
+      "description": "Was the largest funder of Persist PAC, which backed Warren's 2020 presidential run.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.vox.com/recode/2020/3/20/21189059/karla-jurvetson-elizabeth-warren-super-pac-donor",
+          "title": "A little-known Silicon Valley psychiatrist has become one of the Democratic Party's most powerful donors — Vox"
+        }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "funded_by",
+      "description": "Gave $1 million to Biden's Unite the Country PAC in June 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://bluetent.us/api/content/d618da5e-2b88-11eb-91de-1244d5f7c7c6/",
+          "title": "Ever Heard of Karla Jurvetson? She Was One of the Biggest Democratic Donors in 2020 — Blue Tent"
+        }
+      ]
+    },
+    {
+      "name": "Jasmine Crockett",
+      "slug": "jasmine-crockett",
+      "relationship_type": "ally",
+      "description": "Supported Crockett in the 2026 Texas Senate primary.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/02/04/us/politics/john-cornyn-ken-paxton-texas-senate-race.html",
+          "title": "Republicans Make a Costly Push to Try to Save Cornyn in Texas — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Josh Shapiro",
+      "slug": "josh-shapiro",
+      "relationship_type": "funded_by",
+      "description": "Backed Shapiro's 2022 run for Pennsylvania governor.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://www.inquirer.com/politics/election/josh-shapiro-fundraising-2022-governor-race-20220202.html",
+          "title": "Josh Shapiro is raising huge amounts of cash for the Pennsylvania governor's race — www.inquirer.com"
+        }
+      ]
+    },
+    {
+      "name": "Gretchen Whitmer",
+      "slug": "gretchen-whitmer",
+      "relationship_type": "funded_by",
+      "description": "Backed Whitmer's 2022 re-election.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://www.inquirer.com/politics/election/josh-shapiro-fundraising-2022-governor-race-20220202.html",
+          "title": "Josh Shapiro is raising huge amounts of cash for the Pennsylvania governor's race — www.inquirer.com"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

@@ -1,0 +1,143 @@
+{
+  "name": "Marc Benioff",
+  "aliases": [
+    "Marc Russell Benioff"
+  ],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [
+    "media",
+    "tech-right"
+  ],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": 2024,
+      "basis": "A former Republican turned independent who supported Democrats and hosted a 2016 Hillary Clinton fundraiser.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marc_Benioff",
+          "title": "Marc Benioff — Wikipedia"
+        }
+      ]
+    },
+    {
+      "value": 1,
+      "start_year": 2025,
+      "end_year": null,
+      "basis": "Became a Trump supporter in 2025 and urged him to send the National Guard into San Francisco.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marc_Benioff",
+          "title": "Marc Benioff — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Co-founder, chairman and CEO of Salesforce; owner of Time",
+  "summary": "Marc Benioff co-founded Salesforce and has owned Time magazine since 2018. Once a Republican, then an independent who backed Democrats and hosted a 2016 fundraiser for Hillary Clinton, he became a Trump supporter in 2025 and urged him to send the National Guard into San Francisco. Trump dropped the plan after Benioff and Nvidia's Jensen Huang asked him to; Ron Conway quit Salesforce's foundation board over the episode.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marc_Benioff",
+      "title": "Marc Benioff — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1999,
+      "end_year": null,
+      "role": "Co-founder, chairman and CEO",
+      "org": "Salesforce",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marc_Benioff",
+          "title": "Marc Benioff — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "end_year": null,
+      "role": "Owner",
+      "org": "Time",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marc_Benioff",
+          "title": "Marc Benioff — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Became a Trump supporter in 2025 and called for the National Guard in San Francisco, then asked him not to send federal agents.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/10/10/us/marc-benioff-san-francisco-guard.html?smid=nytcore-ios-share&referringSource=articleShare",
+          "title": "Salesforce CEO Marc Benioff Says Trump Should Send National Guard to San Francisco — New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "ally",
+      "description": "Hosted a fundraiser for Clinton's 2016 campaign.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/10/10/us/marc-benioff-san-francisco-guard.html?smid=nytcore-ios-share&referringSource=articleShare",
+          "title": "Salesforce CEO Marc Benioff Says Trump Should Send National Guard to San Francisco — New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Jensen Huang",
+      "slug": "jensen-huang",
+      "relationship_type": "ally",
+      "description": "Together with Huang, persuaded Trump not to send federal agents into San Francisco.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.45,
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2025/10/23/trump-san-francisco-national-guard-huang-benioff.html",
+          "title": "Trump backs off federal deployment in San Francisco after Huang, Benioff phone calls — CNBC"
+        },
+        {
+          "url": "https://www.wsj.com/politics/policy/san-francisco-troops-tech-ceos-45623a7f",
+          "title": "Exclusive {{! — Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "name": "Ron Conway",
+      "slug": "ron-conway",
+      "relationship_type": "rival",
+      "description": "Quit the Salesforce Foundation board after Benioff urged Trump to send troops to San Francisco.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ron_Conway",
+          "title": "Ron Conway — Wikipedia"
+        },
+        {
+          "url": "https://www.sfexaminer.com/news/the-city/ron-conway-quits-salesforce-foundation-over-marc-benioff/article_ee3063a0-08b7-4f93-9e67-3aac87ffbe70.html",
+          "title": "Ron Conway quits Salesforce Foundation — San Francisco Examiner"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

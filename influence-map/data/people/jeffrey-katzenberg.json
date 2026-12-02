@@ -1,0 +1,133 @@
+{
+  "name": "Jeffrey Katzenberg",
+  "aliases": [
+    "Jeffrey Katzenberg"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "One of the Democratic Party's top fundraisers; co-chaired Biden's and then Harris's 2024 campaigns.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeffrey_Katzenberg",
+          "title": "Jeffrey Katzenberg — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Co-founder of WndrCo; co-founder of DreamWorks Animation",
+  "summary": "Jeffrey Katzenberg ran Walt Disney Studios, co-founded DreamWorks SKG and now runs the investment firm WndrCo. One of Hollywood's top Democratic fundraisers for Barack Obama and Hillary Clinton, he co-chaired Joe Biden's 2024 re-election campaign and then Kamala Harris's.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeffrey_Katzenberg",
+      "title": "Jeffrey Katzenberg — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1984,
+      "end_year": 1994,
+      "role": "Chairman",
+      "org": "Walt Disney Studios",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeffrey_Katzenberg",
+          "title": "Jeffrey Katzenberg — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "end_year": 2016,
+      "role": "Co-founder and CEO",
+      "org": "DreamWorks",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeffrey_Katzenberg",
+          "title": "Jeffrey Katzenberg — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": null,
+      "role": "Co-founder",
+      "org": "WndrCo",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeffrey_Katzenberg",
+          "title": "Jeffrey Katzenberg — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "ally",
+      "description": "Co-chaired Biden's 2024 re-election campaign.",
+      "start_year": 2020,
+      "end_year": 2024,
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://www.politico.com/news/2023/07/16/joe-biden-campaign-funding-00106503",
+          "title": "Joe Biden is redefining presidential campaign frugality — POLITICO"
+        }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Co-chaired Harris's 2024 campaign.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.politico.com/news/2023/07/16/joe-biden-campaign-funding-00106503",
+          "title": "Joe Biden is redefining presidential campaign frugality — POLITICO"
+        }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "ally",
+      "description": "One of Obama's top Hollywood fundraisers.",
+      "start_year": 2007,
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.hollywoodreporter.com/news/politics-news/hillary-clinton-2016-jeffrey-katzenberg-651474/",
+          "title": "Jeffrey Katzenberg's Secret Call to Hillary Clinton: Hollywood's 2016 Support Assured — The Hollywood Reporter"
+        }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "ally",
+      "description": "A top Democratic fundraiser who backed Clinton's campaigns.",
+      "start_year": 2007,
+      "end_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.hollywoodreporter.com/news/politics-news/hillary-clinton-2016-jeffrey-katzenberg-651474/",
+          "title": "Jeffrey Katzenberg's Secret Call to Hillary Clinton: Hollywood's 2016 Support Assured — The Hollywood Reporter"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

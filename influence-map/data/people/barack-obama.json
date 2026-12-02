@@ -479,6 +479,40 @@
       "sources": [
         { "url": "http://blogs.suntimes.com/sweet/2010/09/obama_taps_penny_pritzker_fred.html", "title": "Obama taps Penny Pritzker, Fred Eychaner as Kennedy Center trustees — Chicago Sun-Times" }
       ]
+    },
+    {
+      "name": "John Doerr",
+      "slug": "john-doerr",
+      "relationship_type": "ally",
+      "description": "Appointed venture capitalist John Doerr to his Economic Recovery Advisory Board.",
+      "start_year": 2009,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://venturebeat.com/business/obama-appoints-john-doerr-to-economic-advisory-board", "title": "Obama appoints John Doerr to economic advisory board — VentureBeat" }
+      ]
+    },
+    {
+      "name": "Jeffrey Katzenberg",
+      "slug": "jeffrey-katzenberg",
+      "relationship_type": "ally",
+      "description": "Counted Jeffrey Katzenberg among his top Hollywood fundraisers.",
+      "start_year": 2007,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.hollywoodreporter.com/news/politics-news/hillary-clinton-2016-jeffrey-katzenberg-651474/", "title": "Jeffrey Katzenberg's Secret Call to Hillary Clinton: Hollywood's 2016 Support Assured — The Hollywood Reporter" }
+      ]
+    },
+    {
+      "name": "Sergey Brin",
+      "slug": "sergey-brin",
+      "relationship_type": "donor",
+      "description": "Received $5,000 from Sergey Brin in 2012.",
+      "start_year": 2012,
+      "end_year": 2012,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.opensecrets.org/search?q=sergey+brin&type=donors", "title": "OpenSecrets — Open Secrets" }
+      ]
     }
   ],
   "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so each news fact was confirmed through search results tied to the cited URL. Ties to Biden, Clinton, Plouffe and Emanuel will gain sources as their own files are added.",

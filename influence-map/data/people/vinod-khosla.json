@@ -1,0 +1,175 @@
+{
+  "name": "Vinod Khosla",
+  "aliases": [
+    "Vinod Khosla"
+  ],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [
+    "ai-race"
+  ],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Hosted Biden in 2024, backed Kamala Harris and joined \"VCs for Kamala\"; a vocal critic of Trump.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vinod_Khosla",
+          "title": "Vinod Khosla — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Founder of Khosla Ventures; owner of the Seattle Seahawks",
+  "summary": "Vinod Khosla co-founded Sun Microsystems and founded Khosla Ventures, the first venture investor in OpenAI; he backed Sam Altman during his 2023 ouster. He hosted Joe Biden at his home in 2024, backed Kamala Harris and traded insults with Elon Musk over Trump. He bought the Seattle Seahawks in 2026.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Vinod_Khosla",
+      "title": "Vinod Khosla — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1982,
+      "end_year": 1984,
+      "role": "Co-founder and CEO",
+      "org": "Sun Microsystems",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vinod_Khosla",
+          "title": "Vinod Khosla — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 1986,
+      "end_year": 2004,
+      "role": "General partner",
+      "org": "Kleiner Perkins",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vinod_Khosla",
+          "title": "Vinod Khosla — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "end_year": null,
+      "role": "Founder",
+      "org": "Khosla Ventures",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vinod_Khosla",
+          "title": "Vinod Khosla — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "relationship_type": "funded_by",
+      "description": "Khosla Ventures was OpenAI's first venture investor, committing $50 million in 2018.",
+      "start_year": 2018,
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://mastersofscale.com/investing-in-the-age-of-ai-part-1/",
+          "title": "Investing in the age of AI, part 1, with Vinod Khosla — Masters of Scale"
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "slug": "sam-altman",
+      "relationship_type": "ally",
+      "description": "Backed Altman's return during the 2023 OpenAI board crisis.",
+      "start_year": 2018,
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vinod_Khosla",
+          "title": "Vinod Khosla — Wikipedia"
+        },
+        {
+          "url": "https://fortune.com/2023/12/04/khosla-ventures-openai-sam-altman/",
+          "title": "Vinod Khosla details how much his venture firm had on the line before Sam Altman's reinstatement at OpenAI — Fortune"
+        }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "rival",
+      "description": "Traded insults with Musk over Trump in 2024.",
+      "start_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vinod_Khosla",
+          "title": "Vinod Khosla — Wikipedia"
+        },
+        {
+          "url": "https://fortune.com/2024/07/22/elon-musk-spars-with-venture-capitalist-vinod-khosla-about-trump-after-biden-drops-out/",
+          "title": "Elon Musk and Vinod Khosla spar about Trump after Biden drops out — Fortune"
+        }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Backed Harris in July 2024 and signed \"VCs for Kamala\".",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2024/07/31/more-than-100-techies-sign-vcs-for-kamala-pledge-backing-vp-harris.html",
+          "title": "Kamala Harris gets support of more than 100 VCs and tech execs in online pledge — CNBC"
+        }
+      ]
+    },
+    {
+      "name": "John Doerr",
+      "slug": "john-doerr",
+      "relationship_type": "colleague",
+      "description": "Partners at Kleiner Perkins.",
+      "start_year": 1986,
+      "end_year": 2004,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "http://www.computerhistory.org/events/bio/Vinod,Khosla",
+          "title": "Vinod Khosla — Computer History Museum"
+        }
+      ]
+    },
+    {
+      "name": "Keith Rabois",
+      "slug": "keith-rabois",
+      "relationship_type": "employee",
+      "description": "Rabois has twice worked at Khosla's firm, Khosla Ventures: 2013–2019 and again since January 2024, now as one of five managing directors.",
+      "start_year": 2013,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://fortune.com/2013/02/26/ex-square-executive-keith-rabois-joining-khosla-ventures/",
+          "title": "Ex-Square executive Keith Rabois joining Khosla Ventures — Fortune"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Keith_Rabois",
+          "title": "Keith Rabois — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}
