@@ -421,6 +421,18 @@
       "sources": [
         { "url": "https://www.theregister.com/2025/01/22/openai_stargate_ai_datacenter_company/", "title": "OpenAI to blow through $500B on AI infrastructure for itself with help from pals — The Register" }
       ]
+    },
+    {
+      "name": "Sean Hannity",
+      "slug": "sean-hannity",
+      "relationship_type": "colleague",
+      "description": "Joined a November 2020 call with Sean Hannity about challenging the election.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/2022/05/20/larry-ellison-oracle-trump-election-challenges/", "title": "Oracle's Larry Ellison joined Nov. 2020 call about contesting Trump's loss — The Washington Post" }
+      ]
     }
   ],
   "source_conflicts": [

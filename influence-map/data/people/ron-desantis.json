@@ -291,6 +291,30 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRAMAN%2C+NORMAN&committee_id=C00841130&two_year_transaction_period=2024", "title": "FEC receipts: BRAMAN, NORMAN to Restore Our Nation (Ron PAC)" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRAMAN%2C+NORMAN&committee_id=C00841155&two_year_transaction_period=2024", "title": "FEC receipts: BRAMAN, NORMAN to Team Desantis 2024" }
       ]
+    },
+    {
+      "name": "Ben Shapiro",
+      "slug": "ben-shapiro",
+      "relationship_type": "ally",
+      "description": "Ben Shapiro favored him in the 2024 primaries.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.thewrap.com/ben-shapiro-trump-support-megyn-kelly-clip/", "title": "Ben Shapiro Reveals What Trump Told Him at Fundraiser — The Wrap" }
+      ]
+    },
+    {
+      "name": "Christopher Rufo",
+      "slug": "christopher-rufo",
+      "relationship_type": "ally",
+      "description": "Named Christopher Rufo to the New College of Florida board.",
+      "start_year": 2023,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Christopher_Rufo", "title": "Christopher Rufo — Wikipedia" },
+        { "url": "https://www.theguardian.com/world/2024/feb/21/chris-rufo-im-1776-far-right-desantis", "title": "Ron DeSantis ally Chris Rufo has close ties with dissident right magazine — The Guardian" }
+      ]
     }
   ],
   "affiliations": [],

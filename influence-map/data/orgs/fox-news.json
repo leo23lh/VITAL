@@ -93,6 +93,29 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
       ]
+    },
+    {
+      "name": "Megyn Kelly",
+      "slug": "megyn-kelly",
+      "relationship_type": "employee",
+      "description": "Anchor from 2004 to 2017.",
+      "start_year": 2004,
+      "end_year": 2017,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Megyn_Kelly", "title": "Megyn Kelly — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Sean Hannity",
+      "slug": "sean-hannity",
+      "relationship_type": "employee",
+      "description": "Host since the network's 1996 launch.",
+      "start_year": 1996,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sean_Hannity", "title": "Sean Hannity — Wikipedia" }
+      ]
     }
   ],
   "source_conflicts": [],

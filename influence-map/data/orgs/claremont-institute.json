@@ -62,6 +62,30 @@
         { "url": "https://www.neh.gov/news/claremont-awarded-national-humanities-medal", "title": "Claremont awarded National Humanities Medal — National Endowment for the Humanities" },
         { "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-presentation-national-medal-arts-national-humanities-medal", "title": "Remarks by President Trump at presentation of the National Medal of Arts and National Humanities Medal — White House archives" }
       ]
+    },
+    {
+      "name": "Ben Shapiro",
+      "slug": "ben-shapiro",
+      "relationship_type": "ally",
+      "description": "Ben Shapiro was a Publius Fellow in 2006.",
+      "start_year": 2006,
+      "end_year": 2006,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ben_Shapiro", "title": "Ben Shapiro — Wikipedia" },
+        { "url": "https://beta.claremont.org/alumni/ben-shapiro/", "title": "Ben Shapiro — Claremont Institute alumni" }
+      ]
+    },
+    {
+      "name": "Christopher Rufo",
+      "slug": "christopher-rufo",
+      "relationship_type": "ally",
+      "description": "Christopher Rufo is a former fellow.",
+      "start_year": null,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Christopher_Rufo", "title": "Christopher Rufo — Wikipedia" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files, plus Wikipedia, FactCheck.org and campaign-finance reporting. Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

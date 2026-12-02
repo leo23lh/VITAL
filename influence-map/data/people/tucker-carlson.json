@@ -472,6 +472,29 @@
         { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" },
         { "url": "https://www.nytimes.com/live/2023/04/24/business/tucker-carlson-fox-news", "title": "Fox News parts ways with Tucker Carlson — The New York Times" }
       ]
+    },
+    {
+      "name": "Megyn Kelly",
+      "slug": "megyn-kelly",
+      "relationship_type": "ally",
+      "description": "Both criticized the 2026 Iran conflict and drew Trump's fire.",
+      "start_year": 2026,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://thehill.com/homenews/media/5764439-donald-trump-tucker-carlson-megyn-kelly-iran-conflict/", "title": "Trump knocks Tucker Carlson, Megyn Kelly over Iran criticism: 'MAGA is Trump' — The Hill" }
+      ]
+    },
+    {
+      "name": "Christopher Rufo",
+      "slug": "christopher-rufo",
+      "relationship_type": "ally",
+      "description": "Hosted Christopher Rufo, amplifying his campaign against critical race theory.",
+      "start_year": 2020,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.usatoday.com/story/money/2021/01/20/biden-executive-order-overturns-trump-diversity-training-ban/4236891001/", "title": "President Joe Biden rescinds Donald Trump ban on diversity training about systemic racism — USA Today" },
+        { "url": "https://www.newyorker.com/news/annals-of-inquiry/how-a-conservative-activist-invented-the-conflict-over-critical-race-theory", "title": "How a Conservative Activist Invented the Conflict Over Critical Race Theory — The New Yorker" }
+      ]
     }
   ],
   "source_conflicts": [

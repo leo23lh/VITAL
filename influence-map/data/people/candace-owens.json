@@ -1,0 +1,95 @@
+{
+  "name": "Candace Owens",
+  "aliases": ["Candace Owens Farmer"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 3,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Widely described as a far-right podcaster and commentator who promotes conspiracy theories.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Candace_Owens", "title": "Candace Owens — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Podcaster and commentator",
+  "summary": "Candace Owens was Turning Point USA's communications director (2017–2019) and later a Daily Wire host, leaving in March 2024 after comments regarded as antisemitic and clashes with Ben Shapiro. After Charlie Kirk's assassination she promoted conspiracy theories implicating Turning Point staff, his widow Erika Kirk and foreign governments, splitting from much of the MAGA movement.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Candace_Owens", "title": "Candace Owens — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2017,
+      "end_year": 2019,
+      "role": "Communications director",
+      "org": "Turning Point USA",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Candace_Owens", "title": "Candace Owens — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": 2024,
+      "role": "Host",
+      "org": "The Daily Wire",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Candace_Owens", "title": "Candace Owens — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Turning Point USA",
+      "slug": "turning-point-usa",
+      "relationship_type": "employer",
+      "description": "Communications director from 2017 to 2019.",
+      "start_year": 2017,
+      "end_year": 2019,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Candace_Owens", "title": "Candace Owens — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Charlie Kirk",
+      "slug": "charlie-kirk",
+      "relationship_type": "colleague",
+      "description": "Worked under Kirk at Turning Point; after his assassination she pushed conspiracy theories about his killing.",
+      "start_year": 2017,
+      "end_year": 2019,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Candace_Owens", "title": "Candace Owens — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Erika Kirk",
+      "slug": "erika-kirk",
+      "relationship_type": "enemy",
+      "description": "Promoted conspiracy theories alleging that Turning Point staff and Erika Kirk were involved in Charlie Kirk's killing.",
+      "start_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/nation/2026/07/11/conspiracy-theories-about-charlie-kirks-death-are-still-raging-infuriating-friends/", "title": "Conspiracy theories about Charlie Kirk's death are still raging, infuriating friends — The Washington Post" },
+        { "url": "https://www.politico.com/news/magazine/2026/07/11/candace-owens-charlie-kirk-conspiracy-tpusa-tyler-robinson-trial-00989161", "title": "How Candace Owens Became TPUSA's Worst Enemy — Politico" }
+      ]
+    },
+    {
+      "name": "Ben Shapiro",
+      "slug": "ben-shapiro",
+      "relationship_type": "enemy",
+      "description": "Left The Daily Wire in March 2024 after months of tension with co-founder Shapiro over her comments.",
+      "start_year": 2023,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Candace_Owens", "title": "Candace Owens — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

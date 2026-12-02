@@ -1,0 +1,115 @@
+{
+  "name": "Megyn Kelly",
+  "aliases": ["Megyn Marie Kelly"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Conservative commentator and host; former Fox News anchor.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Megyn_Kelly", "title": "Megyn Kelly — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Host of The Megyn Kelly Show (SiriusXM, YouTube); founder of MK Media",
+  "summary": "Megyn Kelly anchored at Fox News (2004–2017), where her 2015 debate question to Trump about his treatment of women set off a long feud, then briefly at NBC. Now one of the biggest conservative podcasters, she split with Trump in 2026 over the Iran conflict and defended former counterterrorism chief Joe Kent against a Trump-backed investigation.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Megyn_Kelly", "title": "Megyn Kelly — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2004,
+      "end_year": 2017,
+      "role": "Anchor",
+      "org": "Fox News",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Megyn_Kelly", "title": "Megyn Kelly — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": 2018,
+      "role": "Anchor",
+      "org": "NBC News",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Megyn_Kelly", "title": "Megyn Kelly — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2020,
+      "end_year": null,
+      "role": "Host",
+      "org": "The Megyn Kelly Show",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Megyn_Kelly", "title": "Megyn Kelly — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Fox News",
+      "slug": "fox-news",
+      "relationship_type": "employer",
+      "description": "Anchor at Fox News from 2004 to 2017 (America Live, The Kelly File).",
+      "start_year": 2004,
+      "end_year": 2017,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Megyn_Kelly", "title": "Megyn Kelly — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "rival",
+      "description": "Feuded with Trump after asking him at an August 2015 debate about his insults of women.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.theguardian.com/us-news/2015/aug/06/donald-trump-misogyny-republican-debate-megyn-kelly", "title": "Trump responds to Megyn Kelly's questions on misogyny – with more misogyny — The Guardian" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Trump attacked her and Tucker Carlson in March 2026 over their criticism of the Iran conflict (\"MAGA is Trump\").",
+      "start_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Megyn_Kelly", "title": "Megyn Kelly — Wikipedia" },
+        { "url": "https://thehill.com/homenews/media/5764439-donald-trump-tucker-carlson-megyn-kelly-iran-conflict/", "title": "Trump knocks Tucker Carlson, Megyn Kelly over Iran criticism: 'MAGA is Trump' — The Hill" }
+      ]
+    },
+    {
+      "name": "Tucker Carlson",
+      "slug": "tucker-carlson",
+      "relationship_type": "ally",
+      "description": "Both criticized the 2026 Iran conflict and drew Trump's fire.",
+      "start_year": 2026,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://thehill.com/homenews/media/5764439-donald-trump-tucker-carlson-megyn-kelly-iran-conflict/", "title": "Trump knocks Tucker Carlson, Megyn Kelly over Iran criticism: 'MAGA is Trump' — The Hill" }
+      ]
+    },
+    {
+      "name": "Joe Kent",
+      "slug": "joe-kent",
+      "relationship_type": "ally",
+      "description": "Defended Kent in 2026 against the Trump administration's push to investigate him.",
+      "start_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.thedailybeast.com/megyn-kelly-fumes-at-trumps-revenge-plot/", "title": "Megyn Kelly Fumes at Trump's Revenge Plot — The Daily Beast" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

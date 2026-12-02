@@ -114,6 +114,18 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
       ]
+    },
+    {
+      "name": "Joe Rogan",
+      "slug": "joe-rogan",
+      "relationship_type": "ally",
+      "description": "Joe Rogan urged him to run for president in 2025.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://time.com/7304119/joe-rogan-james-talarico/", "title": "A Joe Rogan-Backed Democrat: James Talarico Draws National Attention — TIME" },
+        { "url": "https://www.fox8tv.com/joe-rogan-urges-progressive-texas-democrat-to-run-for-president-calling-him-a-good-person/", "title": "Joe Rogan urges progressive Texas Democrat to run for president, calling him a 'good person' — FOX8" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL.",

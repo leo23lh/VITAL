@@ -3176,6 +3176,101 @@
         { "url": "https://www.bbc.com/news/articles/c23g5xpggzmo", "title": "Trump sues Murdoch and Wall Street Journal for $10bn over Epstein article — BBC" },
         { "url": "https://www.dawn.com/news/1925204", "title": "Trump sues media magnate Rupert Murdoch, WSJ over Epstein sex bombshell — [[Dawn (newspaper)" }
       ]
+    },
+    {
+      "name": "David Ellison",
+      "slug": "david-ellison",
+      "relationship_type": "ally",
+      "description": "David Ellison, who bought Paramount and Warner Bros., is described as his ally.",
+      "start_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.lemonde.fr/en/culture/article/2025/12/22/billionaire-ellison-offers-personal-guarantee-for-son-s-bid-for-warner-bros_6748759_30.html", "title": "Ellison offers personal guarantee for son's Warner Bros bid — Le Monde" }
+      ]
+    },
+    {
+      "name": "Joe Rogan",
+      "slug": "joe-rogan",
+      "relationship_type": "ally",
+      "description": "Joe Rogan endorsed him in 2024 but has since criticized some of his policies.",
+      "start_year": 2024,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://thehill.com/homenews/administration/5383761-trump-ice-worksite-raids-reaction/", "title": "Joe Rogan on ICE raids, arrests under Trump: ‘It’s insane’ — The Hill" },
+        { "url": "https://thehill.com/policy/international/5846565-rogan-questions-trump-middle-east/", "title": "Rogan blasts Trump’s Iran strategy after extending ceasefire: ‘Doesn’t make sense’ — The Hill" }
+      ]
+    },
+    {
+      "name": "Megyn Kelly",
+      "slug": "megyn-kelly",
+      "relationship_type": "rival",
+      "description": "Feuded with Megyn Kelly after her August 2015 debate question.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.theguardian.com/us-news/2015/aug/06/donald-trump-misogyny-republican-debate-megyn-kelly", "title": "Trump responds to Megyn Kelly's questions on misogyny – with more misogyny — The Guardian" }
+      ]
+    },
+    {
+      "name": "Megyn Kelly",
+      "slug": "megyn-kelly",
+      "relationship_type": "enemy",
+      "description": "Attacked Megyn Kelly and Tucker Carlson in 2026 over their criticism of the Iran conflict.",
+      "start_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Megyn_Kelly", "title": "Megyn Kelly — Wikipedia" },
+        { "url": "https://thehill.com/homenews/media/5764439-donald-trump-tucker-carlson-megyn-kelly-iran-conflict/", "title": "Trump knocks Tucker Carlson, Megyn Kelly over Iran criticism: 'MAGA is Trump' — The Hill" }
+      ]
+    },
+    {
+      "name": "Ben Shapiro",
+      "slug": "ben-shapiro",
+      "relationship_type": "ally",
+      "description": "Ben Shapiro opposed him in 2016 but backed him in 2024.",
+      "start_year": 2024,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.thewrap.com/ben-shapiro-trump-support-megyn-kelly-clip/", "title": "Ben Shapiro Reveals What Trump Told Him at Fundraiser — The Wrap" }
+      ]
+    },
+    {
+      "name": "Laura Loomer",
+      "slug": "laura-loomer",
+      "relationship_type": "ally",
+      "description": "Close to far-right activist Laura Loomer, who traveled with him to the 2024 debate.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Laura_Loomer", "title": "Laura Loomer — Wikipedia" },
+        { "url": "https://www.nytimes.com/2023/04/07/us/politics/trump-laura-loomer.html", "title": "Trump sought to hire Laura Loomer — The New York Times" },
+        { "url": "https://www.npr.org/2024/09/10/nx-s1-5107932/laura-loomer-presidential-debate-donald-trump-2024", "title": "Who is Laura Loomer, the far-right activist traveling with Trump? — NPR" }
+      ]
+    },
+    {
+      "name": "Sean Hannity",
+      "slug": "sean-hannity",
+      "relationship_type": "friend",
+      "description": "Close confidant Sean Hannity; the Trumps hosted his 2026 pre-wedding events at Mar-a-Lago.",
+      "start_year": 2015,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sean_Hannity", "title": "Sean Hannity — Wikipedia" },
+        { "url": "https://www.cnn.com/2026/10/23/politics/sean-hannity-ainsley-earhardt-wedding-trump", "title": "Fox News’ Sean Hannity and Ainsley Earhardt celebrate with Trump at Mar-a-Lago ahead of wedding — CNN" }
+      ]
+    },
+    {
+      "name": "Christopher Rufo",
+      "slug": "christopher-rufo",
+      "relationship_type": "ally",
+      "description": "Issued a 2020 order on diversity training after Christopher Rufo's campaign.",
+      "start_year": 2020,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.usatoday.com/story/money/2021/01/20/biden-executive-order-overturns-trump-diversity-training-ban/4236891001/", "title": "President Joe Biden rescinds Donald Trump ban on diversity training about systemic racism — USA Today" },
+        { "url": "https://www.newyorker.com/news/annals-of-inquiry/how-a-conservative-activist-invented-the-conflict-over-critical-race-theory", "title": "How a Conservative Activist Invented the Conflict Over Critical Race Theory — The New Yorker" }
+      ]
     }
   ],
   "source_conflicts": [

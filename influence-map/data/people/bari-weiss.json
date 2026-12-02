@@ -1,0 +1,97 @@
+{
+  "name": "Bari Weiss",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Calls herself a \"left-leaning centrist\" who voted for Romney, Clinton and Biden; several publications characterize her as conservative.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bari_Weiss", "title": "Bari Weiss — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Editor-in-chief of CBS News (since October 2025); founder of The Free Press",
+  "summary": "Bari Weiss was an opinion editor at The Wall Street Journal and The New York Times, resigning from the Times in 2020 with a public letter attacking its culture that was praised by Ted Cruz, Marco Rubio and Donald Trump Jr. She founded The Free Press in 2021; David Ellison bought it and made her editor-in-chief of CBS News in October 2025.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Bari_Weiss", "title": "Bari Weiss — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2013,
+      "end_year": 2017,
+      "role": "Op-ed and book review editor",
+      "org": "The Wall Street Journal",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bari_Weiss", "title": "Bari Weiss — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": 2020,
+      "role": "Op-ed staff editor and writer",
+      "org": "The New York Times",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bari_Weiss", "title": "Bari Weiss — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": null,
+      "role": "Founder",
+      "org": "The Free Press",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bari_Weiss", "title": "Bari Weiss — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Editor-in-chief",
+      "org": "CBS News",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bari_Weiss", "title": "Bari Weiss — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Abdul El-Sayed",
+      "slug": "abdul-el-sayed",
+      "relationship_type": "enemy",
+      "description": "Directed that a September 2026 CBS story on El-Sayed include his deleted social media posts, drawing charges of bias.",
+      "start_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.mediaite.com/online/blatantly-racist-cbs-news-under-fire-from-the-left-for-headline-on-el-sayeds-deleted-9-11-tweets/", "title": "'Blatantly Racist': CBS News Under Fire from the Left for Headline on El-Sayed's Deleted 9/11 Tweets — Mediaite" }
+      ]
+    },
+    {
+      "name": "David Ellison",
+      "slug": "david-ellison",
+      "relationship_type": "employer",
+      "description": "Hand-picked Weiss as editor-in-chief of CBS News and bought her outlet, The Free Press.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.lemonde.fr/en/culture/article/2025/12/22/billionaire-ellison-offers-personal-guarantee-for-son-s-bid-for-warner-bros_6748759_30.html", "title": "Ellison offers personal guarantee for son's Warner Bros bid — Le Monde" }
+      ]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "topic": "Political lean",
+      "details": "Weiss describes herself as a \"left-leaning centrist\"; several publications characterize her as conservative.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bari_Weiss", "title": "Bari Weiss — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}
