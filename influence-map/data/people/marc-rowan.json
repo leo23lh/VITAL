@@ -109,11 +109,12 @@
       "name": "AIPAC",
       "slug": "aipac",
       "relationship_type": "funded_by",
-      "description": "Gave AIPAC's United Democracy Project $250,000 in 2022, $1 million in 2024 and $1.5 million in 2026.",
+      "description": "Gave AIPAC's United Democracy Project $250,000 in 2022, $1 million in 2024 and $1.5 million in 2026. FEC filings show $3,000,000 from Marc Rowan to United Democracy Project ('UDP') in 3 cycles (2022–2026).",
       "start_year": 2022,
       "confidence": 0.8,
       "sources": [
-        { "url": "https://theintercept.com/2026/09/03/aipac-marc-rowan-donor-gaza-board-peace/", "title": "“Board of Peace” Billionaire Backs AIPAC Fund Targeting Pro-Palestine Candidates — The Intercept" }
+        { "url": "https://theintercept.com/2026/09/03/aipac-marc-rowan-donor-gaza-board-peace/", "title": "“Board of Peace” Billionaire Backs AIPAC Fund Targeting Pro-Palestine Candidates — The Intercept" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00799031&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to United Democracy Project ('UDP')" }
       ]
     },
     {
@@ -127,8 +128,824 @@
         { "url": "https://en.wikipedia.org/wiki/Marc_Rowan", "title": "Marc Rowan — Wikipedia" },
         { "url": "https://www.bloomberg.com/news/articles/2025-12-02/apollo-s-rowan-calls-mamdani-enemy-of-jews-at-uja-fundraiser", "title": "Apollo's Rowan calls Mamdani enemy of Jews at UJA fundraiser — Bloomberg" }
       ]
+    },
+    {
+      "name": "Congressional Leadership Fund",
+      "slug": "congressional-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $3,900,000 from Marc Rowan to CLF in 3 cycles (2016–2026).",
+      "start_year": 2015,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00504530&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to CLF" }
+      ]
+    },
+    {
+      "name": "John Thune",
+      "slug": "john-thune",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $20,100 from Marc Rowan to Friends of John Thune, Commonsense, Conservative Values PAC in 3 cycles (2016–2024).",
+      "start_year": 2016,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00409581&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Friends of John Thune" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00748186&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Commonsense, Conservative Values PAC" }
+      ]
+    },
+    {
+      "name": "Doug Collins",
+      "slug": "doug-collins",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $10,000 from Marc Rowan to Peach PAC, Collins for Congress in the 2018 cycle.",
+      "start_year": 2018,
+      "end_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00569921&two_year_transaction_period=2018", "title": "FEC receipts: ROWAN, MARC to Peach PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00502039&two_year_transaction_period=2018", "title": "FEC receipts: ROWAN, MARC to Collins for Congress" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,502,800 from Marc Rowan to Trump Victory, Donald J. Trump for President, Inc., Right for America in 2 cycles (2020–2024).",
+      "start_year": 2020,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00618389&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Trump Victory" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00580100&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Donald J. Trump for President, Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00867036&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Right for America" }
+      ]
+    },
+    {
+      "name": "Senate Leadership Fund",
+      "slug": "senate-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $5,500,000 from Marc Rowan to SLF PAC in 4 cycles (2020–2026).",
+      "start_year": 2020,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00571703&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to SLF PAC" }
+      ]
+    },
+    {
+      "name": "Hakeem Jeffries",
+      "slug": "hakeem-jeffries",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $11,600 from Marc Rowan to Jeffries for Congress in 2 cycles (2022–2024).",
+      "start_year": 2022,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00503052&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Jeffries for Congress" }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $18,200 from Marc Rowan to Ted Cruz Victory Committee, Jobs, Freedom, and Security PAC, Ted Cruz for Senate in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00542423&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Ted Cruz Victory Committee" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00536540&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Jobs, Freedom, and Security PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Ted Cruz for Senate" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 8501000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&two_year_transaction_period=2026", "title": "FEC itemized receipts: ROWAN, MARC, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 2000000,
+            "fec_usd": 2000000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: CLF $2,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00504530&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to CLF, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 2000000,
+            "fec_usd": 2000000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: SLF PAC $2,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00571703&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to SLF PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "AIPAC",
+            "org": "aipac",
+            "kind": "super-pac",
+            "side": "both",
+            "amount_usd": 1500000,
+            "fec_usd": 1500000,
+            "fec_ids": ["C00799031"],
+            "description": "Per FEC filings: United Democracy Project ('UDP') $1,500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00799031&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to United Democracy Project ('UDP'), 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 620200,
+            "fec_usd": 620200,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 599200,
+            "fec_usd": 599200,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to NRSC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Smith Victory",
+            "kind": "pac",
+            "amount_usd": 315100,
+            "fec_usd": 315100,
+            "fec_ids": ["C00573436"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00573436&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to Smith Victory, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Palmetto Action",
+            "kind": "super-pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00950600"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00950600&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to Palmetto Action, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Pine Tree Results PAC",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00894709"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00894709&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to Pine Tree Results PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Security Is Strength PAC",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00573733"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00573733&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to Security Is Strength PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Texans for a Conservative Majority",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00542217"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00542217&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to Texans for a Conservative Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "The Sentinel Action Fund",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00811166"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00811166&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to The Sentinel Action Fund, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Rjc Victory Fund",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00528554"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00528554&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to Rjc Victory Fund, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "America One",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00728667"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00728667&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to America One, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 8889600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&two_year_transaction_period=2024", "title": "FEC itemized receipts: ROWAN, MARC, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1750000,
+            "fec_usd": 1750000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $1,750,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00571703&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Senate Leadership Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1750000,
+            "fec_usd": 1750000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $1,750,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00504530&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Congressional Leadership Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "AIPAC",
+            "org": "aipac",
+            "kind": "super-pac",
+            "side": "both",
+            "amount_usd": 1250000,
+            "fec_usd": 1250000,
+            "fec_ids": ["C00799031"],
+            "description": "Per FEC filings: United Democracy Project ('UDP') $1,250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00799031&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to United Democracy Project ('UDP'), 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00867036"],
+            "description": "Per FEC filings: Right for America $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00867036&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Right for America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Thune Victory Committee",
+            "kind": "pac",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00673715"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00673715&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Thune Victory Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 498400,
+            "fec_usd": 498400,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00027466&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to NRSC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 328200,
+            "fec_usd": 328200,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00075820&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to NRCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Smith Victory",
+            "kind": "pac",
+            "amount_usd": 289100,
+            "fec_usd": 289100,
+            "fec_ids": ["C00573436"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00573436&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Smith Victory, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Grow the Majority",
+            "kind": "pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00858373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00858373&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Grow the Majority, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Great Opportunity PAC, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00862094"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00862094&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Great Opportunity PAC, Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Opportunity Matters Fund, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00750182"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00750182&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Opportunity Matters Fund, Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Save American Freedom",
+            "kind": "super-pac",
+            "amount_usd": 75000,
+            "fec_usd": 75000,
+            "fec_ids": ["C00819508"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00819508&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Save American Freedom, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Nha Action",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00876409"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00876409&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Nha Action, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "America One",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00728667"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00728667&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to America One, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 18200,
+            "fec_usd": 18200,
+            "fec_ids": ["C00492785", "C00536540", "C00542423"],
+            "description": "Per FEC filings: Ted Cruz Victory Committee $6,600; Ted Cruz for Senate $6,600; Jobs, Freedom, and Security PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00542423&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Ted Cruz Victory Committee, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Ted Cruz for Senate, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00536540&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Jobs, Freedom, and Security PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 11600,
+            "fec_usd": 11600,
+            "fec_ids": ["C00409581", "C00748186"],
+            "description": "Per FEC filings: Friends of John Thune $6,600; Commonsense, Conservative Values PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00409581&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Friends of John Thune, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00748186&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Commonsense, Conservative Values PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Josh Hawley",
+            "slug": "josh-hawley",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 6600,
+            "fec_usd": 6600,
+            "fec_ids": ["C00652727"],
+            "description": "Per FEC filings: Josh Hawley for Senate $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00652727&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Josh Hawley for Senate, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00503052"],
+            "description": "Per FEC filings: Jeffries for Congress $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00503052&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Jeffries for Congress, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 3258100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&two_year_transaction_period=2022", "title": "FEC itemized receipts: ROWAN, MARC, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1500000,
+            "fec_usd": 1500000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $1,500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00571703&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to Senate Leadership Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "AIPAC",
+            "org": "aipac",
+            "kind": "super-pac",
+            "side": "both",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00799031"],
+            "description": "Per FEC filings: United Democracy Project (UDP) $250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00799031&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to United Democracy Project (UDP), 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Team McConnell",
+            "kind": "pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00802876"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00802876&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to Team McConnell, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00075820&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to NRCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 220800,
+            "fec_usd": 220800,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00027466&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to NRSC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Opportunity Matters Fund, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00750182"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00750182&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to Opportunity Matters Fund, Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Club for Growth Action",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00487470"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00487470&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to Club for Growth Action, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Alabama Christian Conservatives",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00782656"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00782656&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to Alabama Christian Conservatives, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Standing With Conservatives",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00750505"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00750505&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to Standing With Conservatives, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00620518"],
+            "description": "Per FEC filings: Marco Rubio for Senate $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00620518&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to Marco Rubio for Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00503052"],
+            "description": "Per FEC filings: Jeffries for Congress $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00503052&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to Jeffries for Congress, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00409581"],
+            "description": "Per FEC filings: Friends of John Thune $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00409581&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to Friends of John Thune, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Mehmet Oz",
+            "slug": "mehmet-oz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00795930"],
+            "description": "Per FEC filings: Doctor Oz for Senate $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to Doctor Oz for Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Rand Paul",
+            "slug": "rand-paul",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2900,
+            "fec_usd": 2900,
+            "fec_ids": ["C00496075"],
+            "description": "Per FEC filings: Rand Paul for US Senate $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00496075&two_year_transaction_period=2022", "title": "FEC receipts: ROWAN, MARC to Rand Paul for US Senate, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 1747200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&two_year_transaction_period=2020", "title": "FEC itemized receipts: ROWAN, MARC, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 502800,
+            "fec_usd": 502800,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $500,000; Donald J. Trump for President, Inc. $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: ROWAN, MARC to Trump Victory, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00580100&two_year_transaction_period=2020", "title": "FEC receipts: ROWAN, MARC to Donald J. Trump for President, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: ROWAN, MARC to Senate Leadership Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 248500,
+            "fec_usd": 248500,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: ROWAN, MARC to Republican National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Opportunity Matters Fund, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00750182"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00750182&two_year_transaction_period=2020", "title": "FEC receipts: ROWAN, MARC to Opportunity Matters Fund, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Texans for a Conservative Majority",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00542217"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00542217&two_year_transaction_period=2020", "title": "FEC receipts: ROWAN, MARC to Texans for a Conservative Majority, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Future Leaders Fund",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00693531"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00693531&two_year_transaction_period=2020", "title": "FEC receipts: ROWAN, MARC to Future Leaders Fund, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 614600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&two_year_transaction_period=2018", "title": "FEC itemized receipts: ROWAN, MARC, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Citizens for a Strong America Inc",
+            "kind": "super-pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00636977"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00636977&two_year_transaction_period=2018", "title": "FEC receipts: ROWAN, MARC to Citizens for a Strong America Inc, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Leadership Alliance",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00571554"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00571554&two_year_transaction_period=2018", "title": "FEC receipts: ROWAN, MARC to Leadership Alliance, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Doug Collins",
+            "slug": "doug-collins",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 10000,
+            "fec_usd": 10000,
+            "fec_ids": ["C00502039", "C00569921"],
+            "description": "Per FEC filings: Collins for Congress $5,400; Peach PAC $4,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00502039&two_year_transaction_period=2018", "title": "FEC receipts: ROWAN, MARC to Collins for Congress, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00569921&two_year_transaction_period=2018", "title": "FEC receipts: ROWAN, MARC to Peach PAC, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 368150,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&two_year_transaction_period=2016", "title": "FEC itemized receipts: ROWAN, MARC, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $150,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00504530&two_year_transaction_period=2016", "title": "FEC receipts: ROWAN, MARC to Congressional Leadership Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Hillary Action Fund",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00619411"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00619411&two_year_transaction_period=2016", "title": "FEC receipts: ROWAN, MARC to Hillary Action Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: ROWAN, MARC to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2700,
+            "fec_usd": 2700,
+            "fec_ids": ["C00409581"],
+            "description": "Per FEC filings: Friends of John Thune $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00409581&two_year_transaction_period=2016", "title": "FEC receipts: ROWAN, MARC to Friends of John Thune, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

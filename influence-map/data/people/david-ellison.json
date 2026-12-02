@@ -143,5 +143,117 @@
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 350000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2026", "title": "FEC itemized receipts: ELLISON, DAVID, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Security Is Strength PAC",
+            "kind": "super-pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00573733"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&committee_id=C00573733&two_year_transaction_period=2026", "title": "FEC receipts: ELLISON, DAVID to Security Is Strength PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Smith Victory",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00573436"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&committee_id=C00573436&two_year_transaction_period=2026", "title": "FEC receipts: ELLISON, DAVID to Smith Victory, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 38000,
+            "fec_usd": 38000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: ELLISON, DAVID to NRCC, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 1853200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2024", "title": "FEC itemized receipts: ELLISON, DAVID, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Harris Victory Fund",
+            "kind": "pac",
+            "amount_usd": 929600,
+            "fec_usd": 929600,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: ELLISON, DAVID to Harris Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 413000,
+            "fec_usd": 413000,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&committee_id=C00010603&two_year_transaction_period=2024", "title": "FEC receipts: ELLISON, DAVID to DNC Services Corp / Democratic National Committee, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 2000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2022", "title": "FEC itemized receipts: ELLISON, DAVID, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 2300,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2020", "title": "FEC itemized receipts: ELLISON, DAVID, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2018", "title": "FEC itemized receipts: ELLISON, DAVID, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2016", "title": "FEC itemized receipts: ELLISON, DAVID, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
 }

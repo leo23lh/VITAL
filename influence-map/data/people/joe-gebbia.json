@@ -107,5 +107,92 @@
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2022,
+        "total_usd": 56600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&two_year_transaction_period=2022", "title": "FEC itemized receipts: GEBBIA, JOE, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: GEBBIA, JOE to Friends of Schumer, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 132400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&two_year_transaction_period=2020", "title": "FEC itemized receipts: GEBBIA, JOE, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Unite the Country",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00701888"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&committee_id=C00701888&two_year_transaction_period=2020", "title": "FEC receipts: GEBBIA, JOE to Unite the Country, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 10900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&two_year_transaction_period=2018", "title": "FEC itemized receipts: GEBBIA, JOE, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 362068,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&two_year_transaction_period=2016", "title": "FEC itemized receipts: GEBBIA, JOE, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Hillary Victory Fund",
+            "kind": "pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00586537"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&committee_id=C00586537&two_year_transaction_period=2016", "title": "FEC receipts: GEBBIA, JOE to Hillary Victory Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: GEBBIA, JOE to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

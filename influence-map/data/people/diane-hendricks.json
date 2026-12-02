@@ -68,8 +68,847 @@
       "sources": [
         { "url": "https://wisconsinexaminer.com/brief/wisconsin-billionaire-hendricks-donated-to-georgias-qanon-congresswoman/", "title": "Wisconsin billionaire Hendricks donated to QAnon believer Greene — Wisconsin Examiner" }
       ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $2,252,800 from Diane Hendricks to Trump Victory, Donald J. Trump for President, Inc., Trump 47 Committee, Inc. and others in 3 cycles (2016–2024).",
+      "start_year": 2016,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00618389&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Trump Victory" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00580100&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Donald J. Trump for President, Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Trump 47 Committee, Inc." }
+      ]
+    },
+    {
+      "name": "Congressional Leadership Fund",
+      "slug": "congressional-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $2,205,000 from Diane Hendricks to CLF in 4 cycles (2018–2026).",
+      "start_year": 2018,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00504530&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to CLF" }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $13,700 from Diane Hendricks to Ted Cruz Victory Committee, Ted Cruz for Senate, Jobs, Freedom, and Security PAC in 2 cycles (2018–2026).",
+      "start_year": 2018,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00542423&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to Ted Cruz Victory Committee" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00492785&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to Ted Cruz for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00536540&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to Jobs, Freedom, and Security PAC" }
+      ]
+    },
+    {
+      "name": "Preserve America PAC",
+      "slug": "preserve-america-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,000,000 from Diane Hendricks to Preserve America PAC in the 2020 cycle.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00756882&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to Preserve America PAC" }
+      ]
+    },
+    {
+      "name": "MAGA Inc.",
+      "slug": "maga-inc",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $42,000,000 from Diane Hendricks to Make America Great Again Inc., MAGA Inc. in 2 cycles (2024–2026).",
+      "start_year": 2023,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00825851&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to Make America Great Again Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to MAGA Inc." }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 28073500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&two_year_transaction_period=2026", "title": "FEC itemized receipts: HENDRICKS, DIANE, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 25000000,
+            "fec_usd": 25000000,
+            "fec_ids": ["C00892471"],
+            "description": "Per FEC filings: MAGA Inc. $25,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to MAGA Inc., 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 900000,
+            "fec_usd": 900000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: CLF $900,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00504530&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to CLF, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 813000,
+            "fec_usd": 813000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00003418&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to Republican National Committee, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "V-PAC: Victors, Not Victims",
+            "kind": "super-pac",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00892919"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00892919&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to V-PAC: Victors, Not Victims, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Defend Our Majority",
+            "kind": "pac",
+            "amount_usd": 182000,
+            "fec_usd": 182000,
+            "fec_ids": ["C00895821"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00895821&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to Defend Our Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC Victory",
+            "kind": "pac",
+            "amount_usd": 144300,
+            "fec_usd": 144300,
+            "fec_ids": ["C00837518"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00837518&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to NRSC Victory, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 88300,
+            "fec_usd": 88300,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Van Orden Victory Fund",
+            "kind": "pac",
+            "amount_usd": 81300,
+            "fec_usd": 81300,
+            "fec_ids": ["C00816017"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00816017&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to Van Orden Victory Fund, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 44300,
+            "fec_usd": 44300,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to NRSC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 8300,
+            "fec_usd": 8300,
+            "fec_ids": ["C00492785", "C00536540"],
+            "description": "Per FEC filings: Jobs, Freedom, and Security PAC $5,000; Ted Cruz for Senate $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00536540&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to Jobs, Freedom, and Security PAC, 2026 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00492785&two_year_transaction_period=2026", "title": "FEC receipts: HENDRICKS, DIANE to Ted Cruz for Senate, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 35503997,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&two_year_transaction_period=2024", "title": "FEC itemized receipts: HENDRICKS, DIANE, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 17000000,
+            "fec_usd": 17000000,
+            "fec_ids": ["C00825851", "C00892471"],
+            "description": "Per FEC filings: Make America Great Again Inc. $15,000,000; MAGA Inc. $2,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00825851&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Make America Great Again Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00892471&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to MAGA Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Turnout for America",
+            "kind": "super-pac",
+            "amount_usd": 11000000,
+            "fec_usd": 11000000,
+            "fec_ids": ["C00883520"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00883520&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Turnout for America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Fix Washington PAC",
+            "kind": "super-pac",
+            "amount_usd": 1779800,
+            "fec_usd": 1779800,
+            "fec_ids": ["C00870592"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00870592&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Fix Washington PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Americans for Prosperity Action, Inc. (AFP Action) Dba CVA Action and Dba Libre Action",
+            "kind": "super-pac",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00687103"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00687103&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Americans for Prosperity Action, Inc. (AFP Action) Dba CVA Action and Dba Libre Action, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 856200,
+            "fec_usd": 856200,
+            "fec_ids": ["C00762591", "C00828541", "C00867937"],
+            "description": "Per FEC filings: Trump 47 Committee, Inc. $844,600; Never Surrender, Inc. $6,600; Save America $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Trump 47 Committee, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Never Surrender, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Save America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 855000,
+            "fec_usd": 855000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $855,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00504530&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Congressional Leadership Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 702100,
+            "fec_usd": 702100,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00003418&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Republican National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 585900,
+            "fec_usd": 585900,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00027466&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to NRSC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Scalise Leadership Fund",
+            "kind": "pac",
+            "amount_usd": 260500,
+            "fec_usd": 260500,
+            "fec_ids": ["C00568162"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00568162&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Scalise Leadership Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 248900,
+            "fec_usd": 248900,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00075820&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to NRCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Scalise Leadership Fund 2024",
+            "kind": "pac",
+            "amount_usd": 181600,
+            "fec_usd": 181600,
+            "fec_ids": ["C00857144"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00857144&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Scalise Leadership Fund 2024, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Wisconsin Victory Committee",
+            "kind": "pac",
+            "amount_usd": 173900,
+            "fec_usd": 173900,
+            "fec_ids": ["C00889493"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00889493&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Wisconsin Victory Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Hovde Victory Committee",
+            "kind": "pac",
+            "amount_usd": 46300,
+            "fec_usd": 46300,
+            "fec_ids": ["C00875583"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00875583&two_year_transaction_period=2024", "title": "FEC receipts: HENDRICKS, DIANE to Hovde Victory Committee, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 25963100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&two_year_transaction_period=2022", "title": "FEC itemized receipts: HENDRICKS, DIANE, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Wisconsin Truth PAC",
+            "kind": "super-pac",
+            "amount_usd": 19000000,
+            "fec_usd": 19000000,
+            "fec_ids": ["C00804104"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00804104&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to Wisconsin Truth PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Club for Growth Action",
+            "kind": "super-pac",
+            "amount_usd": 4500000,
+            "fec_usd": 4500000,
+            "fec_ids": ["C00487470"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00487470&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to Club for Growth Action, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Scalise Leadership Fund",
+            "kind": "pac",
+            "amount_usd": 526800,
+            "fec_usd": 526800,
+            "fec_ids": ["C00568162"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00568162&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to Scalise Leadership Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 511000,
+            "fec_usd": 511000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00075820&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to NRCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Make America Great Again, Again! Inc.",
+            "kind": "super-pac",
+            "amount_usd": 450000,
+            "fec_usd": 450000,
+            "fec_ids": ["C00790477"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00790477&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to Make America Great Again, Again! Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 365000,
+            "fec_usd": 365000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00003418&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to Republican National Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 255500,
+            "fec_usd": 255500,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00027466&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to NRSC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "American Resolve PAC, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00827048"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00827048&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to American Resolve PAC, Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "JD Vance",
+            "slug": "jd-vance",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 8700,
+            "fec_usd": 8700,
+            "fec_ids": ["C00783142", "C00817072"],
+            "description": "Per FEC filings: Vance Victory $5,800; JD Vance for Senate Inc. $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00817072&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to Vance Victory, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00783142&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to JD Vance for Senate Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Mehmet Oz",
+            "slug": "mehmet-oz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 8700,
+            "fec_usd": 8700,
+            "fec_ids": ["C00795930", "C00818393"],
+            "description": "Per FEC filings: Doctor Oz for Senate $5,800; Dose of Reality, Optimism and Zeal PAC (Dr Oz PAC) $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to Doctor Oz for Senate, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00818393&two_year_transaction_period=2022", "title": "FEC receipts: HENDRICKS, DIANE to Dose of Reality, Optimism and Zeal PAC (Dr Oz PAC), 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 10455500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&two_year_transaction_period=2020", "title": "FEC itemized receipts: HENDRICKS, DIANE, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "America First Action, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 4000000,
+            "fec_usd": 4000000,
+            "fec_ids": ["C00637512"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00637512&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to America First Action, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 1181200,
+            "fec_usd": 1181200,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $1,175,600; Donald J. Trump for President, Inc. $5,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to Trump Victory, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00580100&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to Donald J. Trump for President, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Preserve America PAC",
+            "org": "preserve-america-pac",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00756882"],
+            "description": "Per FEC filings: Preserve America PAC $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00756882&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to Preserve America PAC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 710000,
+            "fec_usd": 710000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to Republican National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Scalise Leadership Fund",
+            "kind": "pac",
+            "amount_usd": 512600,
+            "fec_usd": 512600,
+            "fec_ids": ["C00568162"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00568162&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to Scalise Leadership Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Future45",
+            "kind": "super-pac",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00574533"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00574533&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to Future45, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Clt Host 2020 Inc",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00685123"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00685123&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to Clt Host 2020 Inc, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 497000,
+            "fec_usd": 497000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00075820&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to NRCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 248500,
+            "fec_usd": 248500,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00027466&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to NRSC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC Targeted State Victory",
+            "kind": "pac",
+            "amount_usd": 220000,
+            "fec_usd": 220000,
+            "fec_ids": ["C00724344"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00724344&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to NRSC Targeted State Victory, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $200,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00504530&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to Congressional Leadership Fund, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 4855300,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&two_year_transaction_period=2018", "title": "FEC itemized receipts: HENDRICKS, DIANE, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Wisconsin Next PAC",
+            "kind": "super-pac",
+            "amount_usd": 3200000,
+            "fec_usd": 3200000,
+            "fec_ids": ["C00656728"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00656728&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to Wisconsin Next PAC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 678000,
+            "fec_usd": 678000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00003418&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to Republican National Committee, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 250400,
+            "fec_usd": 250400,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00545947&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to Team Ryan, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00504530&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to Congressional Leadership Fund, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 240000,
+            "fec_usd": 240000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00075820&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to NRCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Missouri Rising Action",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00652875"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00652875&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to Missouri Rising Action, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33900,
+            "fec_usd": 33900,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00027466&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to NRSC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Sean Duffy",
+            "slug": "sean-duffy",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 8100,
+            "fec_usd": 8100,
+            "fec_ids": ["C00464339", "C00544312"],
+            "description": "Per FEC filings: Duffy for Wisconsin $5,400; Duffy Victory Fund $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00464339&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to Duffy for Wisconsin, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00544312&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to Duffy Victory Fund, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 5400,
+            "fec_usd": 5400,
+            "fec_ids": ["C00492785", "C00542423"],
+            "description": "Per FEC filings: Ted Cruz Victory Committee $2,700; Ted Cruz for Senate $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00542423&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to Ted Cruz Victory Committee, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00492785&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to Ted Cruz for Senate, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Josh Hawley",
+            "slug": "josh-hawley",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2700,
+            "fec_usd": 2700,
+            "fec_ids": ["C00652727"],
+            "description": "Per FEC filings: Josh Hawley for Senate $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00652727&two_year_transaction_period=2018", "title": "FEC receipts: HENDRICKS, DIANE to Josh Hawley for Senate, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 18594200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&two_year_transaction_period=2016", "title": "FEC itemized receipts: HENDRICKS, DIANE, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Reform America Fund",
+            "kind": "super-pac",
+            "amount_usd": 8061900,
+            "fec_usd": 8061900,
+            "fec_ids": ["C00581934"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00581934&two_year_transaction_period=2016", "title": "FEC receipts: HENDRICKS, DIANE to Reform America Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Unintimidated PAC Inc",
+            "kind": "super-pac",
+            "amount_usd": 5000000,
+            "fec_usd": 5000000,
+            "fec_ids": ["C00576108"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00576108&two_year_transaction_period=2016", "title": "FEC receipts: HENDRICKS, DIANE to Unintimidated PAC Inc, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Freedom Partners Action Fund, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 4000000,
+            "fec_usd": 4000000,
+            "fec_ids": ["C00564765"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00564765&two_year_transaction_period=2016", "title": "FEC receipts: HENDRICKS, DIANE to Freedom Partners Action Fund, Inc., 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Cleveland 2016 Host Committee Inc",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 400000,
+            "fec_usd": 400000,
+            "fec_ids": ["C00567057"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00567057&two_year_transaction_period=2016", "title": "FEC receipts: HENDRICKS, DIANE to Cleveland 2016 Host Committee Inc, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 367400,
+            "fec_usd": 367400,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00003418&two_year_transaction_period=2016", "title": "FEC receipts: HENDRICKS, DIANE to Republican National Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 244200,
+            "fec_usd": 244200,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00545947&two_year_transaction_period=2016", "title": "FEC receipts: HENDRICKS, DIANE to Team Ryan, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 215400,
+            "fec_usd": 215400,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $212,700; Donald J. Trump for President, Inc. $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00618389&two_year_transaction_period=2016", "title": "FEC receipts: HENDRICKS, DIANE to Trump Victory, 2016 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00580100&two_year_transaction_period=2016", "title": "FEC receipts: HENDRICKS, DIANE to Donald J. Trump for President, Inc., 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: HENDRICKS, DIANE to NRCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00027466&two_year_transaction_period=2016", "title": "FEC receipts: HENDRICKS, DIANE to NRSC, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

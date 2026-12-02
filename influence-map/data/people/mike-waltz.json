@@ -161,6 +161,31 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SINGER%2C+PAUL&committee_id=C00666396&two_year_transaction_period=2024", "title": "FEC receipts: SINGER, PAUL to Michael Waltz for Congress" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SINGER%2C+PAUL&committee_id=C00693671&two_year_transaction_period=2024", "title": "FEC receipts: SINGER, PAUL to Warrior Diplomat PAC" }
       ]
+    },
+    {
+      "name": "Thomas Peterffy",
+      "slug": "thomas-peterffy",
+      "relationship_type": "donor",
+      "description": "FEC filings show $11,600 from Thomas Peterffy to Warrior Diplomat PAC, Michael Waltz for Congress in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PETERFFY%2C+THOMAS&committee_id=C00693671&two_year_transaction_period=2024", "title": "FEC receipts: PETERFFY, THOMAS to Warrior Diplomat PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PETERFFY%2C+THOMAS&committee_id=C00666396&two_year_transaction_period=2024", "title": "FEC receipts: PETERFFY, THOMAS to Michael Waltz for Congress" }
+      ]
+    },
+    {
+      "name": "Warren Stephens",
+      "slug": "warren-stephens",
+      "relationship_type": "donor",
+      "description": "FEC filings show $11,900 from Warren Stephens to Michael Waltz for Congress in 3 cycles (2020–2024).",
+      "start_year": 2019,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STEPHENS%2C+WARREN&committee_id=C00666396&two_year_transaction_period=2024", "title": "FEC receipts: STEPHENS, WARREN to Michael Waltz for Congress" }
+      ]
     }
   ],
   "office": {

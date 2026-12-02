@@ -166,6 +166,19 @@
       "sources": [
         { "url": "https://www.wsj.com/articles/donald-trumps-three-friends-in-finance-1457192917", "title": "Donald Trump's Three Friends in Finance — The Wall Street Journal" }
       ]
+    },
+    {
+      "name": "John Catsimatidis",
+      "slug": "john-catsimatidis",
+      "relationship_type": "donor",
+      "description": "FEC filings show $23,100 from John Catsimatidis to Rand Paul for US Senate, Reinventing a New Direction Political Action Committee in 2 cycles (2018–2022).",
+      "start_year": 2017,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CATSIMATIDIS%2C+JOHN&committee_id=C00496075&two_year_transaction_period=2022", "title": "FEC receipts: CATSIMATIDIS, JOHN to Rand Paul for US Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CATSIMATIDIS%2C+JOHN&committee_id=C00493924&two_year_transaction_period=2022", "title": "FEC receipts: CATSIMATIDIS, JOHN to Reinventing a New Direction Political Action Committee" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API.",

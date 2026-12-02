@@ -84,6 +84,42 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SINGER%2C+PAUL&committee_id=C00878801&two_year_transaction_period=2024", "title": "FEC receipts: SINGER, PAUL to Preserve America PAC" }
       ]
+    },
+    {
+      "name": "Diane Hendricks",
+      "slug": "diane-hendricks",
+      "relationship_type": "donor",
+      "description": "FEC filings show $1,000,000 from Diane Hendricks to Preserve America PAC in the 2020 cycle.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HENDRICKS%2C+DIANE&committee_id=C00756882&two_year_transaction_period=2020", "title": "FEC receipts: HENDRICKS, DIANE to Preserve America PAC" }
+      ]
+    },
+    {
+      "name": "Safra Catz",
+      "slug": "safra-catz",
+      "relationship_type": "donor",
+      "description": "FEC filings show $1,000,000 from Safra Catz to Preserve America PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CATZ%2C+SAFRA&committee_id=C00878801&two_year_transaction_period=2024", "title": "FEC receipts: CATZ, SAFRA to Preserve America PAC" }
+      ]
+    },
+    {
+      "name": "Warren Stephens",
+      "slug": "warren-stephens",
+      "relationship_type": "donor",
+      "description": "FEC filings show $2,000,000 from Warren Stephens to Preserve America PAC in the 2020 cycle.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STEPHENS%2C+WARREN&committee_id=C00756882&two_year_transaction_period=2020", "title": "FEC receipts: STEPHENS, WARREN to Preserve America PAC" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files, plus Wikipedia, FactCheck.org and news reporting. Most news pages could not be opened in the research sandbox, so facts were confirmed with web searches tied to each cited URL.",

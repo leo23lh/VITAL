@@ -1,9 +1,6 @@
 {
   "name": "Andy Beal",
-  "aliases": [
-    "Andrew Beal",
-    "D. Andrew Beal"
-  ],
+  "aliases": ["Andrew Beal", "D. Andrew Beal"],
   "public_figure": true,
   "sector": "business",
   "groups": [],
@@ -14,20 +11,14 @@
       "end_year": null,
       "basis": "A self-described libertarian; backed Rand Paul, then Trump in 2016.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Andrew_Beal",
-          "title": "Andrew Beal — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Andrew_Beal", "title": "Andrew Beal — Wikipedia" }
       ]
     }
   ],
   "current_role": "Founder and chairman of Beal Bank",
   "summary": "Dallas banker Andy Beal founded Beal Bank and is known for the Beal conjecture in number theory. A libertarian, he gave $250,000 to Rand Paul's 2016 campaign, then endorsed Trump and served as an economic adviser to his 2016 campaign. The Wall Street Journal counted him among Trump's three friends in finance.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Andrew_Beal",
-      "title": "Andrew Beal — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Andrew_Beal", "title": "Andrew Beal — Wikipedia" }
   ],
   "timeline": [
     {
@@ -36,10 +27,7 @@
       "role": "Founder and chairman",
       "org": "Beal Bank",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Andrew_Beal",
-          "title": "Andrew Beal — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Andrew_Beal", "title": "Andrew Beal — Wikipedia" }
       ]
     }
   ],
@@ -54,10 +42,7 @@
       "end_year": 2016,
       "confidence": 0.75,
       "sources": [
-        {
-          "url": "https://www.wsj.com/articles/donald-trumps-three-friends-in-finance-1457192917",
-          "title": "Donald Trump's Three Friends in Finance — The Wall Street Journal"
-        }
+        { "url": "https://www.wsj.com/articles/donald-trumps-three-friends-in-finance-1457192917", "title": "Donald Trump's Three Friends in Finance — The Wall Street Journal" }
       ]
     },
     {
@@ -68,13 +53,177 @@
       "start_year": 2016,
       "confidence": 0.7,
       "sources": [
-        {
-          "url": "https://www.washingtonpost.com/news/wonk/wp/2016/08/05/donald-trumps-economic-team-the-ultra-rich-to-the-rescue/",
-          "title": "Donald Trump's new team of billionaire advisers could threaten his populist message — Washington Post"
-        }
+        { "url": "https://www.washingtonpost.com/news/wonk/wp/2016/08/05/donald-trumps-economic-team-the-ultra-rich-to-the-rescue/", "title": "Donald Trump's new team of billionaire advisers could threaten his populist message — Washington Post" }
+      ]
+    },
+    {
+      "name": "Senate Leadership Fund",
+      "slug": "senate-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,000,000 from Andy Beal to Senate Leadership Fund in the 2018 cycle.",
+      "start_year": 2018,
+      "end_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00571703&two_year_transaction_period=2018", "title": "FEC receipts: BEAL, ANDY to Senate Leadership Fund" }
+      ]
+    },
+    {
+      "name": "MAGA Inc.",
+      "slug": "maga-inc",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,750,000 from Andy Beal to MAGA Inc., Make America Great Again Inc. in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00892471&two_year_transaction_period=2024", "title": "FEC receipts: BEAL, ANDY to MAGA Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00825851&two_year_transaction_period=2024", "title": "FEC receipts: BEAL, ANDY to Make America Great Again Inc." }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $19,900 from Andy Beal to Trump Save America Joint Fundraising Committee, Save America, Never Surrender, Inc. in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00770941&two_year_transaction_period=2024", "title": "FEC receipts: BEAL, ANDY to Trump Save America Joint Fundraising Committee" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: BEAL, ANDY to Save America" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: BEAL, ANDY to Never Surrender, Inc." }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2024,
+        "total_usd": 2182900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&two_year_transaction_period=2024", "title": "FEC itemized receipts: BEAL, ANDY, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1750000,
+            "fec_usd": 1750000,
+            "fec_ids": ["C00825851", "C00892471"],
+            "description": "Per FEC filings: MAGA Inc. $1,550,000; Make America Great Again Inc. $200,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00892471&two_year_transaction_period=2024", "title": "FEC receipts: BEAL, ANDY to MAGA Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00825851&two_year_transaction_period=2024", "title": "FEC receipts: BEAL, ANDY to Make America Great Again Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 413000,
+            "fec_usd": 413000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00003418&two_year_transaction_period=2024", "title": "FEC receipts: BEAL, ANDY to Republican National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 19900,
+            "fec_usd": 19900,
+            "fec_ids": ["C00762591", "C00770941", "C00828541"],
+            "description": "Per FEC filings: Trump Save America Joint Fundraising Committee $11,600; Save America $5,000; Never Surrender, Inc. $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00770941&two_year_transaction_period=2024", "title": "FEC receipts: BEAL, ANDY to Trump Save America Joint Fundraising Committee, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: BEAL, ANDY to Save America, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: BEAL, ANDY to Never Surrender, Inc., 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 10600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&two_year_transaction_period=2020", "title": "FEC itemized receipts: BEAL, ANDY, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 1093900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&two_year_transaction_period=2018", "title": "FEC itemized receipts: BEAL, ANDY, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00571703&two_year_transaction_period=2018", "title": "FEC receipts: BEAL, ANDY to Senate Leadership Fund, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Dallas County Republican Party - Primary",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00342857"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00342857&two_year_transaction_period=2018", "title": "FEC receipts: BEAL, ANDY to Dallas County Republican Party - Primary, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 168000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&two_year_transaction_period=2016", "title": "FEC itemized receipts: BEAL, ANDY, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Make America Great Again",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00580373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00580373&two_year_transaction_period=2016", "title": "FEC receipts: BEAL, ANDY to Make America Great Again, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Libertarian National Committee, Inc.",
+            "kind": "party",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00255695"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BEAL%2C+ANDY&committee_id=C00255695&two_year_transaction_period=2016", "title": "FEC receipts: BEAL, ANDY to Libertarian National Committee, Inc., 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

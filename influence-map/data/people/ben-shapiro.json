@@ -139,8 +139,60 @@
       "sources": [
         { "url": "https://slate.com/news-and-politics/2018/01/is-ben-shapiro-a-conservative-liberals-can-count-on.html", "title": "The Many Faces of Ben Shapiro — Slate" }
       ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $23,200 from Ben Shapiro to Trump Save America Joint Fundraising Committee, Save America, Never Surrender, Inc. in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00770941&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Trump Save America Joint Fundraising Committee" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Save America" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Never Surrender, Inc." }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2024,
+        "total_usd": 23200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&two_year_transaction_period=2024", "title": "FEC itemized receipts: SHAPIRO, BEN, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 23200,
+            "fec_usd": 23200,
+            "fec_ids": ["C00762591", "C00770941", "C00828541"],
+            "description": "Per FEC filings: Trump Save America Joint Fundraising Committee $11,600; Never Surrender, Inc. $6,600; Save America $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00770941&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Trump Save America Joint Fundraising Committee, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Never Surrender, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Save America, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 50,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&two_year_transaction_period=2016", "title": "FEC itemized receipts: SHAPIRO, BEN, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
 }

@@ -175,6 +175,18 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Dick_Durbin", "title": "Dick Durbin — Wikipedia" }
       ]
+    },
+    {
+      "name": "Thomas Peterffy",
+      "slug": "thomas-peterffy",
+      "relationship_type": "donor",
+      "description": "FEC filings show $12,000 from Thomas Peterffy to Josh Hawley for Senate in 3 cycles (2018–2024).",
+      "start_year": 2017,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PETERFFY%2C+THOMAS&committee_id=C00652727&two_year_transaction_period=2024", "title": "FEC receipts: PETERFFY, THOMAS to Josh Hawley for Senate" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API.",

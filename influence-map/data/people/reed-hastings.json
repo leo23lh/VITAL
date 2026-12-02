@@ -1,8 +1,6 @@
 {
   "name": "Reed Hastings",
-  "aliases": [
-    "Wilmot Reed Hastings Jr."
-  ],
+  "aliases": ["Wilmot Reed Hastings Jr."],
   "public_figure": true,
   "sector": "tech",
   "groups": [],
@@ -13,20 +11,14 @@
       "end_year": null,
       "basis": "A major Democratic donor: Clinton in 2016, $3 million against the 2021 Newsom recall, Harris in 2024.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Reed_Hastings",
-          "title": "Reed Hastings — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Reed_Hastings", "title": "Reed Hastings — Wikipedia" }
       ]
     }
   ],
   "current_role": "Co-founder and chairman of Netflix",
   "summary": "Reed Hastings co-founded Netflix and ran it until 2023; he is now its chairman and a leading funder of charter schools. A major Democratic donor, he backed Hillary Clinton in 2016, gave $3 million to defeat the 2021 recall of Gavin Newsom, called on Biden to withdraw in July 2024 and then backed Kamala Harris. In 2025 he gave $250,000 to try to stop Zohran Mamdani becoming mayor of New York.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Reed_Hastings",
-      "title": "Reed Hastings — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Reed_Hastings", "title": "Reed Hastings — Wikipedia" }
   ],
   "timeline": [
     {
@@ -35,10 +27,7 @@
       "role": "Co-founder; CEO until 2023, then chairman",
       "org": "Netflix",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Reed_Hastings",
-          "title": "Reed Hastings — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Reed_Hastings", "title": "Reed Hastings — Wikipedia" }
       ]
     }
   ],
@@ -53,10 +42,7 @@
       "end_year": 2021,
       "confidence": 0.75,
       "sources": [
-        {
-          "url": "https://calmatters.org/politics/2021/05/gavin-newsom-recall-money/",
-          "title": "Follow the money: Gavin Newsom recall edition — CalMatters"
-        }
+        { "url": "https://calmatters.org/politics/2021/05/gavin-newsom-recall-money/", "title": "Follow the money: Gavin Newsom recall edition — CalMatters" }
       ]
     },
     {
@@ -68,10 +54,7 @@
       "end_year": 2024,
       "confidence": 0.65,
       "sources": [
-        {
-          "url": "https://deadline.com/2024/07/reed-hastings-harris-biden-2024-election-1236019546/",
-          "title": "Reed Hastings Says It's \"Time To Win\" With Kamala Harris As Democratic Megadonor Contributes To SuperPAC — Deadline Hollywood"
-        }
+        { "url": "https://deadline.com/2024/07/reed-hastings-harris-biden-2024-election-1236019546/", "title": "Reed Hastings Says It's \"Time To Win\" With Kamala Harris As Democratic Megadonor Contributes To SuperPAC — Deadline Hollywood" }
       ]
     },
     {
@@ -83,10 +66,7 @@
       "end_year": 2024,
       "confidence": 0.4,
       "sources": [
-        {
-          "url": "https://www.nytimes.com/2024/07/03/us/politics/reed-hastings-netflix-biden-withdraw.html",
-          "title": "Netflix Co-founder Becomes One of the Biggest Democratic Donors to Call for Biden to Step Aside — The New York Times"
-        }
+        { "url": "https://www.nytimes.com/2024/07/03/us/politics/reed-hastings-netflix-biden-withdraw.html", "title": "Netflix Co-founder Becomes One of the Biggest Democratic Donors to Call for Biden to Step Aside — The New York Times" }
       ]
     },
     {
@@ -98,10 +78,7 @@
       "end_year": 2025,
       "confidence": 0.5,
       "sources": [
-        {
-          "url": "https://www.forbes.com/sites/kylemullins/2025/10/24/anyone-but-mamdani-these-billionaires-are-spending-big-to-stop-him-from-becoming-nycs-mayor/",
-          "title": "These Are The Billionaires Cutting Checks To Stop Zohran Mamdani — Forbes"
-        }
+        { "url": "https://www.forbes.com/sites/kylemullins/2025/10/24/anyone-but-mamdani-these-billionaires-are-spending-big-to-stop-him-from-becoming-nycs-mayor/", "title": "These Are The Billionaires Cutting Checks To Stop Zohran Mamdani — Forbes" }
       ]
     },
     {
@@ -113,17 +90,505 @@
       "end_year": 2000,
       "confidence": 0.5,
       "sources": [
-        {
-          "url": "https://www.wsj.com/articles/SB972950370919002713",
-          "title": "Silicon Valley Moguls Spend On Education Ballot Battles — Wall Street Journal"
-        },
-        {
-          "url": "http://www.stanfordalumni.org/news/magazine/2006/janfeb/features/netflix.html",
-          "title": "Home Movies — Stanford Magazine"
-        }
+        { "url": "https://www.wsj.com/articles/SB972950370919002713", "title": "Silicon Valley Moguls Spend On Education Ballot Battles — Wall Street Journal" },
+        { "url": "http://www.stanfordalumni.org/news/magazine/2006/janfeb/features/netflix.html", "title": "Home Movies — Stanford Magazine" }
+      ]
+    },
+    {
+      "name": "Senate Majority PAC",
+      "slug": "senate-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $11,993,070 from Reed Hastings to SMP in 5 cycles (2018–2026).",
+      "start_year": 2018,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00484642&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to SMP" }
+      ]
+    },
+    {
+      "name": "House Majority PAC",
+      "slug": "house-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $5,263,500 from Reed Hastings to HMP in 3 cycles (2022–2026).",
+      "start_year": 2022,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00495028&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to HMP" }
+      ]
+    },
+    {
+      "name": "Future Forward PAC",
+      "slug": "future-forward",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,000,000 from Reed Hastings to FF PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to FF PAC" }
+      ]
+    },
+    {
+      "name": "Hakeem Jeffries",
+      "slug": "hakeem-jeffries",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $23,600 from Reed Hastings to Jobs, Education, & Families First  Jeff PAC, Jeffries for Congress in 2 cycles (2024–2026).",
+      "start_year": 2023,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00617803&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to Jobs, Education, & Families First  Jeff PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00503052&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to Jeffries for Congress" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 7547000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&two_year_transaction_period=2026", "title": "FEC itemized receipts: HASTINGS, REED, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 2550000,
+            "fec_usd": 2550000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: HMP $2,550,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00495028&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to HMP, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 2000000,
+            "fec_usd": 2000000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $2,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00484642&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to SMP, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Lone Star Rising PAC",
+            "kind": "super-pac",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00918268"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00918268&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to Lone Star Rising PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Jeffries Victory Fund",
+            "kind": "pac",
+            "amount_usd": 600000,
+            "fec_usd": 600000,
+            "fec_ids": ["C00768200"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00768200&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to Jeffries Victory Fund, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 588000,
+            "fec_usd": 588000,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00000935&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to DCCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "The Bench",
+            "kind": "super-pac",
+            "amount_usd": 395000,
+            "fec_usd": 395000,
+            "fec_ids": ["C00845271"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00845271&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to The Bench, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Charter Schools Action PAC",
+            "kind": "super-pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00576215"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00576215&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to Charter Schools Action PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "One Giant Leap PAC",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00854059"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00854059&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to One Giant Leap PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 12000,
+            "fec_usd": 12000,
+            "fec_ids": ["C00503052", "C00617803"],
+            "description": "Per FEC filings: Jeffries for Congress $7,000; Jobs, Education, & Families First  Jeff PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00503052&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to Jeffries for Congress, 2026 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00617803&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to Jobs, Education, & Families First  Jeff PAC, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 14405665,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&two_year_transaction_period=2024", "title": "FEC itemized receipts: HASTINGS, REED, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican Accountability PAC",
+            "kind": "super-pac",
+            "amount_usd": 6908817,
+            "fec_usd": 6908817,
+            "fec_ids": ["C00804856"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00804856&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to Republican Accountability PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 3993070,
+            "fec_usd": 3993070,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $3,993,070.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00484642&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to SMP, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1750000,
+            "fec_usd": 1750000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: HMP $1,750,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to HMP, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Future Forward PAC",
+            "org": "future-forward",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00669259"],
+            "description": "Per FEC filings: FF PAC $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to FF PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Jeffries Victory Fund",
+            "kind": "pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00768200"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00768200&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to Jeffries Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 238400,
+            "fec_usd": 238400,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00000935&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to DCCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Harris Victory Fund",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to Harris Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 41300,
+            "fec_usd": 41300,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00010603&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to DNC Services Corp / Democratic National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 11600,
+            "fec_usd": 11600,
+            "fec_ids": ["C00503052", "C00617803"],
+            "description": "Per FEC filings: Jeffries for Congress $6,600; Jobs, Education, & Families First  Jeff PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00503052&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to Jeffries for Congress, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00617803&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to Jobs, Education, & Families First  Jeff PAC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 4693100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&two_year_transaction_period=2022", "title": "FEC itemized receipts: HASTINGS, REED, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 3000000,
+            "fec_usd": 3000000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $3,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00484642&two_year_transaction_period=2022", "title": "FEC receipts: HASTINGS, REED to SMP, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 963500,
+            "fec_usd": 963500,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: House Majority PAC $963,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00495028&two_year_transaction_period=2022", "title": "FEC receipts: HASTINGS, REED to House Majority PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 635100,
+            "fec_usd": 635100,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00010603&two_year_transaction_period=2022", "title": "FEC receipts: HASTINGS, REED to DNC Services Corp / Democratic National Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 35500,
+            "fec_usd": 35500,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00000935&two_year_transaction_period=2022", "title": "FEC receipts: HASTINGS, REED to DCCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: HASTINGS, REED to Friends of Schumer, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 3417500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&two_year_transaction_period=2020", "title": "FEC itemized receipts: HASTINGS, REED, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 2000000,
+            "fec_usd": 2000000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $2,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00484642&two_year_transaction_period=2020", "title": "FEC receipts: HASTINGS, REED to SMP, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Biden Victory Fund",
+            "kind": "pac",
+            "amount_usd": 720000,
+            "fec_usd": 720000,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00744946&two_year_transaction_period=2020", "title": "FEC receipts: HASTINGS, REED to Biden Victory Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Votevets",
+            "kind": "super-pac",
+            "amount_usd": 175000,
+            "fec_usd": 175000,
+            "fec_ids": ["C00418897"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00418897&two_year_transaction_period=2020", "title": "FEC receipts: HASTINGS, REED to Votevets, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 35500,
+            "fec_usd": 35500,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00010603&two_year_transaction_period=2020", "title": "FEC receipts: HASTINGS, REED to DNC Services Corp / Democratic National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Pete Buttigieg",
+            "slug": "pete-buttigieg",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 5600,
+            "fec_usd": 5600,
+            "fec_ids": ["C00697441"],
+            "description": "Per FEC filings: Win the Era PAC $5,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00697441&two_year_transaction_period=2020", "title": "FEC receipts: HASTINGS, REED to Win the Era PAC, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 1068900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&two_year_transaction_period=2018", "title": "FEC itemized receipts: HASTINGS, REED, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00484642&two_year_transaction_period=2018", "title": "FEC receipts: HASTINGS, REED to SMP, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Kaine Victory Fund",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00629378"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00629378&two_year_transaction_period=2018", "title": "FEC receipts: HASTINGS, REED to Kaine Victory Fund, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 115400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&two_year_transaction_period=2016", "title": "FEC itemized receipts: HASTINGS, REED, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Hillary Victory Fund",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00586537"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00586537&two_year_transaction_period=2016", "title": "FEC receipts: HASTINGS, REED to Hillary Victory Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: HASTINGS, REED to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2700,
+            "fec_usd": 2700,
+            "fec_ids": ["C00571919"],
+            "description": "Per FEC filings: Kamala Harris for Senate $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00571919&two_year_transaction_period=2016", "title": "FEC receipts: HASTINGS, REED to Kamala Harris for Senate, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

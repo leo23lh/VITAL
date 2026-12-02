@@ -99,6 +99,44 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/John_Fetterman", "title": "John Fetterman — Wikipedia" }
       ]
+    },
+    {
+      "name": "Harold Hamm",
+      "slug": "harold-hamm",
+      "relationship_type": "donor",
+      "description": "FEC filings show $11,600 from Harold Hamm to Doctor Oz for Senate in the 2022 cycle.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: HAMM, HAROLD to Doctor Oz for Senate" }
+      ]
+    },
+    {
+      "name": "John Catsimatidis",
+      "slug": "john-catsimatidis",
+      "relationship_type": "donor",
+      "description": "FEC filings show $13,700 from John Catsimatidis to Dose of Reality, Optimism and Zeal PAC (Dr Oz PAC), Doctor Oz for Senate in the 2022 cycle.",
+      "start_year": 2021,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CATSIMATIDIS%2C+JOHN&committee_id=C00818393&two_year_transaction_period=2022", "title": "FEC receipts: CATSIMATIDIS, JOHN to Dose of Reality, Optimism and Zeal PAC (Dr Oz PAC)" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CATSIMATIDIS%2C+JOHN&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: CATSIMATIDIS, JOHN to Doctor Oz for Senate" }
+      ]
+    },
+    {
+      "name": "Kelcy Warren",
+      "slug": "kelcy-warren",
+      "relationship_type": "donor",
+      "description": "FEC filings show $14,500 from Kelcy Warren to Doctor Oz for Senate, Oz for Pa Senate Republican Nominee Fund 2022 in the 2022 cycle.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Doctor Oz for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00772871&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Oz for Pa Senate Republican Nominee Fund 2022" }
+      ]
     }
   ],
   "office": {

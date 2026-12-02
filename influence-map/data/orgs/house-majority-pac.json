@@ -129,6 +129,90 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STEYER%2C+TOM&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: STEYER, TOM to HMP" }
       ]
+    },
+    {
+      "name": "Fred Eychaner",
+      "slug": "fred-eychaner",
+      "relationship_type": "donor",
+      "description": "FEC filings show $55,005,000 from Fred Eychaner to HMP in 6 cycles (2016–2026).",
+      "start_year": 2015,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=EYCHANER%2C+FRED&committee_id=C00495028&two_year_transaction_period=2026", "title": "FEC receipts: EYCHANER, FRED to HMP" }
+      ]
+    },
+    {
+      "name": "Haim Saban",
+      "slug": "haim-saban",
+      "relationship_type": "donor",
+      "description": "FEC filings show $4,600,000 from Haim Saban to HMP in 5 cycles (2018–2026).",
+      "start_year": 2018,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00495028&two_year_transaction_period=2026", "title": "FEC receipts: SABAN, HAIM to HMP" }
+      ]
+    },
+    {
+      "name": "Jeffrey Katzenberg",
+      "slug": "jeffrey-katzenberg",
+      "relationship_type": "donor",
+      "description": "FEC filings show $700,000 from Jeffrey Katzenberg to HMP in 3 cycles (2018–2024).",
+      "start_year": 2018,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to HMP" }
+      ]
+    },
+    {
+      "name": "Karla Jurvetson",
+      "slug": "karla-jurvetson",
+      "relationship_type": "donor",
+      "description": "FEC filings show $1,583,219 from Karla Jurvetson to HMP in 4 cycles (2018–2024).",
+      "start_year": 2018,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JURVETSON%2C+KARLA&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: JURVETSON, KARLA to HMP" }
+      ]
+    },
+    {
+      "name": "Reed Hastings",
+      "slug": "reed-hastings",
+      "relationship_type": "donor",
+      "description": "FEC filings show $5,263,500 from Reed Hastings to HMP in 3 cycles (2022–2026).",
+      "start_year": 2022,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00495028&two_year_transaction_period=2026", "title": "FEC receipts: HASTINGS, REED to HMP" }
+      ]
+    },
+    {
+      "name": "Stephen Ross",
+      "slug": "stephen-ross",
+      "relationship_type": "donor",
+      "description": "FEC filings show $50,000 from Stephen Ross to HMP in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: ROSS, STEPHEN to HMP" }
+      ]
+    },
+    {
+      "name": "Vinod Khosla",
+      "slug": "vinod-khosla",
+      "relationship_type": "donor",
+      "description": "FEC filings show $675,000 from Vinod Khosla to HMP in 4 cycles (2018–2026).",
+      "start_year": 2018,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00495028&two_year_transaction_period=2026", "title": "FEC receipts: KHOSLA, VINOD to HMP" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files plus campaign-finance reporting (Public Citizen, Issue One, FEC-based news coverage). Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

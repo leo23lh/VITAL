@@ -77,5 +77,18 @@
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2016,
+        "total_usd": 1000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARNOCK%2C+RAPHAEL&two_year_transaction_period=2016", "title": "FEC itemized receipts: WARNOCK, RAPHAEL, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
 }

@@ -87,12 +87,13 @@
       "name": "Brian Armstrong",
       "slug": "brian-armstrong",
       "relationship_type": "donor",
-      "description": "Founding funder through Coinbase, which Armstrong runs.",
+      "description": "Founding funder through Coinbase, which Armstrong runs. FEC filings show $1,000,000 from Brian Armstrong to Fairshake in the 2024 cycle.",
       "start_year": 2023,
       "confidence": 0.8,
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" },
-        { "url": "https://www.wsj.com/finance/currencies/crypto-blew-its-big-momentand-the-blame-game-has-begun-dff66a10", "title": "Crypto blew its big moment, and the blame game has begun — The Wall Street Journal" }
+        { "url": "https://www.wsj.com/finance/currencies/crypto-blew-its-big-momentand-the-blame-game-has-begun-dff66a10", "title": "Crypto blew its big moment, and the blame game has begun — The Wall Street Journal" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00835959&two_year_transaction_period=2024", "title": "FEC receipts: ARMSTRONG, BRIAN to Fairshake" }
       ]
     },
     {
@@ -118,6 +119,18 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Brad_Garlinghouse", "title": "Brad Garlinghouse — Wikipedia" },
         { "url": "https://www.cbsnews.com/news/fairshake-super-pac-brad-garlinghouse-sec-gensler-60-minutes/", "title": "Crypto-backed super PAC Fairshake likely wouldn't exist if not for SEC Chair Gensler's actions, Ripple CEO says — CBS News" }
+      ]
+    },
+    {
+      "name": "Cameron Winklevoss",
+      "slug": "cameron-winklevoss",
+      "relationship_type": "donor",
+      "description": "FEC filings show $2,450,000 from Cameron Winklevoss to Fairshake in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00835959&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Fairshake" }
       ]
     }
   ],

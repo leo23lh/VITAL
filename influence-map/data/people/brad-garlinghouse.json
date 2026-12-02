@@ -1,8 +1,6 @@
 {
   "name": "Brad Garlinghouse",
-  "aliases": [
-    "Bradley Garlinghouse"
-  ],
+  "aliases": ["Bradley Garlinghouse"],
   "public_figure": true,
   "sector": "tech",
   "groups": [],
@@ -10,10 +8,7 @@
   "current_role": "CEO of Ripple Labs",
   "summary": "Brad Garlinghouse, a former Yahoo and AOL executive, has run Ripple since 2016, succeeding co-founder Chris Larsen. He fought the SEC's lawsuit over XRP and said the Biden-era \"war on crypto\" created the Fairshake super PAC, which Ripple helped fund, and helped Trump win in 2024.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Brad_Garlinghouse",
-      "title": "Brad Garlinghouse — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Brad_Garlinghouse", "title": "Brad Garlinghouse — Wikipedia" }
   ],
   "timeline": [
     {
@@ -22,10 +17,7 @@
       "role": "COO, then CEO from 2016",
       "org": "Ripple Labs",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Brad_Garlinghouse",
-          "title": "Brad Garlinghouse — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Brad_Garlinghouse", "title": "Brad Garlinghouse — Wikipedia" }
       ]
     }
   ],
@@ -39,10 +31,7 @@
       "start_year": 2015,
       "confidence": 0.85,
       "sources": [
-        {
-          "url": "https://techcrunch.com/2016/11/01/brad-garlinghouse-takes-over-as-ceo-of-payments-startup-ripple/",
-          "title": "Brad Garlinghouse takes over as CEO of payments startup Ripple — TechCrunch"
-        }
+        { "url": "https://techcrunch.com/2016/11/01/brad-garlinghouse-takes-over-as-ceo-of-payments-startup-ripple/", "title": "Brad Garlinghouse takes over as CEO of payments startup Ripple — TechCrunch" }
       ]
     },
     {
@@ -53,17 +42,226 @@
       "start_year": 2024,
       "confidence": 0.5,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Brad_Garlinghouse",
-          "title": "Brad Garlinghouse — Wikipedia"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/fairshake-super-pac-brad-garlinghouse-sec-gensler-60-minutes/",
-          "title": "Crypto-backed super PAC Fairshake likely wouldn't exist if not for SEC Chair Gensler's actions, Ripple CEO says — CBS News"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Brad_Garlinghouse", "title": "Brad Garlinghouse — Wikipedia" },
+        { "url": "https://www.cbsnews.com/news/fairshake-super-pac-brad-garlinghouse-sec-gensler-60-minutes/", "title": "Crypto-backed super PAC Fairshake likely wouldn't exist if not for SEC Chair Gensler's actions, Ripple CEO says — CBS News" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $12,400 from Brad Garlinghouse to Friends of Schumer in 2 cycles (2022–2026).",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00346312&two_year_transaction_period=2026", "title": "FEC receipts: GARLINGHOUSE, BRAD to Friends of Schumer" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 425655,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&two_year_transaction_period=2026", "title": "FEC itemized receipts: GARLINGHOUSE, BRAD, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Emmer Victory Committee Dba Republican Congressional Victory Committee",
+            "kind": "pac",
+            "amount_usd": 51011,
+            "fec_usd": 51011,
+            "fec_ids": ["C00573444"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00573444&two_year_transaction_period=2026", "title": "FEC receipts: GARLINGHOUSE, BRAD to Emmer Victory Committee Dba Republican Congressional Victory Committee, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 39011,
+            "fec_usd": 39011,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: GARLINGHOUSE, BRAD to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Team Moreno",
+            "kind": "pac",
+            "amount_usd": 31600,
+            "fec_usd": 31600,
+            "fec_ids": ["C00867010"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00867010&two_year_transaction_period=2026", "title": "FEC receipts: GARLINGHOUSE, BRAD to Team Moreno, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Katherine Clark Victory Fund",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00831917"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00831917&two_year_transaction_period=2026", "title": "FEC receipts: GARLINGHOUSE, BRAD to Katherine Clark Victory Fund, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 6600,
+            "fec_usd": 6600,
+            "fec_ids": ["C00409003"],
+            "description": "Per FEC filings: Heartland Values PAC $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00409003&two_year_transaction_period=2026", "title": "FEC receipts: GARLINGHOUSE, BRAD to Heartland Values PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 6600,
+            "fec_usd": 6600,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00346312&two_year_transaction_period=2026", "title": "FEC receipts: GARLINGHOUSE, BRAD to Friends of Schumer, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Mike Johnson",
+            "slug": "mike-johnson",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 6600,
+            "fec_usd": 6600,
+            "fec_ids": ["C00608695"],
+            "description": "Per FEC filings: Mike Johnson for Louisiana $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00608695&two_year_transaction_period=2026", "title": "FEC receipts: GARLINGHOUSE, BRAD to Mike Johnson for Louisiana, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 211000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&two_year_transaction_period=2024", "title": "FEC itemized receipts: GARLINGHOUSE, BRAD, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 36500,
+            "fec_usd": 36500,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00027466&two_year_transaction_period=2024", "title": "FEC receipts: GARLINGHOUSE, BRAD to NRSC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 36500,
+            "fec_usd": 36500,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00000935&two_year_transaction_period=2024", "title": "FEC receipts: GARLINGHOUSE, BRAD to DCCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 36500,
+            "fec_usd": 36500,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00075820&two_year_transaction_period=2024", "title": "FEC receipts: GARLINGHOUSE, BRAD to NRCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 36500,
+            "fec_usd": 36500,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00042366&two_year_transaction_period=2024", "title": "FEC receipts: GARLINGHOUSE, BRAD to DSCC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 82400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&two_year_transaction_period=2022", "title": "FEC itemized receipts: GARLINGHOUSE, BRAD, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: GARLINGHOUSE, BRAD to Friends of Schumer, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 41200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&two_year_transaction_period=2020", "title": "FEC itemized receipts: GARLINGHOUSE, BRAD, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2800,
+            "fec_usd": 2800,
+            "fec_ids": ["C00694455"],
+            "description": "Per FEC filings: Kamala Harris for the People $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00694455&two_year_transaction_period=2020", "title": "FEC receipts: GARLINGHOUSE, BRAD to Kamala Harris for the People, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 20100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&two_year_transaction_period=2018", "title": "FEC itemized receipts: GARLINGHOUSE, BRAD, 2018 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
 }

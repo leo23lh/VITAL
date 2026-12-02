@@ -330,11 +330,60 @@
       "name": "Stephen Ross",
       "slug": "stephen-ross",
       "relationship_type": "donor",
-      "description": "Has received donations from Stephen Ross.",
-      "start_year": null,
+      "description": "Has received donations from Stephen Ross. FEC filings show $11,200 from Stephen Ross to Friends of Schumer in 2 cycles (2016–2022).",
+      "start_year": 2015,
       "confidence": 0.6,
       "sources": [
-        { "url": "https://www.opensecrets.org/donor-lookup/results?name=stephen+ross&order=desc&page=2&sort=A", "title": "Donor Lookup — Open Secrets" }
+        { "url": "https://www.opensecrets.org/donor-lookup/results?name=stephen+ross&order=desc&page=2&sort=A", "title": "Donor Lookup — Open Secrets" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Friends of Schumer" }
+      ]
+    },
+    {
+      "name": "Brad Garlinghouse",
+      "slug": "brad-garlinghouse",
+      "relationship_type": "donor",
+      "description": "FEC filings show $12,400 from Brad Garlinghouse to Friends of Schumer in 2 cycles (2022–2026).",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00346312&two_year_transaction_period=2026", "title": "FEC receipts: GARLINGHOUSE, BRAD to Friends of Schumer" }
+      ]
+    },
+    {
+      "name": "Eric Schmidt",
+      "slug": "eric-schmidt",
+      "relationship_type": "donor",
+      "description": "FEC filings show $11,200 from Eric Schmidt to Friends of Schumer in 2 cycles (2016–2022).",
+      "start_year": 2015,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Friends of Schumer" }
+      ]
+    },
+    {
+      "name": "Haim Saban",
+      "slug": "haim-saban",
+      "relationship_type": "donor",
+      "description": "FEC filings show $11,200 from Haim Saban to Friends of Schumer in 2 cycles (2016–2022).",
+      "start_year": 2015,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to Friends of Schumer" }
+      ]
+    },
+    {
+      "name": "Jeffrey Katzenberg",
+      "slug": "jeffrey-katzenberg",
+      "relationship_type": "donor",
+      "description": "FEC filings show $11,200 from Jeffrey Katzenberg to Friends of Schumer in 2 cycles (2016–2022).",
+      "start_year": 2015,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to Friends of Schumer" }
       ]
     }
   ],

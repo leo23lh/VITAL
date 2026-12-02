@@ -122,6 +122,33 @@
       "sources": [
         { "url": "https://www.politico.com/news/2021/01/06/warnock-celebrates-runoff-win-455308", "title": "Democrats retake the Senate with Georgia sweep — POLITICO" }
       ]
+    },
+    {
+      "name": "Fred Eychaner",
+      "slug": "fred-eychaner",
+      "relationship_type": "donor",
+      "description": "FEC filings show $20,300 from Fred Eychaner to Jon Ossoff for Congress, Jon Ossoff for Senate, Health Jobs Justice in 3 cycles (2018–2026).",
+      "start_year": 2017,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=EYCHANER%2C+FRED&committee_id=C00630426&two_year_transaction_period=2026", "title": "FEC receipts: EYCHANER, FRED to Jon Ossoff for Congress" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=EYCHANER%2C+FRED&committee_id=C00718866&two_year_transaction_period=2026", "title": "FEC receipts: EYCHANER, FRED to Jon Ossoff for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=EYCHANER%2C+FRED&committee_id=C00769109&two_year_transaction_period=2026", "title": "FEC receipts: EYCHANER, FRED to Health Jobs Justice" }
+      ]
+    },
+    {
+      "name": "Karla Jurvetson",
+      "slug": "karla-jurvetson",
+      "relationship_type": "donor",
+      "description": "FEC filings show $10,850 from Karla Jurvetson to Jon Ossoff for Senate, Health Jobs Justice in 2 cycles (2020–2022).",
+      "start_year": 2019,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JURVETSON%2C+KARLA&committee_id=C00718866&two_year_transaction_period=2022", "title": "FEC receipts: JURVETSON, KARLA to Jon Ossoff for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JURVETSON%2C+KARLA&committee_id=C00769109&two_year_transaction_period=2022", "title": "FEC receipts: JURVETSON, KARLA to Health Jobs Justice" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL.",

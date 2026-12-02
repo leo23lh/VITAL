@@ -1,9 +1,6 @@
 {
   "name": "Cameron Winklevoss",
-  "aliases": [
-    "Cameron Howe Winklevoss",
-    "Winklevoss twins"
-  ],
+  "aliases": ["Cameron Howe Winklevoss", "Winklevoss twins"],
   "public_figure": true,
   "sector": "tech",
   "groups": [],
@@ -14,20 +11,14 @@
       "end_year": null,
       "basis": "With his twin Tyler, backed Trump in 2024; each gave about $500,000 to MAGA Inc. in 2025.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss",
-          "title": "Cameron Winklevoss — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss", "title": "Cameron Winklevoss — Wikipedia" }
       ]
     }
   ],
   "current_role": "Co-founder and president of Gemini; co-founder of Winklevoss Capital",
   "summary": "Cameron Winklevoss and his identical twin Tyler sued Mark Zuckerberg in 2004, claiming he stole their idea for Facebook, and settled. They rowed at the 2008 Olympics, became early bitcoin investors and in 2014 founded the crypto exchange Gemini. Leading crypto backers of Trump, each twin gave about $500,000 to MAGA Inc. in the first half of 2025.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss",
-      "title": "Cameron Winklevoss — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss", "title": "Cameron Winklevoss — Wikipedia" }
   ],
   "timeline": [
     {
@@ -36,10 +27,7 @@
       "role": "Co-founder",
       "org": "Winklevoss Capital Management",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss",
-          "title": "Cameron Winklevoss — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss", "title": "Cameron Winklevoss — Wikipedia" }
       ]
     },
     {
@@ -48,10 +36,7 @@
       "role": "Co-founder and president",
       "org": "Gemini",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss",
-          "title": "Cameron Winklevoss — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss", "title": "Cameron Winklevoss — Wikipedia" }
       ]
     }
   ],
@@ -65,10 +50,7 @@
       "start_year": null,
       "confidence": 0.95,
       "sources": [
-        {
-          "url": "https://nymag.com/intelligencer/2023/12/how-the-winkleviis-second-act-in-bitcoin-went-bad.html",
-          "title": "How the Winklevii's Second Act Went Bad — Intelligencer"
-        }
+        { "url": "https://nymag.com/intelligencer/2023/12/how-the-winkleviis-second-act-in-bitcoin-went-bad.html", "title": "How the Winklevii's Second Act Went Bad — Intelligencer" }
       ],
       "public_figure_confirmed": true
     },
@@ -81,28 +63,572 @@
       "end_year": 2011,
       "confidence": 0.8,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss",
-          "title": "Cameron Winklevoss — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss", "title": "Cameron Winklevoss — Wikipedia" }
       ]
     },
     {
       "name": "MAGA Inc.",
       "slug": "maga-inc",
       "relationship_type": "funded_by",
-      "description": "Gave about $500,000 to MAGA Inc. in the first half of 2025, as did his twin.",
-      "start_year": 2025,
-      "end_year": 2025,
+      "description": "Gave about $500,000 to MAGA Inc. in the first half of 2025, as did his twin. FEC filings show $21,355,441 from Cameron Winklevoss to Make America Great Again Inc., MAGA Inc. in 2 cycles (2024–2026).",
+      "start_year": 2024,
+      "end_year": 2026,
       "confidence": 0.8,
       "sources": [
-        {
-          "url": "https://www.nbcnews.com/politics/trump-administration/trumps-super-pac-raises-massive-177-million-bolstering-political-influ-rcna222400",
-          "title": "Trump's super PAC raises a massive $177 million, bolstering his political influence — NBC News"
-        }
+        { "url": "https://www.nbcnews.com/politics/trump-administration/trumps-super-pac-raises-massive-177-million-bolstering-political-influ-rcna222400", "title": "Trump's super PAC raises a massive $177 million, bolstering his political influence — NBC News" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00825851&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Make America Great Again Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to MAGA Inc." }
+      ]
+    },
+    {
+      "name": "Fairshake",
+      "slug": "fairshake",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $2,450,000 from Cameron Winklevoss to Fairshake in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00835959&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Fairshake" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,117,828 from Cameron Winklevoss to Trump 47 Committee, Inc., Trump National Committee JFC, Inc., Never Surrender, Inc. and others in 2 cycles (2024–2026).",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00867937&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Trump 47 Committee, Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00873893&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Trump National Committee JFC, Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00828541&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Never Surrender, Inc." }
+      ]
+    },
+    {
+      "name": "America PAC",
+      "slug": "america-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $250,000 from Cameron Winklevoss to America PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00879510&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to America PAC" }
+      ]
+    },
+    {
+      "name": "Ron DeSantis",
+      "slug": "ron-desantis",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $50,000 from Cameron Winklevoss to Never Back Down Inc. in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00834077&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Never Back Down Inc." }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $20,300 from Cameron Winklevoss to Jobs, Freedom, and Security PAC, Ted Cruz for Senate in 2 cycles (2024–2026).",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00536540&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Jobs, Freedom, and Security PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00492785&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Ted Cruz for Senate" }
+      ]
+    },
+    {
+      "name": "Congressional Leadership Fund",
+      "slug": "congressional-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,005,000 from Cameron Winklevoss to CLF in the 2026 cycle.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00504530&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to CLF" }
+      ]
+    },
+    {
+      "name": "Senate Leadership Fund",
+      "slug": "senate-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $500,000 from Cameron Winklevoss to SLF PAC in the 2026 cycle.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00571703&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to SLF PAC" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 28209926,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&two_year_transaction_period=2026", "title": "FEC itemized receipts: WINKLEVOSS, CAMERON, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 21000488,
+            "fec_usd": 21000488,
+            "fec_ids": ["C00892471"],
+            "description": "Per FEC filings: MAGA Inc. $21,000,488.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to MAGA Inc., 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC Victory",
+            "kind": "pac",
+            "amount_usd": 1060200,
+            "fec_usd": 1060200,
+            "fec_ids": ["C00837518"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00837518&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to NRSC Victory, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1005000,
+            "fec_usd": 1005000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: CLF $1,005,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00504530&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to CLF, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 973565,
+            "fec_usd": 973565,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00003418&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Republican National Committee, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 630000,
+            "fec_usd": 630000,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to NRSC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: SLF PAC $500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00571703&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to SLF PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "First Principles Digital",
+            "kind": "super-pac",
+            "amount_usd": 495910,
+            "fec_usd": 495910,
+            "fec_ids": ["C00894428"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00894428&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to First Principles Digital, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 312000,
+            "fec_usd": 312000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Defend Our Majority",
+            "kind": "pac",
+            "amount_usd": 232200,
+            "fec_usd": 232200,
+            "fec_ids": ["C00895821"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00895821&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Defend Our Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Emmer Majority Builders",
+            "kind": "pac",
+            "amount_usd": 186900,
+            "fec_usd": 186900,
+            "fec_ids": ["C00859058"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00859058&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Emmer Majority Builders, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Kennedy Victory Fund 2024",
+            "kind": "pac",
+            "amount_usd": 161800,
+            "fec_usd": 161800,
+            "fec_ids": ["C00883751"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00883751&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Kennedy Victory Fund 2024, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Buckeye Prosperity PAC",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00903559"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00903559&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Buckeye Prosperity PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Team Hill",
+            "kind": "pac",
+            "amount_usd": 30000,
+            "fec_usd": 30000,
+            "fec_ids": ["C00773903"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00773903&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Team Hill, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 12000,
+            "fec_usd": 12000,
+            "fec_ids": ["C00492785", "C00536540"],
+            "description": "Per FEC filings: Ted Cruz for Senate $7,000; Jobs, Freedom, and Security PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00492785&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Ted Cruz for Senate, 2026 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00536540&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Jobs, Freedom, and Security PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Ken Paxton",
+            "slug": "ken-paxton",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 8500,
+            "fec_usd": 8500,
+            "fec_ids": ["C00901918", "C00941906"],
+            "description": "Per FEC filings: Texas First Leadership PAC $5,000; Ken Paxton for Senate $3,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00941906&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Texas First Leadership PAC, 2026 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00901918&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Ken Paxton for Senate, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Mike Johnson",
+            "slug": "mike-johnson",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 7000,
+            "fec_usd": 7000,
+            "fec_ids": ["C00608695"],
+            "description": "Per FEC filings: Mike Johnson for Louisiana $7,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00608695&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Mike Johnson for Louisiana, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 5630,
+            "fec_usd": 5630,
+            "fec_ids": ["C00762591", "C00828541", "C00873893"],
+            "description": "Per FEC filings: Save America $5,000; Trump National Committee JFC, Inc. $350; Never Surrender, Inc. $280.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00762591&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Save America, 2026 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00873893&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Trump National Committee JFC, Inc., 2026 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00828541&two_year_transaction_period=2026", "title": "FEC receipts: WINKLEVOSS, CAMERON to Never Surrender, Inc., 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 6460415,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&two_year_transaction_period=2024", "title": "FEC itemized receipts: WINKLEVOSS, CAMERON, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Fairshake",
+            "org": "fairshake",
+            "kind": "super-pac",
+            "side": "both",
+            "amount_usd": 2450000,
+            "fec_usd": 2450000,
+            "fec_ids": ["C00835959"],
+            "description": "Per FEC filings: Fairshake $2,450,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00835959&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Fairshake, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 1112198,
+            "fec_usd": 1112198,
+            "fec_ids": ["C00828541", "C00867937", "C00873893"],
+            "description": "Per FEC filings: Trump 47 Committee, Inc. $1,098,346; Never Surrender, Inc. $7,340; Trump National Committee JFC, Inc. $6,511.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Trump 47 Committee, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Never Surrender, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00873893&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Trump National Committee JFC, Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Commonwealth Unity Fund",
+            "kind": "super-pac",
+            "amount_usd": 509251,
+            "fec_usd": 509251,
+            "fec_ids": ["C00875856"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00875856&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Commonwealth Unity Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 354952,
+            "fec_usd": 354952,
+            "fec_ids": ["C00825851"],
+            "description": "Per FEC filings: Make America Great Again Inc. $354,952.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00825851&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Make America Great Again Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 289100,
+            "fec_usd": 289100,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00003418&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Republican National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "America PAC",
+            "org": "america-pac",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00879510"],
+            "description": "Per FEC filings: America PAC $250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00879510&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to America PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Kennedy Victory Fund 2024",
+            "kind": "pac",
+            "amount_usd": 177900,
+            "fec_usd": 177900,
+            "fec_ids": ["C00883751"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00883751&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Kennedy Victory Fund 2024, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz Victory Fund",
+            "kind": "pac",
+            "amount_usd": 58098,
+            "fec_usd": 58098,
+            "fec_ids": ["C00849778"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00849778&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Ted Cruz Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ron DeSantis",
+            "slug": "ron-desantis",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00834077"],
+            "description": "Per FEC filings: Never Back Down Inc. $50,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00834077&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Never Back Down Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "American Exceptionalism PAC",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00833749"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00833749&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to American Exceptionalism PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 49798,
+            "fec_usd": 49798,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00027466&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to NRSC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Libertarian National Committee, Inc.",
+            "kind": "party",
+            "amount_usd": 41300,
+            "fec_usd": 41300,
+            "fec_ids": ["C00255695"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00255695&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Libertarian National Committee, Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Right Arizona",
+            "kind": "super-pac",
+            "amount_usd": 30000,
+            "fec_usd": 30000,
+            "fec_ids": ["C00804633"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00804633&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Right Arizona, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "The Sentinel Action Fund",
+            "kind": "super-pac",
+            "amount_usd": 25145,
+            "fec_usd": 25145,
+            "fec_ids": ["C00811166"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00811166&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to The Sentinel Action Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 8300,
+            "fec_usd": 8300,
+            "fec_ids": ["C00492785", "C00536540"],
+            "description": "Per FEC filings: Jobs, Freedom, and Security PAC $5,000; Ted Cruz for Senate $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00536540&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Jobs, Freedom, and Security PAC, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Ted Cruz for Senate, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Robert F. Kennedy Jr.",
+            "slug": "robert-f-kennedy-jr",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 6600,
+            "fec_usd": 6600,
+            "fec_ids": ["C00836916"],
+            "description": "Per FEC filings: Team Kennedy $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00836916&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Team Kennedy, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "JD Vance",
+            "slug": "jd-vance",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3300,
+            "fec_usd": 3300,
+            "fec_ids": ["C00783142"],
+            "description": "Per FEC filings: JD Vance for Senate Inc. $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00783142&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to JD Vance for Senate Inc., 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 688484,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&two_year_transaction_period=2022", "title": "FEC itemized receipts: WINKLEVOSS, CAMERON, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Saving Arizona PAC",
+            "kind": "super-pac",
+            "amount_usd": 600000,
+            "fec_usd": 600000,
+            "fec_ids": ["C00777185"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00777185&two_year_transaction_period=2022", "title": "FEC receipts: WINKLEVOSS, CAMERON to Saving Arizona PAC, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 8100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&two_year_transaction_period=2020", "title": "FEC itemized receipts: WINKLEVOSS, CAMERON, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 9100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&two_year_transaction_period=2018", "title": "FEC itemized receipts: WINKLEVOSS, CAMERON, 2018 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
 }

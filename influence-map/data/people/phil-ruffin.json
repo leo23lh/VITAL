@@ -1,8 +1,6 @@
 {
   "name": "Phil Ruffin",
-  "aliases": [
-    "Phillip Ruffin"
-  ],
+  "aliases": ["Phillip Ruffin"],
   "public_figure": true,
   "sector": "business",
   "groups": [],
@@ -13,20 +11,14 @@
       "end_year": null,
       "basis": "A Trump donor; gave $2 million to MAGA Inc. in 2023.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Phil_Ruffin",
-          "title": "Phil Ruffin — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Phil_Ruffin", "title": "Phil Ruffin — Wikipedia" }
       ]
     }
   ],
   "current_role": "Owner of Treasure Island and Circus Circus casinos, Las Vegas",
   "summary": "Phil Ruffin owns the Treasure Island and Circus Circus casinos in Las Vegas and businesses from oil to convenience stores. A longtime friend and business partner of Donald Trump, with whom he built Trump International Hotel Las Vegas, he had Trump as best man at his 2008 wedding and gave $2 million to MAGA Inc. in 2023.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Phil_Ruffin",
-      "title": "Phil Ruffin — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Phil_Ruffin", "title": "Phil Ruffin — Wikipedia" }
   ],
   "timeline": [
     {
@@ -35,10 +27,7 @@
       "role": "Owner",
       "org": "Treasure Island Hotel and Casino",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Phil_Ruffin",
-          "title": "Phil Ruffin — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Phil_Ruffin", "title": "Phil Ruffin — Wikipedia" }
       ]
     }
   ],
@@ -52,32 +41,433 @@
       "start_year": null,
       "confidence": 0.85,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Phil_Ruffin",
-          "title": "Phil Ruffin — Wikipedia"
-        },
-        {
-          "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/02/04/longtime-trump-friend-seeded-pro-trump-super-pac-with-1-million/",
-          "title": "Longtime Trump friend seeded pro-Trump super PAC with $1 million — The Washington Post"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Phil_Ruffin", "title": "Phil Ruffin — Wikipedia" },
+        { "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/02/04/longtime-trump-friend-seeded-pro-trump-super-pac-with-1-million/", "title": "Longtime Trump friend seeded pro-Trump super PAC with $1 million — The Washington Post" }
       ]
     },
     {
       "name": "MAGA Inc.",
       "slug": "maga-inc",
       "relationship_type": "funded_by",
-      "description": "Gave $2 million to MAGA Inc. in 2023.",
+      "description": "Gave $2 million to MAGA Inc. in 2023. FEC filings show $2,000,000 from Phil Ruffin to Make America Great Again Inc. in the 2024 cycle.",
       "start_year": 2023,
       "end_year": 2023,
       "confidence": 0.8,
       "sources": [
-        {
-          "url": "https://www.cnn.com/2023/07/31/politics/trump-operation-spending-legal-troubles/index.html",
-          "title": "Trump burns through donors' money as legal troubles mount {{! — CNN"
-        }
+        { "url": "https://www.cnn.com/2023/07/31/politics/trump-operation-spending-legal-troubles/index.html", "title": "Trump burns through donors' money as legal troubles mount {{! — CNN" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00825851&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Make America Great Again Inc." }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,679,200 from Phil Ruffin to Trump Victory, Donald J. Trump for President, Inc., Trump 47 Committee, Inc. and others in 3 cycles (2016–2024).",
+      "start_year": 2016,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00618389&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Trump Victory" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00580100&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Donald J. Trump for President, Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Trump 47 Committee, Inc." }
+      ]
+    },
+    {
+      "name": "Congressional Leadership Fund",
+      "slug": "congressional-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $25,000 from Phil Ruffin to Congressional Leadership Fund in the 2018 cycle.",
+      "start_year": 2018,
+      "end_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00504530&two_year_transaction_period=2018", "title": "FEC receipts: RUFFIN, PHIL to Congressional Leadership Fund" }
+      ]
+    },
+    {
+      "name": "Kari Lake",
+      "slug": "kari-lake",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $16,600 from Phil Ruffin to Kari Lake Victory Fund, Kari Lake for Senate in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00856120&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Kari Lake Victory Fund" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00852343&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Kari Lake for Senate" }
+      ]
+    },
+    {
+      "name": "Mike Johnson",
+      "slug": "mike-johnson",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $13,600 from Phil Ruffin to Mike Johnson for Louisiana in 2 cycles (2024–2026).",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00608695&two_year_transaction_period=2026", "title": "FEC receipts: RUFFIN, PHIL to Mike Johnson for Louisiana" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 346316,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&two_year_transaction_period=2026", "title": "FEC itemized receipts: RUFFIN, PHIL, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Grow the Majority",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00858373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00858373&two_year_transaction_period=2026", "title": "FEC receipts: RUFFIN, PHIL to Grow the Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Emmer Majority Builders",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00859058"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00859058&two_year_transaction_period=2026", "title": "FEC receipts: RUFFIN, PHIL to Emmer Majority Builders, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 44300,
+            "fec_usd": 44300,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: RUFFIN, PHIL to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Friends of Kennedy",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00835751"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00835751&two_year_transaction_period=2026", "title": "FEC receipts: RUFFIN, PHIL to Friends of Kennedy, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Mike Johnson",
+            "slug": "mike-johnson",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 7000,
+            "fec_usd": 7000,
+            "fec_ids": ["C00608695"],
+            "description": "Per FEC filings: Mike Johnson for Louisiana $7,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00608695&two_year_transaction_period=2026", "title": "FEC receipts: RUFFIN, PHIL to Mike Johnson for Louisiana, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 3742300,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&two_year_transaction_period=2024", "title": "FEC itemized receipts: RUFFIN, PHIL, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 2000000,
+            "fec_usd": 2000000,
+            "fec_ids": ["C00825851"],
+            "description": "Per FEC filings: Make America Great Again Inc. $2,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00825851&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Make America Great Again Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 849400,
+            "fec_usd": 849400,
+            "fec_ids": ["C00762591", "C00770941", "C00828541", "C00867937"],
+            "description": "Per FEC filings: Trump 47 Committee, Inc. $814,600; Never Surrender, Inc. $13,200; Trump Save America Joint Fundraising Committee $11,600; Save America $10,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Trump 47 Committee, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Never Surrender, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00770941&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Trump Save America Joint Fundraising Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 413000,
+            "fec_usd": 413000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00003418&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Republican National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Grow the Majority",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00858373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00858373&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Grow the Majority, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Screaming Eagle PAC Inc.",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00856427"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00856427&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Screaming Eagle PAC Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Elise Victory Fund",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00630632"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00630632&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Elise Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Club for Growth Action",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00487470"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00487470&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Club for Growth Action, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Kari Lake",
+            "slug": "kari-lake",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 16600,
+            "fec_usd": 16600,
+            "fec_ids": ["C00852343", "C00856120"],
+            "description": "Per FEC filings: Kari Lake Victory Fund $10,000; Kari Lake for Senate $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00856120&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Kari Lake Victory Fund, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00852343&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Kari Lake for Senate, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Mike Johnson",
+            "slug": "mike-johnson",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 6600,
+            "fec_usd": 6600,
+            "fec_ids": ["C00608695"],
+            "description": "Per FEC filings: Mike Johnson for Louisiana $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00608695&two_year_transaction_period=2024", "title": "FEC receipts: RUFFIN, PHIL to Mike Johnson for Louisiana, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 67000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&two_year_transaction_period=2022", "title": "FEC itemized receipts: RUFFIN, PHIL, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Issa Victory Fund",
+            "kind": "pac",
+            "amount_usd": 26000,
+            "fec_usd": 26000,
+            "fec_ids": ["C00725747"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00725747&two_year_transaction_period=2022", "title": "FEC receipts: RUFFIN, PHIL to Issa Victory Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "American Leadership Action",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00794891"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00794891&two_year_transaction_period=2022", "title": "FEC receipts: RUFFIN, PHIL to American Leadership Action, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 825600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&two_year_transaction_period=2020", "title": "FEC itemized receipts: RUFFIN, PHIL, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 315000,
+            "fec_usd": 315000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: RUFFIN, PHIL to Republican National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 275000,
+            "fec_usd": 275000,
+            "fec_ids": ["C00618389"],
+            "description": "Per FEC filings: Trump Victory $275,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: RUFFIN, PHIL to Trump Victory, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 360700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&two_year_transaction_period=2018", "title": "FEC itemized receipts: RUFFIN, PHIL, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00545947&two_year_transaction_period=2018", "title": "FEC receipts: RUFFIN, PHIL to Team Ryan, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "New Republican PAC",
+            "kind": "super-pac",
+            "amount_usd": 75000,
+            "fec_usd": 75000,
+            "fec_ids": ["C00544544"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00544544&two_year_transaction_period=2018", "title": "FEC receipts: RUFFIN, PHIL to New Republican PAC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 64500,
+            "fec_usd": 64500,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00075820&two_year_transaction_period=2018", "title": "FEC receipts: RUFFIN, PHIL to NRCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Win Nevada",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00687616"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00687616&two_year_transaction_period=2018", "title": "FEC receipts: RUFFIN, PHIL to Win Nevada, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 25400,
+            "fec_usd": 25400,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00027466&two_year_transaction_period=2018", "title": "FEC receipts: RUFFIN, PHIL to NRSC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $25,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00504530&two_year_transaction_period=2018", "title": "FEC receipts: RUFFIN, PHIL to Congressional Leadership Fund, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 1842700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&two_year_transaction_period=2016", "title": "FEC itemized receipts: RUFFIN, PHIL, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Make America Great Again",
+            "kind": "super-pac",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00580373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00580373&two_year_transaction_period=2016", "title": "FEC receipts: RUFFIN, PHIL to Make America Great Again, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 554800,
+            "fec_usd": 554800,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $549,400; Donald J. Trump for President, Inc. $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00618389&two_year_transaction_period=2016", "title": "FEC receipts: RUFFIN, PHIL to Trump Victory, 2016 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RUFFIN%2C+PHIL&committee_id=C00580100&two_year_transaction_period=2016", "title": "FEC receipts: RUFFIN, PHIL to Donald J. Trump for President, Inc., 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

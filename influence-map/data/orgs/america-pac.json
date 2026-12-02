@@ -151,6 +151,54 @@
       "sources": [
         { "url": "https://www.cnbc.com/2024/08/02/elon-musk-pac-voter-data-trump-harris.html", "title": "How an Elon Musk PAC is using voter data to help Trump beat Harris in 2024 election — cnbc.com" }
       ]
+    },
+    {
+      "name": "Antonio Gracias",
+      "slug": "antonio-gracias",
+      "relationship_type": "donor",
+      "description": "FEC filings show $1,000,000 from Antonio Gracias to America PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GRACIAS%2C+ANTONIO&committee_id=C00879510&two_year_transaction_period=2024", "title": "FEC receipts: GRACIAS, ANTONIO to America PAC" }
+      ]
+    },
+    {
+      "name": "Cameron Winklevoss",
+      "slug": "cameron-winklevoss",
+      "relationship_type": "donor",
+      "description": "FEC filings show $250,000 from Cameron Winklevoss to America PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00879510&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to America PAC" }
+      ]
+    },
+    {
+      "name": "Nelson Peltz",
+      "slug": "nelson-peltz",
+      "relationship_type": "donor",
+      "description": "FEC filings show $1,000,000 from Nelson Peltz to America PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00879510&two_year_transaction_period=2024", "title": "FEC receipts: PELTZ, NELSON to America PAC" }
+      ]
+    },
+    {
+      "name": "Shaun Maguire",
+      "slug": "shaun-maguire",
+      "relationship_type": "donor",
+      "description": "FEC filings show $500,000 from Shaun Maguire to America PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MAGUIRE%2C+SHAUN&committee_id=C00879510&two_year_transaction_period=2024", "title": "FEC receipts: MAGUIRE, SHAUN to America PAC" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files, plus Wikipedia, FactCheck.org and campaign-finance reporting. Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

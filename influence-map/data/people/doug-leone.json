@@ -1,13 +1,9 @@
 {
   "name": "Doug Leone",
-  "aliases": [
-    "Douglas Leone"
-  ],
+  "aliases": ["Douglas Leone"],
   "public_figure": true,
   "sector": "tech",
-  "groups": [
-    "tech-right"
-  ],
+  "groups": ["tech-right"],
   "lean": [
     {
       "value": 2,
@@ -15,20 +11,14 @@
       "end_year": null,
       "basis": "With his wife gave more than $700,000 to Trump's 2020 campaign; backed Musk's pro-Trump America PAC in 2024.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Doug_Leone",
-          "title": "Doug Leone — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Doug_Leone", "title": "Doug Leone — Wikipedia" }
       ]
     }
   ],
   "current_role": "Partner and former global managing partner of Sequoia Capital",
   "summary": "Italian-born Doug Leone led Sequoia Capital as global managing partner until handing over to Roelof Botha in 2022. One of the few prominent Silicon Valley Trump donors in 2020, he and his wife gave more than $700,000 to Trump's re-election, and he backed Elon Musk's America PAC in 2024.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Doug_Leone",
-      "title": "Doug Leone — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Doug_Leone", "title": "Doug Leone — Wikipedia" }
   ],
   "timeline": [
     {
@@ -37,10 +27,7 @@
       "role": "Partner; global managing partner 2012–2022",
       "org": "Sequoia Capital",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Doug_Leone",
-          "title": "Doug Leone — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Doug_Leone", "title": "Doug Leone — Wikipedia" }
       ]
     }
   ],
@@ -55,10 +42,7 @@
       "end_year": 2020,
       "confidence": 0.75,
       "sources": [
-        {
-          "url": "https://www.vox.com/recode/2021/1/13/22228203/doug-leone-donald-trump-sequoia-capital-capitol-riot",
-          "title": "One of Donald Trump's biggest Silicon Valley backers is renouncing his support — Vox"
-        }
+        { "url": "https://www.vox.com/recode/2021/1/13/22228203/doug-leone-donald-trump-sequoia-capital-capitol-riot", "title": "One of Donald Trump's biggest Silicon Valley backers is renouncing his support — Vox" }
       ]
     },
     {
@@ -70,10 +54,7 @@
       "end_year": 2024,
       "confidence": 0.65,
       "sources": [
-        {
-          "url": "https://www.cnbc.com/2024/08/02/elon-musk-pac-voter-data-trump-harris.html",
-          "title": "How an Elon Musk PAC is using voter data to help Trump beat Harris in 2024 election — cnbc.com"
-        }
+        { "url": "https://www.cnbc.com/2024/08/02/elon-musk-pac-voter-data-trump-harris.html", "title": "How an Elon Musk PAC is using voter data to help Trump beat Harris in 2024 election — cnbc.com" }
       ]
     },
     {
@@ -84,13 +65,104 @@
       "start_year": 2003,
       "confidence": 0.75,
       "sources": [
-        {
-          "url": "https://www.forbes.com/profile/douglas-leone/",
-          "title": "Forbes profile: Douglas Leone — Forbes"
-        }
+        { "url": "https://www.forbes.com/profile/douglas-leone/", "title": "Forbes profile: Douglas Leone — Forbes" }
+      ]
+    },
+    {
+      "name": "Senate Leadership Fund",
+      "slug": "senate-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $893,500 from Doug Leone to Senate Leadership Fund in 2 cycles (2020–2022).",
+      "start_year": 2020,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LEONE%2C+DOUG&committee_id=C00571703&two_year_transaction_period=2022", "title": "FEC receipts: LEONE, DOUG to Senate Leadership Fund" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 10000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LEONE%2C+DOUG&two_year_transaction_period=2026", "title": "FEC itemized receipts: LEONE, DOUG, 2026 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 521600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LEONE%2C+DOUG&two_year_transaction_period=2022", "title": "FEC itemized receipts: LEONE, DOUG, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LEONE%2C+DOUG&committee_id=C00571703&two_year_transaction_period=2022", "title": "FEC receipts: LEONE, DOUG to Senate Leadership Fund, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 434100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LEONE%2C+DOUG&two_year_transaction_period=2020", "title": "FEC itemized receipts: LEONE, DOUG, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 393500,
+            "fec_usd": 393500,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $393,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LEONE%2C+DOUG&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: LEONE, DOUG to Senate Leadership Fund, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 5400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LEONE%2C+DOUG&two_year_transaction_period=2018", "title": "FEC itemized receipts: LEONE, DOUG, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Josh Hawley",
+            "slug": "josh-hawley",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2700,
+            "fec_usd": 2700,
+            "fec_ids": ["C00652727"],
+            "description": "Per FEC filings: Josh Hawley for Senate $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LEONE%2C+DOUG&committee_id=C00652727&two_year_transaction_period=2018", "title": "FEC receipts: LEONE, DOUG to Josh Hawley for Senate, 2018 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

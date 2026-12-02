@@ -1,9 +1,6 @@
 {
   "name": "Steve Cohen",
-  "aliases": [
-    "Steven A. Cohen",
-    "Steven Cohen"
-  ],
+  "aliases": ["Steven A. Cohen", "Steven Cohen"],
   "public_figure": true,
   "sector": "business",
   "groups": [],
@@ -14,20 +11,14 @@
       "end_year": null,
       "basis": "Gave $1 million to Trump's 2017 inauguration and backed Democrat Eric Adams for New York mayor in 2021.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
-          "title": "Steve Cohen (businessman) — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)", "title": "Steve Cohen (businessman) — Wikipedia" }
       ]
     }
   ],
   "current_role": "Founder of Point72 Asset Management; owner of the New York Mets",
   "summary": "Steve Cohen founded S.A.C. Capital, which pleaded guilty to insider trading in 2013 and paid $1.8 billion, and now runs Point72. He bought the New York Mets in 2020. He gave $1 million to Trump's 2017 inauguration and millions to Democrat Eric Adams's 2021 mayoral campaign, and in 2021 joined Ken Griffin's Citadel in rescuing Melvin Capital during the GameStop squeeze.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
-      "title": "Steve Cohen (businessman) — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)", "title": "Steve Cohen (businessman) — Wikipedia" }
   ],
   "timeline": [
     {
@@ -36,10 +27,7 @@
       "role": "Founder",
       "org": "S.A.C. Capital Advisors",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
-          "title": "Steve Cohen (businessman) — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)", "title": "Steve Cohen (businessman) — Wikipedia" }
       ]
     },
     {
@@ -48,10 +36,7 @@
       "role": "Founder",
       "org": "Point72 Asset Management",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
-          "title": "Steve Cohen (businessman) — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)", "title": "Steve Cohen (businessman) — Wikipedia" }
       ]
     },
     {
@@ -60,10 +45,7 @@
       "role": "Owner",
       "org": "New York Mets",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
-          "title": "Steve Cohen (businessman) — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)", "title": "Steve Cohen (businessman) — Wikipedia" }
       ]
     }
   ],
@@ -78,10 +60,7 @@
       "end_year": 2017,
       "confidence": 0.7,
       "sources": [
-        {
-          "url": "https://www.marketwatch.com/story/steven-a-cohen-among-the-million-dollar-donors-to-trump-inauguration-2017-04-19/",
-          "title": "Steven A. Cohen among the million-dollar donors to Trump inauguration — MarketWatch"
-        }
+        { "url": "https://www.marketwatch.com/story/steven-a-cohen-among-the-million-dollar-donors-to-trump-inauguration-2017-04-19/", "title": "Steven A. Cohen among the million-dollar donors to Trump inauguration — MarketWatch" }
       ]
     },
     {
@@ -93,14 +72,8 @@
       "end_year": 2021,
       "confidence": 0.55,
       "sources": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2021-01-27/cohen-s-point72-loses-10-15-amid-month-s-hedge-fund-carnage",
-          "title": "Steve Cohen's Point72 Loses 10–15% Amid Month's Hedge Fund Carnage — Bloomberg"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2021-01-28/cohen-sundheim-lose-billions-to-reddit-traders-running-amok",
-          "title": "Billionaire MLB owner Steven Cohen defiant after GameStop loss and says he's 'trying to make a living' — Independent"
-        }
+        { "url": "https://www.bloomberg.com/news/articles/2021-01-27/cohen-s-point72-loses-10-15-amid-month-s-hedge-fund-carnage", "title": "Steve Cohen's Point72 Loses 10–15% Amid Month's Hedge Fund Carnage — Bloomberg" },
+        { "url": "https://www.bloomberg.com/news/articles/2021-01-28/cohen-sundheim-lose-billions-to-reddit-traders-running-amok", "title": "Billionaire MLB owner Steven Cohen defiant after GameStop loss and says he's 'trying to make a living' — Independent" }
       ]
     },
     {
@@ -112,17 +85,97 @@
       "end_year": 2013,
       "confidence": 0.4,
       "sources": [
-        {
-          "url": "https://www.newyorker.com/magazine/2006/10/23/the-40-million-elbow",
-          "title": "Doh! Dept. — The New Yorker"
-        },
-        {
-          "url": "https://dealbook.nytimes.com/2013/04/03/suit-by-ex-wife-of-sacs-cohen-revived-on-appeal/",
-          "title": "Suit by Ex-Wife of SAC's Cohen Revived on Appeal — The New York Times Company"
-        }
+        { "url": "https://www.newyorker.com/magazine/2006/10/23/the-40-million-elbow", "title": "Doh! Dept. — The New Yorker" },
+        { "url": "https://dealbook.nytimes.com/2013/04/03/suit-by-ex-wife-of-sacs-cohen-revived-on-appeal/", "title": "Suit by Ex-Wife of SAC's Cohen Revived on Appeal — The New York Times Company" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COHEN%2C+STEVE&two_year_transaction_period=2026", "title": "FEC itemized receipts: COHEN, STEVE, 2026 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 23750,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COHEN%2C+STEVE&two_year_transaction_period=2022", "title": "FEC itemized receipts: COHEN, STEVE, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 3000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COHEN%2C+STEVE&two_year_transaction_period=2020", "title": "FEC itemized receipts: COHEN, STEVE, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Pete Buttigieg",
+            "slug": "pete-buttigieg",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 1000,
+            "fec_usd": 1000,
+            "fec_ids": ["C00697441"],
+            "description": "Per FEC filings: Win the Era PAC $1,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COHEN%2C+STEVE&committee_id=C00697441&two_year_transaction_period=2020", "title": "FEC receipts: COHEN, STEVE to Win the Era PAC, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 260900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COHEN%2C+STEVE&two_year_transaction_period=2018", "title": "FEC itemized receipts: COHEN, STEVE, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COHEN%2C+STEVE&committee_id=C00003418&two_year_transaction_period=2018", "title": "FEC receipts: COHEN, STEVE to Republican National Committee, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 102700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COHEN%2C+STEVE&two_year_transaction_period=2016", "title": "FEC itemized receipts: COHEN, STEVE, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Prosperity for Pennsylvania Inc",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00565689"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COHEN%2C+STEVE&committee_id=C00565689&two_year_transaction_period=2016", "title": "FEC receipts: COHEN, STEVE to Prosperity for Pennsylvania Inc, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -246,6 +246,31 @@
         { "url": "https://www.nytimes.com/2026/03/05/us/politics/kristi-noem-markwayne-mullin-trump.html", "title": "Trump Announces He Is Replacing Noem with Oklahoma Senator — The New York Times" },
         { "url": "https://www.theguardian.com/us-news/2026/mar/05/trump-kristi-noem-homeland-security", "title": "Trump ousts DHS secretary Kristi Noem and replaces her with Republican senator — The Guardian" }
       ]
+    },
+    {
+      "name": "Harold Hamm",
+      "slug": "harold-hamm",
+      "relationship_type": "donor",
+      "description": "FEC filings show $11,500 from Harold Hamm to Mullin for America in 2 cycles (2020–2022).",
+      "start_year": 2020,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00498345&two_year_transaction_period=2022", "title": "FEC receipts: HAMM, HAROLD to Mullin for America" }
+      ]
+    },
+    {
+      "name": "John Catsimatidis",
+      "slug": "john-catsimatidis",
+      "relationship_type": "donor",
+      "description": "FEC filings show $12,000 from John Catsimatidis to Boots Political Action Committee, Mullin for America in the 2026 cycle.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CATSIMATIDIS%2C+JOHN&committee_id=C00567545&two_year_transaction_period=2026", "title": "FEC receipts: CATSIMATIDIS, JOHN to Boots Political Action Committee" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CATSIMATIDIS%2C+JOHN&committee_id=C00498345&two_year_transaction_period=2026", "title": "FEC receipts: CATSIMATIDIS, JOHN to Mullin for America" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL.",

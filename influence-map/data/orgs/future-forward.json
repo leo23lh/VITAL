@@ -97,6 +97,90 @@
       "sources": [
         { "url": "https://www.nytimes.com/2024/10/22/us/elections/bill-gates-future-forward-kamala-harris.html", "title": "Bill Gates Privately Says He Has Backed Harris With $50 Million Donation — The New York Times" }
       ]
+    },
+    {
+      "name": "Donald Sussman",
+      "slug": "donald-sussman",
+      "relationship_type": "donor",
+      "description": "FEC filings show $1,000,000 from Donald Sussman to FF PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: SUSSMAN, DONALD to FF PAC" }
+      ]
+    },
+    {
+      "name": "Eric Schmidt",
+      "slug": "eric-schmidt",
+      "relationship_type": "donor",
+      "description": "FEC filings show $4,131,375 from Eric Schmidt to FF PAC in 2 cycles (2020–2024).",
+      "start_year": 2020,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to FF PAC" }
+      ]
+    },
+    {
+      "name": "Fred Eychaner",
+      "slug": "fred-eychaner",
+      "relationship_type": "donor",
+      "description": "FEC filings show $8,000,000 from Fred Eychaner to FF PAC in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=EYCHANER%2C+FRED&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: EYCHANER, FRED to FF PAC" }
+      ]
+    },
+    {
+      "name": "Jeffrey Katzenberg",
+      "slug": "jeffrey-katzenberg",
+      "relationship_type": "donor",
+      "description": "FEC filings show $1,000,000 from Jeffrey Katzenberg to FF PAC in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to FF PAC" }
+      ]
+    },
+    {
+      "name": "Karla Jurvetson",
+      "slug": "karla-jurvetson",
+      "relationship_type": "donor",
+      "description": "FEC filings show $2,500,000 from Karla Jurvetson to FF PAC in the 2020 cycle.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JURVETSON%2C+KARLA&committee_id=C00669259&two_year_transaction_period=2020", "title": "FEC receipts: JURVETSON, KARLA to FF PAC" }
+      ]
+    },
+    {
+      "name": "Reed Hastings",
+      "slug": "reed-hastings",
+      "relationship_type": "donor",
+      "description": "FEC filings show $1,000,000 from Reed Hastings to FF PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HASTINGS%2C+REED&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: HASTINGS, REED to FF PAC" }
+      ]
+    },
+    {
+      "name": "Vinod Khosla",
+      "slug": "vinod-khosla",
+      "relationship_type": "donor",
+      "description": "FEC filings show $1,000,000 from Vinod Khosla to FF PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: KHOSLA, VINOD to FF PAC" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files plus campaign-finance reporting (Public Citizen, Issue One, FEC-based news coverage). Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

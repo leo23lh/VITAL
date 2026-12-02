@@ -82,8 +82,105 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
       ]
+    },
+    {
+      "name": "Senate Leadership Fund",
+      "slug": "senate-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,000,000 from Lachlan Murdoch to Senate Leadership Fund in the 2020 cycle.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: MURDOCH, LACHLAN to Senate Leadership Fund" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 8461,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2026", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2026 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 9615,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2024", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2024 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 9423,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2022", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 1042315,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2020", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: MURDOCH, LACHLAN to Senate Leadership Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Pete Buttigieg",
+            "slug": "pete-buttigieg",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 1500,
+            "fec_usd": 1500,
+            "fec_ids": ["C00697441"],
+            "description": "Per FEC filings: Win the Era PAC $1,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&committee_id=C00697441&two_year_transaction_period=2020", "title": "FEC receipts: MURDOCH, LACHLAN to Win the Era PAC, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 9615,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2018", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 962,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2016", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
 }

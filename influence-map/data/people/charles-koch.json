@@ -66,5 +66,153 @@
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 20091,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&two_year_transaction_period=2026", "title": "FEC itemized receipts: KOCH, CHARLES, 2026 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 12055,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&two_year_transaction_period=2024", "title": "FEC itemized receipts: KOCH, CHARLES, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2000,
+            "fec_usd": 2000,
+            "fec_ids": ["C00703975"],
+            "description": "Per FEC filings: Harris for President $2,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&committee_id=C00703975&two_year_transaction_period=2024", "title": "FEC receipts: KOCH, CHARLES to Harris for President, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 10028,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&two_year_transaction_period=2022", "title": "FEC itemized receipts: KOCH, CHARLES, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 20000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&two_year_transaction_period=2020", "title": "FEC itemized receipts: KOCH, CHARLES, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 756200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&two_year_transaction_period=2018", "title": "FEC itemized receipts: KOCH, CHARLES, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 247700,
+            "fec_usd": 247700,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&committee_id=C00545947&two_year_transaction_period=2018", "title": "FEC receipts: KOCH, CHARLES to Team Ryan, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 237300,
+            "fec_usd": 237300,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&committee_id=C00075820&two_year_transaction_period=2018", "title": "FEC receipts: KOCH, CHARLES to NRCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 237300,
+            "fec_usd": 237300,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&committee_id=C00027466&two_year_transaction_period=2018", "title": "FEC receipts: KOCH, CHARLES to NRSC, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 3781000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&two_year_transaction_period=2016", "title": "FEC itemized receipts: KOCH, CHARLES, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Freedom Partners Action Fund, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 3000000,
+            "fec_usd": 3000000,
+            "fec_ids": ["C00564765"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&committee_id=C00564765&two_year_transaction_period=2016", "title": "FEC receipts: KOCH, CHARLES to Freedom Partners Action Fund, Inc., 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 244200,
+            "fec_usd": 244200,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&committee_id=C00545947&two_year_transaction_period=2016", "title": "FEC receipts: KOCH, CHARLES to Team Ryan, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 233800,
+            "fec_usd": 233800,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: KOCH, CHARLES to NRCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 233800,
+            "fec_usd": 233800,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KOCH%2C+CHARLES&committee_id=C00027466&two_year_transaction_period=2016", "title": "FEC receipts: KOCH, CHARLES to NRSC, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

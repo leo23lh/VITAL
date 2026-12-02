@@ -1,9 +1,6 @@
 {
   "name": "Jeffrey Sprecher",
-  "aliases": [
-    "Jeffrey C. Sprecher",
-    "Jeff Sprecher"
-  ],
+  "aliases": ["Jeffrey C. Sprecher", "Jeff Sprecher"],
   "public_figure": true,
   "sector": "business",
   "groups": [],
@@ -14,20 +11,14 @@
       "end_year": null,
       "basis": "With his wife Kelly Loeffler gave $2.5 million each to MAGA Inc. in 2025.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher",
-          "title": "Jeffrey Sprecher — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher", "title": "Jeffrey Sprecher — Wikipedia" }
       ]
     }
   ],
   "current_role": "Founder, chairman and CEO of Intercontinental Exchange; chairman of the New York Stock Exchange",
   "summary": "Jeffrey Sprecher founded Intercontinental Exchange, which bought the New York Stock Exchange in 2013. He is married to Kelly Loeffler, the former Georgia senator now heading the Small Business Administration; their stock sales after a 2020 Senate COVID briefing drew scrutiny. In the first half of 2025 he and Loeffler each gave $2.5 million to MAGA Inc.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher",
-      "title": "Jeffrey Sprecher — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher", "title": "Jeffrey Sprecher — Wikipedia" }
   ],
   "timeline": [
     {
@@ -36,10 +27,7 @@
       "role": "Founder, chairman and CEO",
       "org": "Intercontinental Exchange",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher",
-          "title": "Jeffrey Sprecher — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher", "title": "Jeffrey Sprecher — Wikipedia" }
       ]
     },
     {
@@ -48,10 +36,7 @@
       "role": "Chairman",
       "org": "New York Stock Exchange",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher",
-          "title": "Jeffrey Sprecher — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher", "title": "Jeffrey Sprecher — Wikipedia" }
       ]
     }
   ],
@@ -65,28 +50,392 @@
       "start_year": 2004,
       "confidence": 0.95,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher",
-          "title": "Jeffrey Sprecher — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher", "title": "Jeffrey Sprecher — Wikipedia" }
       ]
     },
     {
       "name": "MAGA Inc.",
       "slug": "maga-inc",
       "relationship_type": "funded_by",
-      "description": "Gave $2.5 million to MAGA Inc. in the first half of 2025, as did his wife.",
-      "start_year": 2025,
+      "description": "Gave $2.5 million to MAGA Inc. in the first half of 2025, as did his wife. FEC filings show $3,750,000 from Jeffrey Sprecher to Make America Great Again Inc., MAGA Inc. in 2 cycles (2024–2026).",
+      "start_year": 2024,
       "end_year": 2025,
       "confidence": 0.8,
       "sources": [
-        {
-          "url": "https://www.nbcnews.com/politics/trump-administration/trumps-super-pac-raises-massive-177-million-bolstering-political-influ-rcna222400",
-          "title": "Trump's super PAC raises a massive $177 million, bolstering his political influence — NBC News"
-        }
+        { "url": "https://www.nbcnews.com/politics/trump-administration/trumps-super-pac-raises-massive-177-million-bolstering-political-influ-rcna222400", "title": "Trump's super PAC raises a massive $177 million, bolstering his political influence — NBC News" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00825851&two_year_transaction_period=2026", "title": "FEC receipts: SPRECHER, JEFFREY to Make America Great Again Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: SPRECHER, JEFFREY to MAGA Inc." }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,235,400 from Jeffrey Sprecher to Trump Victory, Donald J. Trump for President, Inc., Trump 47 Committee, Inc. and others in 2 cycles (2020–2024).",
+      "start_year": 2020,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00618389&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Trump Victory" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00580100&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Donald J. Trump for President, Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Trump 47 Committee, Inc." }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 3986000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&two_year_transaction_period=2026", "title": "FEC itemized receipts: SPRECHER, JEFFREY, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 2500000,
+            "fec_usd": 2500000,
+            "fec_ids": ["C00892471"],
+            "description": "Per FEC filings: MAGA Inc. $2,500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: SPRECHER, JEFFREY to MAGA Inc., 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Grow the Majority",
+            "kind": "pac",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00858373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00858373&two_year_transaction_period=2026", "title": "FEC receipts: SPRECHER, JEFFREY to Grow the Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 301000,
+            "fec_usd": 301000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: SPRECHER, JEFFREY to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 226500,
+            "fec_usd": 226500,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: SPRECHER, JEFFREY to NRSC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00003418&two_year_transaction_period=2026", "title": "FEC receipts: SPRECHER, JEFFREY to Republican National Committee, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Mike Johnson",
+            "slug": "mike-johnson",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 7000,
+            "fec_usd": 7000,
+            "fec_ids": ["C00608695"],
+            "description": "Per FEC filings: Mike Johnson for Louisiana $7,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00608695&two_year_transaction_period=2026", "title": "FEC receipts: SPRECHER, JEFFREY to Mike Johnson for Louisiana, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: CLF $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00504530&two_year_transaction_period=2026", "title": "FEC receipts: SPRECHER, JEFFREY to CLF, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 3342920,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&two_year_transaction_period=2024", "title": "FEC itemized receipts: SPRECHER, JEFFREY, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1250000,
+            "fec_usd": 1250000,
+            "fec_ids": ["C00825851"],
+            "description": "Per FEC filings: Make America Great Again Inc. $1,250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00825851&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Make America Great Again Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 939500,
+            "fec_usd": 939500,
+            "fec_ids": ["C00762591", "C00828541", "C00867937"],
+            "description": "Per FEC filings: Trump 47 Committee, Inc. $924,600; Never Surrender, Inc. $9,900; Save America $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Trump 47 Committee, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Never Surrender, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Save America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 413000,
+            "fec_usd": 413000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00003418&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Republican National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Grow the Majority",
+            "kind": "pac",
+            "amount_usd": 125000,
+            "fec_usd": 125000,
+            "fec_ids": ["C00858373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00858373&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Grow the Majority, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 41300,
+            "fec_usd": 41300,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00075820&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to NRCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 3279,
+            "fec_usd": 3279,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $3,279.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00504530&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Congressional Leadership Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Joe Kent",
+            "slug": "joe-kent",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3279,
+            "fec_usd": 3279,
+            "fec_ids": ["C00771394"],
+            "description": "Per FEC filings: Joe Kent for Congress $3,279.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00771394&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Joe Kent for Congress, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 132750,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&two_year_transaction_period=2022", "title": "FEC itemized receipts: SPRECHER, JEFFREY, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 127750,
+            "fec_usd": 127750,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00003418&two_year_transaction_period=2022", "title": "FEC receipts: SPRECHER, JEFFREY to Republican National Committee, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 13205000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&two_year_transaction_period=2020", "title": "FEC itemized receipts: SPRECHER, JEFFREY, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Georgia United Victory",
+            "kind": "super-pac",
+            "amount_usd": 10500000,
+            "fec_usd": 10500000,
+            "fec_ids": ["C00750323"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00750323&two_year_transaction_period=2020", "title": "FEC receipts: SPRECHER, JEFFREY to Georgia United Victory, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "America First Action, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00637512"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00637512&two_year_transaction_period=2020", "title": "FEC receipts: SPRECHER, JEFFREY to America First Action, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC Targeted State Victory",
+            "kind": "pac",
+            "amount_usd": 468500,
+            "fec_usd": 468500,
+            "fec_ids": ["C00724344"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00724344&two_year_transaction_period=2020", "title": "FEC receipts: SPRECHER, JEFFREY to NRSC Targeted State Victory, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 438500,
+            "fec_usd": 438500,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: SPRECHER, JEFFREY to Republican National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 295900,
+            "fec_usd": 295900,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $290,300; Donald J. Trump for President, Inc. $5,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: SPRECHER, JEFFREY to Trump Victory, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00580100&two_year_transaction_period=2020", "title": "FEC receipts: SPRECHER, JEFFREY to Donald J. Trump for President, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 248500,
+            "fec_usd": 248500,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00027466&two_year_transaction_period=2020", "title": "FEC receipts: SPRECHER, JEFFREY to NRSC, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 45000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&two_year_transaction_period=2018", "title": "FEC itemized receipts: SPRECHER, JEFFREY, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00003418&two_year_transaction_period=2018", "title": "FEC receipts: SPRECHER, JEFFREY to Republican National Committee, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 553000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&two_year_transaction_period=2016", "title": "FEC itemized receipts: SPRECHER, JEFFREY, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 244200,
+            "fec_usd": 244200,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00545947&two_year_transaction_period=2016", "title": "FEC receipts: SPRECHER, JEFFREY to Team Ryan, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 233800,
+            "fec_usd": 233800,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: SPRECHER, JEFFREY to NRCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00003418&two_year_transaction_period=2016", "title": "FEC receipts: SPRECHER, JEFFREY to Republican National Committee, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

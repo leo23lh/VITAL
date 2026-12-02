@@ -1,8 +1,6 @@
 {
   "name": "Stephen Ross",
-  "aliases": [
-    "Stephen M. Ross"
-  ],
+  "aliases": ["Stephen M. Ross"],
   "public_figure": true,
   "sector": "business",
   "groups": [],
@@ -13,20 +11,14 @@
       "end_year": null,
       "basis": "Gives to both parties: Schumer, Nadler, Cuomo and Democratic committees as well as Republicans; hosted a 2019 Trump fundraiser.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross",
-          "title": "Stephen M. Ross — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross", "title": "Stephen M. Ross — Wikipedia" }
       ]
     }
   ],
   "current_role": "Chairman of Related Companies; owner of the Miami Dolphins",
   "summary": "Stephen Ross founded Related Companies, the developer of Hudson Yards, and owns the Miami Dolphins. He has given to both parties, including Chuck Schumer and Democratic committees, and drew a backlash in 2019 when he hosted a fundraiser for Trump's re-election at his Hamptons home.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross",
-      "title": "Stephen M. Ross — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross", "title": "Stephen M. Ross — Wikipedia" }
   ],
   "timeline": [
     {
@@ -35,10 +27,7 @@
       "role": "Founder and chairman",
       "org": "Related Companies",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross",
-          "title": "Stephen M. Ross — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross", "title": "Stephen M. Ross — Wikipedia" }
       ]
     },
     {
@@ -47,10 +36,7 @@
       "role": "Principal owner",
       "org": "Miami Dolphins",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross",
-          "title": "Stephen M. Ross — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross", "title": "Stephen M. Ross — Wikipedia" }
       ]
     }
   ],
@@ -65,31 +51,560 @@
       "end_year": 2019,
       "confidence": 0.6,
       "sources": [
-        {
-          "url": "https://www.washingtonpost.com/politics/trump-scheduled-to-headline-fundraisers-in-the-hamptons-where-tickets-run-as-high-as-250000/2019/08/06/47698530-b855-11e9-a091-6a96e67d9cce_story.html",
-          "title": "Trump scheduled to headline fundraisers in the Hamptons, where tickets run as high as $250,000 — The Washington Post"
-        },
-        {
-          "url": "https://www.wsj.com/articles/stephen-rosss-planned-trump-fundraiser-draws-calls-for-boycotts-11565221093",
-          "title": "Stephen Ross's Planned Trump Fundraiser Draws Calls for Boycotts — The Wall Street Journal"
-        }
+        { "url": "https://www.washingtonpost.com/politics/trump-scheduled-to-headline-fundraisers-in-the-hamptons-where-tickets-run-as-high-as-250000/2019/08/06/47698530-b855-11e9-a091-6a96e67d9cce_story.html", "title": "Trump scheduled to headline fundraisers in the Hamptons, where tickets run as high as $250,000 — The Washington Post" },
+        { "url": "https://www.wsj.com/articles/stephen-rosss-planned-trump-fundraiser-draws-calls-for-boycotts-11565221093", "title": "Stephen Ross's Planned Trump Fundraiser Draws Calls for Boycotts — The Wall Street Journal" }
       ]
     },
     {
       "name": "Chuck Schumer",
       "slug": "chuck-schumer",
       "relationship_type": "funded_by",
-      "description": "Has given to Schumer, among other Democrats.",
-      "start_year": null,
+      "description": "Has given to Schumer, among other Democrats. FEC filings show $11,200 from Stephen Ross to Friends of Schumer in 2 cycles (2016–2022).",
+      "start_year": 2015,
       "confidence": 0.6,
       "sources": [
-        {
-          "url": "https://www.opensecrets.org/donor-lookup/results?name=stephen+ross&order=desc&page=2&sort=A",
-          "title": "Donor Lookup — Open Secrets"
-        }
+        { "url": "https://www.opensecrets.org/donor-lookup/results?name=stephen+ross&order=desc&page=2&sort=A", "title": "Donor Lookup — Open Secrets" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Friends of Schumer" }
+      ]
+    },
+    {
+      "name": "Congressional Leadership Fund",
+      "slug": "congressional-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $205,000 from Stephen Ross to Congressional Leadership Fund in 2 cycles (2016–2022).",
+      "start_year": 2016,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00504530&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Congressional Leadership Fund" }
+      ]
+    },
+    {
+      "name": "House Majority PAC",
+      "slug": "house-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $50,000 from Stephen Ross to HMP in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: ROSS, STEPHEN to HMP" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 137400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&two_year_transaction_period=2026", "title": "FEC itemized receipts: ROSS, STEPHEN, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Security Is Strength PAC",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00573733"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00573733&two_year_transaction_period=2026", "title": "FEC receipts: ROSS, STEPHEN to Security Is Strength PAC, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 177600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&two_year_transaction_period=2024", "title": "FEC itemized receipts: ROSS, STEPHEN, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: HMP $50,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: ROSS, STEPHEN to HMP, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 39300,
+            "fec_usd": 39300,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00027466&two_year_transaction_period=2024", "title": "FEC receipts: ROSS, STEPHEN to NRSC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 927900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&two_year_transaction_period=2022", "title": "FEC itemized receipts: ROSS, STEPHEN, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 209200,
+            "fec_usd": 209200,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00075820&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to NRCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Take Back the House 2022",
+            "kind": "pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00766782"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00766782&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Take Back the House 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 81300,
+            "fec_usd": 81300,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00027466&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to NRSC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "McCarthy Victory Fund",
+            "kind": "pac",
+            "amount_usd": 75000,
+            "fec_usd": 75000,
+            "fec_ids": ["C00541011"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00541011&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to McCarthy Victory Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Urban Empowerment Action PAC, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00792408"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00792408&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Urban Empowerment Action PAC, Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Oz Victory Fund",
+            "kind": "pac",
+            "amount_usd": 44400,
+            "fec_usd": 44400,
+            "fec_ids": ["C00819177"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00819177&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Oz Victory Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Our Hudson PAC",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00820175"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00820175&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Our Hudson PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Security Is Strength PAC",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00573733"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00573733&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Security Is Strength PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Democracy Protection PAC",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00815779"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00815779&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Democracy Protection PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Friends of Mitt Joint Fundraising Committee",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00718296"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00718296&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Friends of Mitt Joint Fundraising Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Mehmet Oz",
+            "slug": "mehmet-oz",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 7900,
+            "fec_usd": 7900,
+            "fec_ids": ["C00795930", "C00818393"],
+            "description": "Per FEC filings: Dose of Reality, Optimism and Zeal PAC (Dr Oz PAC) $5,000; Doctor Oz for Senate $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00818393&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Dose of Reality, Optimism and Zeal PAC (Dr Oz PAC), 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Doctor Oz for Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Friends of Schumer, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00409581"],
+            "description": "Per FEC filings: Friends of John Thune $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00409581&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Friends of John Thune, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00503052"],
+            "description": "Per FEC filings: Jeffries for Congress $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00503052&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Jeffries for Congress, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00504530&two_year_transaction_period=2022", "title": "FEC receipts: ROSS, STEPHEN to Congressional Leadership Fund, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 700700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&two_year_transaction_period=2020", "title": "FEC itemized receipts: ROSS, STEPHEN, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 300000,
+            "fec_usd": 300000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: ROSS, STEPHEN to Republican National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 71000,
+            "fec_usd": 71000,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00027466&two_year_transaction_period=2020", "title": "FEC receipts: ROSS, STEPHEN to NRSC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "South Florida Residents First",
+            "kind": "super-pac",
+            "amount_usd": 68800,
+            "fec_usd": 68800,
+            "fec_ids": ["C00733402"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00733402&two_year_transaction_period=2020", "title": "FEC receipts: ROSS, STEPHEN to South Florida Residents First, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 67200,
+            "fec_usd": 67200,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00075820&two_year_transaction_period=2020", "title": "FEC receipts: ROSS, STEPHEN to NRCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 2500,
+            "fec_usd": 2500,
+            "fec_ids": ["C00500025"],
+            "description": "Per FEC filings: Reclaim America PAC $2,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00500025&two_year_transaction_period=2020", "title": "FEC receipts: ROSS, STEPHEN to Reclaim America PAC, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 577450,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&two_year_transaction_period=2018", "title": "FEC itemized receipts: ROSS, STEPHEN, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 155000,
+            "fec_usd": 155000,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00545947&two_year_transaction_period=2018", "title": "FEC receipts: ROSS, STEPHEN to Team Ryan, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00003418&two_year_transaction_period=2018", "title": "FEC receipts: ROSS, STEPHEN to Republican National Committee, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 38400,
+            "fec_usd": 38400,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00075820&two_year_transaction_period=2018", "title": "FEC receipts: ROSS, STEPHEN to NRCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33900,
+            "fec_usd": 33900,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00027466&two_year_transaction_period=2018", "title": "FEC receipts: ROSS, STEPHEN to NRSC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Doug Collins",
+            "slug": "doug-collins",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2700,
+            "fec_usd": 2700,
+            "fec_ids": ["C00502039"],
+            "description": "Per FEC filings: Collins for Congress $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00502039&two_year_transaction_period=2018", "title": "FEC receipts: ROSS, STEPHEN to Collins for Congress, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Rand Paul",
+            "slug": "rand-paul",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2500,
+            "fec_usd": 2500,
+            "fec_ids": ["C00496075"],
+            "description": "Per FEC filings: Rand Paul for US Senate $2,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00496075&two_year_transaction_period=2018", "title": "FEC receipts: ROSS, STEPHEN to Rand Paul for US Senate, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 996506,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&two_year_transaction_period=2016", "title": "FEC itemized receipts: ROSS, STEPHEN, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $200,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00504530&two_year_transaction_period=2016", "title": "FEC receipts: ROSS, STEPHEN to Congressional Leadership Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 124200,
+            "fec_usd": 124200,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: ROSS, STEPHEN to NRCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00545947&two_year_transaction_period=2016", "title": "FEC receipts: ROSS, STEPHEN to Team Ryan, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00003418&two_year_transaction_period=2016", "title": "FEC receipts: ROSS, STEPHEN to Republican National Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 68000,
+            "fec_usd": 68000,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00027466&two_year_transaction_period=2016", "title": "FEC receipts: ROSS, STEPHEN to NRSC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Fighting for Ohio Fund",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00573014"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00573014&two_year_transaction_period=2016", "title": "FEC receipts: ROSS, STEPHEN to Fighting for Ohio Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "We the People, Not Washington",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00571356"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00571356&two_year_transaction_period=2016", "title": "FEC receipts: ROSS, STEPHEN to We the People, Not Washington, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Floridians for a Strong Middle Class",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00577049"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00577049&two_year_transaction_period=2016", "title": "FEC receipts: ROSS, STEPHEN to Floridians for a Strong Middle Class, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Boehner for Speaker",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00478354"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00478354&two_year_transaction_period=2016", "title": "FEC receipts: ROSS, STEPHEN to Boehner for Speaker, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5400,
+            "fec_usd": 5400,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00346312&two_year_transaction_period=2016", "title": "FEC receipts: ROSS, STEPHEN to Friends of Schumer, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2500,
+            "fec_usd": 2500,
+            "fec_ids": ["C00503052"],
+            "description": "Per FEC filings: Jeffries for Congress $2,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00503052&two_year_transaction_period=2016", "title": "FEC receipts: ROSS, STEPHEN to Jeffries for Congress, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

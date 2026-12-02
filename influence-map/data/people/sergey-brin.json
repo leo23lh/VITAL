@@ -1,14 +1,9 @@
 {
   "name": "Sergey Brin",
-  "aliases": [
-    "Sergey Mikhailovich Brin"
-  ],
+  "aliases": ["Sergey Mikhailovich Brin"],
   "public_figure": true,
   "sector": "tech",
-  "groups": [
-    "ai-race",
-    "tech-right"
-  ],
+  "groups": ["ai-race", "tech-right"],
   "lean": [
     {
       "value": -1,
@@ -16,10 +11,7 @@
       "end_year": 2024,
       "basis": "Gave mainly to Democrats, including Obama's 2012 campaign and the DNC.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Sergey_Brin",
-          "title": "Sergey Brin — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Sergey_Brin", "title": "Sergey Brin — Wikipedia" }
       ]
     },
     {
@@ -28,20 +20,14 @@
       "end_year": null,
       "basis": "Has praised Trump, given to Republicans and spent $57 million against a California billionaire tax; appointed to Trump's PCAST in 2026.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Sergey_Brin",
-          "title": "Sergey Brin — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Sergey_Brin", "title": "Sergey Brin — Wikipedia" }
       ]
     }
   ],
   "current_role": "Co-founder of Google; member of the President's Council of Advisors on Science and Technology",
   "summary": "Sergey Brin co-founded Google with Larry Page and was president of Alphabet until 2019; he returned to work on Gemini AI. Once a Democratic donor, he has since praised Trump, given to Republicans and spent $57 million to fight a proposed California billionaire tax, and in March 2026 Trump named him to his science council (PCAST).",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Sergey_Brin",
-      "title": "Sergey Brin — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Sergey_Brin", "title": "Sergey Brin — Wikipedia" }
   ],
   "timeline": [
     {
@@ -50,10 +36,7 @@
       "role": "Co-founder; president of Alphabet from 2015",
       "org": "Google / Alphabet",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Sergey_Brin",
-          "title": "Sergey Brin — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Sergey_Brin", "title": "Sergey Brin — Wikipedia" }
       ]
     },
     {
@@ -62,10 +45,7 @@
       "role": "Member",
       "org": "President's Council of Advisors on Science and Technology",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Sergey_Brin",
-          "title": "Sergey Brin — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Sergey_Brin", "title": "Sergey Brin — Wikipedia" }
       ]
     }
   ],
@@ -79,10 +59,7 @@
       "start_year": 2025,
       "confidence": 0.65,
       "sources": [
-        {
-          "url": "https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/",
-          "title": "President Trump Announces Appointments to President's Council of Advisors on Science and Technology — The White House"
-        }
+        { "url": "https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/", "title": "President Trump Announces Appointments to President's Council of Advisors on Science and Technology — The White House" }
       ]
     },
     {
@@ -94,10 +71,7 @@
       "end_year": 2012,
       "confidence": 0.55,
       "sources": [
-        {
-          "url": "https://www.opensecrets.org/search?q=sergey+brin&type=donors",
-          "title": "OpenSecrets — Open Secrets"
-        }
+        { "url": "https://www.opensecrets.org/search?q=sergey+brin&type=donors", "title": "OpenSecrets — Open Secrets" }
       ]
     },
     {
@@ -109,10 +83,7 @@
       "end_year": 2017,
       "confidence": 0.8,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Eric_Schmidt",
-          "title": "Eric Schmidt — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Eric_Schmidt", "title": "Eric Schmidt — Wikipedia" }
       ]
     },
     {
@@ -123,13 +94,55 @@
       "start_year": 1999,
       "confidence": 0.65,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/John_Doerr",
-          "title": "John Doerr — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/John_Doerr", "title": "John Doerr — Wikipedia" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 443000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRIN%2C+SERGEY&two_year_transaction_period=2026", "title": "FEC itemized receipts: BRIN, SERGEY, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 443000,
+            "fec_usd": 443000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRIN%2C+SERGEY&committee_id=C00003418&two_year_transaction_period=2026", "title": "FEC receipts: BRIN, SERGEY to Republican National Committee, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 800000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRIN%2C+SERGEY&two_year_transaction_period=2016", "title": "FEC itemized receipts: BRIN, SERGEY, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "My Ride to Vote",
+            "kind": "super-pac",
+            "amount_usd": 800000,
+            "fec_usd": 800000,
+            "fec_ids": ["C00626721"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRIN%2C+SERGEY&committee_id=C00626721&two_year_transaction_period=2016", "title": "FEC receipts: BRIN, SERGEY to My Ride to Vote, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

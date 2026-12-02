@@ -231,6 +231,32 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KLINGENSTEIN%2C+THOMAS&committee_id=C00775015&two_year_transaction_period=2024", "title": "FEC receipts: KLINGENSTEIN, THOMAS to Schmitt for Senate" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KLINGENSTEIN%2C+THOMAS&committee_id=C00826362&two_year_transaction_period=2024", "title": "FEC receipts: KLINGENSTEIN, THOMAS to Winning for America PAC" }
       ]
+    },
+    {
+      "name": "John Catsimatidis",
+      "slug": "john-catsimatidis",
+      "relationship_type": "donor",
+      "description": "FEC filings show $11,600 from John Catsimatidis to Winning for America PAC, Schmitt for Senate in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CATSIMATIDIS%2C+JOHN&committee_id=C00826362&two_year_transaction_period=2024", "title": "FEC receipts: CATSIMATIDIS, JOHN to Winning for America PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CATSIMATIDIS%2C+JOHN&committee_id=C00775015&two_year_transaction_period=2024", "title": "FEC receipts: CATSIMATIDIS, JOHN to Schmitt for Senate" }
+      ]
+    },
+    {
+      "name": "John Paulson",
+      "slug": "john-paulson",
+      "relationship_type": "donor",
+      "description": "FEC filings show $12,000 from John Paulson to Winning for America PAC, Schmitt for Senate in the 2026 cycle.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PAULSON%2C+JOHN&committee_id=C00826362&two_year_transaction_period=2026", "title": "FEC receipts: PAULSON, JOHN to Winning for America PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PAULSON%2C+JOHN&committee_id=C00775015&two_year_transaction_period=2026", "title": "FEC receipts: PAULSON, JOHN to Schmitt for Senate" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API.",

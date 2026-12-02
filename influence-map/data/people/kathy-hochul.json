@@ -129,5 +129,27 @@
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2020,
+        "total_usd": 13900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HOCHUL%2C+KATHY&two_year_transaction_period=2020", "title": "FEC itemized receipts: HOCHUL, KATHY, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 0,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HOCHUL%2C+KATHY&two_year_transaction_period=2016", "title": "FEC itemized receipts: HOCHUL, KATHY, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
 }

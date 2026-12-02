@@ -1,8 +1,6 @@
 {
   "name": "Farris Wilks",
-  "aliases": [
-    "Farris Cullen Wilks"
-  ],
+  "aliases": ["Farris Cullen Wilks"],
   "public_figure": true,
   "sector": "business",
   "groups": [],
@@ -13,20 +11,14 @@
       "end_year": null,
       "basis": "With his brother Dan, a major funder of conservative causes and candidates: Ted Cruz, Trump in 2020, the Heritage Foundation, PragerU and The Daily Wire.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
-          "title": "Farris Wilks — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Farris_Wilks", "title": "Farris Wilks — Wikipedia" }
       ]
     }
   ],
   "current_role": "Co-founder of Frac Tech; co-owner of Wilks Brothers",
   "summary": "Farris Wilks and his brother Dan made billions from the fracking firm Frac Tech, selling their stake for $3.5 billion in 2011. The brothers are among the biggest funders of the religious right and conservative media: early investors in Ben Shapiro's Daily Wire, backers of PragerU, $15 million to a pro-Ted Cruz super PAC in 2016 and $300,000 to Trump's 2020 campaign. Farris also gives to the Heritage Foundation.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
-      "title": "Farris Wilks — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Farris_Wilks", "title": "Farris Wilks — Wikipedia" }
   ],
   "timeline": [
     {
@@ -35,10 +27,7 @@
       "role": "Co-founder",
       "org": "Frac Tech",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
-          "title": "Farris Wilks — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Farris_Wilks", "title": "Farris Wilks — Wikipedia" }
       ]
     }
   ],
@@ -52,10 +41,7 @@
       "start_year": null,
       "confidence": 0.95,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
-          "title": "Farris Wilks — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Farris_Wilks", "title": "Farris Wilks — Wikipedia" }
       ],
       "public_figure_confirmed": true
     },
@@ -68,14 +54,8 @@
       "end_year": 2016,
       "confidence": 0.85,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
-          "title": "Farris Wilks — Wikipedia"
-        },
-        {
-          "url": "http://www.thedailybeast.com/cheats/2015/07/25/turkey-arrests-600-suspected-terrorists.html",
-          "title": "Big Money: Billionaire Brothers Give Ted Cruz $15M — The Daily Beast"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Farris_Wilks", "title": "Farris Wilks — Wikipedia" },
+        { "url": "http://www.thedailybeast.com/cheats/2015/07/25/turkey-arrests-600-suspected-terrorists.html", "title": "Big Money: Billionaire Brothers Give Ted Cruz $15M — The Daily Beast" }
       ]
     },
     {
@@ -86,25 +66,21 @@
       "start_year": 2015,
       "confidence": 0.75,
       "sources": [
-        {
-          "url": "https://slate.com/news-and-politics/2018/01/is-ben-shapiro-a-conservative-liberals-can-count-on.html",
-          "title": "The Many Faces of Ben Shapiro — Slate"
-        }
+        { "url": "https://slate.com/news-and-politics/2018/01/is-ben-shapiro-a-conservative-liberals-can-count-on.html", "title": "The Many Faces of Ben Shapiro — Slate" }
       ]
     },
     {
       "name": "Donald Trump",
       "slug": "donald-trump",
       "relationship_type": "funded_by",
-      "description": "With his brother, gave $300,350 to Trump's 2020 campaign.",
-      "start_year": 2020,
+      "description": "With his brother, gave $300,350 to Trump's 2020 campaign. FEC filings show $155,600 from Farris Wilks to Trump Victory, Donald J. Trump for President, Inc. in the 2020 cycle.",
+      "start_year": 2019,
       "end_year": 2020,
       "confidence": 0.7,
       "sources": [
-        {
-          "url": "https://www.forbes.com/sites/michelatindera/2021/02/19/here-are-the-billionaires-who-donated-to-donald-trumps-2020-presidential-campaign/",
-          "title": "Here Are The Billionaires Who Donated To Donald Trump's 2020 Presidential Campaign — Forbes"
-        }
+        { "url": "https://www.forbes.com/sites/michelatindera/2021/02/19/here-are-the-billionaires-who-donated-to-donald-trumps-2020-presidential-campaign/", "title": "Here Are The Billionaires Who Donated To Donald Trump's 2020 Presidential Campaign — Forbes" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: WILKS, FARRIS to Trump Victory" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00580100&two_year_transaction_period=2020", "title": "FEC receipts: WILKS, FARRIS to Donald J. Trump for President, Inc." }
       ]
     },
     {
@@ -115,13 +91,249 @@
       "start_year": null,
       "confidence": 0.55,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
-          "title": "Farris Wilks — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Farris_Wilks", "title": "Farris Wilks — Wikipedia" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 500000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&two_year_transaction_period=2026", "title": "FEC itemized receipts: WILKS, FARRIS, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Paxton Victory",
+            "kind": "pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00952218"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00952218&two_year_transaction_period=2026", "title": "FEC receipts: WILKS, FARRIS to Paxton Victory, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: WILKS, FARRIS to NRSC, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 69000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&two_year_transaction_period=2022", "title": "FEC itemized receipts: WILKS, FARRIS, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican Party of Texas",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00143743"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00143743&two_year_transaction_period=2022", "title": "FEC receipts: WILKS, FARRIS to Republican Party of Texas, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Rand Paul",
+            "slug": "rand-paul",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5700,
+            "fec_usd": 5700,
+            "fec_ids": ["C00496075"],
+            "description": "Per FEC filings: Rand Paul for US Senate $5,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00496075&two_year_transaction_period=2022", "title": "FEC receipts: WILKS, FARRIS to Rand Paul for US Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3600,
+            "fec_usd": 3600,
+            "fec_ids": ["C00492785"],
+            "description": "Per FEC filings: Ted Cruz for Senate $3,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00492785&two_year_transaction_period=2022", "title": "FEC receipts: WILKS, FARRIS to Ted Cruz for Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Thomas Massie",
+            "slug": "thomas-massie",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2900,
+            "fec_usd": 2900,
+            "fec_ids": ["C00509729"],
+            "description": "Per FEC filings: Thomas Massie for Congress $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00509729&two_year_transaction_period=2022", "title": "FEC receipts: WILKS, FARRIS to Thomas Massie for Congress, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Josh Hawley",
+            "slug": "josh-hawley",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2900,
+            "fec_usd": 2900,
+            "fec_ids": ["C00652727"],
+            "description": "Per FEC filings: Josh Hawley for Senate $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00652727&two_year_transaction_period=2022", "title": "FEC receipts: WILKS, FARRIS to Josh Hawley for Senate, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 502800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&two_year_transaction_period=2020", "title": "FEC itemized receipts: WILKS, FARRIS, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Club for Growth Action",
+            "kind": "super-pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00487470"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00487470&two_year_transaction_period=2020", "title": "FEC receipts: WILKS, FARRIS to Club for Growth Action, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 155600,
+            "fec_usd": 155600,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $150,000; Donald J. Trump for President, Inc. $5,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: WILKS, FARRIS to Trump Victory, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00580100&two_year_transaction_period=2020", "title": "FEC receipts: WILKS, FARRIS to Donald J. Trump for President, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 144400,
+            "fec_usd": 144400,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: WILKS, FARRIS to Republican National Committee, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 168200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&two_year_transaction_period=2018", "title": "FEC itemized receipts: WILKS, FARRIS, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Texans Are",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00654301"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00654301&two_year_transaction_period=2018", "title": "FEC receipts: WILKS, FARRIS to Texans Are, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Gianforte Victory Fund",
+            "kind": "pac",
+            "amount_usd": 35000,
+            "fec_usd": 35000,
+            "fec_ids": ["C00635235"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00635235&two_year_transaction_period=2018", "title": "FEC receipts: WILKS, FARRIS to Gianforte Victory Fund, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Thomas Massie",
+            "slug": "thomas-massie",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2700,
+            "fec_usd": 2700,
+            "fec_ids": ["C00509729"],
+            "description": "Per FEC filings: Thomas Massie for Congress $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00509729&two_year_transaction_period=2018", "title": "FEC receipts: WILKS, FARRIS to Thomas Massie for Congress, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2000,
+            "fec_usd": 2000,
+            "fec_ids": ["C00492785"],
+            "description": "Per FEC filings: Ted Cruz for Senate $2,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00492785&two_year_transaction_period=2018", "title": "FEC receipts: WILKS, FARRIS to Ted Cruz for Senate, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 5142900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&two_year_transaction_period=2016", "title": "FEC itemized receipts: WILKS, FARRIS, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Keep the Promise III",
+            "kind": "super-pac",
+            "amount_usd": 5000000,
+            "fec_usd": 5000000,
+            "fec_ids": ["C00575423"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00575423&two_year_transaction_period=2016", "title": "FEC receipts: WILKS, FARRIS to Keep the Promise III, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Believe Again",
+            "kind": "super-pac",
+            "amount_usd": 125000,
+            "fec_usd": 125000,
+            "fec_ids": ["C00571711"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WILKS%2C+FARRIS&committee_id=C00571711&two_year_transaction_period=2016", "title": "FEC receipts: WILKS, FARRIS to Believe Again, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

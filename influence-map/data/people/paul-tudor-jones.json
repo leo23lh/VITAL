@@ -1,8 +1,6 @@
 {
   "name": "Paul Tudor Jones",
-  "aliases": [
-    "Paul Tudor Jones II"
-  ],
+  "aliases": ["Paul Tudor Jones II"],
   "public_figure": true,
   "sector": "business",
   "groups": [],
@@ -13,20 +11,14 @@
       "end_year": null,
       "basis": "A political independent who has given to both parties: an Obama fundraiser in 2008, $200,000 to Mitt Romney in 2012, $50,000 to Kathy Hochul in 2023.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Paul_Tudor_Jones",
-          "title": "Paul Tudor Jones — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Paul_Tudor_Jones", "title": "Paul Tudor Jones — Wikipedia" }
       ]
     }
   ],
   "current_role": "Founder and CEO of Tudor Investment Corporation; co-founder of the Robin Hood Foundation",
   "summary": "Paul Tudor Jones founded Tudor Investment in 1980 and co-founded the anti-poverty Robin Hood Foundation, a hub of Wall Street philanthropy. A self-described independent, he hosted an Obama fundraiser in 2008, gave $200,000 to Mitt Romney in 2012 and $50,000 to Kathy Hochul in 2023.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Paul_Tudor_Jones",
-      "title": "Paul Tudor Jones — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Paul_Tudor_Jones", "title": "Paul Tudor Jones — Wikipedia" }
   ],
   "timeline": [
     {
@@ -35,10 +27,7 @@
       "role": "Founder and CEO",
       "org": "Tudor Investment Corporation",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Paul_Tudor_Jones",
-          "title": "Paul Tudor Jones — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Paul_Tudor_Jones", "title": "Paul Tudor Jones — Wikipedia" }
       ]
     },
     {
@@ -47,10 +36,7 @@
       "role": "Co-founder",
       "org": "Robin Hood Foundation",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Paul_Tudor_Jones",
-          "title": "Paul Tudor Jones — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Paul_Tudor_Jones", "title": "Paul Tudor Jones — Wikipedia" }
       ]
     }
   ],
@@ -65,10 +51,7 @@
       "end_year": 2008,
       "confidence": 0.55,
       "sources": [
-        {
-          "url": "http://observer.com/2007/04/big-rudy-guy-and-allan-houston-to-raise-money-for-obama",
-          "title": "Big Rudy Guy and Allan Houston to Raise Money for Obama — The New York Observer"
-        }
+        { "url": "http://observer.com/2007/04/big-rudy-guy-and-allan-houston-to-raise-money-for-obama", "title": "Big Rudy Guy and Allan Houston to Raise Money for Obama — The New York Observer" }
       ]
     },
     {
@@ -80,13 +63,203 @@
       "end_year": 2023,
       "confidence": 0.7,
       "sources": [
-        {
-          "url": "https://jacobin.com/2026/03/nyc-hochul-epstein-tax-rich",
-          "title": "The Kathy Hochul Donors in the Jeffrey Epstein Files — [[Jacobin (magazine)"
-        }
+        { "url": "https://jacobin.com/2026/03/nyc-hochul-epstein-tax-rich", "title": "The Kathy Hochul Donors in the Jeffrey Epstein Files — [[Jacobin (magazine)" }
+      ]
+    },
+    {
+      "name": "Congressional Leadership Fund",
+      "slug": "congressional-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $25,000 from Paul Tudor Jones to Congressional Leadership Fund in the 2018 cycle.",
+      "start_year": 2017,
+      "end_year": 2017,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00504530&two_year_transaction_period=2018", "title": "FEC receipts: JONES, PAUL to Congressional Leadership Fund" }
+      ]
+    },
+    {
+      "name": "Marco Rubio",
+      "slug": "marco-rubio",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $31,600 from Paul Tudor Jones to Rubio Victory Committee, Reclaim America PAC, Marco Rubio for Senate in the 2022 cycle.",
+      "start_year": 2021,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00494617&two_year_transaction_period=2022", "title": "FEC receipts: JONES, PAUL to Rubio Victory Committee" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00500025&two_year_transaction_period=2022", "title": "FEC receipts: JONES, PAUL to Reclaim America PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00620518&two_year_transaction_period=2022", "title": "FEC receipts: JONES, PAUL to Marco Rubio for Senate" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 60000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&two_year_transaction_period=2026", "title": "FEC itemized receipts: JONES, PAUL, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Common Sense Action Fund",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00928259"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00928259&two_year_transaction_period=2026", "title": "FEC receipts: JONES, PAUL to Common Sense Action Fund, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 879400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&two_year_transaction_period=2024", "title": "FEC itemized receipts: JONES, PAUL, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Keystone Renewal PAC",
+            "kind": "super-pac",
+            "amount_usd": 600000,
+            "fec_usd": 600000,
+            "fec_ids": ["C00849489"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00849489&two_year_transaction_period=2024", "title": "FEC receipts: JONES, PAUL to Keystone Renewal PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Tell It Like It Is PAC",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00841593"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00841593&two_year_transaction_period=2024", "title": "FEC receipts: JONES, PAUL to Tell It Like It Is PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Welcomepac",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00786830"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00786830&two_year_transaction_period=2024", "title": "FEC receipts: JONES, PAUL to Welcomepac, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ron DeSantis",
+            "slug": "ron-desantis",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 9900,
+            "fec_usd": 9900,
+            "fec_ids": ["C00841130"],
+            "description": "Per FEC filings: Restore Our Nation (Ron PAC) $9,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00841130&two_year_transaction_period=2024", "title": "FEC receipts: JONES, PAUL to Restore Our Nation (Ron PAC), 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 148800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&two_year_transaction_period=2022", "title": "FEC itemized receipts: JONES, PAUL, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 31600,
+            "fec_usd": 31600,
+            "fec_ids": ["C00494617", "C00500025", "C00620518"],
+            "description": "Per FEC filings: Rubio Victory Committee $20,800; Marco Rubio for Senate $5,800; Reclaim America PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00494617&two_year_transaction_period=2022", "title": "FEC receipts: JONES, PAUL to Rubio Victory Committee, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00620518&two_year_transaction_period=2022", "title": "FEC receipts: JONES, PAUL to Marco Rubio for Senate, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00500025&two_year_transaction_period=2022", "title": "FEC receipts: JONES, PAUL to Reclaim America PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: JONES, PAUL to Friends of Schumer, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 59500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&two_year_transaction_period=2020", "title": "FEC itemized receipts: JONES, PAUL, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 59750,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&two_year_transaction_period=2018", "title": "FEC itemized receipts: JONES, PAUL, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $25,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00504530&two_year_transaction_period=2018", "title": "FEC receipts: JONES, PAUL to Congressional Leadership Fund, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 134300,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&two_year_transaction_period=2016", "title": "FEC itemized receipts: JONES, PAUL, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Conservative Congress Now!",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00591354"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JONES%2C+PAUL&committee_id=C00591354&two_year_transaction_period=2016", "title": "FEC receipts: JONES, PAUL to Conservative Congress Now!, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -332,13 +332,38 @@
       "name": "Robert Bigelow",
       "slug": "robert-bigelow",
       "relationship_type": "donor",
-      "description": "Received $10 million from Robert Bigelow in 2022, his biggest re-election gift.",
+      "description": "Received $10 million from Robert Bigelow in 2022, his biggest re-election gift. FEC filings show $20,000,500 from Robert Bigelow to Never Back Down Inc. in the 2024 cycle.",
       "start_year": 2022,
       "end_year": 2023,
       "confidence": 0.85,
       "sources": [
         { "url": "https://www.miamiherald.com/news/politics-government/article266417946.html", "title": "Birth of a mega-donor: Big DeSantis check part of surge in giving by Robert Bigelow — Miami Herald" },
-        { "url": "https://www.bloomberg.com/news/articles/2022-10-25/desantis-s-biggest-donor-is-budget-hotel-tycoon-with-ufo-passion", "title": "Ron DeSantis's Biggest Donor Is a Budget Hotel Tycoon With a Passion for UFOs — Bloomberg News" }
+        { "url": "https://www.bloomberg.com/news/articles/2022-10-25/desantis-s-biggest-donor-is-budget-hotel-tycoon-with-ufo-passion", "title": "Ron DeSantis's Biggest Donor Is a Budget Hotel Tycoon With a Passion for UFOs — Bloomberg News" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00834077&two_year_transaction_period=2024", "title": "FEC receipts: BIGELOW, ROBERT to Never Back Down Inc." }
+      ]
+    },
+    {
+      "name": "Cameron Winklevoss",
+      "slug": "cameron-winklevoss",
+      "relationship_type": "donor",
+      "description": "FEC filings show $50,000 from Cameron Winklevoss to Never Back Down Inc. in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WINKLEVOSS%2C+CAMERON&committee_id=C00834077&two_year_transaction_period=2024", "title": "FEC receipts: WINKLEVOSS, CAMERON to Never Back Down Inc." }
+      ]
+    },
+    {
+      "name": "Kelcy Warren",
+      "slug": "kelcy-warren",
+      "relationship_type": "donor",
+      "description": "FEC filings show $19,800 from Kelcy Warren to Restore Our Nation (Ron PAC) in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00841130&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Restore Our Nation (Ron PAC)" }
       ]
     }
   ],

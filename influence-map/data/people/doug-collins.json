@@ -135,6 +135,19 @@
         { "url": "https://www.ajc.com/blog/politics/georgia-senate-high-profile-executive-raises-her-hand-for-isakson-job/2J2lFgwRvGjzwZDIpuDKrO/", "title": "Georgia Senate: A high-profile executive raises her hand for Isakson's job — The Atlanta Journal-Constitution" },
         { "url": "https://www.ajc.com/blog/politics/georgia-governor-recently-met-with-trump-over-senate-pick/MEyBIlZE5lLZy8pDxXLmtK/#", "title": "In secretive trip, Georgia governor tried to sell Trump on Senate pick — The Atlanta Journal-Constitution" }
       ]
+    },
+    {
+      "name": "Marc Rowan",
+      "slug": "marc-rowan",
+      "relationship_type": "donor",
+      "description": "FEC filings show $10,000 from Marc Rowan to Peach PAC, Collins for Congress in the 2018 cycle.",
+      "start_year": 2018,
+      "end_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00569921&two_year_transaction_period=2018", "title": "FEC receipts: ROWAN, MARC to Peach PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00502039&two_year_transaction_period=2018", "title": "FEC receipts: ROWAN, MARC to Collins for Congress" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL.",

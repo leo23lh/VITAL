@@ -134,5 +134,106 @@
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 20000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+RUPERT&two_year_transaction_period=2026", "title": "FEC itemized receipts: MURDOCH, RUPERT, 2026 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 203185,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+RUPERT&two_year_transaction_period=2024", "title": "FEC itemized receipts: MURDOCH, RUPERT, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Cornyn Victory Committee",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00770180"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+RUPERT&committee_id=C00770180&two_year_transaction_period=2024", "title": "FEC receipts: MURDOCH, RUPERT to Cornyn Victory Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 6485,
+            "fec_usd": 6485,
+            "fec_ids": ["C00492785"],
+            "description": "Per FEC filings: Ted Cruz for Senate $6,485.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+RUPERT&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: MURDOCH, RUPERT to Ted Cruz for Senate, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Josh Hawley",
+            "slug": "josh-hawley",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 6485,
+            "fec_usd": 6485,
+            "fec_ids": ["C00652727"],
+            "description": "Per FEC filings: Josh Hawley for Senate $6,485.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+RUPERT&committee_id=C00652727&two_year_transaction_period=2024", "title": "FEC receipts: MURDOCH, RUPERT to Josh Hawley for Senate, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Kari Lake",
+            "slug": "kari-lake",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3185,
+            "fec_usd": 3185,
+            "fec_ids": ["C00829390"],
+            "description": "Per FEC filings: Lake for Az Senate Republican Nominee Fund 2024 $3,185.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+RUPERT&committee_id=C00829390&two_year_transaction_period=2024", "title": "FEC receipts: MURDOCH, RUPERT to Lake for Az Senate Republican Nominee Fund 2024, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 10000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+RUPERT&two_year_transaction_period=2018", "title": "FEC itemized receipts: MURDOCH, RUPERT, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 225600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+RUPERT&two_year_transaction_period=2016", "title": "FEC itemized receipts: MURDOCH, RUPERT, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "New Day Independent Media Committee Inc",
+            "kind": "super-pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00582973"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+RUPERT&committee_id=C00582973&two_year_transaction_period=2016", "title": "FEC receipts: MURDOCH, RUPERT to New Day Independent Media Committee Inc, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

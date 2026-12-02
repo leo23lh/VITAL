@@ -43,12 +43,15 @@
       "name": "Donald Trump",
       "slug": "donald-trump",
       "relationship_type": "funded_by",
-      "description": "A fundraiser and donor for Trump's 2016, 2020 and 2024 campaigns; organized oil-industry fundraising and the April 2024 Mar-a-Lago meeting with oil executives.",
+      "description": "A fundraiser and donor for Trump's 2016, 2020 and 2024 campaigns; organized oil-industry fundraising and the April 2024 Mar-a-Lago meeting with oil executives. FEC filings show $1,455,300 from Harold Hamm to Trump Victory, Make America Great Again PAC, Trump 47 Committee, Inc. and others in 5 cycles (2016–2024).",
       "start_year": 2016,
       "confidence": 0.85,
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Harold_Hamm", "title": "Harold Hamm — Wikipedia" },
-        { "url": "https://heated.world/p/you-already-know-elon-musk-you-need", "title": "You already know Elon Musk. You need to know Harold Hamm. — Heated World" }
+        { "url": "https://heated.world/p/you-already-know-elon-musk-you-need", "title": "You already know Elon Musk. You need to know Harold Hamm. — Heated World" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00618389&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Trump Victory" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00580100&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Make America Great Again PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Trump 47 Committee, Inc." }
       ]
     },
     {
@@ -72,8 +75,437 @@
       "sources": [
         { "url": "https://heated.world/p/you-already-know-elon-musk-you-need", "title": "You already know Elon Musk. You need to know Harold Hamm. — Heated World" }
       ]
+    },
+    {
+      "name": "Markwayne Mullin",
+      "slug": "markwayne-mullin",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $11,500 from Harold Hamm to Mullin for America in 2 cycles (2020–2022).",
+      "start_year": 2020,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00498345&two_year_transaction_period=2022", "title": "FEC receipts: HAMM, HAROLD to Mullin for America" }
+      ]
+    },
+    {
+      "name": "Mehmet Oz",
+      "slug": "mehmet-oz",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $11,600 from Harold Hamm to Doctor Oz for Senate in the 2022 cycle.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: HAMM, HAROLD to Doctor Oz for Senate" }
+      ]
+    },
+    {
+      "name": "MAGA Inc.",
+      "slug": "maga-inc",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,200,000 from Harold Hamm to Make America Great Again Inc. in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00825851&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Make America Great Again Inc." }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 46800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&two_year_transaction_period=2026", "title": "FEC itemized receipts: HAMM, HAROLD, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Ken Paxton",
+            "slug": "ken-paxton",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3500,
+            "fec_usd": 3500,
+            "fec_ids": ["C00901918"],
+            "description": "Per FEC filings: Ken Paxton for Senate $3,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00901918&two_year_transaction_period=2026", "title": "FEC receipts: HAMM, HAROLD to Ken Paxton for Senate, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 2775200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&two_year_transaction_period=2024", "title": "FEC itemized receipts: HAMM, HAROLD, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1200000,
+            "fec_usd": 1200000,
+            "fec_ids": ["C00825851"],
+            "description": "Per FEC filings: Make America Great Again Inc. $1,200,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00825851&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Make America Great Again Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 672300,
+            "fec_usd": 672300,
+            "fec_ids": ["C00762591", "C00828541", "C00867937"],
+            "description": "Per FEC filings: Trump 47 Committee, Inc. $664,000; Save America $5,000; Never Surrender, Inc. $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Trump 47 Committee, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Save America, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Never Surrender, Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 413000,
+            "fec_usd": 413000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00003418&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Republican National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Sfa Fund, Inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 105000,
+            "fec_usd": 105000,
+            "fec_ids": ["C00828061"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00828061&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Sfa Fund, Inc, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ron DeSantis",
+            "slug": "ron-desantis",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 9900,
+            "fec_usd": 9900,
+            "fec_ids": ["C00841130"],
+            "description": "Per FEC filings: Restore Our Nation (Ron PAC) $9,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00841130&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Restore Our Nation (Ron PAC), 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Kari Lake",
+            "slug": "kari-lake",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3300,
+            "fec_usd": 3300,
+            "fec_ids": ["C00852343"],
+            "description": "Per FEC filings: Kari Lake for Senate $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00852343&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Kari Lake for Senate, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 1000,
+            "fec_usd": 1000,
+            "fec_ids": ["C00492785"],
+            "description": "Per FEC filings: Ted Cruz for Senate $1,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: HAMM, HAROLD to Ted Cruz for Senate, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 177600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&two_year_transaction_period=2022", "title": "FEC itemized receipts: HAMM, HAROLD, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "American Leadership Action",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00794891"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00794891&two_year_transaction_period=2022", "title": "FEC receipts: HAMM, HAROLD to American Leadership Action, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Mehmet Oz",
+            "slug": "mehmet-oz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 11600,
+            "fec_usd": 11600,
+            "fec_ids": ["C00795930"],
+            "description": "Per FEC filings: Doctor Oz for Senate $11,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: HAMM, HAROLD to Doctor Oz for Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Markwayne Mullin",
+            "slug": "markwayne-mullin",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 8700,
+            "fec_usd": 8700,
+            "fec_ids": ["C00498345"],
+            "description": "Per FEC filings: Mullin for America $8,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00498345&two_year_transaction_period=2022", "title": "FEC receipts: HAMM, HAROLD to Mullin for America, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Eric Schmitt",
+            "slug": "eric-schmitt",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2900,
+            "fec_usd": 2900,
+            "fec_ids": ["C00775015"],
+            "description": "Per FEC filings: Schmitt for Senate $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00775015&two_year_transaction_period=2022", "title": "FEC receipts: HAMM, HAROLD to Schmitt for Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 2800,
+            "fec_usd": 2800,
+            "fec_ids": ["C00580100"],
+            "description": "Per FEC filings: Make America Great Again PAC $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00580100&two_year_transaction_period=2022", "title": "FEC receipts: HAMM, HAROLD to Make America Great Again PAC, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 738800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&two_year_transaction_period=2020", "title": "FEC itemized receipts: HAMM, HAROLD, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 300000,
+            "fec_usd": 300000,
+            "fec_ids": ["C00618389"],
+            "description": "Per FEC filings: Trump Victory $300,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: HAMM, HAROLD to Trump Victory, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 206400,
+            "fec_usd": 206400,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: HAMM, HAROLD to Republican National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Take Back the House 2020",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00695585"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00695585&two_year_transaction_period=2020", "title": "FEC receipts: HAMM, HAROLD to Take Back the House 2020, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Markwayne Mullin",
+            "slug": "markwayne-mullin",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2800,
+            "fec_usd": 2800,
+            "fec_ids": ["C00498345"],
+            "description": "Per FEC filings: Mullin for Congress $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00498345&two_year_transaction_period=2020", "title": "FEC receipts: HAMM, HAROLD to Mullin for Congress, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 730300,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&two_year_transaction_period=2018", "title": "FEC itemized receipts: HAMM, HAROLD, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "America First Action, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00637512"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00637512&two_year_transaction_period=2018", "title": "FEC receipts: HAMM, HAROLD to America First Action, Inc., 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Cramer Victory Fund",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00662353"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00662353&two_year_transaction_period=2018", "title": "FEC receipts: HAMM, HAROLD to Cramer Victory Fund, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33900,
+            "fec_usd": 33900,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00027466&two_year_transaction_period=2018", "title": "FEC receipts: HAMM, HAROLD to NRSC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 25400,
+            "fec_usd": 25400,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $20,000; Donald J. Trump for President, Inc. $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00618389&two_year_transaction_period=2018", "title": "FEC receipts: HAMM, HAROLD to Trump Victory, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00580100&two_year_transaction_period=2018", "title": "FEC receipts: HAMM, HAROLD to Donald J. Trump for President, Inc., 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Josh Hawley",
+            "slug": "josh-hawley",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2700,
+            "fec_usd": 2700,
+            "fec_ids": ["C00652727"],
+            "description": "Per FEC filings: Josh Hawley for Senate $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00652727&two_year_transaction_period=2018", "title": "FEC receipts: HAMM, HAROLD to Josh Hawley for Senate, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 843800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&two_year_transaction_period=2016", "title": "FEC itemized receipts: HAMM, HAROLD, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 454800,
+            "fec_usd": 454800,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $449,400; Donald J. Trump for President, Inc. $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00618389&two_year_transaction_period=2016", "title": "FEC receipts: HAMM, HAROLD to Trump Victory, 2016 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00580100&two_year_transaction_period=2016", "title": "FEC receipts: HAMM, HAROLD to Donald J. Trump for President, Inc., 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 48600,
+            "fec_usd": 48600,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00003418&two_year_transaction_period=2016", "title": "FEC receipts: HAMM, HAROLD to Republican National Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 39200,
+            "fec_usd": 39200,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: HAMM, HAROLD to NRCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 29600,
+            "fec_usd": 29600,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00545947&two_year_transaction_period=2016", "title": "FEC receipts: HAMM, HAROLD to Team Ryan, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 1000,
+            "fec_usd": 1000,
+            "fec_ids": ["C00458844"],
+            "description": "Per FEC filings: Marco Rubio for President $1,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HAMM%2C+HAROLD&committee_id=C00458844&two_year_transaction_period=2016", "title": "FEC receipts: HAMM, HAROLD to Marco Rubio for President, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -1,9 +1,6 @@
 {
   "name": "Ken Langone",
-  "aliases": [
-    "Kenneth Langone",
-    "Kenneth Gerard Langone"
-  ],
+  "aliases": ["Kenneth Langone", "Kenneth Gerard Langone"],
   "public_figure": true,
   "sector": "business",
   "groups": [],
@@ -14,20 +11,14 @@
       "end_year": null,
       "basis": "A major Republican donor; backed efforts to defeat Obama in 2012 and Chris Christie in 2016.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Kenneth_Langone",
-          "title": "Kenneth Langone — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Kenneth_Langone", "title": "Kenneth Langone — Wikipedia" }
       ]
     }
   ],
   "current_role": "Co-founder of The Home Depot; chairman of Invemed Associates",
   "summary": "Ken Langone, a billionaire investment banker, arranged the financing that launched The Home Depot and became one of the Republican Party's biggest donors. He gave heavily to defeat Barack Obama in 2012, backed Chris Christie in 2016 while praising Trump, and said he felt \"betrayed\" by Trump after the January 6 Capitol riot.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Kenneth_Langone",
-      "title": "Kenneth Langone — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Kenneth_Langone", "title": "Kenneth Langone — Wikipedia" }
   ],
   "timeline": [
     {
@@ -36,10 +27,7 @@
       "role": "Co-founder and financier",
       "org": "The Home Depot",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Kenneth_Langone",
-          "title": "Kenneth Langone — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Kenneth_Langone", "title": "Kenneth Langone — Wikipedia" }
       ]
     }
   ],
@@ -54,10 +42,7 @@
       "end_year": 2021,
       "confidence": 0.6,
       "sources": [
-        {
-          "url": "https://www.forbes.com/sites/tommybeer/2021/01/13/billionaire-ken-langone-says-he-feels-betrayed-by-trump-vows-to-support-biden/",
-          "title": "Billionaire Ken Langone Says He Feels 'Betrayed' By Trump, Vows To Support Biden — Forbes"
-        }
+        { "url": "https://www.forbes.com/sites/tommybeer/2021/01/13/billionaire-ken-langone-says-he-feels-betrayed-by-trump-vows-to-support-biden/", "title": "Billionaire Ken Langone Says He Feels 'Betrayed' By Trump, Vows To Support Biden — Forbes" }
       ]
     },
     {
@@ -69,17 +54,159 @@
       "end_year": 2012,
       "confidence": 0.6,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Kenneth_Langone",
-          "title": "Kenneth Langone — Wikipedia"
-        },
-        {
-          "url": "https://www.motherjones.com/politics/2012/03/ken-langone-home-depot-romney-donations/",
-          "title": "The Home Depot Man Who Wants to Demolish Obama — Mother Jones"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Kenneth_Langone", "title": "Kenneth Langone — Wikipedia" },
+        { "url": "https://www.motherjones.com/politics/2012/03/ken-langone-home-depot-romney-donations/", "title": "The Home Depot Man Who Wants to Demolish Obama — Mother Jones" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 580651,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&two_year_transaction_period=2026", "title": "FEC itemized receipts: LANGONE, KEN, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 577994,
+            "fec_usd": 577994,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: LANGONE, KEN to NRCC, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 339600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&two_year_transaction_period=2024", "title": "FEC itemized receipts: LANGONE, KEN, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Conservative Louisiana",
+            "kind": "super-pac",
+            "amount_usd": 177300,
+            "fec_usd": 177300,
+            "fec_ids": ["C00632679"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&committee_id=C00632679&two_year_transaction_period=2024", "title": "FEC receipts: LANGONE, KEN to Conservative Louisiana, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Maryland's Future",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00870030"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&committee_id=C00870030&two_year_transaction_period=2024", "title": "FEC receipts: LANGONE, KEN to Maryland's Future, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 60300,
+            "fec_usd": 60300,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&committee_id=C00075820&two_year_transaction_period=2024", "title": "FEC receipts: LANGONE, KEN to NRCC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 209500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&two_year_transaction_period=2022", "title": "FEC itemized receipts: LANGONE, KEN, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 207500,
+            "fec_usd": 207500,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&committee_id=C00075820&two_year_transaction_period=2022", "title": "FEC receipts: LANGONE, KEN to NRCC, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 314100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&two_year_transaction_period=2020", "title": "FEC itemized receipts: LANGONE, KEN, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 248500,
+            "fec_usd": 248500,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&committee_id=C00075820&two_year_transaction_period=2020", "title": "FEC receipts: LANGONE, KEN to NRCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "1820 PAC",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00698126"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&committee_id=C00698126&two_year_transaction_period=2020", "title": "FEC receipts: LANGONE, KEN to 1820 PAC, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 19600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&two_year_transaction_period=2018", "title": "FEC itemized receipts: LANGONE, KEN, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 84200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&two_year_transaction_period=2016", "title": "FEC itemized receipts: LANGONE, KEN, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 79200,
+            "fec_usd": 79200,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LANGONE%2C+KEN&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: LANGONE, KEN to NRCC, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

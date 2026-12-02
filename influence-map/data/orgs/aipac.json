@@ -137,11 +137,12 @@
       "name": "Marc Rowan",
       "slug": "marc-rowan",
       "relationship_type": "donor",
-      "description": "Marc Rowan gave its United Democracy Project $250,000 (2022), $1 million (2024) and $1.5 million (2026).",
+      "description": "Marc Rowan gave its United Democracy Project $250,000 (2022), $1 million (2024) and $1.5 million (2026). FEC filings show $3,000,000 from Marc Rowan to United Democracy Project ('UDP') in 3 cycles (2022–2026).",
       "start_year": 2022,
       "confidence": 0.8,
       "sources": [
-        { "url": "https://theintercept.com/2026/09/03/aipac-marc-rowan-donor-gaza-board-peace/", "title": "“Board of Peace” Billionaire Backs AIPAC Fund Targeting Pro-Palestine Candidates — The Intercept" }
+        { "url": "https://theintercept.com/2026/09/03/aipac-marc-rowan-donor-gaza-board-peace/", "title": "“Board of Peace” Billionaire Backs AIPAC Fund Targeting Pro-Palestine Candidates — The Intercept" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00799031&two_year_transaction_period=2026", "title": "FEC receipts: ROWAN, MARC to United Democracy Project ('UDP')" }
       ]
     },
     {
@@ -155,6 +156,18 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/", "title": "Browse Individual contributions — FEC.gov" },
         { "url": "https://www.opensecrets.org/search?order=desc&q=daniel+loeb&sort=D&type=donors", "title": "OpenSecrets — OpenSecrets" }
+      ]
+    },
+    {
+      "name": "Haim Saban",
+      "slug": "haim-saban",
+      "relationship_type": "donor",
+      "description": "FEC filings show $5,000,000 from Haim Saban to United Democracy Project ('UDP') in 3 cycles (2022–2026).",
+      "start_year": 2022,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00799031&two_year_transaction_period=2026", "title": "FEC receipts: SABAN, HAIM to United Democracy Project ('UDP')" }
       ]
     }
   ],

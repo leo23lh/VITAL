@@ -146,6 +146,58 @@
         { "url": "https://www.nbcnews.com/politics/congress/senate-republican-leader-election-trump-thune-cornyn-scott-rcna179180", "title": "Trump's victory scrambles a three-way race for Senate Republican leader — NBC News" },
         { "url": "https://www.newsweek.com/rick-scott-replace-mitch-mcconnell-senate-gop-leader-race-1983273", "title": "Could Rick Scott Replace Mitch McConnell? Senate GOP Leader Race Heats Up — Newsweek" }
       ]
+    },
+    {
+      "name": "Marc Rowan",
+      "slug": "marc-rowan",
+      "relationship_type": "donor",
+      "description": "FEC filings show $20,100 from Marc Rowan to Friends of John Thune, Commonsense, Conservative Values PAC in 3 cycles (2016–2024).",
+      "start_year": 2016,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00409581&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Friends of John Thune" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00748186&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Commonsense, Conservative Values PAC" }
+      ]
+    },
+    {
+      "name": "Melinda French Gates",
+      "slug": "melinda-french-gates",
+      "relationship_type": "donor",
+      "description": "FEC filings show $22,900 from Melinda French Gates to Heartland Values PAC, Friends of John Thune in 3 cycles (2022–2026).",
+      "start_year": 2022,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00409003&two_year_transaction_period=2026", "title": "FEC receipts: GATES, MELINDA to Heartland Values PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00409581&two_year_transaction_period=2026", "title": "FEC receipts: GATES, MELINDA to Friends of John Thune" }
+      ]
+    },
+    {
+      "name": "Ronald Lauder",
+      "slug": "ronald-lauder",
+      "relationship_type": "donor",
+      "description": "FEC filings show $12,000 from Ronald Lauder to Heartland Values PAC, Friends of John Thune in the 2026 cycle.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00409003&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to Heartland Values PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00409581&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to Friends of John Thune" }
+      ]
+    },
+    {
+      "name": "Shyam Sankar",
+      "slug": "shyam-sankar",
+      "relationship_type": "donor",
+      "description": "FEC filings show $12,000 from Shyam Sankar to Heartland Values PAC, Friends of John Thune in the 2026 cycle.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SANKAR%2C+SHYAM&committee_id=C00409003&two_year_transaction_period=2026", "title": "FEC receipts: SANKAR, SHYAM to Heartland Values PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SANKAR%2C+SHYAM&committee_id=C00409581&two_year_transaction_period=2026", "title": "FEC receipts: SANKAR, SHYAM to Friends of John Thune" }
+      ]
     }
   ],
   "office": {

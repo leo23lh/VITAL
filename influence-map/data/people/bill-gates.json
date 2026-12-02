@@ -1,8 +1,6 @@
 {
   "name": "Bill Gates",
-  "aliases": [
-    "William Henry Gates III"
-  ],
+  "aliases": ["William Henry Gates III"],
   "public_figure": true,
   "sector": "tech",
   "groups": [],
@@ -13,20 +11,14 @@
       "end_year": null,
       "basis": "Gave $50 million to Future Forward USA Action, backing Kamala Harris, in 2024.",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
-          "title": "Bill Gates — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" }
       ]
     }
   ],
   "current_role": "Co-founder of Microsoft; chair of the Gates Foundation",
   "summary": "Bill Gates co-founded Microsoft and has given much of his fortune through the Gates Foundation, which he now plans to wind down by 2045. Long careful to appear nonpartisan, he gave $50 million in 2024 to Future Forward's nonprofit arm backing Kamala Harris. His contacts with Jeffrey Epstein from 2011, after Epstein's conviction, were among Melinda French Gates's concerns before their 2021 divorce. He advises Microsoft CEO Satya Nadella on technology.",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Bill_Gates",
-      "title": "Bill Gates — Wikipedia"
-    }
+    { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" }
   ],
   "timeline": [
     {
@@ -35,10 +27,7 @@
       "role": "Co-founder and CEO (until 2000), chairman (until 2014)",
       "org": "Microsoft",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
-          "title": "Bill Gates — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" }
       ]
     },
     {
@@ -47,10 +36,7 @@
       "role": "Co-founder and chair",
       "org": "Gates Foundation",
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
-          "title": "Bill Gates — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" }
       ]
     }
   ],
@@ -65,14 +51,8 @@
       "end_year": 2021,
       "confidence": 0.95,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
-          "title": "Bill Gates — Wikipedia"
-        },
-        {
-          "url": "https://www.cnbc.com/2021/08/02/bill-and-melinda-french-gates-are-officially-divorced.html",
-          "title": "Bill and Melinda French Gates are officially divorced — CNBC"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" },
+        { "url": "https://www.cnbc.com/2021/08/02/bill-and-melinda-french-gates-are-officially-divorced.html", "title": "Bill and Melinda French Gates are officially divorced — CNBC" }
       ]
     },
     {
@@ -84,10 +64,7 @@
       "end_year": 2024,
       "confidence": 0.8,
       "sources": [
-        {
-          "url": "https://www.nytimes.com/2024/10/22/us/elections/bill-gates-future-forward-kamala-harris.html",
-          "title": "Bill Gates Privately Says He Has Backed Harris With $50 Million Donation — The New York Times"
-        }
+        { "url": "https://www.nytimes.com/2024/10/22/us/elections/bill-gates-future-forward-kamala-harris.html", "title": "Bill Gates Privately Says He Has Backed Harris With $50 Million Donation — The New York Times" }
       ]
     },
     {
@@ -99,14 +76,8 @@
       "end_year": 2014,
       "confidence": 0.6,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
-          "title": "Bill Gates — Wikipedia"
-        },
-        {
-          "url": "https://www.nytimes.com/2019/10/12/business/jeffrey-epstein-bill-gates.html",
-          "title": "Bill Gates Met With Jeffrey Epstein Many Times, Despite His Past — The New York Times"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" },
+        { "url": "https://www.nytimes.com/2019/10/12/business/jeffrey-epstein-bill-gates.html", "title": "Bill Gates Met With Jeffrey Epstein Many Times, Despite His Past — The New York Times" }
       ]
     },
     {
@@ -117,13 +88,92 @@
       "start_year": 2014,
       "confidence": 0.6,
       "sources": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
-          "title": "Bill Gates — Wikipedia"
-        }
+        { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Hakeem Jeffries",
+      "slug": "hakeem-jeffries",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $12,800 from Bill Gates to Jobs, Education, & Families First  Jeff PAC, Jeffries for Congress in 2 cycles (2020–2024).",
+      "start_year": 2020,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+BILL&committee_id=C00617803&two_year_transaction_period=2024", "title": "FEC receipts: GATES, BILL to Jobs, Education, & Families First  Jeff PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+BILL&committee_id=C00503052&two_year_transaction_period=2024", "title": "FEC receipts: GATES, BILL to Jeffries for Congress" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2024,
+        "total_usd": 15000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+BILL&two_year_transaction_period=2024", "title": "FEC itemized receipts: GATES, BILL, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00617803"],
+            "description": "Per FEC filings: Jobs, Education, & Families First  Jeff PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+BILL&committee_id=C00617803&two_year_transaction_period=2024", "title": "FEC receipts: GATES, BILL to Jobs, Education, & Families First  Jeff PAC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 68200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+BILL&two_year_transaction_period=2022", "title": "FEC itemized receipts: GATES, BILL, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 439000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+BILL&two_year_transaction_period=2020", "title": "FEC itemized receipts: GATES, BILL, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 7800,
+            "fec_usd": 7800,
+            "fec_ids": ["C00503052", "C00617803"],
+            "description": "Per FEC filings: Jobs, Education, & Families First - Jeff PAC $5,000; Jeffries for Congress $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+BILL&committee_id=C00617803&two_year_transaction_period=2020", "title": "FEC receipts: GATES, BILL to Jobs, Education, & Families First - Jeff PAC, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+BILL&committee_id=C00503052&two_year_transaction_period=2020", "title": "FEC receipts: GATES, BILL to Jeffries for Congress, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 2700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+BILL&two_year_transaction_period=2018", "title": "FEC itemized receipts: GATES, BILL, 2018 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
 }

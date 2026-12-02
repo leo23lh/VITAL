@@ -38,14 +38,892 @@
       "name": "Donald Trump",
       "slug": "donald-trump",
       "relationship_type": "funded_by",
-      "description": "Gave $103,000 to Trump's 2016 campaign.",
+      "description": "Gave $103,000 to Trump's 2016 campaign. FEC filings show $2,016,853 from Kelcy Warren to Trump Victory, Donald J. Trump for President, Inc., Trump 47 Committee, Inc. and others in 3 cycles (2016–2024).",
       "start_year": 2016,
       "confidence": 0.7,
       "sources": [
-        { "url": "https://www.theguardian.com/us-news/2016/oct/26/donald-trump-dakota-access-pipeline-investment-energy-transfer-partners", "title": "Dakota Access pipeline company and Donald Trump have close financial ties — Guardian" }
+        { "url": "https://www.theguardian.com/us-news/2016/oct/26/donald-trump-dakota-access-pipeline-investment-energy-transfer-partners", "title": "Dakota Access pipeline company and Donald Trump have close financial ties — Guardian" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00618389&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Trump Victory" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00580100&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Donald J. Trump for President, Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Trump 47 Committee, Inc." }
+      ]
+    },
+    {
+      "name": "Congressional Leadership Fund",
+      "slug": "congressional-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $170,000 from Kelcy Warren to CLF in 5 cycles (2016–2026).",
+      "start_year": 2016,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00504530&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to CLF" }
+      ]
+    },
+    {
+      "name": "Mehmet Oz",
+      "slug": "mehmet-oz",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $14,500 from Kelcy Warren to Doctor Oz for Senate, Oz for Pa Senate Republican Nominee Fund 2022 in the 2022 cycle.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Doctor Oz for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00772871&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Oz for Pa Senate Republican Nominee Fund 2022" }
+      ]
+    },
+    {
+      "name": "MAGA Inc.",
+      "slug": "maga-inc",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $17,500,000 from Kelcy Warren to Make America Great Again Inc., MAGA Inc. in 2 cycles (2024–2026).",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00825851&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to Make America Great Again Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to MAGA Inc." }
+      ]
+    },
+    {
+      "name": "Ron DeSantis",
+      "slug": "ron-desantis",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $19,800 from Kelcy Warren to Restore Our Nation (Ron PAC) in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00841130&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Restore Our Nation (Ron PAC)" }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $14,900 from Kelcy Warren to Jobs, Freedom, and Security PAC, Ted Cruz for Senate in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00536540&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Jobs, Freedom, and Security PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Ted Cruz for Senate" }
       ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "last_researched": "2026-12-02",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 15367900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&two_year_transaction_period=2026", "title": "FEC itemized receipts: WARREN, KELCY, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 12500000,
+            "fec_usd": 12500000,
+            "fec_ids": ["C00892471"],
+            "description": "Per FEC filings: MAGA Inc. $12,500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to MAGA Inc., 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Lonestar Victory Fund",
+            "kind": "pac",
+            "amount_usd": 622500,
+            "fec_usd": 622500,
+            "fec_ids": ["C00866947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00866947&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to Cornyn Lonestar Victory Fund, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 618900,
+            "fec_usd": 618900,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to NRSC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Defend Our Majority",
+            "kind": "pac",
+            "amount_usd": 521900,
+            "fec_usd": 521900,
+            "fec_ids": ["C00895821"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00895821&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to Defend Our Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Texans for a Conservative Majority",
+            "kind": "super-pac",
+            "amount_usd": 400000,
+            "fec_usd": 400000,
+            "fec_ids": ["C00542217"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00542217&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to Texans for a Conservative Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 310100,
+            "fec_usd": 310100,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Maintain the Majority",
+            "kind": "pac",
+            "amount_usd": 61500,
+            "fec_usd": 61500,
+            "fec_ids": ["C00953331"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00953331&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to Maintain the Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Team Rogers",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00884296"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00884296&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to Team Rogers, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: CLF $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00504530&two_year_transaction_period=2026", "title": "FEC receipts: WARREN, KELCY to CLF, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 16914200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&two_year_transaction_period=2024", "title": "FEC itemized receipts: WARREN, KELCY, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Turnout for America",
+            "kind": "super-pac",
+            "amount_usd": 7500000,
+            "fec_usd": 7500000,
+            "fec_ids": ["C00883520"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00883520&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Turnout for America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 5000000,
+            "fec_usd": 5000000,
+            "fec_ids": ["C00825851"],
+            "description": "Per FEC filings: Make America Great Again Inc. $5,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00825851&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Make America Great Again Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 842800,
+            "fec_usd": 842800,
+            "fec_ids": ["C00762591", "C00770941", "C00828541", "C00867937"],
+            "description": "Per FEC filings: Trump 47 Committee, Inc. $814,600; Trump Save America Joint Fundraising Committee $11,600; Save America $10,000; Never Surrender, Inc. $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Trump 47 Committee, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00770941&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Trump Save America Joint Fundraising Committee, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Save America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Protect the House 2024",
+            "kind": "pac",
+            "amount_usd": 703700,
+            "fec_usd": 703700,
+            "fec_ids": ["C00831925"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00831925&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Protect the House 2024, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Victory Committee",
+            "kind": "pac",
+            "amount_usd": 472800,
+            "fec_usd": 472800,
+            "fec_ids": ["C00770180"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00770180&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Cornyn Victory Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 413000,
+            "fec_usd": 413000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00003418&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Republican National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Scalise Leadership Fund 2024",
+            "kind": "pac",
+            "amount_usd": 350000,
+            "fec_usd": 350000,
+            "fec_ids": ["C00857144"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00857144&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Scalise Leadership Fund 2024, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 289100,
+            "fec_usd": 289100,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00075820&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to NRCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 118900,
+            "fec_usd": 118900,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00027466&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to NRSC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "More Jobs, Less Government",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00693838"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00693838&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to More Jobs, Less Government, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Battleground Victory 2024",
+            "kind": "pac",
+            "amount_usd": 29900,
+            "fec_usd": 29900,
+            "fec_ids": ["C00888503"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00888503&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Battleground Victory 2024, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ron DeSantis",
+            "slug": "ron-desantis",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 19800,
+            "fec_usd": 19800,
+            "fec_ids": ["C00841130"],
+            "description": "Per FEC filings: Restore Our Nation (Ron PAC) $19,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00841130&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Restore Our Nation (Ron PAC), 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 14900,
+            "fec_usd": 14900,
+            "fec_ids": ["C00492785", "C00536540"],
+            "description": "Per FEC filings: Ted Cruz for Senate $9,900; Jobs, Freedom, and Security PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Ted Cruz for Senate, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00536540&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Jobs, Freedom, and Security PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 10000,
+            "fec_usd": 10000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $10,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00504530&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Congressional Leadership Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Josh Hawley",
+            "slug": "josh-hawley",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 6600,
+            "fec_usd": 6600,
+            "fec_ids": ["C00652727"],
+            "description": "Per FEC filings: Josh Hawley for Senate $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00652727&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Josh Hawley for Senate, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Kari Lake",
+            "slug": "kari-lake",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 6600,
+            "fec_usd": 6600,
+            "fec_ids": ["C00852343"],
+            "description": "Per FEC filings: Kari Lake for Senate $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00852343&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Kari Lake for Senate, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 2140571,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&two_year_transaction_period=2022", "title": "FEC itemized receipts: WARREN, KELCY, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "American Leadership Action",
+            "kind": "super-pac",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00794891"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00794891&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to American Leadership Action, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Victory Committee",
+            "kind": "pac",
+            "amount_usd": 315000,
+            "fec_usd": 315000,
+            "fec_ids": ["C00770180"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00770180&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Cornyn Victory Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Take Back the House 2022",
+            "kind": "pac",
+            "amount_usd": 300000,
+            "fec_usd": 300000,
+            "fec_ids": ["C00766782"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00766782&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Take Back the House 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 255500,
+            "fec_usd": 255500,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00075820&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to NRCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 36500,
+            "fec_usd": 36500,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00003418&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Republican National Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 36500,
+            "fec_usd": 36500,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00027466&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to NRSC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Mehmet Oz",
+            "slug": "mehmet-oz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 14500,
+            "fec_usd": 14500,
+            "fec_ids": ["C00772871", "C00795930"],
+            "description": "Per FEC filings: Doctor Oz for Senate $11,600; Oz for Pa Senate Republican Nominee Fund 2022 $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Doctor Oz for Senate, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00772871&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Oz for Pa Senate Republican Nominee Fund 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "JD Vance",
+            "slug": "jd-vance",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00772947", "C00783142"],
+            "description": "Per FEC filings: JD Vance for Senate Inc. $2,900; Vance for Oh Senate Republican Nominee Fund 2022 $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00783142&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to JD Vance for Senate Inc., 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00772947&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Vance for Oh Senate Republican Nominee Fund 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00620518"],
+            "description": "Per FEC filings: Marco Rubio for Senate $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00620518&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Marco Rubio for Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Rand Paul",
+            "slug": "rand-paul",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00496075"],
+            "description": "Per FEC filings: Rand Paul for US Senate $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00496075&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Rand Paul for US Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00504530&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Congressional Leadership Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Eric Schmitt",
+            "slug": "eric-schmitt",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2900,
+            "fec_usd": 2900,
+            "fec_ids": ["C00773184"],
+            "description": "Per FEC filings: Schmitt for Mo Senate Republican Nominee Fund 2022 $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00773184&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Schmitt for Mo Senate Republican Nominee Fund 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2900,
+            "fec_usd": 2900,
+            "fec_ids": ["C00409581"],
+            "description": "Per FEC filings: Friends of John Thune $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00409581&two_year_transaction_period=2022", "title": "FEC receipts: WARREN, KELCY to Friends of John Thune, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 15110169,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&two_year_transaction_period=2020", "title": "FEC itemized receipts: WARREN, KELCY, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "America First Action, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 10000000,
+            "fec_usd": 10000000,
+            "fec_ids": ["C00637512"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00637512&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to America First Action, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Take Back the House 2020",
+            "kind": "pac",
+            "amount_usd": 1253900,
+            "fec_usd": 1253900,
+            "fec_ids": ["C00695585"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00695585&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to Take Back the House 2020, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 1071053,
+            "fec_usd": 1071053,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $1,065,453; Donald J. Trump for President, Inc. $5,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to Trump Victory, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00580100&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to Donald J. Trump for President, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 710000,
+            "fec_usd": 710000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to Republican National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 497000,
+            "fec_usd": 497000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00075820&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to NRCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "American Freedom Fund",
+            "kind": "super-pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00736744"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00736744&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to American Freedom Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 125000,
+            "fec_usd": 125000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $125,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00504530&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to Congressional Leadership Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Texans for a Conservative Majority",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00542217"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00542217&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to Texans for a Conservative Majority, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Majority Committee",
+            "kind": "pac",
+            "amount_usd": 40700,
+            "fec_usd": 40700,
+            "fec_ids": ["C00460378"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00460378&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to Cornyn Majority Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 35500,
+            "fec_usd": 35500,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00027466&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to NRSC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Republican Party of Texas",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 30000,
+            "fec_usd": 30000,
+            "fec_ids": ["C00143743"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00143743&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to Republican Party of Texas, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Colorado Republican Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 30000,
+            "fec_usd": 30000,
+            "fec_ids": ["C00033134"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00033134&two_year_transaction_period=2020", "title": "FEC receipts: WARREN, KELCY to Colorado Republican Committee, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 1603829,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&two_year_transaction_period=2018", "title": "FEC itemized receipts: WARREN, KELCY, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 391900,
+            "fec_usd": 391900,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00075820&two_year_transaction_period=2018", "title": "FEC receipts: WARREN, KELCY to NRCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Protect the House",
+            "kind": "pac",
+            "amount_usd": 304590,
+            "fec_usd": 304590,
+            "fec_ids": ["C00669622"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00669622&two_year_transaction_period=2018", "title": "FEC receipts: WARREN, KELCY to Protect the House, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 258000,
+            "fec_usd": 258000,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00545947&two_year_transaction_period=2018", "title": "FEC receipts: WARREN, KELCY to Team Ryan, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 158900,
+            "fec_usd": 158900,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00003418&two_year_transaction_period=2018", "title": "FEC receipts: WARREN, KELCY to Republican National Committee, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 51250,
+            "fec_usd": 51250,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00027466&two_year_transaction_period=2018", "title": "FEC receipts: WARREN, KELCY to NRSC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "New Republican PAC",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00544544"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00544544&two_year_transaction_period=2018", "title": "FEC receipts: WARREN, KELCY to New Republican PAC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Texans Are",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00654301"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00654301&two_year_transaction_period=2018", "title": "FEC receipts: WARREN, KELCY to Texans Are, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 6481800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&two_year_transaction_period=2016", "title": "FEC itemized receipts: WARREN, KELCY, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Opportunity and Freedom I",
+            "kind": "super-pac",
+            "amount_usd": 5000000,
+            "fec_usd": 5000000,
+            "fec_ids": ["C00580092"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00580092&two_year_transaction_period=2016", "title": "FEC receipts: WARREN, KELCY to Opportunity and Freedom I, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Opportunity and Freedom PAC",
+            "kind": "super-pac",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00573634"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00573634&two_year_transaction_period=2016", "title": "FEC receipts: WARREN, KELCY to Opportunity and Freedom PAC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 103000,
+            "fec_usd": 103000,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $100,000; Donald J. Trump for President, Inc. $3,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00618389&two_year_transaction_period=2016", "title": "FEC receipts: WARREN, KELCY to Trump Victory, 2016 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00580100&two_year_transaction_period=2016", "title": "FEC receipts: WARREN, KELCY to Donald J. Trump for President, Inc., 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 79500,
+            "fec_usd": 79500,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: WARREN, KELCY to NRCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 65800,
+            "fec_usd": 65800,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00027466&two_year_transaction_period=2016", "title": "FEC receipts: WARREN, KELCY to NRSC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00545947&two_year_transaction_period=2016", "title": "FEC receipts: WARREN, KELCY to Team Ryan, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "McCarthy Victory Fund",
+            "kind": "pac",
+            "amount_usd": 35400,
+            "fec_usd": 35400,
+            "fec_ids": ["C00541011"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00541011&two_year_transaction_period=2016", "title": "FEC receipts: WARREN, KELCY to McCarthy Victory Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00003418&two_year_transaction_period=2016", "title": "FEC receipts: WARREN, KELCY to Republican National Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $25,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00504530&two_year_transaction_period=2016", "title": "FEC receipts: WARREN, KELCY to Congressional Leadership Fund, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

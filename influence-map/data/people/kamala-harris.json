@@ -661,6 +661,85 @@
       "sources": [
         { "url": "https://www.politico.com/news/2023/07/16/joe-biden-campaign-funding-00106503", "title": "Joe Biden is redefining presidential campaign frugality — POLITICO" }
       ]
+    },
+    {
+      "name": "Haim Saban",
+      "slug": "haim-saban",
+      "relationship_type": "donor",
+      "description": "FEC filings show $929,350 from Haim Saban to Kamala Harris for Senate, Fearless for the People PAC, Harris Victory Fund in 3 cycles (2016–2024).",
+      "start_year": 2016,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00571919&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Kamala Harris for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00629071&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Fearless for the People PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Harris Victory Fund" }
+      ]
+    },
+    {
+      "name": "Jared Polis",
+      "slug": "jared-polis",
+      "relationship_type": "donor",
+      "description": "FEC filings show $20,000 from Jared Polis to Harris Victory Fund in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: POLIS, JARED to Harris Victory Fund" }
+      ]
+    },
+    {
+      "name": "John Doerr",
+      "slug": "john-doerr",
+      "relationship_type": "donor",
+      "description": "FEC filings show $512,700 from John Doerr to Kamala Harris for Senate, Harris Victory Fund in 2 cycles (2016–2024).",
+      "start_year": 2015,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DOERR%2C+JOHN&committee_id=C00571919&two_year_transaction_period=2024", "title": "FEC receipts: DOERR, JOHN to Kamala Harris for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DOERR%2C+JOHN&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: DOERR, JOHN to Harris Victory Fund" }
+      ]
+    },
+    {
+      "name": "Karla Jurvetson",
+      "slug": "karla-jurvetson",
+      "relationship_type": "donor",
+      "description": "FEC filings show $12,550 from Karla Jurvetson to Kamala Harris for Senate, Kamala Harris for the People in 2 cycles (2016–2020).",
+      "start_year": 2015,
+      "end_year": 2019,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JURVETSON%2C+KARLA&committee_id=C00571919&two_year_transaction_period=2020", "title": "FEC receipts: JURVETSON, KARLA to Kamala Harris for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=JURVETSON%2C+KARLA&committee_id=C00694455&two_year_transaction_period=2020", "title": "FEC receipts: JURVETSON, KARLA to Kamala Harris for the People" }
+      ]
+    },
+    {
+      "name": "Marc Benioff",
+      "slug": "marc-benioff",
+      "relationship_type": "donor",
+      "description": "FEC filings show $18,100 from Marc Benioff to Kamala Harris Victory Fund, Kamala Harris for Senate, Kamala Harris for the People in 2 cycles (2016–2020).",
+      "start_year": 2015,
+      "end_year": 2019,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00586982&two_year_transaction_period=2020", "title": "FEC receipts: BENIOFF, MARC to Kamala Harris Victory Fund" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00571919&two_year_transaction_period=2020", "title": "FEC receipts: BENIOFF, MARC to Kamala Harris for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00694455&two_year_transaction_period=2020", "title": "FEC receipts: BENIOFF, MARC to Kamala Harris for the People" }
+      ]
+    },
+    {
+      "name": "Melinda French Gates",
+      "slug": "melinda-french-gates",
+      "relationship_type": "donor",
+      "description": "FEC filings show $926,200 from Melinda French Gates to Harris Victory Fund, Harris for President in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: GATES, MELINDA to Harris Victory Fund" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00703975&two_year_transaction_period=2024", "title": "FEC receipts: GATES, MELINDA to Harris for President" }
+      ]
     }
   ],
   "affiliations": [],
