@@ -3609,6 +3609,56 @@
       "sources": [
         { "url": "https://www.forbes.com/sites/michelatindera/2021/02/19/here-are-the-billionaires-who-donated-to-donald-trumps-2020-presidential-campaign/", "title": "Here Are The Billionaires Who Donated To Donald Trump's 2020 Presidential Campaign — Forbes" }
       ]
+    },
+    {
+      "name": "Betsy DeVos",
+      "slug": "betsy-devos",
+      "relationship_type": "employee",
+      "description": "Made Betsy DeVos education secretary; she resigned after January 6.",
+      "start_year": 2017,
+      "end_year": 2021,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.wsj.com/articles/trump-agrees-to-orderly-transfer-of-power-to-biden-after-day-of-turmoil-at-capitol-11610027394?mod=breakingnews", "title": "Schumer, Pelosi Call for Trump's Removal After Capitol Riot — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "John Catsimatidis",
+      "slug": "john-catsimatidis",
+      "relationship_type": "donor",
+      "description": "Received $515,000 from John Catsimatidis and his wife for his 2020 campaign.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/michelatindera/2021/02/19/here-are-the-billionaires-who-donated-to-donald-trumps-2020-presidential-campaign/", "title": "Here Are The Billionaires Who Donated To Donald Trump's 2020 Presidential Campaign — Forbes" },
+        { "url": "https://www.nytimes.com/2020/10/17/nyregion/giuliani-republican-party-nyc.html", "title": "N.Y.C. Was Once a Bastion of G.O.P. Moderates. Then Trump Came Along. — The New York Times" }
+      ]
+    },
+    {
+      "name": "Ronald Lauder",
+      "slug": "ronald-lauder",
+      "relationship_type": "ally",
+      "description": "Got the idea of buying Greenland from his friend Ronald Lauder.",
+      "start_year": 2019,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.vanityfair.com/news/story/the-deep-state-is-packed-with-patriots-george-stephanopoulos-goes-inside-the-situation-room?srsltid=AfmBOorWiOQ9mp2me9hG0r8pK_Il9sVNDYHbX64ItljozvlS4jE8gYpb", "title": "\"The Deep State Is Packed With Patriots\": George Stephanopoulos Goes Inside the Situation Room. The Good Morning America and This Week anchor talks to Vanity Fair about his new book chronicling a crucial and opaque White House facility, how Donald Trump was a \"radical exception\" to presidents from Kennedy to Biden, and why the 2024 election shouldn't be covered like a \"normal\" race. — [[Vanity Fair (magazine)" },
+        { "url": "https://www.joplinglobe.com/news/jason-sullivan-the-situation-room-riveting-alarming/article_a43821c6-8beb-11ef-8868-ff07d8cb9da8.html", "title": "Jason Sullivan: 'The Situation Room' riveting, alarming — The Joplin Globe (www.joplinglobe.com)" }
+      ]
+    },
+    {
+      "name": "Michael Milken",
+      "slug": "michael-milken",
+      "relationship_type": "ally",
+      "description": "Pardoned junk-bond financier Michael Milken in 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Michael Milken — Wikipedia" },
+        { "url": "https://www.cnbc.com/2020/02/18/trump-pardons-michael-milken-face-of-1980s-financial-scandals.html", "title": "Trump pardons Michael Milken, face of 1980s financial scandals — CNBC" }
+      ]
     }
   ],
   "source_conflicts": [

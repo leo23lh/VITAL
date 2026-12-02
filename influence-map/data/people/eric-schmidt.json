@@ -1,0 +1,162 @@
+{
+  "name": "Eric Schmidt",
+  "aliases": [
+    "Eric Emerson Schmidt"
+  ],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [
+    "ai-race"
+  ],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": 2008,
+      "end_year": null,
+      "basis": "Campaigned for Obama in 2008, invested in a firm serving Clinton's 2016 campaign, and shaped Biden's science and AI policy.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eric_Schmidt",
+          "title": "Eric Schmidt — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "CEO of Relativity Space; former CEO and executive chairman of Google",
+  "summary": "Eric Schmidt ran Google as CEO from 2001 to 2011 and chaired it and Alphabet until 2017. He campaigned for Obama in 2008, invested in The Groundwork, a tech firm serving Clinton's 2016 campaign, and had a major hand in Biden's science and AI policy. He chaired the National Security Commission on AI and has funded defense-tech ventures; since 2025 he has run Relativity Space.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Eric_Schmidt",
+      "title": "Eric Schmidt — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2001,
+      "end_year": 2011,
+      "role": "CEO",
+      "org": "Google",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eric_Schmidt",
+          "title": "Eric Schmidt — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "end_year": 2017,
+      "role": "Executive chairman",
+      "org": "Google / Alphabet",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eric_Schmidt",
+          "title": "Eric Schmidt — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "CEO",
+      "org": "Relativity Space",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eric_Schmidt",
+          "title": "Eric Schmidt — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "ally",
+      "description": "Campaigned for Obama in 2008 while Google chairman.",
+      "start_year": 2008,
+      "end_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.wsj.com/article/SB122446734650049199",
+          "title": "Google CEO Backs Obama — The Wall Street Journal"
+        },
+        {
+          "url": "https://www.wsj.com/articles/SB122446734650049199",
+          "title": "Google CEO Backs Obama — The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "ally",
+      "description": "Had a major influence on the Biden administration's science and AI policy.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://www.politico.com/news/2022/03/28/google-billionaire-joe-biden-science-office-00020712",
+          "title": "A Google billionaire's fingerprints are all over Biden's science office — Politico"
+        },
+        {
+          "url": "https://www.politico.com/newsletters/digital-future-daily/2024/05/09/dcs-new-ai-matchmaker-eric-schmidt-00157117",
+          "title": "DC's new AI matchmaker: Eric Schmidt — Politico"
+        }
+      ]
+    },
+    {
+      "name": "Sergey Brin",
+      "slug": "sergey-brin",
+      "relationship_type": "colleague",
+      "description": "Was brought in by Brin and Page to run Google in 2001.",
+      "start_year": 2001,
+      "end_year": 2017,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eric_Schmidt",
+          "title": "Eric Schmidt — Wikipedia"
+        }
+      ]
+    },
+    {
+      "name": "John Doerr",
+      "slug": "john-doerr",
+      "relationship_type": "colleague",
+      "description": "Was recruited to Google under the guidance of investor John Doerr.",
+      "start_year": 2001,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eric_Schmidt",
+          "title": "Eric Schmidt — Wikipedia"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504142742/ds1a.htm",
+          "title": "Google Form S-1 Registration Statement — SEC"
+        }
+      ]
+    },
+    {
+      "name": "Sundar Pichai",
+      "slug": "sundar-pichai",
+      "relationship_type": "colleague",
+      "description": "Was Alphabet executive chairman while Pichai ran Google.",
+      "start_year": 2015,
+      "end_year": 2017,
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eric_Schmidt",
+          "title": "Eric Schmidt — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

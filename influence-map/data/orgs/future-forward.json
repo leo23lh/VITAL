@@ -85,6 +85,18 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HOFFMAN%2C+REID&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: HOFFMAN, REID to FF PAC" }
       ]
+    },
+    {
+      "name": "Bill Gates",
+      "slug": "bill-gates",
+      "relationship_type": "donor",
+      "description": "Its nonprofit arm received $50 million from Bill Gates in 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.nytimes.com/2024/10/22/us/elections/bill-gates-future-forward-kamala-harris.html", "title": "Bill Gates Privately Says He Has Backed Harris With $50 Million Donation — The New York Times" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files plus campaign-finance reporting (Public Citizen, Issue One, FEC-based news coverage). Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

@@ -132,6 +132,19 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Katie_Miller", "title": "Katie Miller — Wikipedia" }
       ]
+    },
+    {
+      "name": "Betsy DeVos",
+      "slug": "betsy-devos",
+      "relationship_type": "ally",
+      "description": "Cast the tie-breaking vote to confirm Betsy DeVos in 2017.",
+      "start_year": 2017,
+      "end_year": 2017,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.nytimes.com/2017/02/07/us/politics/betsy-devos-education-secretary-confirmed.html", "title": "Betsy DeVos Confirmed as Education Secretary; Pence Breaks Tie — The New York Times" },
+        { "url": "https://www.nytimes.com/2017/02/07/us/politics/mike-pence-tie-break-betsy-devos.html", "title": "Mike Pence's Vote on a Cabinet Nominee Would Be Historic — The New York Times" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API.",

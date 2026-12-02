@@ -1,0 +1,129 @@
+{
+  "name": "Bill Gates",
+  "aliases": [
+    "William Henry Gates III"
+  ],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": 2024,
+      "end_year": null,
+      "basis": "Gave $50 million to Future Forward USA Action, backing Kamala Harris, in 2024.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
+          "title": "Bill Gates — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Co-founder of Microsoft; chair of the Gates Foundation",
+  "summary": "Bill Gates co-founded Microsoft and has given much of his fortune through the Gates Foundation, which he now plans to wind down by 2045. Long careful to appear nonpartisan, he gave $50 million in 2024 to Future Forward's nonprofit arm backing Kamala Harris. His contacts with Jeffrey Epstein from 2011, after Epstein's conviction, were among Melinda French Gates's concerns before their 2021 divorce. He advises Microsoft CEO Satya Nadella on technology.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bill_Gates",
+      "title": "Bill Gates — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1975,
+      "end_year": 2008,
+      "role": "Co-founder and CEO (until 2000), chairman (until 2014)",
+      "org": "Microsoft",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
+          "title": "Bill Gates — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "end_year": null,
+      "role": "Co-founder and chair",
+      "org": "Gates Foundation",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
+          "title": "Bill Gates — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Melinda French Gates",
+      "slug": "melinda-french-gates",
+      "relationship_type": "family",
+      "description": "His ex-wife; they married in 1994 and divorced in 2021.",
+      "start_year": 1994,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
+          "title": "Bill Gates — Wikipedia"
+        },
+        {
+          "url": "https://www.cnbc.com/2021/08/02/bill-and-melinda-french-gates-are-officially-divorced.html",
+          "title": "Bill and Melinda French Gates are officially divorced — CNBC"
+        }
+      ]
+    },
+    {
+      "name": "Future Forward PAC",
+      "slug": "future-forward",
+      "relationship_type": "funded_by",
+      "description": "Gave $50 million to Future Forward USA Action, which backed Kamala Harris.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2024/10/22/us/elections/bill-gates-future-forward-kamala-harris.html",
+          "title": "Bill Gates Privately Says He Has Backed Harris With $50 Million Donation — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "Met Epstein repeatedly from 2011, after his conviction; Gates later called it a mistake.",
+      "start_year": 2011,
+      "end_year": 2014,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
+          "title": "Bill Gates — Wikipedia"
+        },
+        {
+          "url": "https://www.nytimes.com/2019/10/12/business/jeffrey-epstein-bill-gates.html",
+          "title": "Bill Gates Met With Jeffrey Epstein Many Times, Despite His Past — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Satya Nadella",
+      "slug": "satya-nadella",
+      "relationship_type": "colleague",
+      "description": "Has been technology adviser to Microsoft CEO Nadella since 2014.",
+      "start_year": 2014,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
+          "title": "Bill Gates — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

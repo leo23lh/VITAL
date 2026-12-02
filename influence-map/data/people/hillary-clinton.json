@@ -400,6 +400,31 @@
         { "url": "https://en.wikipedia.org/wiki/Mark_Cuban", "title": "Mark Cuban — Wikipedia" },
         { "url": "https://www.politico.com/story/2016/07/mark-cuban-hillary-clinton-donald-trump-226472", "title": "Mark Cuban endorses Hillary Clinton — Politico" }
       ]
+    },
+    {
+      "name": "John Catsimatidis",
+      "slug": "john-catsimatidis",
+      "relationship_type": "ally",
+      "description": "Had grocer John Catsimatidis on her 2008 finance team.",
+      "start_year": 2007,
+      "end_year": 2008,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Catsimatidis", "title": "John Catsimatidis — Wikipedia" },
+        { "url": "https://www.nytimes.com/2015/08/01/us/politics/super-pacs-spent-millions-before-candidates-announced-filings-show.html", "title": "Super PACs Spent Millions Before Candidates Announced, Filings Show — The New York Times" }
+      ]
+    },
+    {
+      "name": "Donald Sussman",
+      "slug": "donald-sussman",
+      "relationship_type": "donor",
+      "description": "Was backed by Donald Sussman's $21 million to Priorities USA in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/10/20/hedge-fund-manager-s-donald-sussman-gave-21-million-to-pro-clinton-super-pac-priorities-usa/", "title": "Hedge-fund manager S. Donald Sussman gave $21 million to pro-Clinton super PAC Priorities USA — The Washington Post" }
+      ]
     }
   ],
   "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. Records for Obama, Warren and Pritzker mirror those already in their files.",

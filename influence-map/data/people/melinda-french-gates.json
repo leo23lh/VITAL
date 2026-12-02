@@ -1,0 +1,112 @@
+{
+  "name": "Melinda French Gates",
+  "aliases": [
+    "Melinda Gates",
+    "Melinda Ann French"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": 2020,
+      "end_year": null,
+      "basis": "Gave more than $10 million to Democratic causes before the 2024 election and endorsed Biden, then Harris.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Melinda_French_Gates",
+          "title": "Melinda French Gates — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Founder of Pivotal Ventures; former co-chair of the Gates Foundation",
+  "summary": "Melinda French Gates co-led the Gates Foundation until 2024 and now funds women's and family causes through Pivotal Ventures. She divorced Bill Gates in 2021, having raised concerns about his ties to Jeffrey Epstein. Once publicly nonpartisan, she gave more than $10 million to Democratic causes, with a focus on abortion rights, and made her first presidential endorsements in 2024: Joe Biden, then Kamala Harris.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Melinda_French_Gates",
+      "title": "Melinda French Gates — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2000,
+      "end_year": 2024,
+      "role": "Co-chair",
+      "org": "Gates Foundation",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Melinda_French_Gates",
+          "title": "Melinda French Gates — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "end_year": null,
+      "role": "Founder",
+      "org": "Pivotal Ventures",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Melinda_French_Gates",
+          "title": "Melinda French Gates — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Endorsed Harris in 2024, her first presidential endorsement after Biden.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2024/10/06/us/politics/melinda-french-gates-abortion-politics-kamala-harris.html",
+          "title": "Melinda French Gates's New Life: Abortion Politics and Kamala Harris — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "ally",
+      "description": "Endorsed Biden in 2024 before he withdrew.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2024/10/06/us/politics/melinda-french-gates-abortion-politics-kamala-harris.html",
+          "title": "Melinda French Gates's New Life: Abortion Politics and Kamala Harris — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Bill Gates",
+      "slug": "bill-gates",
+      "relationship_type": "family",
+      "description": "His ex-wife; they married in 1994 and divorced in 2021.",
+      "start_year": 1994,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Gates",
+          "title": "Bill Gates — Wikipedia"
+        },
+        {
+          "url": "https://www.cnbc.com/2021/08/02/bill-and-melinda-french-gates-are-officially-divorced.html",
+          "title": "Bill and Melinda French Gates are officially divorced — CNBC"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

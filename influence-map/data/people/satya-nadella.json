@@ -65,6 +65,17 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman", "title": "Mustafa Suleyman — Wikipedia" }
       ]
+    },
+    {
+      "name": "Bill Gates",
+      "slug": "bill-gates",
+      "relationship_type": "colleague",
+      "description": "Is advised on technology by Microsoft co-founder Bill Gates.",
+      "start_year": 2014,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" }
+      ]
     }
   ],
   "notes": "Lean left empty on purpose: no partisan record found as of 2026-12-02. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

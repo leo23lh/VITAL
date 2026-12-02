@@ -1,0 +1,181 @@
+{
+  "name": "Betsy DeVos",
+  "aliases": [
+    "Elisabeth Dee DeVos",
+    "Elisabeth Prince"
+  ],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Former chair of the Michigan Republican Party; her family has given more than $17 million to Republican candidates and committees since 1989.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Betsy_DeVos",
+          "title": "Betsy DeVos — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "School-choice activist and Republican donor; Secretary of Education 2017–2021",
+  "summary": "Betsy DeVos, married to former Amway CEO Dick DeVos and sister of Blackwater founder Erik Prince, chaired the Michigan Republican Party and spent decades funding the school-choice movement; her family has given more than $17 million to Republicans since 1989. Trump made her education secretary; Vice President Pence broke a 50–50 tie to confirm her after Susan Collins and Lisa Murkowski voted no. She resigned on January 7, 2021, citing the impact of Trump's rhetoric on the Capitol attack.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Betsy_DeVos",
+      "title": "Betsy DeVos — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1996,
+      "end_year": 2000,
+      "role": "Chair",
+      "org": "Michigan Republican Party",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Betsy_DeVos",
+          "title": "Betsy DeVos — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "end_year": 2005,
+      "role": "Chair",
+      "org": "Michigan Republican Party",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Betsy_DeVos",
+          "title": "Betsy DeVos — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": 2021,
+      "role": "Secretary of Education",
+      "org": "U.S. Department of Education",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Betsy_DeVos",
+          "title": "Betsy DeVos — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Was Trump's education secretary until resigning on January 7, 2021, blaming his rhetoric for the Capitol attack.",
+      "start_year": 2017,
+      "end_year": 2021,
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://www.wsj.com/articles/trump-agrees-to-orderly-transfer-of-power-to-biden-after-day-of-turmoil-at-capitol-11610027394?mod=breakingnews",
+          "title": "Schumer, Pelosi Call for Trump's Removal After Capitol Riot — The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "name": "Mike Pence",
+      "slug": "mike-pence",
+      "relationship_type": "ally",
+      "description": "Was confirmed when Pence cast the first-ever tie-breaking vote on a Cabinet nominee.",
+      "start_year": 2017,
+      "end_year": 2017,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2017/02/07/us/politics/betsy-devos-education-secretary-confirmed.html",
+          "title": "Betsy DeVos Confirmed as Education Secretary; Pence Breaks Tie — The New York Times"
+        },
+        {
+          "url": "https://www.nytimes.com/2017/02/07/us/politics/mike-pence-tie-break-betsy-devos.html",
+          "title": "Mike Pence's Vote on a Cabinet Nominee Would Be Historic — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Susan Collins",
+      "slug": "susan-collins",
+      "relationship_type": "rival",
+      "description": "Collins voted against her confirmation.",
+      "start_year": 2017,
+      "end_year": 2017,
+      "confidence": 0.45,
+      "sources": [
+        {
+          "url": "http://www.detroitnews.com/story/news/politics/2017/01/31/republicans-press-vote-devos/97276136/",
+          "title": "Senate panel OKs DeVos despite 2 GOP senators' concerns — The Detroit News"
+        },
+        {
+          "url": "https://thehill.com/homenews/senate/317379-gop-senator-to-vote-no-on-betsy-devos/",
+          "title": "Two GOP senators to vote 'no' on Betsy DeVos — The Hill"
+        }
+      ]
+    },
+    {
+      "name": "Lisa Murkowski",
+      "slug": "lisa-murkowski",
+      "relationship_type": "rival",
+      "description": "Murkowski voted against her confirmation.",
+      "start_year": 2017,
+      "end_year": 2017,
+      "confidence": 0.45,
+      "sources": [
+        {
+          "url": "http://www.detroitnews.com/story/news/politics/2017/01/31/republicans-press-vote-devos/97276136/",
+          "title": "Senate panel OKs DeVos despite 2 GOP senators' concerns — The Detroit News"
+        },
+        {
+          "url": "https://thehill.com/homenews/senate/317379-gop-senator-to-vote-no-on-betsy-devos/",
+          "title": "Two GOP senators to vote 'no' on Betsy DeVos — The Hill"
+        }
+      ]
+    },
+    {
+      "name": "Dick DeVos",
+      "slug": "dick-devos",
+      "relationship_type": "family",
+      "description": "Her husband, former Amway CEO and 2006 Republican nominee for Michigan governor; partner in her political giving.",
+      "start_year": 1979,
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.forbes.com/sites/chasewithorn/2016/11/23/trump-picks-betsy-devos-daughter-in-law-of-billionaire-amway-cofounder-for-education-secretary/",
+          "title": "Trump Picks Betsy DeVos, Daughter-In-Law Of Billionaire Amway Cofounder, For Education Secretary — Forbes"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Betsy_DeVos",
+          "title": "Betsy DeVos — Wikipedia"
+        }
+      ],
+      "public_figure_confirmed": true
+    },
+    {
+      "name": "Erik Prince",
+      "slug": "erik-prince",
+      "relationship_type": "family",
+      "description": "Her brother, founder of the military contractor Blackwater.",
+      "start_year": null,
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Betsy_DeVos",
+          "title": "Betsy DeVos — Wikipedia"
+        }
+      ],
+      "public_figure_confirmed": true
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

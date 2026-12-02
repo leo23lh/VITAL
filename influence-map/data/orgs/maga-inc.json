@@ -278,6 +278,30 @@
       "sources": [
         { "url": "https://www.cnn.com/2023/07/31/politics/trump-operation-spending-legal-troubles/index.html", "title": "Trump burns through donors' money as legal troubles mount {{! — CNN" }
       ]
+    },
+    {
+      "name": "Ronald Lauder",
+      "slug": "ronald-lauder",
+      "relationship_type": "donor",
+      "description": "Received $5 million from Ronald Lauder in 2025.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/08/02/us/politics/donor-list-suggests-scale-of-trumps-pay-for-access-operation.html", "title": "Donor List Suggests Scale of Trump's Pay-for-Access Operation — The New York Times" }
+      ]
+    },
+    {
+      "name": "Jeffrey Sprecher",
+      "slug": "jeffrey-sprecher",
+      "relationship_type": "donor",
+      "description": "Received $2.5 million each from Jeffrey Sprecher and Kelly Loeffler in 2025.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.nbcnews.com/politics/trump-administration/trumps-super-pac-raises-massive-177-million-bolstering-political-influ-rcna222400", "title": "Trump's super PAC raises a massive $177 million, bolstering his political influence — NBC News" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files, plus Wikipedia, FactCheck.org and campaign-finance reporting. Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

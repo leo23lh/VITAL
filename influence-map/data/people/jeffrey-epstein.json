@@ -170,6 +170,31 @@
         { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" },
         { "url": "https://www.nytimes.com/2025/08/05/us/jeffrey-epstein-mansion-photos.html", "title": "Inside Jeffrey Epstein's mansion: photos — The New York Times" }
       ]
+    },
+    {
+      "name": "Ronald Lauder",
+      "slug": "ronald-lauder",
+      "relationship_type": "colleague",
+      "description": "Set up a company in 2014 for Ronald Lauder and Leon Black to co-own an artwork.",
+      "start_year": 2014,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.thedp.com/article/2026/02/penn-ronald-lauder-jeffrey-epstein-relationship-wharton", "title": "Files show years of communication between former Penn donor Ronald Lauder and Jeffrey Epstein — The Daily Pennsylvanian" },
+        { "url": "https://www.bloomberg.com/news/articles/2026-02-06/epstein-set-up-llc-for-lauder-black-to-hold-25-million-artwork", "title": "Epstein Set Up LLC for Lauder, Black to Hold $25 Million Artwork — Bloomberg" }
+      ]
+    },
+    {
+      "name": "Bill Gates",
+      "slug": "bill-gates",
+      "relationship_type": "friend",
+      "description": "Met Bill Gates repeatedly from 2011.",
+      "start_year": 2011,
+      "end_year": 2014,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" },
+        { "url": "https://www.nytimes.com/2019/10/12/business/jeffrey-epstein-bill-gates.html", "title": "Bill Gates Met With Jeffrey Epstein Many Times, Despite His Past — The New York Times" }
+      ]
     }
   ],
   "source_conflicts": [
