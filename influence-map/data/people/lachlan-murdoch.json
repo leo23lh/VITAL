@@ -1,0 +1,83 @@
+{
+  "name": "Lachlan Murdoch",
+  "aliases": ["Lachlan Keith Murdoch"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Described as more conservative than his father; runs Fox News's parent.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Executive chairman and CEO of Fox Corporation; chairman of News Corp",
+  "summary": "Lachlan Murdoch, Rupert Murdoch's eldest son, runs Fox Corporation as executive chairman and CEO and chairs News Corp since his father stepped back in 2023. Fox News parted ways with Tucker Carlson on his watch in April 2023, days after settling Dominion's defamation suit.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": null,
+      "role": "Executive chairman and CEO",
+      "org": "Fox Corporation",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": null,
+      "role": "Chairman",
+      "org": "News Corp",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Fox News",
+      "slug": "fox-news",
+      "relationship_type": "employer",
+      "description": "Runs Fox News's parent, Fox Corporation, as executive chairman and CEO.",
+      "start_year": 2019,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Tucker Carlson",
+      "slug": "tucker-carlson",
+      "relationship_type": "employee",
+      "description": "Fox News dismissed Carlson on April 24, 2023, under his leadership.",
+      "start_year": 2019,
+      "end_year": 2023,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" },
+        { "url": "https://www.nytimes.com/live/2023/04/24/business/tucker-carlson-fox-news", "title": "Fox News parts ways with Tucker Carlson — The New York Times" }
+      ]
+    },
+    {
+      "name": "Rupert Murdoch",
+      "slug": "rupert-murdoch",
+      "relationship_type": "family",
+      "description": "Son and successor as chairman of News Corp and Fox Corporation.",
+      "start_year": 1971,
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

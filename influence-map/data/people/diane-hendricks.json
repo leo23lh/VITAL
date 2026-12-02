@@ -1,0 +1,75 @@
+{
+  "name": "Diane Hendricks",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Conservative donor; the largest political donor in Wisconsin and an economic adviser to Trump's 2016 campaign.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Diane_Hendricks", "title": "Diane Hendricks — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Chair of ABC Supply; Wisconsin's largest political donor",
+  "summary": "Diane Hendricks co-founded ABC Supply, the roofing distributor, with her late husband Ken and is the largest political donor in Wisconsin. She advised Trump's 2016 campaign on the economy and gave more than $5 million to a super PAC opposing Hillary Clinton and backing Senator Ron Johnson.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Diane_Hendricks", "title": "Diane Hendricks — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1982,
+      "end_year": null,
+      "role": "Co-founder and chair",
+      "org": "ABC Supply",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Diane_Hendricks", "title": "Diane Hendricks — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "An economic adviser to Trump's 2016 campaign and a major donor.",
+      "start_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.politico.com/story/2016/10/diane-hendricks-wisconsin-super-pac-fundraising-230419", "title": "Another super PAC spends millions against Clinton — Politico" },
+        { "url": "https://www.bloomberg.com/amp/politics/articles/2016-08-11/trump-adds-hendricks-scaramucci-as-economic-policy-advisers", "title": "Trump adds Hendricks Scaramucci as Economic Policy Advisors — Bloomberg L.P." }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "enemy",
+      "description": "Gave over $5 million to the Reform America Fund, which opposed Clinton in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "http://www.jsonline.com/story/news/investigations/daniel-bice/2016/10/25/bice-5-donors-pump-17-million-into-pro-johnson-pac/92733812/", "title": "Bice: 5 donors pump $1.7 million into pro-Johnson PAC — Milwaukee Journal-Sentinel" }
+      ]
+    },
+    {
+      "name": "Marjorie Taylor Greene",
+      "slug": "marjorie-taylor-greene",
+      "relationship_type": "funded_by",
+      "description": "Gave $2,800 to Greene's 2020 primary campaign.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://wisconsinexaminer.com/brief/wisconsin-billionaire-hendricks-donated-to-georgias-qanon-congresswoman/", "title": "Wisconsin billionaire Hendricks donated to QAnon believer Greene — Wisconsin Examiner" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

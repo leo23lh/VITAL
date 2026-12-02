@@ -71,6 +71,28 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Dan_Bongino", "title": "Dan Bongino — Wikipedia" }
       ]
+    },
+    {
+      "name": "Rupert Murdoch",
+      "slug": "rupert-murdoch",
+      "relationship_type": "co-founder",
+      "description": "Founded by Rupert Murdoch in 1996.",
+      "start_year": 1996,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Lachlan Murdoch",
+      "slug": "lachlan-murdoch",
+      "relationship_type": "employee",
+      "description": "Executive chairman and CEO of parent Fox Corporation.",
+      "start_year": 2019,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
+      ]
     }
   ],
   "source_conflicts": [],

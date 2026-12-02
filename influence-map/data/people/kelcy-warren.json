@@ -1,0 +1,51 @@
+{
+  "name": "Kelcy Warren",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican donor, including $103,000 to Trump's 2016 campaign.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kelcy_Warren", "title": "Kelcy Warren — Wikipedia" },
+        { "url": "https://www.theguardian.com/us-news/2016/oct/26/donald-trump-dakota-access-pipeline-investment-energy-transfer-partners", "title": "Dakota Access pipeline company and Donald Trump have close financial ties — Guardian" }
+      ]
+    }
+  ],
+  "current_role": "Co-founder and chairman of Energy Transfer",
+  "summary": "Kelcy Warren built Energy Transfer, the pipeline company behind the Dakota Access Pipeline, into one of the largest U.S. midstream firms. A major Republican donor in Texas, he gave $103,000 to Trump's 2016 campaign.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Kelcy_Warren", "title": "Kelcy Warren — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1996,
+      "end_year": null,
+      "role": "Co-founder; chairman (and CEO until 2021)",
+      "org": "Energy Transfer",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kelcy_Warren", "title": "Kelcy Warren — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "Gave $103,000 to Trump's 2016 campaign.",
+      "start_year": 2016,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.theguardian.com/us-news/2016/oct/26/donald-trump-dakota-access-pipeline-investment-energy-transfer-partners", "title": "Dakota Access pipeline company and Donald Trump have close financial ties — Guardian" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

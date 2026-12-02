@@ -1,0 +1,132 @@
+{
+  "name": "Rupert Murdoch",
+  "aliases": ["Keith Rupert Murdoch"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Built the leading conservative media outlets in the U.S. (Fox News, New York Post, Wall Street Journal), though he has occasionally backed Democrats such as Hillary Clinton's 2006 Senate race.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Chairman emeritus of News Corp and Fox Corporation",
+  "summary": "Rupert Murdoch built a global media empire: News Corp (The Wall Street Journal, New York Post, The Times, The Sun) and Fox Corporation, including Fox News, which he founded in 1996. His outlets largely backed Trump's first term, and he handed control to his son Lachlan in 2023. In 2025 Trump sued him and the Journal for $10 billion over its report on a birthday letter to Jeffrey Epstein bearing Trump's name.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1979,
+      "end_year": 2023,
+      "role": "Founder and chairman",
+      "org": "News Corp",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
+      ]
+    },
+    {
+      "year": 1996,
+      "end_year": 2023,
+      "role": "Founder",
+      "org": "Fox News",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Lachlan Murdoch",
+      "slug": "lachlan-murdoch",
+      "relationship_type": "family",
+      "description": "Son and successor as chairman of News Corp and Fox Corporation.",
+      "start_year": 1971,
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Fox News",
+      "slug": "fox-news",
+      "relationship_type": "co-founder",
+      "description": "Launched Fox News in 1996.",
+      "start_year": 1996,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "His outlets largely supported Trump's first term, an alliance of mutual interest.",
+      "start_year": 2016,
+      "end_year": 2021,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.npr.org/sections/thetwo-way/2017/03/14/520080606/murdoch-and-trump-an-alliance-of-mutual-interest", "title": "Murdoch and Trump, An Alliance of Mutual Interest -National Public Radio — NPR" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Trump sued him and Dow Jones for $10 billion in 2025 over the Journal's report on a birthday greeting to Epstein bearing Trump's name.",
+      "start_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.bbc.com/news/articles/c23g5xpggzmo", "title": "Trump sues Murdoch and Wall Street Journal for $10bn over Epstein article — BBC" },
+        { "url": "https://www.dawn.com/news/1925204", "title": "Trump sues media magnate Rupert Murdoch, WSJ over Epstein sex bombshell — [[Dawn (newspaper)" }
+      ]
+    },
+    {
+      "name": "Tony Blair",
+      "slug": "tony-blair",
+      "relationship_type": "ally",
+      "description": "His British papers backed Blair's New Labour from 1997.",
+      "start_year": 1995,
+      "end_year": 2007,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "funded_by",
+      "description": "Hosted a fundraiser for her 2006 Senate re-election.",
+      "start_year": 2006,
+      "end_year": 2006,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.ft.com/content/61faabde-deb8-11da-acee-0000779e2340", "title": "Murdoch to host fundraiser for Hillary Clinton — Financial Times" }
+      ]
+    },
+    {
+      "name": "Tucker Carlson",
+      "slug": "tucker-carlson",
+      "relationship_type": "employee",
+      "description": "Carlson worked at Murdoch's Fox News from 2009 until April 2023, when he was dropped, reportedly on Murdoch's decision.",
+      "start_year": 2009,
+      "end_year": 2023,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.theguardian.com/media/2023/apr/24/tucker-carlson-leaving-fox-news", "title": "Guardian: Tucker Carlson leaves Fox News, reportedly fired by Rupert Murdoch" },
+        { "url": "https://www.pbs.org/newshour/nation/tucker-carlson-out-at-fox-news-agreed-to-part-ways-network-says", "title": "Tucker Carlson out at Fox News — PBS NewsHour (AP)" },
+        { "url": "https://www.nbcnews.com/media/tucker-carlson-leaving-fox-news-rcna81146", "title": "Tucker Carlson leaving Fox News — NBC News" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

@@ -3082,6 +3082,100 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Bill_Ackman", "title": "Bill Ackman — Wikipedia" }
       ]
+    },
+    {
+      "name": "Marc Rowan",
+      "slug": "marc-rowan",
+      "relationship_type": "employee",
+      "description": "Appointed Marc Rowan to the Gaza Board of Peace executive board.",
+      "start_year": 2026,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Marc_Rowan", "title": "Marc Rowan — Wikipedia" },
+        { "url": "https://www.jpost.com/business-and-innovation/banking-and-finance/article-884274", "title": "Who is who on Trump's Gaza Board of Peace? — The Jerusalem Post" }
+      ]
+    },
+    {
+      "name": "Isaac Perlmutter",
+      "slug": "isaac-perlmutter",
+      "relationship_type": "friend",
+      "description": "Ike Perlmutter, a friend, informally oversaw Veterans Affairs in his first term.",
+      "start_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Isaac_Perlmutter", "title": "Isaac Perlmutter — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Harold Hamm",
+      "slug": "harold-hamm",
+      "relationship_type": "donor",
+      "description": "Harold Hamm raised money for his 2016, 2020 and 2024 campaigns and organized oil-industry fundraising.",
+      "start_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Harold_Hamm", "title": "Harold Hamm — Wikipedia" },
+        { "url": "https://heated.world/p/you-already-know-elon-musk-you-need", "title": "You already know Elon Musk. You need to know Harold Hamm. — Heated World" }
+      ]
+    },
+    {
+      "name": "Kelcy Warren",
+      "slug": "kelcy-warren",
+      "relationship_type": "donor",
+      "description": "Kelcy Warren gave $103,000 to his 2016 campaign.",
+      "start_year": 2016,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.theguardian.com/us-news/2016/oct/26/donald-trump-dakota-access-pipeline-investment-energy-transfer-partners", "title": "Dakota Access pipeline company and Donald Trump have close financial ties — Guardian" }
+      ]
+    },
+    {
+      "name": "Diane Hendricks",
+      "slug": "diane-hendricks",
+      "relationship_type": "ally",
+      "description": "Diane Hendricks advised his 2016 campaign on the economy.",
+      "start_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.politico.com/story/2016/10/diane-hendricks-wisconsin-super-pac-fundraising-230419", "title": "Another super PAC spends millions against Clinton — Politico" },
+        { "url": "https://www.bloomberg.com/amp/politics/articles/2016-08-11/trump-adds-hendricks-scaramucci-as-economic-policy-advisers", "title": "Trump adds Hendricks Scaramucci as Economic Policy Advisors — Bloomberg L.P." }
+      ]
+    },
+    {
+      "name": "Haim Saban",
+      "slug": "haim-saban",
+      "relationship_type": "enemy",
+      "description": "Haim Saban called him \"a danger to America\" in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "http://www.jewishjournal.com/danielle_berrin/article/sabans_confidence_in_hillary_clinton", "title": "Haim Saban's confidence in Hillary Clinton — The Jewish Journal of Greater Los Angeles" }
+      ]
+    },
+    {
+      "name": "Rupert Murdoch",
+      "slug": "rupert-murdoch",
+      "relationship_type": "ally",
+      "description": "Rupert Murdoch's outlets largely backed his first term.",
+      "start_year": 2016,
+      "end_year": 2021,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.npr.org/sections/thetwo-way/2017/03/14/520080606/murdoch-and-trump-an-alliance-of-mutual-interest", "title": "Murdoch and Trump, An Alliance of Mutual Interest -National Public Radio — NPR" }
+      ]
+    },
+    {
+      "name": "Rupert Murdoch",
+      "slug": "rupert-murdoch",
+      "relationship_type": "enemy",
+      "description": "Sued Rupert Murdoch and The Wall Street Journal for $10 billion in 2025 over its Epstein birthday-letter story.",
+      "start_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.bbc.com/news/articles/c23g5xpggzmo", "title": "Trump sues Murdoch and Wall Street Journal for $10bn over Epstein article — BBC" },
+        { "url": "https://www.dawn.com/news/1925204", "title": "Trump sues media magnate Rupert Murdoch, WSJ over Epstein sex bombshell — [[Dawn (newspaper)" }
+      ]
     }
   ],
   "source_conflicts": [

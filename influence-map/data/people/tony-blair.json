@@ -183,6 +183,29 @@
         { "url": "https://en.wikipedia.org/wiki/Tony_Blair", "title": "Tony Blair — Wikipedia" },
         { "url": "https://www.aljazeera.com/amp/news/2015/5/28/tony-blair-to-step-down-as-middle-east-envoy", "title": "Tony Blair to step down as Middle East envoy — Al Jazeera" }
       ]
+    },
+    {
+      "name": "Marc Rowan",
+      "slug": "marc-rowan",
+      "relationship_type": "colleague",
+      "description": "Fellow member of the Gaza Board of Peace executive board with Marc Rowan.",
+      "start_year": 2026,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.jpost.com/business-and-innovation/banking-and-finance/article-884274", "title": "Who is who on Trump's Gaza Board of Peace? — The Jerusalem Post" }
+      ]
+    },
+    {
+      "name": "Rupert Murdoch",
+      "slug": "rupert-murdoch",
+      "relationship_type": "ally",
+      "description": "Was backed by Rupert Murdoch's British papers from 1997.",
+      "start_year": 1995,
+      "end_year": 2007,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
+      ]
     }
   ],
   "source_conflicts": [],

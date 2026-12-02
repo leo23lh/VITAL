@@ -1,0 +1,94 @@
+{
+  "name": "Haim Saban",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "business",
+  "groups": ["middle-east"],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A major donor to the Democratic Party and the Clintons; called Trump \"a danger to America\" in 2016.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Media investor; chairman of Saban Capital Group; major Democratic and pro-Israel donor",
+  "summary": "Haim Saban made his fortune with Power Rangers and later bought into Univision and ProSiebenSat.1. One of the Democratic Party's biggest donors, he is a close friend and backer of the Clintons, gave $7 million to the pro-Clinton super PAC in 2016, and is an outspoken supporter of Israel who called Bernie Sanders \"an anti-Israel person\".",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1988,
+      "end_year": 2002,
+      "role": "Founder",
+      "org": "Saban Entertainment",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2001,
+      "end_year": null,
+      "role": "Chairman",
+      "org": "Saban Capital Group",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "friend",
+      "description": "Clinton called him \"a very good friend, supporter and adviser\"; he gave $7 million to the pro-Clinton super PAC in 2016.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nytimes.com/2004/09/05/business/yourmoney/05sab.html?ei=5088&en=9eb8c2a72c2b5e7d&ex=1252123200&partner=rssnyt&pagewanted=print&position", "title": "Schlepping to Moguldom — The New York Times" }
+      ]
+    },
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "funded_by",
+      "description": "A major Clinton-era donor who served on the President's Export Council.",
+      "start_year": 1992,
+      "end_year": 2001,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Called Trump \"a danger to America\" in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "http://www.jewishjournal.com/danielle_berrin/article/sabans_confidence_in_hillary_clinton", "title": "Haim Saban's confidence in Hillary Clinton — The Jewish Journal of Greater Los Angeles" }
+      ]
+    },
+    {
+      "name": "Bernie Sanders",
+      "slug": "bernie-sanders",
+      "relationship_type": "enemy",
+      "description": "Called Sanders \"an anti-Israel person\".",
+      "start_year": 2016,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

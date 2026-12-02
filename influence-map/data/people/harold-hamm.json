@@ -1,0 +1,73 @@
+{
+  "name": "Harold Hamm",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Energy adviser to Mitt Romney in 2012 and a fundraiser and donor for Trump in 2016, 2020 and 2024.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Harold_Hamm", "title": "Harold Hamm — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Founder and chairman of Continental Resources",
+  "summary": "Harold Hamm, a fracking pioneer, founded and chairs the oil producer Continental Resources. He advised Mitt Romney on energy in 2012 and raised money for Trump in 2016, 2020 and 2024, organizing the April 2024 Mar-a-Lago meeting of oil executives. He has close ties to Interior Secretary Doug Burgum and Energy Secretary Chris Wright, and in March 2026 asked Oklahoma's governor to appoint him to Markwayne Mullin's Senate seat.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Harold_Hamm", "title": "Harold Hamm — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1967,
+      "end_year": null,
+      "role": "Founder and chairman",
+      "org": "Continental Resources",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Harold_Hamm", "title": "Harold Hamm — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "A fundraiser and donor for Trump's 2016, 2020 and 2024 campaigns; organized oil-industry fundraising and the April 2024 Mar-a-Lago meeting with oil executives.",
+      "start_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Harold_Hamm", "title": "Harold Hamm — Wikipedia" },
+        { "url": "https://heated.world/p/you-already-know-elon-musk-you-need", "title": "You already know Elon Musk. You need to know Harold Hamm. — Heated World" }
+      ]
+    },
+    {
+      "name": "Chris Wright",
+      "slug": "chris-wright",
+      "relationship_type": "ally",
+      "description": "Has close ties to Energy Secretary Wright.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://heated.world/p/you-already-know-elon-musk-you-need", "title": "You already know Elon Musk. You need to know Harold Hamm. — Heated World" }
+      ]
+    },
+    {
+      "name": "Doug Burgum",
+      "slug": "doug-burgum",
+      "relationship_type": "ally",
+      "description": "Has close ties to Interior Secretary Burgum.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://heated.world/p/you-already-know-elon-musk-you-need", "title": "You already know Elon Musk. You need to know Harold Hamm. — Heated World" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

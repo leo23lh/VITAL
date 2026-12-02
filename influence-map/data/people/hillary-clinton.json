@@ -330,6 +330,41 @@
       "sources": [
         { "url": "https://www.foxbusiness.com/features/blackrocks-fink-hoping-hillary-is-ticket-to-treasury-post", "title": "BlackRock's Fink Hoping Hillary is Ticket to Treasury Post — FOXBusiness" }
       ]
+    },
+    {
+      "name": "Diane Hendricks",
+      "slug": "diane-hendricks",
+      "relationship_type": "enemy",
+      "description": "Diane Hendricks gave over $5 million to a super PAC opposing her in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "http://www.jsonline.com/story/news/investigations/daniel-bice/2016/10/25/bice-5-donors-pump-17-million-into-pro-johnson-pac/92733812/", "title": "Bice: 5 donors pump $1.7 million into pro-Johnson PAC — Milwaukee Journal-Sentinel" }
+      ]
+    },
+    {
+      "name": "Haim Saban",
+      "slug": "haim-saban",
+      "relationship_type": "friend",
+      "description": "Called Haim Saban \"a very good friend, supporter and adviser\"; he gave heavily to her campaigns.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nytimes.com/2004/09/05/business/yourmoney/05sab.html?ei=5088&en=9eb8c2a72c2b5e7d&ex=1252123200&partner=rssnyt&pagewanted=print&position", "title": "Schlepping to Moguldom — The New York Times" }
+      ]
+    },
+    {
+      "name": "Rupert Murdoch",
+      "slug": "rupert-murdoch",
+      "relationship_type": "donor",
+      "description": "Rupert Murdoch hosted a fundraiser for her 2006 Senate race.",
+      "start_year": 2006,
+      "end_year": 2006,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.ft.com/content/61faabde-deb8-11da-acee-0000779e2340", "title": "Murdoch to host fundraiser for Hillary Clinton — Financial Times" }
+      ]
     }
   ],
   "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. Records for Obama, Warren and Pritzker mirror those already in their files.",

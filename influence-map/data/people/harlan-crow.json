@@ -1,0 +1,61 @@
+{
+  "name": "Harlan Crow",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Co-founder of the Club for Growth and a major donor to the Republican Party and conservative causes.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Harlan_Crow", "title": "Harlan Crow — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Real-estate developer; former chairman and CEO of Trammell Crow Company; conservative donor",
+  "summary": "Harlan Crow ran the Dallas real-estate firm Trammell Crow Company founded by his father, co-founded the Club for Growth and is a major Republican donor. His decades-long friendship with Justice Clarence Thomas, including gifts and trips Thomas did not disclose, has drawn scrutiny since 2023; Crow refused a Senate Judiciary inquiry led by Dick Durbin.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Harlan_Crow", "title": "Harlan Crow — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": null,
+      "end_year": null,
+      "role": "Chairman and CEO",
+      "org": "Trammell Crow Company",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Harlan_Crow", "title": "Harlan Crow — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Clarence Thomas",
+      "slug": "clarence-thomas",
+      "relationship_type": "friend",
+      "description": "A friend of more than 20 years whose gifts and trips Thomas did not report, per reporting since 2023.",
+      "start_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Harlan_Crow", "title": "Harlan Crow — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Dick Durbin",
+      "slug": "dick-durbin",
+      "relationship_type": "enemy",
+      "description": "Rejected the Judiciary Committee's authority, under chair Durbin, to investigate his friendship with Thomas.",
+      "start_year": 2023,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.cnn.com/2023/05/23/politics/harlan-crow-durbin-clarence-thomas/index.html", "title": "GOP megadonor Harlan Crow declines to answer Democrats' questions about financial ties to Clarence Thomas — CNN" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Isaac Perlmutter",
+  "aliases": ["Ike Perlmutter"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Trump friend and donor who gave $10 million to a pro-Trump super PAC in 2024.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Isaac_Perlmutter", "title": "Isaac Perlmutter — Wikipedia" },
+        { "url": "https://www.nytimes.com/2024/04/11/us/politics/trump-super-pac.html", "title": "New Trump Super PAC Says It Has $27 Million After Its First Major Event — The New York Times" }
+      ]
+    }
+  ],
+  "current_role": "Investor; former chairman and CEO of Marvel Entertainment",
+  "summary": "Ike Perlmutter built Toy Biz into Marvel and ran Marvel Entertainment until Disney bought it. A friend of Donald Trump, he informally steered the Department of Veterans Affairs in Trump's first term, and in 2024 he and his wife gave $10 million to Right for America, the pro-Trump super PAC led by Sergio Gor.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Isaac_Perlmutter", "title": "Isaac Perlmutter — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1993,
+      "end_year": 2023,
+      "role": "Chairman and CEO (later chairman of Marvel Entertainment under Disney)",
+      "org": "Marvel",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Isaac_Perlmutter", "title": "Isaac Perlmutter — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "friend",
+      "description": "A Mar-a-Lago friend who informally oversaw the Department of Veterans Affairs in Trump's first term.",
+      "start_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Isaac_Perlmutter", "title": "Isaac Perlmutter — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Sergio Gor",
+      "slug": "sergio-gor",
+      "relationship_type": "funded_by",
+      "description": "Gave $10 million to Right for America, the pro-Trump super PAC led by Gor.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.nytimes.com/2024/04/11/us/politics/trump-super-pac.html", "title": "New Trump Super PAC Says It Has $27 Million After Its First Major Event — The New York Times" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

@@ -243,6 +243,17 @@
         { "url": "https://www.nasa.gov/news-release/nasa-energy-department-advance-new-era-of-nuclear-powered-exploration/", "title": "NASA, Energy Department advance new era of nuclear-powered exploration — NASA" },
         { "url": "https://en.wikipedia.org/wiki/Jared_Isaacman", "title": "Jared Isaacman — Wikipedia" }
       ]
+    },
+    {
+      "name": "Harold Hamm",
+      "slug": "harold-hamm",
+      "relationship_type": "ally",
+      "description": "Has close ties to oilman and Trump fundraiser Harold Hamm.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://heated.world/p/you-already-know-elon-musk-you-need", "title": "You already know Elon Musk. You need to know Harold Hamm. — Heated World" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL.",

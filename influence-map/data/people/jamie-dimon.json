@@ -1,0 +1,65 @@
+{
+  "name": "Jamie Dimon",
+  "aliases": ["James Dimon"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Calls himself \"barely a Democrat\"; endorsed neither Trump nor Harris in 2024 and has worked with administrations of both parties.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamie_Dimon", "title": "Jamie Dimon — Wikipedia" },
+        { "url": "https://www.foxbusiness.com/politics/jpmorgans-jamie-dimon-what-next-us-president-must-do", "title": "JPMorgan's Jamie Dimon lays out what next US president 'must' do — FOXBusiness" }
+      ]
+    }
+  ],
+  "current_role": "Chairman and CEO of JPMorgan Chase (CEO since 2005)",
+  "summary": "Jamie Dimon, a protégé of Sandy Weill, has run JPMorgan Chase, the largest U.S. bank, since 2005. Wall Street's most prominent voice in Washington, he has had close ties to Obama White House figures such as Rahm Emanuel, endorsed neither candidate in 2024, and was urged by Bill Ackman to run for president in 2023.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jamie_Dimon", "title": "Jamie Dimon — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2005,
+      "end_year": null,
+      "role": "CEO; chairman since 2006",
+      "org": "JPMorgan Chase",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamie_Dimon", "title": "Jamie Dimon — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Bill Ackman",
+      "slug": "bill-ackman",
+      "relationship_type": "ally",
+      "description": "Ackman urged Dimon to run for president in 2023.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.cnn.com/2023/05/31/economy/jamie-dimon-politics/index.html", "title": "JPMorgan Chase CEO Jamie Dimon hints at future in politics {{! — CNN" },
+        { "url": "https://www.axios.com/2023/05/31/wall-street-boosts-jamie-dimon-presidential-run", "title": "Wall Street boosts Jamie Dimon presidential run — Axios" }
+      ]
+    },
+    {
+      "name": "Rahm Emanuel",
+      "slug": "rahm-emanuel",
+      "relationship_type": "ally",
+      "description": "Had close ties to Obama White House figures including chief of staff Emanuel.",
+      "start_year": 2009,
+      "end_year": 2010,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamie_Dimon", "title": "Jamie Dimon — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}
