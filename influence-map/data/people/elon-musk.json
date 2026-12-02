@@ -764,6 +764,42 @@
         { "url": "https://www.wsj.com/politics/policy/trump-administration-special-government-employees-75b2b6e5", "title": "The Trump Staffers Who Get Paid by Private Clients — The Wall Street Journal" },
         { "url": "https://subscriber.politicopro.com/article/eenews/2024/12/23/trump-names-picks-for-doge-workforce-management-posts-00195900", "title": "Trump names picks for DOGE, workforce management posts — Politico Pro" }
       ]
+    },
+    {
+      "name": "Peter Navarro",
+      "slug": "peter-navarro",
+      "relationship_type": "enemy",
+      "description": "Publicly attacked trade adviser Peter Navarro over the April 2025 tariffs.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Navarro", "title": "Peter Navarro — Wikipedia" },
+        { "url": "https://www.theguardian.com/us-news/2025/apr/21/peter-navarro-the-economist-who-has-outsmarted-elon-musk-and-has-the-ear-of-donald-trump", "title": "Peter Navarro: the economist who has outsmarted Elon Musk and has the ear of Donald Trump — The Guardian" }
+      ]
+    },
+    {
+      "name": "Sriram Krishnan",
+      "slug": "sriram-krishnan",
+      "relationship_type": "ally",
+      "description": "Sriram Krishnan was among the confidants who helped him take control of Twitter in 2022.",
+      "start_year": 2022,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sriram_Krishnan", "title": "Sriram Krishnan — Wikipedia" },
+        { "url": "https://www.nytimes.com/2022/10/31/technology/elon-musk-twitter-control.html", "title": "Elon Musk, Plus a Circle of Confidants, Tightens Control Over Twitter — The New York Times" }
+      ]
+    },
+    {
+      "name": "Brendan Carr",
+      "slug": "brendan-carr",
+      "relationship_type": "ally",
+      "description": "Privately backed Brendan Carr for FCC chair, per The New York Times.",
+      "start_year": 2024,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+      ]
     }
   ],
   "source_conflicts": [

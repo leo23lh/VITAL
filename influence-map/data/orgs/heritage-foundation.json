@@ -109,6 +109,30 @@
         { "url": "https://en.wikipedia.org/wiki/Tom_Homan", "title": "Tom Homan — Wikipedia" },
         { "url": "https://www.heritage.org/node/24951773", "title": "Heritage Foundation welcomes Tom Homan as new visiting fellow — The Heritage Foundation" }
       ]
+    },
+    {
+      "name": "Peter Navarro",
+      "slug": "peter-navarro",
+      "relationship_type": "ally",
+      "description": "Peter Navarro co-wrote the trade chapter of the Project 2025 \"Mandate for Leadership\".",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://static.project2025.org/2025_MandateForLeadership_FULL.pdf", "title": "Mandate for Leadership: The Conservative Promise — The Heritage Foundation" }
+      ]
+    },
+    {
+      "name": "Brendan Carr",
+      "slug": "brendan-carr",
+      "relationship_type": "ally",
+      "description": "Brendan Carr wrote the FCC section of the Project 2025 \"Mandate for Leadership\".",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files, plus Wikipedia, FactCheck.org and news reporting. Most news pages could not be opened in the research sandbox, so facts were confirmed with web searches tied to each cited URL.",

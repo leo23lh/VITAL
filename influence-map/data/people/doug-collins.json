@@ -122,6 +122,19 @@
         { "url": "https://www.va.gov/vapubs/viewPublication.asp?Pub_ID=1736", "title": "Memorandum from the Secretary of Veterans Affairs, July 9, 2026 — VA" },
         { "url": "https://federalnewsnetwork.com/veterans-affairs/2026/07/vas-top-healthcare-official-is-stepping-down/", "title": "VA’s top healthcare official is stepping down — Federal News Network (July 2026)" }
       ]
+    },
+    {
+      "name": "Kelly Loeffler",
+      "slug": "kelly-loeffler",
+      "relationship_type": "rival",
+      "description": "Lost out to Kelly Loeffler for Georgia's Senate appointment in 2019 and ran against her in 2020.",
+      "start_year": 2019,
+      "end_year": 2020,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.ajc.com/blog/politics/georgia-senate-high-profile-executive-raises-her-hand-for-isakson-job/2J2lFgwRvGjzwZDIpuDKrO/", "title": "Georgia Senate: A high-profile executive raises her hand for Isakson's job — The Atlanta Journal-Constitution" },
+        { "url": "https://www.ajc.com/blog/politics/georgia-governor-recently-met-with-trump-over-senate-pick/MEyBIlZE5lLZy8pDxXLmtK/#", "title": "In secretive trip, Georgia governor tried to sell Trump on Senate pick — The Atlanta Journal-Constitution" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL.",

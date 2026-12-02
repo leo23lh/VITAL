@@ -1,0 +1,123 @@
+{
+  "name": "Sriram Krishnan",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race", "tech-right"],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "No party role; served as Trump's senior White House AI policy adviser (2025–2026) after helping Elon Musk at Twitter.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sriram_Krishnan", "title": "Sriram Krishnan — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Venture capitalist; Trump's senior White House AI policy adviser January 2025 – June 2026",
+  "summary": "Sriram Krishnan held product roles at Microsoft, Facebook, Snap and Twitter, was a general partner at Andreessen Horowitz (2021–2024) and helped Elon Musk after his 2022 Twitter takeover. As senior White House AI policy adviser he co-wrote the 2025 AI Action Plan; he left in June 2026 to start a new AI initiative.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Sriram_Krishnan", "title": "Sriram Krishnan — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2021,
+      "end_year": 2024,
+      "role": "General partner",
+      "org": "Andreessen Horowitz",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sriram_Krishnan", "title": "Sriram Krishnan — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2026,
+      "role": "Senior White House Policy Advisor on AI",
+      "org": "White House Office of Science and Technology Policy",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sriram_Krishnan", "title": "Sriram Krishnan — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Marc Andreessen",
+      "slug": "marc-andreessen",
+      "relationship_type": "employer",
+      "description": "General partner at Andreessen Horowitz (2021–2024), where he opened its first international office.",
+      "start_year": 2021,
+      "end_year": 2024,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sriram_Krishnan", "title": "Sriram Krishnan — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "ally",
+      "description": "Part of the circle of confidants who helped Musk take control of Twitter in 2022.",
+      "start_year": 2022,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sriram_Krishnan", "title": "Sriram Krishnan — Wikipedia" },
+        { "url": "https://www.nytimes.com/2022/10/31/technology/elon-musk-twitter-control.html", "title": "Elon Musk, Plus a Circle of Confidants, Tightens Control Over Twitter — The New York Times" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Senior White House AI policy adviser from January 2025 to June 2026.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sriram_Krishnan", "title": "Sriram Krishnan — Wikipedia" }
+      ]
+    },
+    {
+      "name": "David Sacks",
+      "slug": "david-sacks",
+      "relationship_type": "colleague",
+      "description": "Worked with AI czar Sacks and co-wrote the 2025 AI Action Plan.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2025-07-23/white-house-unveils-sweeping-ai-action-plan-to-boost-development", "title": "White House Unveils AI Policy Vision to Spur US Development" },
+        { "url": "https://www.ainvest.com/news/trump-unveils-ai-action-plan-executive-orders-bias-free-chatbot-mandate-2507/", "title": "Trump Unveils AI 'Action Plan' with Executive Orders and Bias-Free Chatbot Mandate — Ainvest" }
+      ]
+    },
+    {
+      "name": "Michael Kratsios",
+      "slug": "michael-kratsios",
+      "relationship_type": "colleague",
+      "description": "Co-wrote the 2025 AI Action Plan with OSTP director Kratsios.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2025-07-23/white-house-unveils-sweeping-ai-action-plan-to-boost-development", "title": "White House Unveils AI Policy Vision to Spur US Development" },
+        { "url": "https://www.ainvest.com/news/trump-unveils-ai-action-plan-executive-orders-bias-free-chatbot-mandate-2507/", "title": "Trump Unveils AI 'Action Plan' with Executive Orders and Bias-Free Chatbot Mandate — Ainvest" }
+      ]
+    },
+    {
+      "name": "Ro Khanna",
+      "slug": "ro-khanna",
+      "relationship_type": "ally",
+      "description": "Khanna defended him as an example of \"American exceptionalism\" during the December 2024 H-1B fight.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://economictimes.indiatimes.com/news/international/world-news/ro-khanna-defends-indian-origin-sriram-krishnans-appointment-as-trumps-ai-advisor-calls-it-american-exceptionalism/articleshow/116649611.cms?from=mdr", "title": "Ro Khanna defends Indian-origin Sriram Krishnan's appointment as Trump's AI advisor; calls it 'American exceptionalism' — The Economic Times" },
+        { "url": "https://www.theguardian.com/us-news/2024/dec/27/trump-elon-musk-sriram-krishnan", "title": "Maga v Musk: Trump camp divided in bitter fight over immigration policy — The Guardian" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

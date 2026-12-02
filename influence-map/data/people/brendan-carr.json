@@ -1,0 +1,116 @@
+{
+  "name": "Brendan Carr",
+  "aliases": ["Brendan Thomas Carr"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican FCC commissioner named chair by Trump; wrote Project 2025's FCC chapter.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Chair, Federal Communications Commission",
+    "unit": "agencies",
+    "rank": 1,
+    "reports_to": "donald-trump",
+    "since": "2025-01",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+    ]
+  },
+  "current_role": "Chair of the Federal Communications Commission (since January 2025)",
+  "summary": "Brendan Carr, an FCC commissioner since 2017 and its former general counsel, wrote the FCC chapter of Project 2025 and became chair in January 2025. He has used the agency's power over broadcast licenses and mergers against networks Trump attacks, including pressing ABC over Jimmy Kimmel's remarks after Charlie Kirk's assassination, which drew a \"mafia tactics\" rebuke from Ted Cruz.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2017,
+      "end_year": null,
+      "role": "Commissioner",
+      "org": "Federal Communications Commission",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Chair",
+      "org": "Federal Communications Commission",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump nominated him to the FCC in 2017 and named him chair in January 2025.",
+      "start_year": 2017,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Heritage Foundation",
+      "slug": "heritage-foundation",
+      "relationship_type": "ally",
+      "description": "Wrote the FCC section of Heritage's Project 2025 \"Mandate for Leadership\".",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "enemy",
+      "description": "Cruz, chair of the Senate Commerce Committee, likened Carr's threats against ABC over Kimmel to mafia tactics.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "ally",
+      "description": "Musk, with whom he had a good relationship, privately backed him for FCC chair, per The New York Times.",
+      "start_year": 2024,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+      ]
+    },
+    {
+      "name": "James Talarico",
+      "slug": "james-talarico",
+      "relationship_type": "enemy",
+      "description": "Opened an investigation into ABC's \"The View\" after it interviewed Talarico, then a Texas Senate candidate.",
+      "start_year": 2026,
+      "end_year": null,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

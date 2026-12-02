@@ -375,6 +375,31 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SACKS%2C+DAVID&committee_id=C00841148&two_year_transaction_period=2024", "title": "FEC receipts: SACKS, DAVID to Great American Comeback" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SACKS%2C+DAVID&committee_id=C00841155&two_year_transaction_period=2024", "title": "FEC receipts: SACKS, DAVID to Team Desantis 2024" }
       ]
+    },
+    {
+      "name": "Michael Kratsios",
+      "slug": "michael-kratsios",
+      "relationship_type": "colleague",
+      "description": "Co-authored the 2025 American AI Action Plan with Michael Kratsios.",
+      "start_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2025-07-23/white-house-unveils-sweeping-ai-action-plan-to-boost-development", "title": "White House Unveils AI Policy Vision to Spur US Development" },
+        { "url": "https://www.ainvest.com/news/trump-unveils-ai-action-plan-executive-orders-bias-free-chatbot-mandate-2507/", "title": "Trump Unveils AI 'Action Plan' with Executive Orders and Bias-Free Chatbot Mandate — Ainvest" }
+      ]
+    },
+    {
+      "name": "Sriram Krishnan",
+      "slug": "sriram-krishnan",
+      "relationship_type": "colleague",
+      "description": "Worked with Sriram Krishnan in the White House and co-wrote the 2025 AI Action Plan.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2025-07-23/white-house-unveils-sweeping-ai-action-plan-to-boost-development", "title": "White House Unveils AI Policy Vision to Spur US Development" },
+        { "url": "https://www.ainvest.com/news/trump-unveils-ai-action-plan-executive-orders-bias-free-chatbot-mandate-2507/", "title": "Trump Unveils AI 'Action Plan' with Executive Orders and Bias-Free Chatbot Mandate — Ainvest" }
+      ]
     }
   ],
   "source_conflicts": [

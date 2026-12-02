@@ -262,6 +262,20 @@
       "sources": [
         { "url": "https://subscriber.politicopro.com/article/2024/11/former-pence-comms-director-leading-hhs-comms-for-kennedy-00191015", "title": "Former Pence comms director leading HHS comms for Kennedy — Politico Pro" }
       ]
+    },
+    {
+      "name": "Marty Makary",
+      "slug": "marty-makary",
+      "relationship_type": "employee",
+      "description": "FDA commissioner Marty Makary served under him until resigning in May 2026.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Marty_Makary", "title": "Marty Makary — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/05/12/us/politics/trump-fires-fda-commissioner-makary.html", "title": "F.D.A. Commissioner Marty Makary Resigns After Weeks of Pressure — The New York Times" },
+        { "url": "https://www.nbcnews.com/health/health-news/fda-chief-resign-trump-fight-fruit-flavored-vape-rfk-jr-rcna345200", "title": "Fight over fruit-flavored vapes pushed FDA chief to resign — NBC News" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL.",

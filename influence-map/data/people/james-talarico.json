@@ -102,6 +102,18 @@
       "sources": [
         { "url": "https://www.texastribune.org/2026/09/04/elon-musk-ken-paxton-super-pac-spending-texas-senate-race/", "title": "Elon Musk's super PAC starts spending to boost Ken Paxton — Texas Tribune" }
       ]
+    },
+    {
+      "name": "Brendan Carr",
+      "slug": "brendan-carr",
+      "relationship_type": "enemy",
+      "description": "The FCC under Brendan Carr investigated ABC's \"The View\" after it interviewed Talarico.",
+      "start_year": 2026,
+      "end_year": null,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brendan_Carr", "title": "Brendan Carr — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL.",

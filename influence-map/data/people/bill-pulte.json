@@ -1,0 +1,138 @@
+{
+  "name": "Bill Pulte",
+  "aliases": ["William John Pulte"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Trump appointee who has sent mortgage-fraud referrals against Trump's political opponents.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Director, Federal Housing Finance Agency; chairman of Fannie Mae and Freddie Mac",
+    "unit": "agencies",
+    "rank": 1,
+    "reports_to": "donald-trump",
+    "since": "2025-03",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
+    ]
+  },
+  "current_role": "Director of the Federal Housing Finance Agency and chairman of Fannie Mae and Freddie Mac (since March 2025); acting DNI June–August 2026",
+  "summary": "Bill Pulte, grandson of the founder of homebuilder PulteGroup, ran a private equity firm before Trump put him in charge of the Federal Housing Finance Agency and Fannie Mae and Freddie Mac in 2025. He sent criminal mortgage-fraud referrals against Trump opponents including Letitia James, Adam Schiff, Fed governor Lisa Cook and Fed chair Jerome Powell, working with the Justice Department's \"weaponization\" chief Ed Martin, and reviewed Attorney General Todd Blanche's mortgage records during a clash between them. He was also acting Director of National Intelligence from June to August 2026.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2011,
+      "end_year": 2025,
+      "role": "Founder",
+      "org": "Pulte Capital",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Director",
+      "org": "Federal Housing Finance Agency",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": 2026,
+      "role": "Acting Director of National Intelligence",
+      "org": "Office of the Director of National Intelligence",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's FHFA director since March 2025 and acting DNI in mid-2026.",
+      "start_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Tulsi Gabbard",
+      "slug": "tulsi-gabbard",
+      "relationship_type": "colleague",
+      "description": "Became acting DNI when Gabbard left in June 2026.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jay Clayton",
+      "slug": "jay-clayton",
+      "relationship_type": "colleague",
+      "description": "Clayton succeeded him as Director of National Intelligence in August 2026.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Todd Blanche",
+      "slug": "todd-blanche",
+      "relationship_type": "enemy",
+      "description": "Reviewed Blanche's mortgage records while the two clashed over inquiries into Trump's rivals, per The Wall Street Journal.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.wsj.com/politics/policy/bill-pulte-scrutinized-mortgages-of-trumps-political-rivalsand-todd-blanche-314e4ae3", "title": "Bill Pulte Scrutinized Mortgages of Trump's Political Rivals—and Todd Blanche — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Scott Bessent",
+      "slug": "scott-bessent",
+      "relationship_type": "colleague",
+      "description": "Both publicly warned that privatizing Fannie Mae and Freddie Mac could push up mortgage rates.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.wsj.com/finance/regulation/trumps-new-chief-embarks-on-shake-up-at-mortgage-giants-fannie-mae-and-freddie-mac-1ccc0e29", "title": "Trump's Housing Chief Embarks on Shake-Up at Mortgage Giants Fannie Mae and Freddie Mac — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Adam Schiff",
+      "slug": "adam-schiff",
+      "relationship_type": "enemy",
+      "description": "As FHFA director, Pulte sent a criminal referral in May 2025 alleging Schiff claimed two primary residences on mortgage applications; Schiff denies wrongdoing.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://news.inman.com/2025/07/15/trump-adminstration-accuses-another-political-opponent-of-mortgage-fraud-adam-schiff/", "title": "Trump administration accuses another political opponent of mortgage fraud: Adam Schiff — Inman" },
+        { "url": "https://san.com/cc/sen-adam-schiff-under-investigation-for-alleged-mortgage-fraud-report/", "title": "Sen. Adam Schiff under investigation for alleged mortgage fraud — Straight Arrow News" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}
