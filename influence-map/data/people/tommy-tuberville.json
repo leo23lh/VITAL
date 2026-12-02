@@ -1,0 +1,125 @@
+{
+  "name": "Tommy Tuberville",
+  "aliases": ["Thomas Hawley Tuberville"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican senator from Alabama (2021–2027) and Alabama governor-elect; a Trump ally.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville", "title": "Tommy Tuberville — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senator (R-AL) until January 2027; governor-elect of Alabama (takes office January 18, 2027)",
+    "unit": "senate",
+    "rank": 4,
+    "since": "2021-01",
+    "verified": "2026-12-02",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville", "title": "Tommy Tuberville — Wikipedia" }
+    ]
+  },
+  "current_role": "Governor-elect of Alabama (takes office January 2027); U.S. Senator from Alabama since 2021",
+  "summary": "Tommy Tuberville, a former Auburn head football coach, won Alabama's Senate seat in 2020 after beating Jeff Sessions in the Republican runoff with Trump's endorsement. A Trump ally, he objected to counting 2020 electoral votes and drew bipartisan condemnation in 2025 for anti-Muslim remarks. He won the 2026 race for Alabama governor and takes office in January 2027.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville", "title": "Tommy Tuberville — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1999,
+      "end_year": 2008,
+      "role": "Head football coach",
+      "org": "Auburn University",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville", "title": "Tommy Tuberville — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": 2027,
+      "role": "U.S. Senator (Alabama)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville", "title": "Tommy Tuberville — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2027,
+      "end_year": null,
+      "role": "Governor (elected 2026)",
+      "org": "State of Alabama",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville", "title": "Tommy Tuberville — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Trump endorsed him over Jeff Sessions in 2020; he established himself as a Trump ally and objected to counting 2020 electoral votes.",
+      "start_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville", "title": "Tommy Tuberville — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jeff Sessions",
+      "slug": "jeff-sessions",
+      "relationship_type": "rival",
+      "description": "Beat Sessions about 61% to 39% in the July 2020 Republican Senate runoff.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville", "title": "Tommy Tuberville — Wikipedia" },
+        { "url": "https://www.usatoday.com/story/news/politics/elections/2020/07/14/tommy-tuberville-defeats-jeff-sessions-alabama-gop-senate-runoff-results/5440395002/", "title": "Tommy Tuberville defeats Jeff Sessions in Alabama Republican Senate runoff — USA Today" }
+      ]
+    },
+    {
+      "name": "Zohran Mamdani",
+      "slug": "zohran-mamdani",
+      "relationship_type": "enemy",
+      "description": "After Mamdani won the New York mayoralty, Tuberville said \"We lost New York.\"",
+      "start_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nydailynews.com/2025/11/07/alabama-senator-tommy-tuberville-predicts-muslims-takeover-new-york-city/", "title": "Alabama senator claims NYC will be 'completely Muslim in 3-4 years' — New York Daily News" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "enemy",
+      "description": "Schumer called his December 2025 post about Muslims an \"outrageous, disgusting display of Islamophobia\".",
+      "start_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://1819news.com/news/item/tuberville-on-suspected-brown-university-shooter-the-islamic-death-cult-is-incompatible-with-america", "title": "Tuberville on suspected Brown University shooter: 'The Islamic Death Cult is INCOMPATIBLE with America' — 1819 News" },
+        { "url": "https://www.washingtonpost.com/politics/2025/12/15/republicans-muslim-mass-expulsions/", "title": "Some Republican lawmakers call for mass expulsion of American Muslims — Washington Post" }
+      ]
+    },
+    {
+      "name": "Abdul El-Sayed",
+      "slug": "abdul-el-sayed",
+      "relationship_type": "enemy",
+      "description": "Attacked El-Sayed after he won Michigan's 2026 Democratic Senate nomination.",
+      "start_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.cnn.com/2026/08/06/politics/abdul-el-sayed-islamophobia-republicans", "title": "The GOP's ugly response to Abdul El-Sayed — CNN" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

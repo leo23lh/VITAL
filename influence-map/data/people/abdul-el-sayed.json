@@ -130,6 +130,17 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Gretchen_Whitmer", "title": "Gretchen Whitmer — Wikipedia" }
       ]
+    },
+    {
+      "name": "Tommy Tuberville",
+      "slug": "tommy-tuberville",
+      "relationship_type": "enemy",
+      "description": "Was attacked by Tommy Tuberville after winning Michigan's 2026 Democratic Senate nomination.",
+      "start_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.cnn.com/2026/08/06/politics/abdul-el-sayed-islamophobia-republicans", "title": "The GOP's ugly response to Abdul El-Sayed — CNN" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL.",

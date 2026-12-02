@@ -256,6 +256,31 @@
         { "url": "https://www.reuters.com/article/us-usa-election-sanders-gabbard-idUSMTZSAPEC2S9JDNKG", "title": "Congresswoman quits Democratic National Committee, endorses Bernie Sanders — Reuters" },
         { "url": "https://www.politico.com/story/2016/02/tulsi-gabbard-backs-sanders-219928", "title": "Tulsi Gabbard backs Sanders — Politico" }
       ]
+    },
+    {
+      "name": "Mike Lee",
+      "slug": "mike-lee",
+      "relationship_type": "colleague",
+      "description": "Co-sponsored the Yemen war-powers resolution with Mike Lee.",
+      "start_year": 2018,
+      "end_year": 2019,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://thehill.com/policy/defense/418765-senate-advances-yemen-resolution-in-rebuke-to-trump/", "title": "Senate advances Yemen resolution in rebuke to Trump — The Hill" }
+      ]
+    },
+    {
+      "name": "John Fetterman",
+      "slug": "john-fetterman",
+      "relationship_type": "ally",
+      "description": "Endorsed John Fetterman's 2022 Senate run.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/lifestyle/style/the-ballad-of-big-john-fetterman-democrats-yearned-for-a-folk-hero-but-will-they-vote-for-one/2018/06/18/d63d9cac-6a62-11e8-bf8c-f9ed2e672adf_story.html", "title": "The ballad of Big John Fetterman: Democrats yearned for a folk hero. But will they vote for one? — The Washington Post" },
+        { "url": "http://www.post-gazette.com/news/state/2017/11/14/Braddock-Mayor-John-Fetterman-announces-plans-run-lieutenant-governor-democratic-primary-pennsylvania/stories/201711140085", "title": "Braddock Mayor John Fetterman, cargo shorts and all, is aiming for the suit-and-tie job of Lt. Gov. — Pittsburgh Post-Gazette" }
+      ]
     }
   ],
   "affiliations": [],

@@ -1,0 +1,82 @@
+{
+  "name": "John Roberts",
+  "aliases": ["John Glover Roberts Jr."],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Appointed by George W. Bush; described as a moderate conservative and institutionalist on the Court.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Roberts", "title": "John Roberts — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Chief Justice of the United States (since 2005)",
+  "summary": "John Roberts, a former Reagan White House lawyer and deputy solicitor general, has been chief justice since 2005. Usually described as an institutionalist with a moderate conservative philosophy, he has presided over the Court's shift to the right, wrote the 2024 presidential-immunity decision and presided over Trump's first impeachment trial.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/John_Roberts", "title": "John Roberts — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2003,
+      "end_year": 2005,
+      "role": "Judge",
+      "org": "U.S. Court of Appeals for the D.C. Circuit",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Roberts", "title": "John Roberts — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2005,
+      "end_year": null,
+      "role": "Chief Justice",
+      "org": "Supreme Court of the United States",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Roberts", "title": "John Roberts — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Samuel Alito",
+      "slug": "samuel-alito",
+      "relationship_type": "colleague",
+      "description": "Fellow Bush appointee; early in his tenure his votes aligned most closely with Alito's.",
+      "start_year": 2006,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.nytimes.com/interactive/2014/06/24/upshot/24up-scotus-agreement-rates.html?abt=0002&abg=0", "title": "Which Supreme Court Justices Vote Together Most and Least Often — The New York Times" },
+        { "url": "https://www.scotusblog.com/2019/04/empirical-scotus-is-kavanaugh-as-conservative-as-expected/", "title": "Empirical SCOTUS: Is Kavanaugh as conservative as expected? — SCOTUSblog" }
+      ]
+    },
+    {
+      "name": "Clarence Thomas",
+      "slug": "clarence-thomas",
+      "relationship_type": "colleague",
+      "description": "Colleague on the Supreme Court since 2005.",
+      "start_year": 2005,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Roberts", "title": "John Roberts — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Brett Kavanaugh",
+      "slug": "brett-kavanaugh",
+      "relationship_type": "colleague",
+      "description": "His voting pattern has come to resemble Kavanaugh's.",
+      "start_year": 2018,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.scotusblog.com/2019/04/empirical-scotus-is-kavanaugh-as-conservative-as-expected/", "title": "Empirical SCOTUS: Is Kavanaugh as conservative as expected? — SCOTUSblog" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

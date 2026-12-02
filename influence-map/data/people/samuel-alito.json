@@ -1,0 +1,113 @@
+{
+  "name": "Samuel Alito",
+  "aliases": ["Samuel Anthony Alito Jr."],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Conservative justice appointed by George W. Bush.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Samuel_Alito", "title": "Samuel Alito — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Associate Justice of the Supreme Court (since 2006)",
+  "summary": "Samuel Alito, a former U.S. attorney for New Jersey and Third Circuit judge, joined the Supreme Court in 2006 and wrote the 2022 Dobbs decision overturning Roe v. Wade. He has faced ethics criticism over an undisclosed 2008 Alaska fishing trip with billionaire Paul Singer and flags flown at his homes, which led Democrats to seek his recusal from January 6 cases.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Samuel_Alito", "title": "Samuel Alito — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1987,
+      "end_year": 1990,
+      "role": "U.S. Attorney for the District of New Jersey",
+      "org": "U.S. Department of Justice",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Samuel_Alito", "title": "Samuel Alito — Wikipedia" }
+      ]
+    },
+    {
+      "year": 1990,
+      "end_year": 2006,
+      "role": "Judge",
+      "org": "U.S. Court of Appeals for the Third Circuit",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Samuel_Alito", "title": "Samuel Alito — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2006,
+      "end_year": null,
+      "role": "Associate Justice",
+      "org": "Supreme Court of the United States",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Samuel_Alito", "title": "Samuel Alito — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Mike Lee",
+      "slug": "mike-lee",
+      "relationship_type": "employee",
+      "description": "Lee clerked for him on the Third Circuit.",
+      "start_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Lee", "title": "Mike Lee — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Paul Singer",
+      "slug": "paul-singer",
+      "relationship_type": "friend",
+      "description": "ProPublica reported in 2023 on an undisclosed 2008 Alaska fishing trip Alito took with Singer, whose interests later came before the Court.",
+      "start_year": 2008,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court", "title": "Justice Samuel Alito Took Luxury Fishing Vacation With GOP Billionaire Who Later Had Cases Before the Court — ProPublica" }
+      ]
+    },
+    {
+      "name": "Dick Durbin",
+      "slug": "dick-durbin",
+      "relationship_type": "enemy",
+      "description": "As Judiciary chair, Durbin asked him to recuse from January 6 and 2020 election cases over a flag flown at his home.",
+      "start_year": 2024,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://thehill.com/homenews/senate/4670536-durbin-calls-for-alito-recusal-from-jan-6-cases-over-upside-down-flag-flew-at-his-home/", "title": "Durbin calls for Alito recusal from Jan. 6 cases over upside-down flag that flew at his home — [[The Hill (magazine)" }
+      ]
+    },
+    {
+      "name": "John Roberts",
+      "slug": "john-roberts",
+      "relationship_type": "colleague",
+      "description": "Fellow Bush appointee; early in his tenure his votes aligned most closely with Alito's.",
+      "start_year": 2006,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.nytimes.com/interactive/2014/06/24/upshot/24up-scotus-agreement-rates.html?abt=0002&abg=0", "title": "Which Supreme Court Justices Vote Together Most and Least Often — The New York Times" },
+        { "url": "https://www.scotusblog.com/2019/04/empirical-scotus-is-kavanaugh-as-conservative-as-expected/", "title": "Empirical SCOTUS: Is Kavanaugh as conservative as expected? — SCOTUSblog" }
+      ]
+    },
+    {
+      "name": "Clarence Thomas",
+      "slug": "clarence-thomas",
+      "relationship_type": "colleague",
+      "description": "Fellow conservative on the Court since 2006.",
+      "start_year": 2006,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Clarence_Thomas", "title": "Clarence Thomas — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

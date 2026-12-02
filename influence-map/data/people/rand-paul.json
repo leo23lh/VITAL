@@ -142,6 +142,18 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
       ]
+    },
+    {
+      "name": "Mike Lee",
+      "slug": "mike-lee",
+      "relationship_type": "ally",
+      "description": "Libertarian-leaning ally of Mike Lee; they jointly blocked a 2019 9/11 fund bill.",
+      "start_year": 2011,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/nation/2019/07/18/jon-stewart-rand-paul-mike-lee-victims-fund-delay/", "title": "Jon Stewart accuses Rand Paul of 'fiscal responsibility virtue signaling' in stalling 9/11 victims funding — The Washington Post" },
+        { "url": "https://www.newsweek.com/9-11-victim-fund-rand-paul-mike-lee-mitch-mcconnell-1449848", "title": "Two Republicans Blocked 9/11 Victims Funding Because They Say It Would Cost Too Much — Newsweek" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API.",

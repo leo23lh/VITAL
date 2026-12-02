@@ -1,0 +1,123 @@
+{
+  "name": "Tim Scott",
+  "aliases": ["Timothy Eugene Scott"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican senator from South Carolina; chairs the National Republican Senatorial Committee.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Scott", "title": "Tim Scott — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senator (R-SC); chair, National Republican Senatorial Committee and Senate Banking Committee",
+    "unit": "senate",
+    "rank": 3,
+    "since": "2013-01",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Tim_Scott", "title": "Tim Scott — Wikipedia" }
+    ]
+  },
+  "current_role": "U.S. Senator from South Carolina (since 2013); chair of the NRSC and the Senate Banking Committee",
+  "summary": "Tim Scott has represented South Carolina in the Senate since 2013, the longest-serving Black senator in U.S. history. He ran for the 2024 Republican presidential nomination, with Larry Ellison as the dominant funder of an allied super PAC, then backed Trump. Since 2025 he chairs the Senate Banking Committee and the NRSC, the Senate Republicans' campaign arm; he became South Carolina's senior senator when Lindsey Graham died in July 2026.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Tim_Scott", "title": "Tim Scott — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2011,
+      "end_year": 2013,
+      "role": "U.S. Representative (South Carolina 1st district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Scott", "title": "Tim Scott — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2013,
+      "end_year": null,
+      "role": "U.S. Senator (South Carolina)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Scott", "title": "Tim Scott — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Chair",
+      "org": "National Republican Senatorial Committee",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Scott", "title": "Tim Scott — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Chair, Senate Banking Committee",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Scott", "title": "Tim Scott — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Lindsey Graham",
+      "slug": "lindsey-graham",
+      "relationship_type": "colleague",
+      "description": "South Carolina's two Republican senators until Graham's death in July 2026.",
+      "start_year": 2013,
+      "end_year": 2026,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Scott", "title": "Tim Scott — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Backed Trump after ending his own 2024 presidential run in November 2023; leads the Senate GOP campaign arm in Trump's second term.",
+      "start_year": 2024,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Scott", "title": "Tim Scott — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Elizabeth Warren",
+      "slug": "elizabeth-warren",
+      "relationship_type": "rival",
+      "description": "Warren is the ranking Democrat on the Banking Committee he chairs.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Scott", "title": "Tim Scott — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Larry Ellison",
+      "slug": "larry-ellison",
+      "relationship_type": "donor",
+      "description": "Ellison was the dominant funder of a super PAC aligned with Sen. Tim Scott, giving more than $25 million by early 2022 according to FEC records. CNBC reported in May 2023 that he planned up to $10 million more for Scott's presidential run, but the New York Times later reported he gave nothing after Scott launched his campaign.",
+      "start_year": 2021,
+      "end_year": 2023,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.aol.com/news/oracle-cofounder-larry-ellison-recently-141718439.html", "title": "Oracle cofounder Larry Ellison recently donated $15 million to a super PAC aligned with Sen. Tim Scott — Business Insider (via AOL)" },
+        { "url": "https://www.cnbc.com/2023/05/22/larry-ellison-tim-scott-presidential-campaign.html", "title": "Oracle's Larry Ellison gears up to spend millions to back Tim Scott's 2024 run — CNBC" },
+        { "url": "https://politicalwire.com/2023/11/14/super-pac-donations-never-materialized-for-tim-scott/", "title": "Super PAC donations never materialized for Tim Scott — Political Wire" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

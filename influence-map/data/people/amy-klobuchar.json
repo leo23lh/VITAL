@@ -140,6 +140,19 @@
         { "url": "https://en.wikipedia.org/wiki/Tim_Walz", "title": "Tim Walz — Wikipedia" },
         { "url": "https://en.wikipedia.org/wiki/Amy_Klobuchar", "title": "Amy Klobuchar — Wikipedia" }
       ]
+    },
+    {
+      "name": "Mike Lee",
+      "slug": "mike-lee",
+      "relationship_type": "enemy",
+      "description": "Condemned Senator Mike Lee's posts about the June 2025 shootings of Minnesota lawmakers.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://thehill.com/homenews/senate/5352566-sen-amy-klobuchar-condemns-sen-mike-lee/", "title": "Klobuchar condemns Mike Lee's posts about Minnesota suspect: 'This isn't funny' — The Hill" },
+        { "url": "https://www.washingtonpost.com/politics/2025/06/16/mike-lee-tina-smith-minnesota-shooting/", "title": "Senator confronts colleague for 'terrible' post on shooting — The Washington Post" }
+      ]
     }
   ],
   "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL.",

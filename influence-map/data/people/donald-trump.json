@@ -380,7 +380,8 @@
       "sources": [
         { "url": "https://www.npr.org/2020/07/15/891290828/former-attorney-general-jeff-sessions-loses-alabama-runoff-election", "title": "Former Attorney General Jeff Sessions Loses Alabama Runoff Election — NPR" },
         { "url": "https://alreporter.com/2020/03/11/analysis-trump-officially-endorses-tuberville-crushing-sessions", "title": "Trump officially endorses Tuberville — Alabama Political Reporter" },
-        { "url": "https://pbs.org/newshour/politics/sen-tommy-tuberville-wins-republican-nomination-for-alabama-governor", "title": "Sen. Tommy Tuberville wins Republican nomination for Alabama governor — PBS NewsHour (AP)" }
+        { "url": "https://pbs.org/newshour/politics/sen-tommy-tuberville-wins-republican-nomination-for-alabama-governor", "title": "Sen. Tommy Tuberville wins Republican nomination for Alabama governor — PBS NewsHour (AP)" },
+        { "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville", "title": "Tommy Tuberville — Wikipedia" }
       ]
     },
     {
@@ -2862,6 +2863,64 @@
       "confidence": 0.9,
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Elise_Stefanik", "title": "Elise Stefanik — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Tim Scott",
+      "slug": "tim-scott",
+      "relationship_type": "ally",
+      "description": "Tim Scott backed him after ending his own 2024 run.",
+      "start_year": 2024,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Scott", "title": "Tim Scott — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Rick Scott",
+      "slug": "rick-scott",
+      "relationship_type": "ally",
+      "description": "Rick Scott endorsed him in 2016 and has backed him since.",
+      "start_year": 2016,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.tampabay.com/florida-politics/buzz/2018/04/27/once-eager-to-tout-trump-friendship-rick-scott-now-plays-it-down/", "title": "Once eager to tout Trump friendship, Rick Scott now plays it down — Tampa Bay Times" }
+      ]
+    },
+    {
+      "name": "Mike Lee",
+      "slug": "mike-lee",
+      "relationship_type": "ally",
+      "description": "Mike Lee refused to back him in 2016 but became an ally.",
+      "start_year": 2017,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Lee", "title": "Mike Lee — Wikipedia" },
+        { "url": "https://www.nytimes.com/2022/04/15/us/politics/mike-lee-chip-roy-jan-6-texts.html", "title": "'Call Everyone Off': Texts to Meadows Trace Republicans' Alarm Before Jan. 6 — The New York Times" },
+        { "url": "https://www.cnn.com/2022/04/15/politics/mike-lee-chip-roy-text-messages-jan-6-mark-meadows-overturn-election/index.html", "title": "CNN Exclusive: 'We need ammo. We need fraud examples. We need it this weekend.' What the Meadows texts reveal about how two Trump congressional allies lobbied the White House to overturn the election. — CNN" }
+      ]
+    },
+    {
+      "name": "Susan Collins",
+      "slug": "susan-collins",
+      "relationship_type": "rival",
+      "description": "Susan Collins voted to convict him at his second impeachment trial.",
+      "start_year": 2021,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Susan_Collins", "title": "Susan Collins — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Lisa Murkowski",
+      "slug": "lisa-murkowski",
+      "relationship_type": "enemy",
+      "description": "Vowed to campaign against Lisa Murkowski and endorsed her 2022 challenger after she voted to convict him.",
+      "start_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" },
+        { "url": "https://www.alaskasnewssource.com/2021/06/18/she-is-maga-all-way-trump-endorses-kelly-tshibaka-race-against-sen-lisa-murkowski/", "title": "'She is MAGA all the way': Trump endorses Kelly Tshibaka in race against Sen. Lisa Murkowski — South Florida Sun-Sentinel" }
       ]
     }
   ],

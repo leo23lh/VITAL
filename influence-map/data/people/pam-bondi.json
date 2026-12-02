@@ -114,7 +114,8 @@
       "end_year": 2015,
       "confidence": 0.55,
       "sources": [
-        { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" }
+        { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Rick_Scott", "title": "Rick Scott — Wikipedia" }
       ],
       "name": "Rick Scott"
     },
@@ -140,6 +141,19 @@
       "confidence": 0.65,
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Ed_Martin_(Missouri_politician)", "title": "Ed Martin (Missouri politician) — Wikipedia" }
+      ]
+    },
+    {
+      "name": "John Fetterman",
+      "slug": "john-fetterman",
+      "relationship_type": "ally",
+      "description": "John Fetterman was the only Democrat to vote to confirm her.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.newsweek.com/john-fetterman-backlash-breaking-democratic-colleagues-2026348", "title": "John Fetterman faces backlash after breaking with Democratic colleagues — Newsweek" },
+        { "url": "https://www.cnn.com/2025/02/04/politics/pam-bondi-confirmed-attorney-general/", "title": "Senate votes to confirm Pam Bondi as attorney general — CNN" }
       ]
     }
   ],

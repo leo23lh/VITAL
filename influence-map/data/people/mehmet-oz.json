@@ -87,6 +87,18 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHWARZMAN%2C+STEPHEN&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: SCHWARZMAN, STEPHEN to Doctor Oz for Senate" }
       ]
+    },
+    {
+      "name": "John Fetterman",
+      "slug": "john-fetterman",
+      "relationship_type": "rival",
+      "description": "Lost the 2022 Pennsylvania Senate race to John Fetterman.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Fetterman", "title": "John Fetterman — Wikipedia" }
+      ]
     }
   ],
   "office": {

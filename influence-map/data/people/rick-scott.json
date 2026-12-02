@@ -1,0 +1,149 @@
+{
+  "name": "Rick Scott",
+  "aliases": ["Richard Lynn Scott", "Richard Lynn Myers"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican governor of Florida (2011–2019) and senator since 2019.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rick_Scott", "title": "Rick Scott — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senator (R-FL); chair, Senate Aging Committee",
+    "unit": "senate",
+    "rank": 4,
+    "since": "2019-01",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Rick_Scott", "title": "Rick Scott — Wikipedia" }
+    ]
+  },
+  "current_role": "U.S. Senator from Florida (since 2019); governor of Florida 2011–2019",
+  "summary": "Rick Scott built the Columbia/HCA hospital chain before serving two terms as Florida governor (2011–2019), with Susie Wiles running his first campaign. Elected to the Senate in 2018 with help from a Ken Griffin-funded super PAC, he chaired the NRSC (2021–2023), challenged Mitch McConnell for Senate Republican leader in 2022 and ran against John Thune in 2024.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Rick_Scott", "title": "Rick Scott — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1987,
+      "end_year": 1997,
+      "role": "Co-founder and CEO",
+      "org": "Columbia/HCA",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rick_Scott", "title": "Rick Scott — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2011,
+      "end_year": 2019,
+      "role": "Governor",
+      "org": "State of Florida",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rick_Scott", "title": "Rick Scott — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": null,
+      "role": "U.S. Senator (Florida)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rick_Scott", "title": "Rick Scott — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": 2023,
+      "role": "Chair",
+      "org": "National Republican Senatorial Committee",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rick_Scott", "title": "Rick Scott — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Mitch McConnell",
+      "slug": "mitch-mcconnell",
+      "relationship_type": "rival",
+      "description": "Challenged McConnell for Senate Republican leader in November 2022 and lost.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.politico.com/news/2022/11/16/senate-gop-reelects-mcconnell-as-leader-00067541", "title": "'Nothing to negotiate': McConnell crushes Scott's right-flank rebellion — Politico" }
+      ]
+    },
+    {
+      "name": "John Thune",
+      "slug": "john-thune",
+      "relationship_type": "rival",
+      "description": "Ran against Thune and John Cornyn to succeed McConnell as leader in November 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nbcnews.com/politics/congress/senate-republican-leader-election-trump-thune-cornyn-scott-rcna179180", "title": "Trump's victory scrambles a three-way race for Senate Republican leader — NBC News" },
+        { "url": "https://www.newsweek.com/rick-scott-replace-mitch-mcconnell-senate-gop-leader-race-1983273", "title": "Could Rick Scott Replace Mitch McConnell? Senate GOP Leader Race Heats Up — Newsweek" }
+      ]
+    },
+    {
+      "name": "Ken Griffin",
+      "slug": "ken-griffin",
+      "relationship_type": "funded_by",
+      "description": "Griffin gave at least $10 million to the super PAC backing Scott's 2018 Senate run.",
+      "start_year": 2018,
+      "end_year": 2018,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.politico.com/states/florida/story/2018/10/17/super-pac-backing-scotts-senate-effort-raises-7m-655366", "title": "Super PAC backing Scott's Senate effort raises $7M — Politico PRO" },
+        { "url": "https://floridapolitics.com/archives/265653-chicago-billionaire-ken-griffin-named-finance-director-for-rick-scotts-super-pac/", "title": "Chicago billionaire Ken Griffin named finance chair for Rick Scott's super PAC — Florida Politics" }
+      ]
+    },
+    {
+      "name": "Pam Bondi",
+      "slug": "pam-bondi",
+      "relationship_type": "colleague",
+      "description": "Bondi was Florida attorney general while he was governor.",
+      "start_year": 2011,
+      "end_year": 2015,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rick_Scott", "title": "Rick Scott — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Endorsed Trump after he won the 2016 Florida primary and has backed him since.",
+      "start_year": 2016,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.tampabay.com/florida-politics/buzz/2018/04/27/once-eager-to-tout-trump-friendship-rick-scott-now-plays-it-down/", "title": "Once eager to tout Trump friendship, Rick Scott now plays it down — Tampa Bay Times" }
+      ]
+    },
+    {
+      "name": "Susie Wiles",
+      "slug": "susie-wiles",
+      "relationship_type": "employee",
+      "description": "Wiles managed Scott's successful 2010 campaign for Florida governor, joining a week after he entered the race.",
+      "start_year": 2010,
+      "end_year": 2010,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rick_Scott", "title": "Rick Scott — Wikipedia" },
+        { "url": "https://www.pbs.org/newshour/show/who-is-susie-wiles-the-woman-behind-trumps-historic-return-to-the-oval-office", "title": "Who is Susie Wiles, the woman behind Trump's historic return to the Oval Office? — PBS NewsHour" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

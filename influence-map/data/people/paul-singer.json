@@ -264,6 +264,17 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SINGER%2C+PAUL&committee_id=C00775015&two_year_transaction_period=2026", "title": "FEC receipts: SINGER, PAUL to Schmitt for Senate" }
       ]
+    },
+    {
+      "name": "Samuel Alito",
+      "slug": "samuel-alito",
+      "relationship_type": "friend",
+      "description": "ProPublica reported in 2023 on an undisclosed 2008 Alaska fishing trip with Justice Alito.",
+      "start_year": 2008,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court", "title": "Justice Samuel Alito Took Luxury Fishing Vacation With GOP Billionaire Who Later Had Cases Before the Court — ProPublica" }
+      ]
     }
   ],
   "affiliations": [],

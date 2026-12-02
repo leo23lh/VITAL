@@ -1,0 +1,149 @@
+{
+  "name": "John Fetterman",
+  "aliases": ["John Karl Fetterman"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": 2022,
+      "basis": "Progressive Democrat as Braddock mayor and lieutenant governor; endorsed by Bernie Sanders.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Fetterman", "title": "John Fetterman — Wikipedia" }
+      ]
+    },
+    {
+      "value": -1,
+      "start_year": 2023,
+      "end_year": null,
+      "basis": "Democratic senator who breaks with his party: the only Democrat to vote for Pam Bondi, a strong backer of Israel, and reported in 2026 to court conservative media and seek Republican donors.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Fetterman", "title": "John Fetterman — Wikipedia" },
+        { "url": "https://www.newsweek.com/john-fetterman-backlash-breaking-democratic-colleagues-2026348", "title": "John Fetterman faces backlash after breaking with Democratic colleagues — Newsweek" },
+        { "url": "https://www.cnn.com/2025/02/04/politics/pam-bondi-confirmed-attorney-general/", "title": "Senate votes to confirm Pam Bondi as attorney general — CNN" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senator (D-PA)",
+    "unit": "senate",
+    "rank": 4,
+    "since": "2023-01",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/John_Fetterman", "title": "John Fetterman — Wikipedia" }
+    ]
+  },
+  "current_role": "U.S. Senator from Pennsylvania (since 2023)",
+  "summary": "John Fetterman was mayor of Braddock and Pennsylvania's lieutenant governor before beating Mehmet Oz for the Senate in 2022. Once a progressive favorite, he has broken with Democrats on Israel, immigration and Trump nominees, and in 2026 was reported to show little interest in the job beyond conservative media and Israel and to seek Republican donations.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/John_Fetterman", "title": "John Fetterman — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2006,
+      "end_year": 2019,
+      "role": "Mayor",
+      "org": "Braddock, Pennsylvania",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Fetterman", "title": "John Fetterman — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": 2023,
+      "role": "Lieutenant Governor",
+      "org": "Commonwealth of Pennsylvania",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Fetterman", "title": "John Fetterman — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": null,
+      "role": "U.S. Senator (Pennsylvania)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Fetterman", "title": "John Fetterman — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Mehmet Oz",
+      "slug": "mehmet-oz",
+      "relationship_type": "rival",
+      "description": "Beat Oz for Pennsylvania's open Senate seat in 2022 with 51% of the vote.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Fetterman", "title": "John Fetterman — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Bernie Sanders",
+      "slug": "bernie-sanders",
+      "relationship_type": "ally",
+      "description": "Sanders endorsed his 2022 Senate run.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/lifestyle/style/the-ballad-of-big-john-fetterman-democrats-yearned-for-a-folk-hero-but-will-they-vote-for-one/2018/06/18/d63d9cac-6a62-11e8-bf8c-f9ed2e672adf_story.html", "title": "The ballad of Big John Fetterman: Democrats yearned for a folk hero. But will they vote for one? — The Washington Post" },
+        { "url": "http://www.post-gazette.com/news/state/2017/11/14/Braddock-Mayor-John-Fetterman-announces-plans-run-lieutenant-governor-democratic-primary-pennsylvania/stories/201711140085", "title": "Braddock Mayor John Fetterman, cargo shorts and all, is aiming for the suit-and-tie job of Lt. Gov. — Pittsburgh Post-Gazette" }
+      ]
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "slug": "benjamin-netanyahu",
+      "relationship_type": "ally",
+      "description": "Met Netanyahu in Israel in June 2024; Netanyahu said \"Israel has had no better friend\" than Fetterman.",
+      "start_year": 2024,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.pennlive.com/politics/2024/06/israel-has-had-no-better-friend-pas-fetterman-meets-with-netanyahu.html", "title": "'Israel has had no better friend': Pa.'s Fetterman meets with Netanyahu — [[The Patriot-News" }
+      ]
+    },
+    {
+      "name": "Pam Bondi",
+      "slug": "pam-bondi",
+      "relationship_type": "ally",
+      "description": "The only Democrat to vote to confirm Bondi as attorney general.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.newsweek.com/john-fetterman-backlash-breaking-democratic-colleagues-2026348", "title": "John Fetterman faces backlash after breaking with Democratic colleagues — Newsweek" },
+        { "url": "https://www.cnn.com/2025/02/04/politics/pam-bondi-confirmed-attorney-general/", "title": "Senate votes to confirm Pam Bondi as attorney general — CNN" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "rival",
+      "description": "Reported to be displeased with Schumer for denying him a Foreign Relations Committee seat.",
+      "start_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.wsj.com/politics/policy/john-fetterman-little-interest-senator-be74e7a3", "title": "Behind Closed Doors, John Fetterman Shows Little Interest in the Work of a Senator — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Kristi Noem",
+      "slug": "kristi-noem",
+      "relationship_type": "enemy",
+      "description": "Called for Noem to be fired over the Minneapolis ICE operations in early 2026.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.inquirer.com/politics/pennsylvania/john-fetterman-government-shutdown-dhs-funding-pennsylvania-democrats-20260127.html", "title": "John Fetterman said he won't vote against DHS funding. Every House Democrat from Pa. is urging him to change his mind — The Philadelphia Inquirer" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

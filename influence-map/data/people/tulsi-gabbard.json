@@ -144,6 +144,19 @@
         { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" },
         { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
       ]
+    },
+    {
+      "name": "Mike Lee",
+      "slug": "mike-lee",
+      "relationship_type": "ally",
+      "description": "Backed her confirmation as DNI in 2025.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2024-12-20/trump-s-spy-pick-gabbard-faces-a-tricky-climb-for-senate-backing?embedded-checkout=true", "title": "Trump's Spy Pick Gabbard Faces a Tricky Climb for Senate Backing — Bloomberg.com" },
+        { "url": "https://www.nationalreview.com/2024/12/tulsi-gabbard-is-right-for-director-of-national-intelligence/", "title": "Tulsi Gabbard Is Right for Director of National Intelligence — National Review" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
