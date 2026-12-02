@@ -1,0 +1,161 @@
+{
+  "name": "Lindsey Graham",
+  "aliases": ["Lindsey Olin Graham"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican senator from South Carolina (2003–2026) and close Trump ally.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lindsey_Graham", "title": "Lindsey Graham — Wikipedia" }
+      ]
+    }
+  ],
+  "died": 2026,
+  "current_role": "U.S. Senator from South Carolina (2003–2026); died July 11, 2026",
+  "summary": "Lindsey Graham represented South Carolina in the House (1995–2003) and Senate (2003 until his death on July 11, 2026). A House manager at Bill Clinton's impeachment trial, he ran against Trump in 2016 and then became one of his closest Senate allies, chairing the Judiciary Committee during Brett Kavanaugh's confirmation and the Budget Committee from 2025. He was a leading hawk on Israel and Iran.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Lindsey_Graham", "title": "Lindsey Graham — Wikipedia" },
+    { "url": "https://www.reuters.com/world/us/us-senator-lindsey-graham-passes-away-2026-07-12/", "title": "Lindsey Graham, US Republican senator and Trump ally, dies at 71 — Reuters" }
+  ],
+  "timeline": [
+    {
+      "year": 1995,
+      "end_year": 2003,
+      "role": "U.S. Representative (South Carolina 3rd district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lindsey_Graham", "title": "Lindsey Graham — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2003,
+      "end_year": 2026,
+      "role": "U.S. Senator (South Carolina)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lindsey_Graham", "title": "Lindsey Graham — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": 2021,
+      "role": "Chair, Senate Judiciary Committee",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lindsey_Graham", "title": "Lindsey Graham — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2026,
+      "role": "Chair, Senate Budget Committee",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lindsey_Graham", "title": "Lindsey Graham — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "After opposing him in 2016, Graham became one of Trump's closest Senate allies and played a prominent role confirming his judges.",
+      "start_year": 2017,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lindsey_Graham", "title": "Lindsey Graham — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "rival",
+      "description": "Ran against Trump for the 2016 Republican nomination and urged Republicans to withdraw support from him.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://edition.cnn.com/2016/06/07/politics/lindsey-graham-donald-trump/index.html", "title": "Graham: Trump's judge comments 'un-American' — CNN" }
+      ]
+    },
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "enemy",
+      "description": "Served as a House impeachment manager at Clinton's 1999 trial.",
+      "start_year": 1998,
+      "end_year": 1999,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lindsey_Graham", "title": "Lindsey Graham — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "colleague",
+      "description": "Worked with Schumer on an immigration reform bill in 2010.",
+      "start_year": 2010,
+      "end_year": 2010,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/wp-dyn/content/article/2010/03/17/AR2010031703115.html", "title": "The right way to mend immigration — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Brett Kavanaugh",
+      "slug": "brett-kavanaugh",
+      "relationship_type": "ally",
+      "description": "His fiery defense of Kavanaugh helped carry the 2018 confirmation.",
+      "start_year": 2018,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lindsey_Graham", "title": "Lindsey Graham — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "slug": "benjamin-netanyahu",
+      "relationship_type": "ally",
+      "description": "A leading advocate for Israel; met Netanyahu in 2021 to secure an extra $1 billion in military aid.",
+      "start_year": 2021,
+      "end_year": 2026,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.aljazeera.com/news/2026/7/13/lindsey-grahams-legacy-israel-advocate-trump-ally-iran-war-supporter", "title": "Lindsey Graham's legacy: Israel advocate, Trump ally, Iran war supporter — Al Jazeera" }
+      ]
+    },
+    {
+      "name": "Michael Kratsios",
+      "slug": "michael-kratsios",
+      "relationship_type": "employee",
+      "description": "Kratsios interned in his office while at Princeton.",
+      "start_year": null,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Kratsios", "title": "Michael Kratsios — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Andrew Ferguson",
+      "slug": "andrew-ferguson",
+      "relationship_type": "employee",
+      "description": "Ferguson was his chief counsel for nominations on the Judiciary Committee from 2019.",
+      "start_year": 2019,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

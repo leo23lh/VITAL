@@ -1,0 +1,120 @@
+{
+  "name": "Tom Barrack",
+  "aliases": ["Thomas J. Barrack Jr.", "Thomas Barrack"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["middle-east"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Longtime Trump fundraiser; chaired his 2017 inaugural committee; his ambassador and envoy.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Barrack", "title": "Tom Barrack — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Ambassador to Turkey; Presidential Envoy for Syria and for Iraq",
+    "unit": "envoys",
+    "rank": 2,
+    "reports_to": "marco-rubio",
+    "since": "2025-05",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Tom_Barrack", "title": "Tom Barrack — Wikipedia" }
+    ]
+  },
+  "current_role": "U.S. Ambassador to Turkey (since May 2025) and presidential envoy for Syria and Iraq",
+  "summary": "Tom Barrack founded the real-estate investment firm Colony Capital and has been a close friend and fundraiser of Donald Trump for decades; he chaired Trump's 2017 inaugural committee and in 2010 bought $70 million of Jared Kushner's debt on his Manhattan office tower. Acquitted in 2022 of acting as an unregistered agent of the UAE, he became ambassador to Turkey in 2025 and Trump's envoy for Syria and Iraq. The published Epstein files show he socialized with Jeffrey Epstein.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Tom_Barrack", "title": "Tom Barrack — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1991,
+      "end_year": 2021,
+      "role": "Founder and chairman",
+      "org": "Colony Capital",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Barrack", "title": "Tom Barrack — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2016,
+      "end_year": 2017,
+      "role": "Chairman, presidential inaugural committee",
+      "org": "Trump campaign",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Barrack", "title": "Tom Barrack — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Ambassador to Turkey",
+      "org": "U.S. Department of State",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Barrack", "title": "Tom Barrack — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Special Envoy (later Presidential Envoy) for Syria; Envoy for Iraq from 2026",
+      "org": "U.S. Department of State",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Barrack", "title": "Tom Barrack — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "friend",
+      "description": "A close friend and fundraiser for decades; chaired his 2017 inaugural committee.",
+      "start_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Barrack", "title": "Tom Barrack — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's ambassador to Turkey and envoy for Syria and Iraq.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Barrack", "title": "Tom Barrack — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jared Kushner",
+      "slug": "jared-kushner",
+      "relationship_type": "ally",
+      "description": "Bought $70 million of Kushner's debt on his Manhattan office tower in 2010 and later cut his obligations, helping Kushner avoid bankruptcy.",
+      "start_year": 2010,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.nytimes.com/2018/06/13/world/middleeast/trump-tom-barrack-saudi.html", "title": "Who Is Behind Trump's Links to Arab Princes? A Billionaire Friend — The New York Times" }
+      ]
+    },
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "According to the published Epstein files, Barrack networked and socialized with Epstein.",
+      "start_year": null,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/tom-barrack-jeffrey-epstein-files/", "title": "Trump insider Tom Barrack kept in regular contact with Jeffrey Epstein for years, files show — CBS News" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

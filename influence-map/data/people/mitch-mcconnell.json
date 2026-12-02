@@ -1,0 +1,150 @@
+{
+  "name": "Mitch McConnell",
+  "aliases": ["Addison Mitchell McConnell III"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican senator from Kentucky since 1985 and Senate Republican leader 2007–2025.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senator (R-KY); chair, Senate Rules Committee; retiring in January 2027",
+    "unit": "senate",
+    "rank": 3,
+    "since": "1985-01",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+    ]
+  },
+  "current_role": "U.S. Senator from Kentucky (since 1985), retiring in January 2027; Senate Republican leader 2007–2025",
+  "summary": "Mitch McConnell led Senate Republicans from 2007 to 2025, the longest-serving party leader in Senate history. He blocked Barack Obama's Supreme Court pick Merrick Garland and then confirmed Trump's three justices, but broke with Trump after January 6. He handed the leadership to John Thune in 2025 and is retiring when his term ends in January 2027.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" },
+    { "url": "https://apnews.com/article/mitch-mcconnell-senate-retirement-34c79ef12bf62d14cb71d3c393f23a83", "title": "Sen. Mitch McConnell won't seek reelection in 2026, ending long tenure as Republican power broker — AP News" },
+    { "url": "https://www.c-span.org/video/?c5154174/senator-mitch-mcconnell-announces-seek-reelection-2026", "title": "Senator Mitch McConnell Announces He Won't Seek Reelection in 2026 — www.c-span.org" }
+  ],
+  "timeline": [
+    {
+      "year": 1985,
+      "end_year": 2027,
+      "role": "U.S. Senator (Kentucky)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2007,
+      "end_year": 2025,
+      "role": "Senate Republican leader (majority leader 2015–2021)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2027,
+      "role": "Chair, Senate Rules Committee",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "As majority leader he passed Trump's 2017 tax cuts and confirmed his judges and three Supreme Court justices.",
+      "start_year": 2017,
+      "end_year": 2021,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" },
+        { "url": "https://www.cbsnews.com/news/mitch-mcconnell-trump-impeachment-vote-senate-speech/", "title": "McConnell says Trump was \"practically and morally responsible\" for riot after voting not guilty — cbsnews.com" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "rival",
+      "description": "Broke with Trump over January 6, which he blamed Trump for; the two have since traded attacks.",
+      "start_year": 2021,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+      ]
+    },
+    {
+      "name": "John Thune",
+      "slug": "john-thune",
+      "relationship_type": "colleague",
+      "description": "Thune was his whip and succeeded him as Senate Republican leader in 2025.",
+      "start_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "rival",
+      "description": "Opposite numbers as Senate party leaders from 2017 to 2025.",
+      "start_year": 2017,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "enemy",
+      "description": "Led Republican obstruction of Obama's agenda and blocked his Supreme Court nominee Merrick Garland in 2016.",
+      "start_year": 2009,
+      "end_year": 2017,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Rand Paul",
+      "slug": "rand-paul",
+      "relationship_type": "colleague",
+      "description": "Fellow Kentucky senator.",
+      "start_year": 2011,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Andrew Ferguson",
+      "slug": "andrew-ferguson",
+      "relationship_type": "employee",
+      "description": "Ferguson was his chief counsel, working on Trump's first impeachment trial and Amy Coney Barrett's confirmation.",
+      "start_year": 2019,
+      "end_year": 2021,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

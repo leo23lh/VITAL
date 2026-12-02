@@ -217,6 +217,42 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ISAACMAN%2C+JARED&two_year_transaction_period=2022&committee_id=C00346312", "title": "FEC itemized receipts: ISAACMAN, JARED, 2022 cycle" }
       ]
+    },
+    {
+      "name": "Ed Martin",
+      "slug": "ed-martin",
+      "relationship_type": "enemy",
+      "description": "Was the subject of an inquiry launched by Ed Martin as interim D.C. U.S. attorney.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/dc-md-va/2025/02/03/martin-supports-for-musk-doge/", "title": "U.S. attorney in D.C. backs Musk, warns against resisting DOGE — The Washington Post" },
+        { "url": "https://www.washingtonpost.com/dc-md-va/2025/01/31/jan6-prosecutors-fired-dc-martin/", "title": "D.C. U.S. attorney fires Jan. 6 prosecutors, launches new probes — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Lindsey Graham",
+      "slug": "lindsey-graham",
+      "relationship_type": "colleague",
+      "description": "Worked with Lindsey Graham on immigration reform in 2010.",
+      "start_year": 2010,
+      "end_year": 2010,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/wp-dyn/content/article/2010/03/17/AR2010031703115.html", "title": "The right way to mend immigration — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Mitch McConnell",
+      "slug": "mitch-mcconnell",
+      "relationship_type": "rival",
+      "description": "Opposite numbers as Senate party leaders from 2017 to 2025.",
+      "start_year": 2017,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+      ]
     }
   ],
   "office": {

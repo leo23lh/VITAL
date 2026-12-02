@@ -631,6 +631,28 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=UIHLEIN%2C+RICHARD&committee_id=C00620518&two_year_transaction_period=2022", "title": "FEC receipts: UIHLEIN, RICHARD to Marco Rubio for Senate" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=UIHLEIN%2C+RICHARD&committee_id=C00458844&two_year_transaction_period=2022", "title": "FEC receipts: UIHLEIN, RICHARD to Marco Rubio for President" }
       ]
+    },
+    {
+      "name": "Richard Grenell",
+      "slug": "richard-grenell",
+      "relationship_type": "rival",
+      "description": "His hardline faction overrode a Venezuela deal relayed by envoy Richard Grenell, per the Miami Herald.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.miamiherald.com/news/nation-world/world/americas/venezuela/article312516272.html", "title": "Exclusive: Venezuelan leaders offered U.S. a path to stay in power without Maduro — Miami Herald" }
+      ]
+    },
+    {
+      "name": "Massad Boulos",
+      "slug": "massad-boulos",
+      "relationship_type": "employee",
+      "description": "Massad Boulos is the State Department's senior adviser for Africa (since 2025).",
+      "start_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Massad_Boulos", "title": "Massad Boulos — Wikipedia" }
+      ]
     }
   ],
   "source_conflicts": [],

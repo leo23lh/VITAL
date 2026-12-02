@@ -150,6 +150,28 @@
         { "url": "http://www.washingtonexaminer.com/news/house/4803088/jamie-raskin-ask-back-house-judiciary-chairman/", "title": "Raskin asks colleagues to back him for House Judiciary chairman — Washington Examiner" },
         { "url": "https://en.wikipedia.org/wiki/Jim_Jordan", "title": "Jim Jordan — Wikipedia" }
       ]
+    },
+    {
+      "name": "Ed Martin",
+      "slug": "ed-martin",
+      "relationship_type": "enemy",
+      "description": "Asked for an investigation of Ed Martin, then interim D.C. U.S. attorney, in March 2025.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://thehill.com/homenews/administration/5193514-justice-department-investigation-ed-martin/", "title": "Raskin asks for DOJ probe into acting US Attorney Ed Martin — [[The Hill (newspaper)" }
+      ]
+    },
+    {
+      "name": "James Comer",
+      "slug": "james-comer",
+      "relationship_type": "rival",
+      "description": "Ranking Democrat on the Oversight Committee opposite Chairman James Comer.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/James_Comer", "title": "James Comer — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly); other pages could not be opened in this environment.",

@@ -1,0 +1,114 @@
+{
+  "name": "Elise Stefanik",
+  "aliases": ["Elise Marie Stefanik"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": 2015,
+      "end_year": 2016,
+      "basis": "Elected in 2014 as a moderate Republican.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Elise_Stefanik", "title": "Elise Stefanik — Wikipedia" }
+      ]
+    },
+    {
+      "value": 2,
+      "start_year": 2017,
+      "end_year": null,
+      "basis": "Aligned with Trump from his first term; House Republican Conference chair (2021–2025).",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Elise_Stefanik", "title": "Elise Stefanik — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "U.S. Representative (NY-21) until January 2027; not seeking re-election",
+    "unit": "house",
+    "rank": 4,
+    "since": "2015-01",
+    "verified": "2026-12-02",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Elise_Stefanik", "title": "Elise Stefanik — Wikipedia" }
+    ]
+  },
+  "current_role": "U.S. Representative from New York (2015 – January 2027); House Republican Conference chair 2021–2025",
+  "summary": "Elise Stefanik was elected in 2014 as a moderate but became one of Trump's strongest House defenders, replacing Liz Cheney as conference chair in 2021. Trump picked her for UN ambassador but withdrew the nomination in 2025 to protect the House majority. She launched a run for New York governor in November 2025, ended it the next month and is not seeking re-election.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Elise_Stefanik", "title": "Elise Stefanik — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2015,
+      "end_year": 2027,
+      "role": "U.S. Representative (New York 21st district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Elise_Stefanik", "title": "Elise Stefanik — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": 2025,
+      "role": "Chair",
+      "org": "House Republican Conference",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Elise_Stefanik", "title": "Elise Stefanik — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "One of his strongest House defenders since his first impeachment; he picked her for UN ambassador in 2024 before withdrawing the nomination.",
+      "start_year": 2017,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Elise_Stefanik", "title": "Elise Stefanik — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Karoline Leavitt",
+      "slug": "karoline-leavitt",
+      "relationship_type": "employee",
+      "description": "Leavitt was her communications director in 2021.",
+      "start_year": 2021,
+      "end_year": 2021,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Elise_Stefanik", "title": "Elise Stefanik — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Karoline_Leavitt", "title": "Karoline Leavitt — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "slug": "benjamin-netanyahu",
+      "relationship_type": "ally",
+      "description": "A strong backer of Israel; met Netanyahu and addressed the Knesset in May 2024.",
+      "start_year": 2024,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://edition.cnn.com/2024/05/19/politics/stefanik-israel-speech-biden-trump/index.html", "title": "Stefanik calls for wiping Hamas 'off the face of the Earth' and touts Trump policies in speech to Israeli Knesset — CNN" }
+      ]
+    },
+    {
+      "name": "Zohran Mamdani",
+      "slug": "zohran-mamdani",
+      "relationship_type": "enemy",
+      "description": "Attacked Mamdani after his 2025 primary win.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.independent.co.uk/news/world/americas/us-politics/zohran-mamdani-islamophobia-maga-laura-loomer-b2776797.html", "title": "MAGA spirals into ugly Islamophobia after Mamdani's win, warns New York 'is about to see 9/11 2.0' — The Independent" },
+        { "url": "https://www.theguardian.com/us-news/2025/jun/26/zohran-mamdani-faces-islamophobic-attacks", "title": "Mamdani faces barrage of Islamophobic attacks after New York primary success — The Guardian" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

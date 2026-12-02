@@ -80,6 +80,29 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
       ]
+    },
+    {
+      "name": "Lindsey Graham",
+      "slug": "lindsey-graham",
+      "relationship_type": "employer",
+      "description": "Was Judiciary Committee chair Lindsey Graham's chief counsel for nominations from 2019.",
+      "start_year": 2019,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Mitch McConnell",
+      "slug": "mitch-mcconnell",
+      "relationship_type": "employer",
+      "description": "Was Senate Majority Leader Mitch McConnell's chief counsel.",
+      "start_year": 2019,
+      "end_year": 2021,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

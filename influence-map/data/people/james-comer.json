@@ -1,0 +1,140 @@
+{
+  "name": "James Comer",
+  "aliases": ["James Richardson Comer Jr."],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican congressman from Kentucky and House Oversight chair.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/James_Comer", "title": "James Comer — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Chair, House Oversight Committee (until January 2027); candidate for Kentucky governor in 2027",
+    "unit": "house",
+    "rank": 4,
+    "since": "2023-01",
+    "verified": "2026-12-02",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/James_Comer", "title": "James Comer — Wikipedia" }
+    ]
+  },
+  "current_role": "Chair of the House Oversight Committee (2023 – January 2027); running for Kentucky governor in 2027",
+  "summary": "James Comer, Kentucky's former agriculture commissioner, has represented its 1st district since 2016 and chaired the House Oversight Committee since 2023. He led the investigation into Joe Biden's family, probed Kamala Harris and Tim Walz in 2024, and in 2026 compelled Bill and Hillary Clinton to give depositions in the Epstein inquiry. In November 2026 he launched a run for Kentucky governor.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/James_Comer", "title": "James Comer — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2012,
+      "end_year": 2016,
+      "role": "Agriculture Commissioner",
+      "org": "State of Kentucky",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/James_Comer", "title": "James Comer — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2016,
+      "end_year": null,
+      "role": "U.S. Representative (Kentucky 1st district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/James_Comer", "title": "James Comer — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": 2027,
+      "role": "Chair",
+      "org": "House Oversight Committee",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/James_Comer", "title": "James Comer — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "enemy",
+      "description": "Led the House Oversight investigation into Biden and his family.",
+      "start_year": 2023,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/James_Comer", "title": "James Comer — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "enemy",
+      "description": "Subpoenaed and compelled Clinton to sit for a February 2026 deposition in the Epstein inquiry.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://oversight.house.gov/release/chairman-comer-announces-the-clintons-caved-will-appear-for-depositions", "title": "Chairman Comer announces the Clintons caved, will appear for depositions — House Oversight Committee" },
+        { "url": "https://www.npr.org/2026/03/02/nx-s1-5732871/bill-clinton-hillary-clinton-depositions-epstein-files", "title": "Bill and Hillary Clinton depositions in the Epstein files probe — NPR" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "enemy",
+      "description": "Compelled her to sit for a February 2026 deposition in the Epstein inquiry.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://oversight.house.gov/release/chairman-comer-announces-the-clintons-caved-will-appear-for-depositions", "title": "Chairman Comer announces the Clintons caved, will appear for depositions — House Oversight Committee" },
+        { "url": "https://www.npr.org/2026/03/02/nx-s1-5732871/bill-clinton-hillary-clinton-depositions-epstein-files", "title": "Bill and Hillary Clinton depositions in the Epstein files probe — NPR" }
+      ]
+    },
+    {
+      "name": "Jamie Raskin",
+      "slug": "jamie-raskin",
+      "relationship_type": "rival",
+      "description": "Raskin is the Oversight Committee's ranking Democrat opposite him.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/James_Comer", "title": "James Comer — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "enemy",
+      "description": "Opened an investigation into Harris during the 2024 campaign.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/James_Comer", "title": "James Comer — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Tim Walz",
+      "slug": "tim-walz",
+      "relationship_type": "enemy",
+      "description": "Opened an investigation into Walz after he became the Democratic running mate.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/James_Comer", "title": "James Comer — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

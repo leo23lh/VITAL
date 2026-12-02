@@ -122,6 +122,17 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHWARZMAN%2C+STEPHEN&committee_id=C00748186&two_year_transaction_period=2026", "title": "FEC receipts: SCHWARZMAN, STEPHEN to Commonsense, Conservative Values PAC" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHWARZMAN%2C+STEPHEN&committee_id=C00409003&two_year_transaction_period=2026", "title": "FEC receipts: SCHWARZMAN, STEPHEN to Heartland Values PAC" }
       ]
+    },
+    {
+      "name": "Mitch McConnell",
+      "slug": "mitch-mcconnell",
+      "relationship_type": "colleague",
+      "description": "Was Mitch McConnell's whip and succeeded him as Senate Republican leader in 2025.",
+      "start_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mitch_McConnell", "title": "Mitch McConnell — Wikipedia" }
+      ]
     }
   ],
   "office": {

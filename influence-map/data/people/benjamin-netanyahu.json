@@ -114,6 +114,29 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Rahm_Emanuel", "title": "Rahm Emanuel — Wikipedia" }
       ]
+    },
+    {
+      "name": "Lindsey Graham",
+      "slug": "lindsey-graham",
+      "relationship_type": "ally",
+      "description": "Lindsey Graham was a leading advocate for Israel and met him to secure more military aid.",
+      "start_year": 2021,
+      "end_year": 2026,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.aljazeera.com/news/2026/7/13/lindsey-grahams-legacy-israel-advocate-trump-ally-iran-war-supporter", "title": "Lindsey Graham's legacy: Israel advocate, Trump ally, Iran war supporter — Al Jazeera" }
+      ]
+    },
+    {
+      "name": "Elise Stefanik",
+      "slug": "elise-stefanik",
+      "relationship_type": "ally",
+      "description": "Elise Stefanik is a strong backer of Israel and met him in May 2024.",
+      "start_year": 2024,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://edition.cnn.com/2024/05/19/politics/stefanik-israel-speech-biden-trump/index.html", "title": "Stefanik calls for wiping Hamas 'off the face of the Earth' and touts Trump policies in speech to Israeli Knesset — CNN" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API.",

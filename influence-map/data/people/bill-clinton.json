@@ -132,6 +132,31 @@
         { "url": "https://digital-release.newsnationnow.com/?p=3418428", "title": "Huma Abedin and Alex Soros wedding — NewsNation" },
         { "url": "https://www.nysun.com/article/democratic-royalty-descend-on-hamptons-for-marriage-of-george-soross-son-and-clinton-aide-huma-abedin", "title": "Democratic royalty descend on Hamptons for marriage of George Soros's son and Clinton aide Huma Abedin — New York Sun" }
       ]
+    },
+    {
+      "name": "Lindsey Graham",
+      "slug": "lindsey-graham",
+      "relationship_type": "enemy",
+      "description": "Lindsey Graham was a House manager at his 1999 impeachment trial.",
+      "start_year": 1998,
+      "end_year": 1999,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lindsey_Graham", "title": "Lindsey Graham — Wikipedia" }
+      ]
+    },
+    {
+      "name": "James Comer",
+      "slug": "james-comer",
+      "relationship_type": "enemy",
+      "description": "James Comer's Oversight Committee compelled his February 2026 Epstein deposition.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://oversight.house.gov/release/chairman-comer-announces-the-clintons-caved-will-appear-for-depositions", "title": "Chairman Comer announces the Clintons caved, will appear for depositions — House Oversight Committee" },
+        { "url": "https://www.npr.org/2026/03/02/nx-s1-5732871/bill-clinton-hillary-clinton-depositions-epstein-files", "title": "Bill and Hillary Clinton depositions in the Epstein files probe — NPR" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were confirmed with Wikipedia source text and web searches tied to each cited URL.",
