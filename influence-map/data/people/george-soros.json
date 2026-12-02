@@ -285,6 +285,31 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Viktor_Orbán", "title": "Viktor Orbán — Wikipedia" }
       ]
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "slug": "stanley-druckenmiller",
+      "relationship_type": "employee",
+      "description": "Employed Stanley Druckenmiller as lead manager of the Quantum Fund, 1988–2000.",
+      "start_year": 1988,
+      "end_year": 2000,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller", "title": "Stanley Druckenmiller — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Steve Mnuchin",
+      "slug": "steve-mnuchin",
+      "relationship_type": "employee",
+      "description": "Backed SFM Capital Management, run by Steve Mnuchin in 2003–04.",
+      "start_year": 2003,
+      "end_year": 2004,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.bloomberg.com/research/stocks/private/person.asp?personId=1492034&privcapId=2522804", "title": "Steven Terner Mnuchin: Executive Profile & Biography - Bloomberg — Bloomberg" },
+        { "url": "https://publicintegrity.org/politics/donald-trumps-new-finance-guru-once-a-clinton-donor-soros-employee/", "title": "Donald Trump's new finance guru: once a Clinton donor, Soros employee — Center for Public Integrity" }
+      ]
     }
   ],
   "source_conflicts": [

@@ -1,0 +1,85 @@
+{
+  "name": "Ken Langone",
+  "aliases": [
+    "Kenneth Langone",
+    "Kenneth Gerard Langone"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A major Republican donor; backed efforts to defeat Obama in 2012 and Chris Christie in 2016.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kenneth_Langone",
+          "title": "Kenneth Langone — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Co-founder of The Home Depot; chairman of Invemed Associates",
+  "summary": "Ken Langone, a billionaire investment banker, arranged the financing that launched The Home Depot and became one of the Republican Party's biggest donors. He gave heavily to defeat Barack Obama in 2012, backed Chris Christie in 2016 while praising Trump, and said he felt \"betrayed\" by Trump after the January 6 Capitol riot.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kenneth_Langone",
+      "title": "Kenneth Langone — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1978,
+      "end_year": null,
+      "role": "Co-founder and financier",
+      "org": "The Home Depot",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kenneth_Langone",
+          "title": "Kenneth Langone — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Praised Trump in 2015 and his China tariffs in 2019, then said he felt betrayed by him after January 6, 2021.",
+      "start_year": 2015,
+      "end_year": 2021,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.forbes.com/sites/tommybeer/2021/01/13/billionaire-ken-langone-says-he-feels-betrayed-by-trump-vows-to-support-biden/",
+          "title": "Billionaire Ken Langone Says He Feels 'Betrayed' By Trump, Vows To Support Biden — Forbes"
+        }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "rival",
+      "description": "Gave heavily to efforts to defeat Obama in 2012.",
+      "start_year": 2012,
+      "end_year": 2012,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kenneth_Langone",
+          "title": "Kenneth Langone — Wikipedia"
+        },
+        {
+          "url": "https://www.motherjones.com/politics/2012/03/ken-langone-home-depot-romney-donations/",
+          "title": "The Home Depot Man Who Wants to Demolish Obama — Mother Jones"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

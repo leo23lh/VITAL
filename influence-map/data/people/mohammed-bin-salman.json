@@ -123,6 +123,17 @@
         { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" },
         { "url": "https://www.bloomberg.com/news/articles/2022-12-06/xi-s-riyadh-trip-showcases-deeper-china-mideast-ties-and-signals-shift", "title": "Saudis roll out red carpet for Xi Jinping as Gulf looks past US — Bloomberg" }
       ]
+    },
+    {
+      "name": "Steve Mnuchin",
+      "slug": "steve-mnuchin",
+      "relationship_type": "funded_by",
+      "description": "His sovereign wealth fund invested in Steve Mnuchin's Liberty Strategic Capital.",
+      "start_year": 2021,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nytimes.com/2021/11/26/us/politics/kushner-investment-middle-east.html", "title": "Seeking Backers for New Fund, Jared Kushner Turns to Middle East — The New York Times" }
+      ]
     }
   ],
   "notes": "Lean left empty on purpose: an autocratic foreign leader whose politics do not map onto the U.S. left–right scale. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

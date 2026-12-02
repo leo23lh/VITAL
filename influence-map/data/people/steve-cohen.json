@@ -1,0 +1,109 @@
+{
+  "name": "Steve Cohen",
+  "aliases": [
+    "Steven A. Cohen",
+    "Steven Cohen"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Gave $1 million to Trump's 2017 inauguration and backed Democrat Eric Adams for New York mayor in 2021.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
+          "title": "Steve Cohen (businessman) — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Founder of Point72 Asset Management; owner of the New York Mets",
+  "summary": "Steve Cohen founded S.A.C. Capital, which pleaded guilty to insider trading in 2013 and paid $1.8 billion, and now runs Point72. He bought the New York Mets in 2020. He gave $1 million to Trump's 2017 inauguration and millions to Democrat Eric Adams's 2021 mayoral campaign, and in 2021 joined Ken Griffin's Citadel in rescuing Melvin Capital during the GameStop squeeze.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
+      "title": "Steve Cohen (businessman) — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1992,
+      "end_year": 2014,
+      "role": "Founder",
+      "org": "S.A.C. Capital Advisors",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
+          "title": "Steve Cohen (businessman) — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "end_year": null,
+      "role": "Founder",
+      "org": "Point72 Asset Management",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
+          "title": "Steve Cohen (businessman) — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "end_year": null,
+      "role": "Owner",
+      "org": "New York Mets",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
+          "title": "Steve Cohen (businessman) — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "Gave $1 million to Trump's 2017 inauguration.",
+      "start_year": 2017,
+      "end_year": 2017,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.marketwatch.com/story/steven-a-cohen-among-the-million-dollar-donors-to-trump-inauguration-2017-04-19/",
+          "title": "Steven A. Cohen among the million-dollar donors to Trump inauguration — MarketWatch"
+        }
+      ]
+    },
+    {
+      "name": "Ken Griffin",
+      "slug": "ken-griffin",
+      "relationship_type": "colleague",
+      "description": "Joined Griffin's Citadel in putting $2.75 billion into Melvin Capital during the 2021 GameStop squeeze.",
+      "start_year": 2021,
+      "end_year": 2021,
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2021-01-27/cohen-s-point72-loses-10-15-amid-month-s-hedge-fund-carnage",
+          "title": "Steve Cohen's Point72 Loses 10–15% Amid Month's Hedge Fund Carnage — Bloomberg"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2021-01-28/cohen-sundheim-lose-billions-to-reddit-traders-running-amok",
+          "title": "Billionaire MLB owner Steven Cohen defiant after GameStop loss and says he's 'trying to make a living' — Independent"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

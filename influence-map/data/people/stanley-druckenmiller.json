@@ -1,0 +1,92 @@
+{
+  "name": "Stanley Druckenmiller",
+  "aliases": [
+    "Stan Druckenmiller",
+    "Stanley Freeman Druckenmiller"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Backed Nikki Haley in 2023 and said he would vote for neither Trump nor Harris in 2024.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller",
+          "title": "Stanley Druckenmiller — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Chairman of the Duquesne Family Office",
+  "summary": "Stanley Druckenmiller ran George Soros's Quantum Fund from 1988 to 2000, including the 1992 bet against the pound, and his own Duquesne Capital until 2010. He was Scott Bessent's mentor; in 2026 he published a critique of Bessent's record as Treasury secretary. He backed Nikki Haley in 2023 and voted for neither candidate in 2024.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller",
+      "title": "Stanley Druckenmiller — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1981,
+      "end_year": 2010,
+      "role": "Founder and chairman",
+      "org": "Duquesne Capital",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller",
+          "title": "Stanley Druckenmiller — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 1988,
+      "end_year": 2000,
+      "role": "Lead portfolio manager, Quantum Fund",
+      "org": "Soros Fund Management",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller",
+          "title": "Stanley Druckenmiller — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "George Soros",
+      "slug": "george-soros",
+      "relationship_type": "employer",
+      "description": "Managed Soros's Quantum Fund as lead portfolio manager from 1988 to 2000.",
+      "start_year": 1988,
+      "end_year": 2000,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller",
+          "title": "Stanley Druckenmiller — Wikipedia"
+        }
+      ]
+    },
+    {
+      "name": "Scott Bessent",
+      "slug": "scott-bessent",
+      "relationship_type": "protégé",
+      "description": "Mentored Bessent at Soros's fund; in 2026 wrote a critique of his former mentee's record at Treasury.",
+      "start_year": 1991,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.wsj.com/tech/ai/druckenmillers-surprising-critique-of-bessent-was-delivered-with-the-help-of-ai-9dd0a4fd",
+          "title": "Druckenmiller’s Surprising Critique of Bessent Was Delivered With the Help of AI — Wall Street Journal"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

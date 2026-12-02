@@ -1,0 +1,79 @@
+{
+  "name": "Nelson Peltz",
+  "aliases": [
+    "Nelson Peltz"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Described as a Republican donor; hosted a Trump fundraiser in 2020, backed DeSantis early in 2024 and said he would reluctantly vote for Trump.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nelson_Peltz",
+          "title": "Nelson Peltz — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Founding partner and CEO of Trian Partners",
+  "summary": "Nelson Peltz is an activist investor whose Trian Partners has fought for board seats at Procter & Gamble, Heinz, Mondelēz and Disney. A Republican donor, he hosted a 2020 fundraiser for Trump, broke with him after January 6, backed Ron DeSantis early in the 2024 primaries and then said he would reluctantly vote for Trump.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nelson_Peltz",
+      "title": "Nelson Peltz — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2005,
+      "end_year": null,
+      "role": "Founding partner and CEO",
+      "org": "Trian Partners",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nelson_Peltz",
+          "title": "Nelson Peltz — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Hosted a Trump fundraiser in 2020, broke with him after January 6, then said in 2024 he would reluctantly vote for him.",
+      "start_year": 2020,
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2021-01-08/billionaires-who-championed-trump-have-now-gone-largely-quiet",
+          "title": "Billionaires Who Championed Trump Have Now Gone Largely Quiet — Bloomberg News"
+        }
+      ]
+    },
+    {
+      "name": "Ron DeSantis",
+      "slug": "ron-desantis",
+      "relationship_type": "ally",
+      "description": "An early backer of DeSantis's 2024 campaign who later voiced misgivings.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.sun-sentinel.com/2023/07/24/another-florida-billionaire-hedge-fund-chief-reportedly-rethinking-support-for-ron-desantis-presidential-bid/",
+          "title": "Another Florida billionaire hedge-fund chief reportedly 'rethinking' support for Ron DeSantis presidential bid — Sun Sentinel"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

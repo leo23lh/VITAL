@@ -206,6 +206,29 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" }
       ]
+    },
+    {
+      "name": "John Paulson",
+      "slug": "john-paulson",
+      "relationship_type": "rival",
+      "description": "Was chosen for Treasury over John Paulson in 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.wsj.com/politics/elections/donald-trump-treasury-secretary-cabinet-pick-08582962", "title": "Trump Eyes High-Profile Wall Street, D.C. Veterans for Treasury Secretary — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "slug": "stanley-druckenmiller",
+      "relationship_type": "mentor",
+      "description": "Was mentored by Stanley Druckenmiller, who criticized his Treasury record in 2026.",
+      "start_year": 1991,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.wsj.com/tech/ai/druckenmillers-surprising-critique-of-bessent-was-delivered-with-the-help-of-ai-9dd0a4fd", "title": "Druckenmiller’s Surprising Critique of Bessent Was Delivered With the Help of AI — Wall Street Journal" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL.",

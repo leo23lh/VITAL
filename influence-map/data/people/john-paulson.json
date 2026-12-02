@@ -1,0 +1,108 @@
+{
+  "name": "John Paulson",
+  "aliases": [
+    "John Alfred Paulson"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": 2016,
+      "end_year": null,
+      "basis": "Backed Trump from 2016 and served as an economic adviser; funded the 2025 super PAC against Thomas Massie.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Paulson",
+          "title": "John Paulson — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Founder and president of Paulson & Co.",
+  "summary": "John Paulson made billions betting against subprime mortgages in 2007 and runs the hedge fund Paulson & Co. He backed Donald Trump as soon as Trump won the 2016 nomination, was considered for Treasury secretary in 2024 before Trump chose Scott Bessent, and in 2025 gave $250,000 to MAGA KY, the super PAC formed to defeat Thomas Massie.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Paulson",
+      "title": "John Paulson — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1994,
+      "end_year": null,
+      "role": "Founder and president",
+      "org": "Paulson & Co.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Paulson",
+          "title": "John Paulson — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Backed Trump as soon as he won the 2016 nomination; was considered for Treasury secretary in 2024.",
+      "start_year": 2016,
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "http://www.vanityfair.com/news/2016/11/john-paulson-trump-favor-to-ask",
+          "title": "Hedge-Fund Manager John Paulson Got Trump Elected, and Now He's Got a Favor to Ask — The Hive"
+        }
+      ]
+    },
+    {
+      "name": "Thomas Massie",
+      "slug": "thomas-massie",
+      "relationship_type": "enemy",
+      "description": "Gave $250,000 in 2025 to MAGA KY, the super PAC formed to defeat Massie.",
+      "start_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.politico.com/live-updates/2025/07/31/congress/maga-ky-super-pac-donors-00487931",
+          "title": "Donors to Trump allies' anti-Massie super PAC revealed — Politico"
+        }
+      ]
+    },
+    {
+      "name": "Scott Bessent",
+      "slug": "scott-bessent",
+      "relationship_type": "rival",
+      "description": "Was considered for Treasury secretary in 2024; Trump chose Bessent.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.wsj.com/politics/elections/donald-trump-treasury-secretary-cabinet-pick-08582962",
+          "title": "Trump Eyes High-Profile Wall Street, D.C. Veterans for Treasury Secretary — The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "name": "Kathy Hochul",
+      "slug": "kathy-hochul",
+      "relationship_type": "funded_by",
+      "description": "Gave $50,000 to Hochul in 2021.",
+      "start_year": 2021,
+      "end_year": 2021,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://jacobin.com/2026/03/nyc-hochul-epstein-tax-rich",
+          "title": "The Kathy Hochul Donors in the Jeffrey Epstein Files — Jacobin"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

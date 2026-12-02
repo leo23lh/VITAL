@@ -3417,6 +3417,77 @@
       "sources": [
         { "url": "https://www.forbes.com/sites/kerryadolan/2012/11/05/donald-trump-and-mark-cuban-duke-it-out-on-twitter/", "title": "Donald Trump And Mark Cuban Duke It Out On Twitter — Forbes" }
       ]
+    },
+    {
+      "name": "Ken Langone",
+      "slug": "ken-langone",
+      "relationship_type": "ally",
+      "description": "Praised by Republican donor Ken Langone, who said he felt betrayed after January 6.",
+      "start_year": 2015,
+      "end_year": 2021,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/tommybeer/2021/01/13/billionaire-ken-langone-says-he-feels-betrayed-by-trump-vows-to-support-biden/", "title": "Billionaire Ken Langone Says He Feels 'Betrayed' By Trump, Vows To Support Biden — Forbes" }
+      ]
+    },
+    {
+      "name": "John Paulson",
+      "slug": "john-paulson",
+      "relationship_type": "ally",
+      "description": "Backed early by hedge-fund billionaire John Paulson, whom he considered for Treasury in 2024.",
+      "start_year": 2016,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "http://www.vanityfair.com/news/2016/11/john-paulson-trump-favor-to-ask", "title": "Hedge-Fund Manager John Paulson Got Trump Elected, and Now He's Got a Favor to Ask — The Hive" }
+      ]
+    },
+    {
+      "name": "Nelson Peltz",
+      "slug": "nelson-peltz",
+      "relationship_type": "ally",
+      "description": "Hosted a 2020 fundraiser by investor Nelson Peltz, who broke with him after January 6 and later returned.",
+      "start_year": 2020,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2021-01-08/billionaires-who-championed-trump-have-now-gone-largely-quiet", "title": "Billionaires Who Championed Trump Have Now Gone Largely Quiet — Bloomberg News" }
+      ]
+    },
+    {
+      "name": "Steve Cohen",
+      "slug": "steve-cohen",
+      "relationship_type": "donor",
+      "description": "Received $1 million from Steve Cohen for his 2017 inauguration.",
+      "start_year": 2017,
+      "end_year": 2017,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.marketwatch.com/story/steven-a-cohen-among-the-million-dollar-donors-to-trump-inauguration-2017-04-19/", "title": "Steven A. Cohen among the million-dollar donors to Trump inauguration — MarketWatch" }
+      ]
+    },
+    {
+      "name": "Thomas Peterffy",
+      "slug": "thomas-peterffy",
+      "relationship_type": "ally",
+      "description": "Had $100,000 from Thomas Peterffy for a pro-Trump group in 2016.",
+      "start_year": 2016,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2016-09-26/billionaire-donors-led-by-soros-simons-favor-clinton-over-trump", "title": "Hillary Clinton Is Outraising Trump 20-to-1 Among Billionaires — Bloomberg Business News" },
+        { "url": "https://www.opensecrets.org/donor-lookup/results?name=peterffy&cycle=&state=&zip=&employ=&occupation=&jurisdiction=&cand=trump&type=", "title": "Donor Lookup — OpenSecrets.org" }
+      ]
+    },
+    {
+      "name": "Steve Mnuchin",
+      "slug": "steve-mnuchin",
+      "relationship_type": "employee",
+      "description": "Made Steve Mnuchin his 2016 finance chair and first-term Treasury secretary.",
+      "start_year": 2016,
+      "end_year": 2021,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Steven_Mnuchin", "title": "Steven Mnuchin — Wikipedia" },
+        { "url": "https://home.treasury.gov/about/general-information/the-secretary", "title": "The Secretary — U.S. Treasury" }
+      ]
     }
   ],
   "source_conflicts": [
