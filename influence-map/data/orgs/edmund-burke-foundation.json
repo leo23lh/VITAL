@@ -130,6 +130,19 @@
         { "url": "https://en.wikipedia.org/wiki/Christopher_Rufo", "title": "Christopher Rufo — Wikipedia" },
         { "url": "https://www.motherjones.com/politics/2023/06/chris-rufo-launched-crt-panic-he-isnt-done/", "title": "Christopher Rufo launched the CRT panic. He isn't done — Mother Jones" }
       ]
+    },
+    {
+      "name": "Viktor Orbán",
+      "slug": "viktor-orban",
+      "relationship_type": "ally",
+      "description": "Featured Viktor Orbán at NatCon Rome in 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Viktor_Orbán", "title": "Viktor Orbán — Wikipedia" },
+        { "url": "https://nationalconservatism.org/natcon-rome-2020/presenters/viktor-orban/", "title": "Viktor Orbán — NatCon Rome 2020" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files, plus Wikipedia, FactCheck.org and campaign-finance reporting. Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

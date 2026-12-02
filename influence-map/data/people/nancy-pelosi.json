@@ -261,6 +261,42 @@
         { "url": "https://en.wikipedia.org/wiki/Jim_Clyburn", "title": "Jim Clyburn — Wikipedia" },
         { "url": "https://www.npr.org/2007/01/12/6827972/rep-james-clyburn-herding-democratic-cats", "title": "Rep. James Clyburn: herding Democratic cats — NPR" }
       ]
+    },
+    {
+      "name": "Mikie Sherrill",
+      "slug": "mikie-sherrill",
+      "relationship_type": "rival",
+      "description": "Mikie Sherrill voted against her for speaker in 2019.",
+      "start_year": 2019,
+      "end_year": 2019,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.rollcall.com/news/politics/15-democrats-didnt-vote-pelosi-speaker", "title": "Here are the 15 Democrats who didn't vote for Pelosi as speaker — Roll Call" }
+      ]
+    },
+    {
+      "name": "Abigail Spanberger",
+      "slug": "abigail-spanberger",
+      "relationship_type": "rival",
+      "description": "Abigail Spanberger voted against her for speaker in 2019.",
+      "start_year": 2019,
+      "end_year": 2019,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://wtkr.com/2019/01/04/virginia-congresswoman-one-of-12-democrats-to-oppose-pelosis-bid-for-speaker/", "title": "Virginia congresswoman one of 12 Democrats to oppose Pelosi's bid for speaker — Channel 3, WTKR" }
+      ]
+    },
+    {
+      "name": "Chris Van Hollen",
+      "slug": "chris-van-hollen",
+      "relationship_type": "colleague",
+      "description": "Chris Van Hollen ran the DCCC and was her assistant to the leader.",
+      "start_year": 2007,
+      "end_year": 2011,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen", "title": "Chris Van Hollen — Wikipedia" }
+      ]
     }
   ],
   "affiliations": [],

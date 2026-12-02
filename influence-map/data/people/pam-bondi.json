@@ -161,6 +161,18 @@
         { "url": "https://www.newsweek.com/john-fetterman-backlash-breaking-democratic-colleagues-2026348", "title": "John Fetterman faces backlash after breaking with Democratic colleagues — Newsweek" },
         { "url": "https://www.cnn.com/2025/02/04/politics/pam-bondi-confirmed-attorney-general/", "title": "Senate votes to confirm Pam Bondi as attorney general — CNN" }
       ]
+    },
+    {
+      "name": "Kathy Hochul",
+      "slug": "kathy-hochul",
+      "relationship_type": "enemy",
+      "description": "Sued Governor Hochul over immigration in February 2025.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.newsweek.com/bondi-ny-immigration-lawsuit-letitia-james-hochul-2030311", "title": "Pam Bondi Announces Lawsuit Against New York Over Immigration—'You're Next' — Newsweek" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

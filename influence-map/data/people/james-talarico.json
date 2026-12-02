@@ -126,6 +126,18 @@
         { "url": "https://time.com/7304119/joe-rogan-james-talarico/", "title": "A Joe Rogan-Backed Democrat: James Talarico Draws National Attention — TIME" },
         { "url": "https://www.fox8tv.com/joe-rogan-urges-progressive-texas-democrat-to-run-for-president-calling-him-a-good-person/", "title": "Joe Rogan urges progressive Texas Democrat to run for president, calling him a 'good person' — FOX8" }
       ]
+    },
+    {
+      "name": "Jasmine Crockett",
+      "slug": "jasmine-crockett",
+      "relationship_type": "rival",
+      "description": "Beat Jasmine Crockett in the 2026 Democratic Senate primary.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jasmine_Crockett", "title": "Jasmine Crockett — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL.",

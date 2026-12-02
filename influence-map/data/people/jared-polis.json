@@ -1,0 +1,68 @@
+{
+  "name": "Jared Polis",
+  "aliases": ["Jared Schutz Polis"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Libertarian-leaning Democrat; the only Democratic member of the House Liberty Caucus and an occasional backer of Robert F. Kennedy Jr.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jared_Polis", "title": "Jared Polis — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Governor of Colorado (2019 – January 2027); chair of the National Governors Association 2024–2025",
+  "summary": "Jared Polis, an internet entrepreneur, served in Congress (2009–2019) as the only Democrat in the libertarian Liberty Caucus and has been Colorado's governor since 2019. He chaired the National Governors Association in 2024–25 and stood out among Democrats for praising Robert F. Kennedy Jr.'s fight against vaccine mandates.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jared_Polis", "title": "Jared Polis — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2009,
+      "end_year": 2019,
+      "role": "U.S. Representative (Colorado 2nd district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jared_Polis", "title": "Jared Polis — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": 2027,
+      "role": "Governor",
+      "org": "State of Colorado",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jared_Polis", "title": "Jared Polis — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2024,
+      "end_year": 2025,
+      "role": "Chair",
+      "org": "National Governors Association",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jared_Polis", "title": "Jared Polis — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Robert F. Kennedy Jr.",
+      "slug": "robert-f-kennedy-jr",
+      "relationship_type": "ally",
+      "description": "Praised Kennedy's role in helping \"defeat vaccine mandates in Colorado\" after his HHS nomination.",
+      "start_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nbcnews.com/politics/elections/democrats-potential-presidential-contenders-are-scoping-different-path-rcna200696", "title": "How Democrats' potential presidential contenders are scoping out different paths to 2028 — NBC News" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

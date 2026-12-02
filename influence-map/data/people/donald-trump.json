@@ -3384,6 +3384,39 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" }
       ]
+    },
+    {
+      "name": "Viktor Orbán",
+      "slug": "viktor-orban",
+      "relationship_type": "ally",
+      "description": "Close ally of Hungary's Viktor Orbán; backed him for UN secretary-general in 2026.",
+      "start_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.ynetnews.com/article/zp4r0jaxx", "title": "Report: Trump wants to promote former Hungarian PM for UN secretary-general position — Ynet" }
+      ]
+    },
+    {
+      "name": "Kathy Hochul",
+      "slug": "kathy-hochul",
+      "relationship_type": "enemy",
+      "description": "Opposed by Governor Hochul over tariffs.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://spectrumlocalnews.com/nys/central-ny/politics/2025/03/05/hochul-warns-of-ripple-effect-trump-s-tariffs--spending-cuts-could-have-on-n-y-", "title": "Hochul warns Trump's tariffs, spending cuts could have ripple effect on N.Y. — Spectrum News. spectrumlocalnews.com" }
+      ]
+    },
+    {
+      "name": "Mark Cuban",
+      "slug": "mark-cuban",
+      "relationship_type": "enemy",
+      "description": "Has feuded publicly with Mark Cuban since 2012.",
+      "start_year": 2012,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/kerryadolan/2012/11/05/donald-trump-and-mark-cuban-duke-it-out-on-twitter/", "title": "Donald Trump And Mark Cuban Duke It Out On Twitter — Forbes" }
+      ]
     }
   ],
   "source_conflicts": [

@@ -1,0 +1,81 @@
+{
+  "name": "Abigail Spanberger",
+  "aliases": ["Abigail Davis Spanberger"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Moderate Democrat and former CIA officer; voted against Nancy Pelosi for speaker in 2019.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Abigail_Spanberger", "title": "Abigail Spanberger — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Governor of Virginia (since January 2026)",
+  "summary": "Abigail Spanberger, a CIA officer from 2006 to 2014, unseated Republican Dave Brat in 2018 and held a swing House seat as a moderate \"mod squad\" Democrat until 2025. She won the 2025 Virginia governor's race, outrunning Kamala Harris's 2024 showing, and took office in January 2026.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Abigail_Spanberger", "title": "Abigail Spanberger — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2006,
+      "end_year": 2014,
+      "role": "Operations officer",
+      "org": "Central Intelligence Agency",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Abigail_Spanberger", "title": "Abigail Spanberger — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": 2025,
+      "role": "U.S. Representative (Virginia 7th district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Abigail_Spanberger", "title": "Abigail Spanberger — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": null,
+      "role": "Governor",
+      "org": "Commonwealth of Virginia",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Abigail_Spanberger", "title": "Abigail Spanberger — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Nancy Pelosi",
+      "slug": "nancy-pelosi",
+      "relationship_type": "rival",
+      "description": "One of 12 Democrats who did not back Pelosi for speaker in 2019.",
+      "start_year": 2019,
+      "end_year": 2019,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://wtkr.com/2019/01/04/virginia-congresswoman-one-of-12-democrats-to-oppose-pelosis-bid-for-speaker/", "title": "Virginia congresswoman one of 12 Democrats to oppose Pelosi's bid for speaker — Channel 3, WTKR" }
+      ]
+    },
+    {
+      "name": "Mikie Sherrill",
+      "slug": "mikie-sherrill",
+      "relationship_type": "ally",
+      "description": "Fellow member of the moderate House \"mod squad\" with Spanberger and Elissa Slotkin; both won governorships in 2025.",
+      "start_year": 2019,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.semafor.com/article/05/12/2024/democrats-are-about-to-lose-their-mod-squad", "title": "Democrats are about to lose their mod squad — Semafor" },
+        { "url": "https://www.politico.com/interactives/2019/photos-new-women-of-congress/", "title": "'We Call Ourselves the Badasses': Meet the New Women of Congress — POLITICO" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

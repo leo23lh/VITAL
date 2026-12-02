@@ -1,0 +1,129 @@
+{
+  "name": "Chris Van Hollen",
+  "aliases": ["Christopher Van Hollen Jr."],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democratic senator from Maryland; former DCCC and DSCC chair now backed by progressives.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen", "title": "Chris Van Hollen — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senator (D-MD); challenging Chuck Schumer for Senate Democratic leader",
+    "unit": "senate",
+    "rank": 4,
+    "since": "2017-01",
+    "verified": "2026-12-02",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen", "title": "Chris Van Hollen — Wikipedia" },
+      { "url": "https://www.washingtonpost.com/politics/2026/11/12/van-hollen-announces-challenge-schumer-lead-senate/", "title": "Van Hollen announces challenge to Schumer to lead the Senate — The Washington Post" },
+      { "url": "https://newrepublic.com/post/217991/full-list-senators-back-chris-van-hollen-leader", "title": "Full List of Senators Who Back Chris Van Hollen Over Chuck Schumer — The New Republic" }
+    ]
+  },
+  "current_role": "U.S. Senator from Maryland (since 2017); challenger to Chuck Schumer for Senate Democratic leader (November 2026)",
+  "summary": "Chris Van Hollen chaired the DCCC (2007–2011) and the DSCC (2017–2019) and has represented Maryland in the Senate since 2017. Once a party insider, he became a progressive favorite in Trump's second term, and in November 2026 announced a challenge to Chuck Schumer for Senate Democratic leader, backed publicly by Bernie Sanders, Abdul El-Sayed and others.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen", "title": "Chris Van Hollen — Wikipedia" },
+    { "url": "https://www.washingtonpost.com/politics/2026/11/12/van-hollen-announces-challenge-schumer-lead-senate/", "title": "Van Hollen announces challenge to Schumer to lead the Senate — The Washington Post" },
+    { "url": "https://newrepublic.com/post/217991/full-list-senators-back-chris-van-hollen-leader", "title": "Full List of Senators Who Back Chris Van Hollen Over Chuck Schumer — The New Republic" }
+  ],
+  "timeline": [
+    {
+      "year": 2003,
+      "end_year": 2017,
+      "role": "U.S. Representative (Maryland 8th district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen", "title": "Chris Van Hollen — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2007,
+      "end_year": 2011,
+      "role": "Chair",
+      "org": "Democratic Congressional Campaign Committee",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen", "title": "Chris Van Hollen — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": null,
+      "role": "U.S. Senator (Maryland)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen", "title": "Chris Van Hollen — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": 2019,
+      "role": "Chair",
+      "org": "Democratic Senatorial Campaign Committee",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen", "title": "Chris Van Hollen — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "rival",
+      "description": "Announced a challenge to Schumer for Senate Democratic leader in November 2026.",
+      "start_year": 2026,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/2026/11/12/van-hollen-announces-challenge-schumer-lead-senate/", "title": "Van Hollen announces challenge to Schumer to lead the Senate — The Washington Post" },
+        { "url": "https://newrepublic.com/post/217991/full-list-senators-back-chris-van-hollen-leader", "title": "Full List of Senators Who Back Chris Van Hollen Over Chuck Schumer — The New Republic" },
+        { "url": "https://www.washingtonpost.com/politics/2026/11/12/van-hollen-announces-challenge-schumer-lead-senate/", "title": "Van Hollen announces challenge to Schumer to lead Senate Democrats — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Bernie Sanders",
+      "slug": "bernie-sanders",
+      "relationship_type": "ally",
+      "description": "Sanders publicly backs his challenge to Schumer.",
+      "start_year": 2026,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/2026/11/12/van-hollen-announces-challenge-schumer-lead-senate/", "title": "Van Hollen announces challenge to Schumer to lead the Senate — The Washington Post" },
+        { "url": "https://newrepublic.com/post/217991/full-list-senators-back-chris-van-hollen-leader", "title": "Full List of Senators Who Back Chris Van Hollen Over Chuck Schumer — The New Republic" }
+      ]
+    },
+    {
+      "name": "Abdul El-Sayed",
+      "slug": "abdul-el-sayed",
+      "relationship_type": "ally",
+      "description": "El-Sayed publicly backs his challenge to Schumer.",
+      "start_year": 2026,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/2026/11/12/van-hollen-announces-challenge-schumer-lead-senate/", "title": "Van Hollen announces challenge to Schumer to lead the Senate — The Washington Post" },
+        { "url": "https://newrepublic.com/post/217991/full-list-senators-back-chris-van-hollen-leader", "title": "Full List of Senators Who Back Chris Van Hollen Over Chuck Schumer — The New Republic" }
+      ]
+    },
+    {
+      "name": "Nancy Pelosi",
+      "slug": "nancy-pelosi",
+      "relationship_type": "colleague",
+      "description": "Ran the DCCC and served as assistant to the leader under Pelosi.",
+      "start_year": 2007,
+      "end_year": 2011,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen", "title": "Chris Van Hollen — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

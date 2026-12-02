@@ -289,6 +289,17 @@
         { "url": "https://en.wikipedia.org/wiki/Bill_Ackman", "title": "Bill Ackman — Wikipedia" },
         { "url": "https://www.cnbc.com/2023/07/14/bill-ackman-david-sacks-pac-donated-to-rfk-jr.html", "title": "Investor Bill Ackman, David Sacks' PAC donated to RFK Jr.'s presidential campaign — CNBC" }
       ]
+    },
+    {
+      "name": "Jared Polis",
+      "slug": "jared-polis",
+      "relationship_type": "ally",
+      "description": "Praised by Governor Polis for helping \"defeat vaccine mandates in Colorado\".",
+      "start_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nbcnews.com/politics/elections/democrats-potential-presidential-contenders-are-scoping-different-path-rcna200696", "title": "How Democrats' potential presidential contenders are scoping out different paths to 2028 — NBC News" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL.",

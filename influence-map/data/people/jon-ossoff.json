@@ -111,6 +111,17 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HOFFMAN%2C+REID&committee_id=C00718866&two_year_transaction_period=2026", "title": "FEC receipts: HOFFMAN, REID to Jon Ossoff for Senate" }
       ]
+    },
+    {
+      "name": "Raphael Warnock",
+      "slug": "raphael-warnock",
+      "relationship_type": "colleague",
+      "description": "Fellow Georgia Democratic senator; their 2021 runoff wins flipped the Senate.",
+      "start_year": 2021,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.politico.com/news/2021/01/06/warnock-celebrates-runoff-win-455308", "title": "Democrats retake the Senate with Georgia sweep — POLITICO" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL.",
