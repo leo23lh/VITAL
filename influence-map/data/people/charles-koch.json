@@ -1,0 +1,64 @@
+{
+  "name": "Charles Koch",
+  "aliases": ["Charles de Ganahl Koch"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Libertarian; his donor network and Americans for Prosperity back Republicans on taxes and regulation but split with Trump-era Republicans on trade and immigration.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Charles_Koch", "title": "Charles Koch — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Chairman and CEO of Koch Industries; founder of the Koch political and philanthropic network",
+  "summary": "Charles Koch has run Koch Industries, the largest privately held U.S. company by revenue, since 1967, building it with his late brother David. He funds a libertarian political and policy network, including Americans for Prosperity, that opposed Barack Obama's administration and fought climate regulation, and has given to Leonard Leo's conservative legal groups.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Charles_Koch", "title": "Charles Koch — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1967,
+      "end_year": null,
+      "role": "Chairman and CEO",
+      "org": "Koch Industries",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Charles_Koch", "title": "Charles Koch — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "enemy",
+      "description": "Funded groups opposed to Obama's administration.",
+      "start_year": 2009,
+      "end_year": 2017,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.newyorker.com/reporting/2010/08/30/100830fa_fact_mayer", "title": "Covert Operations: The billionaire brothers who are waging a war against Obama — The New Yorker" }
+      ]
+    },
+    {
+      "name": "Leonard Leo",
+      "slug": "leonard-leo",
+      "relationship_type": "funded_by",
+      "description": "Among the donors to Leo-affiliated groups, which raised over $250 million in 2014–2017.",
+      "start_year": 2014,
+      "end_year": 2017,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.opensecrets.org/news/2019/02/dark-money-group-led-by-trump-judicial-adviser-scotus-picks/", "title": "New 'dark money' group led by Trump judicial adviser tied to network promoting his court picks — OpenSecrets" },
+        { "url": "https://www.washingtonpost.com/graphics/2019/investigations/leonard-leo-federalists-society-courts/", "title": "A conservative activist's behind-the-scenes campaign to remake the nation's courts — The Washington Post" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

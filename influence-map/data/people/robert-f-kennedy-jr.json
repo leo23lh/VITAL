@@ -276,6 +276,19 @@
         { "url": "https://www.nytimes.com/2026/05/12/us/politics/trump-fires-fda-commissioner-makary.html", "title": "F.D.A. Commissioner Marty Makary Resigns After Weeks of Pressure — The New York Times" },
         { "url": "https://www.nbcnews.com/health/health-news/fda-chief-resign-trump-fight-fruit-flavored-vape-rfk-jr-rcna345200", "title": "Fight over fruit-flavored vapes pushed FDA chief to resign — NBC News" }
       ]
+    },
+    {
+      "name": "Bill Ackman",
+      "slug": "bill-ackman",
+      "relationship_type": "donor",
+      "description": "Bill Ackman gave to his 2024 presidential campaign.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Ackman", "title": "Bill Ackman — Wikipedia" },
+        { "url": "https://www.cnbc.com/2023/07/14/bill-ackman-david-sacks-pac-donated-to-rfk-jr.html", "title": "Investor Bill Ackman, David Sacks' PAC donated to RFK Jr.'s presidential campaign — CNBC" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL.",

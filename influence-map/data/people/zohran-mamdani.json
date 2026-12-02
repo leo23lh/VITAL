@@ -145,6 +145,31 @@
       "sources": [
         { "url": "https://www.nydailynews.com/2025/11/07/alabama-senator-tommy-tuberville-predicts-muslims-takeover-new-york-city/", "title": "Alabama senator claims NYC will be 'completely Muslim in 3-4 years' — New York Daily News" }
       ]
+    },
+    {
+      "name": "Joe Gebbia",
+      "slug": "joe-gebbia",
+      "relationship_type": "enemy",
+      "description": "Joe Gebbia gave at least $2 million to stop his 2025 mayoral bid.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.cnbc.com/2025/10/30/mamdani-cuomo-nyc-mayor-bid-billionaire-spending.html", "title": "Billionaires are spending big to stop Zohran Mamdani's NYC mayoral bid — CNBC" },
+        { "url": "https://time.com/7331119/zohran-mamdani-billionaires-ackman-bloomber", "title": "The Billionaires Who Tried—and Failed—to Stop Zohran Mamdani — TIME" }
+      ]
+    },
+    {
+      "name": "Bill Ackman",
+      "slug": "bill-ackman",
+      "relationship_type": "enemy",
+      "description": "Bill Ackman backed Cuomo and attacked him in the 2025 race.",
+      "start_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://time.com/7331119/zohran-mamdani-billionaires-ackman-bloomberg/", "title": "The Billionaires Who Tried—and Failed—to Stop Zohran Mamdani — TIME" },
+        { "url": "https://www.nj.com/politics/2025/11/pro-trump-billionaire-just-offered-an-olive-branch-to-mamdani.html", "title": "Pro-Trump billionaire just offered an olive branch to Mamdani — NJ.com" }
+      ]
     }
   ],
   "affiliations": [],

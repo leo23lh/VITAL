@@ -1,0 +1,51 @@
+{
+  "name": "Brian Armstrong",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Known for keeping Coinbase free of political activism; his politics run through the bipartisan crypto super PAC Fairshake.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Co-founder and CEO of Coinbase",
+  "summary": "Brian Armstrong co-founded the crypto exchange Coinbase in 2012 and runs it as CEO; he drew attention in 2020 for barring political activism at work. Coinbase is a founding funder of Fairshake, the crypto industry's super PAC, which spent about $40 million in 2024 to defeat Senate Banking chair Sherrod Brown.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2012,
+      "end_year": null,
+      "role": "Co-founder and CEO",
+      "org": "Coinbase",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Fairshake",
+      "slug": "fairshake",
+      "relationship_type": "donor",
+      "description": "Coinbase, which he runs, is a founding funder of Fairshake, which spent some $40 million to beat Sherrod Brown in 2024.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" },
+        { "url": "https://www.wsj.com/finance/currencies/crypto-blew-its-big-momentand-the-blame-game-has-begun-dff66a10", "title": "Crypto blew its big moment, and the blame game has begun — The Wall Street Journal" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

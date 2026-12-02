@@ -822,6 +822,28 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Jeff_Bezos", "title": "Jeff Bezos — Wikipedia" }
       ]
+    },
+    {
+      "name": "Joe Gebbia",
+      "slug": "joe-gebbia",
+      "relationship_type": "ally",
+      "description": "Joe Gebbia joined Tesla's board in 2022 and DOGE in 2025.",
+      "start_year": 2022,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Gebbia", "title": "Joe Gebbia — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Bill Ackman",
+      "slug": "bill-ackman",
+      "relationship_type": "ally",
+      "description": "Bill Ackman defended him in the November 2023 X controversy.",
+      "start_year": 2023,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.businessinsider.com/bill-ackman-harvard-upenn-antisemitism-elon-musk-x-2023-12", "title": "Why Bill Ackman says Harvard needs to answer for antisemitism, but says Elon Musk's comments are OK — Business Insider" }
+      ]
     }
   ],
   "source_conflicts": [

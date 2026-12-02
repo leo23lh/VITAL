@@ -410,6 +410,17 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+LARRY&committee_id=C00493924&two_year_transaction_period=2024", "title": "FEC receipts: ELLISON, LARRY to Reinventing a New Direction Political Action Committee" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+LARRY&committee_id=C00496075&two_year_transaction_period=2024", "title": "FEC receipts: ELLISON, LARRY to Rand Paul for US Senate" }
       ]
+    },
+    {
+      "name": "Masayoshi Son",
+      "slug": "masayoshi-son",
+      "relationship_type": "colleague",
+      "description": "Stargate partner: Oracle formed it with Son's SoftBank and OpenAI in 2025.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.theregister.com/2025/01/22/openai_stargate_ai_datacenter_company/", "title": "OpenAI to blow through $500B on AI infrastructure for itself with help from pals — The Register" }
+      ]
     }
   ],
   "source_conflicts": [

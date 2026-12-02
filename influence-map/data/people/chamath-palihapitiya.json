@@ -1,0 +1,116 @@
+{
+  "name": "Chamath Palihapitiya",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["tech-right", "media"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": 2019,
+      "basis": "Gave mostly to Democrats and in 2020 wanted Michael Bloomberg as the Democratic nominee.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" },
+        { "url": "https://www.nytimes.com/2020/03/02/technology/silicon-valley-bernie-sanders.html", "title": "Silicon Valley Leaders' Plea to Democrats: Anyone but Sanders — The New York Times" },
+        { "url": "https://www.businessinsider.com/chamath-palihapitiya-wants-mike-bloomberg-for-us-president-2016-3", "title": "Billionaire VC says he'll shut down his firm to help Mike Bloomberg win US presidency — Business Insider" }
+      ]
+    },
+    {
+      "value": 2,
+      "start_year": 2020,
+      "end_year": null,
+      "basis": "Shifted his giving to Republicans from 2020–21, including Vivek Ramaswamy, and co-hosted a $12 million Trump fundraiser in 2024.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" },
+        { "url": "https://www.nytimes.com/2024/05/23/technology/silicon-valley-conservative-trump.html", "title": "Some Silicon Valley VCs Are Becoming More Conservative — New York Times" }
+      ]
+    }
+  ],
+  "current_role": "Founder and CEO of Social Capital; co-host of the All-In podcast",
+  "summary": "Chamath Palihapitiya was a senior Facebook executive (2007–2011) before founding the venture firm Social Capital and becoming the face of the 2020 SPAC boom. He co-hosts the All-In podcast with David Sacks, Jason Calacanis and David Friedberg, and in 2024 co-hosted a $12 million fundraiser for Trump.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" },
+    { "url": "https://www.nytimes.com/2024/05/23/technology/silicon-valley-conservative-trump.html", "title": "Some Silicon Valley VCs Are Becoming More Conservative — New York Times" }
+  ],
+  "timeline": [
+    {
+      "year": 2007,
+      "end_year": 2011,
+      "role": "Senior executive (user growth)",
+      "org": "Facebook",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2011,
+      "end_year": null,
+      "role": "Founder and CEO",
+      "org": "Social Capital",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": null,
+      "role": "Co-host",
+      "org": "All-In podcast",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "David Sacks",
+      "slug": "david-sacks",
+      "relationship_type": "colleague",
+      "description": "Co-hosts the All-In podcast with Sacks and co-hosted a 2024 Trump fundraiser with him.",
+      "start_year": 2021,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "Co-hosted a $12 million fundraiser for Trump in 2024 and later attended his White House dinners.",
+      "start_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.nytimes.com/2024/05/23/technology/silicon-valley-conservative-trump.html", "title": "Some Silicon Valley VCs Are Becoming More Conservative — New York Times" }
+      ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "employer",
+      "description": "Senior executive at Facebook under Zuckerberg from 2007 to 2011.",
+      "start_year": 2007,
+      "end_year": 2011,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "funded_by",
+      "description": "Gave $7,500 to Cruz's 2011–12 Senate campaign.",
+      "start_year": 2011,
+      "end_year": 2011,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.sfchronicle.com/politics/article/Silicon-Valley-billionaire-Chamath-Palihapitiya-15922431.php", "title": "Silicon Valley billionaire Chamath Palihapitiya: would-be governor just for a moment — San Francisco Chronicle" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

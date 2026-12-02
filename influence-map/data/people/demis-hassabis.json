@@ -1,0 +1,62 @@
+{
+  "name": "Demis Hassabis",
+  "aliases": ["Sir Demis Hassabis"],
+  "public_figure": true,
+  "sector": "ai-defense",
+  "groups": ["ai-race"],
+  "lean": [],
+  "current_role": "Chairman and co-founder of Google DeepMind and chief scientist of Alphabet (since 2026); CEO of Isomorphic Labs",
+  "summary": "Demis Hassabis co-founded DeepMind in 2010 with Shane Legg and Mustafa Suleyman and ran it as CEO after Google bought it, until he became Alphabet's chief scientist in 2026. He shared the 2024 Nobel Prize in Chemistry for AI protein-structure prediction and advises the UK government on AI.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2010,
+      "end_year": null,
+      "role": "Co-founder; CEO until 2026, now chairman",
+      "org": "Google DeepMind",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": null,
+      "role": "Chief scientist",
+      "org": "Alphabet",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" },
+        { "url": "https://www.cnbc.com/2026/08/05/google-chief-scientist-jeff-dean-leaving-company-after-27-years.html", "title": "Google's AI reshuffle: Chief scientist Jeff Dean exits and Demis Hassabis steps down as DeepMind CEO — CNBC" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Mustafa Suleyman",
+      "slug": "mustafa-suleyman",
+      "relationship_type": "co-founder",
+      "description": "Co-founded DeepMind with Suleyman and Shane Legg in 2010; they met through Hassabis's younger brother.",
+      "start_year": 2010,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman", "title": "Mustafa Suleyman — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Sundar Pichai",
+      "slug": "sundar-pichai",
+      "relationship_type": "employer",
+      "description": "DeepMind has been part of Google, run by Pichai, since Google bought it in 2014.",
+      "start_year": 2014,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: no U.S. partisan record found as of 2026-12-02. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}
