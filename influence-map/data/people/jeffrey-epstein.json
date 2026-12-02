@@ -157,6 +157,19 @@
       "sources": [
         { "url": "https://www.cbsnews.com/news/tom-barrack-jeffrey-epstein-files/", "title": "Trump insider Tom Barrack kept in regular contact with Jeffrey Epstein for years, files show — CBS News" }
       ]
+    },
+    {
+      "name": "Mohammed bin Salman",
+      "slug": "mohammed-bin-salman",
+      "relationship_type": "colleague",
+      "description": "Traveled to Saudi Arabia in 2016 to meet Mohammed bin Salman and kept a framed photo of him.",
+      "start_year": 2016,
+      "end_year": 2017,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" },
+        { "url": "https://www.nytimes.com/2025/08/05/us/jeffrey-epstein-mansion-photos.html", "title": "Inside Jeffrey Epstein's mansion: photos — The New York Times" }
+      ]
     }
   ],
   "source_conflicts": [

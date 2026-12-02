@@ -1,0 +1,98 @@
+{
+  "name": "Volodymyr Zelenskyy",
+  "aliases": ["Volodymyr Zelensky"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [],
+  "current_role": "President of Ukraine (since 2019)",
+  "summary": "Volodymyr Zelenskyy, a former comedian, won Ukraine's presidency in 2019 and has led its resistance to Russia's full-scale invasion since 2022. He relied on Joe Biden's backing; in February 2025 Trump and JD Vance berated him in the Oval Office, and peace talks since have run through drafts Ukraine says were largely written by Putin's envoy Kirill Dmitriev.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy", "title": "Volodymyr Zelenskyy — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": null,
+      "role": "President",
+      "org": "Ukraine",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy", "title": "Volodymyr Zelenskyy — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "rival",
+      "description": "Trump and Vance argued with him in the Oval Office in February 2025; relations have since swung over U.S. aid and peace terms.",
+      "start_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.bbc.com/news/articles/cn7vg0nvzkko", "title": "Zelenskyy to meet Trump in Washington to sign minerals deal — BBC News" },
+        { "url": "https://www.npr.org/2025/02/28/nx-s1-5313079/trump-zelenskyy-meeting", "title": "Zelenskyy leaves White House early after Trump argument — NPR" }
+      ]
+    },
+    {
+      "name": "JD Vance",
+      "slug": "jd-vance",
+      "relationship_type": "enemy",
+      "description": "Vance argued with him in the February 2025 Oval Office meeting.",
+      "start_year": 2025,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.bbc.com/news/articles/cn7vg0nvzkko", "title": "Zelenskyy to meet Trump in Washington to sign minerals deal — BBC News" },
+        { "url": "https://www.npr.org/2025/02/28/nx-s1-5313079/trump-zelenskyy-meeting", "title": "Zelenskyy leaves White House early after Trump argument — NPR" }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "ally",
+      "description": "Biden was his chief backer after Russia's 2022 invasion.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy", "title": "Volodymyr Zelenskyy — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Kirill Dmitriev",
+      "slug": "kirill-dmitriev",
+      "relationship_type": "enemy",
+      "description": "A 2025 \"U.S. peace plan\" was reported to be a recycled Russian document largely written by Dmitriev.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://theins.ru/en/politics/287159", "title": "Made in Moscow: The \"U.S. peace plan\" for Ukraine was substantially formulated months ago by Kremlin operative Kirill Dmitriev — The Insider" }
+      ]
+    },
+    {
+      "name": "Tamim bin Hamad Al Thani",
+      "slug": "tamim-bin-hamad",
+      "relationship_type": "ally",
+      "description": "Met Zelenskyy in June 2024; Qatar has mediated the return of Ukrainian children.",
+      "start_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tamim_bin_Hamad_Al_Thani", "title": "Tamim bin Hamad Al Thani — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Vladimir Putin",
+      "slug": "vladimir-putin",
+      "relationship_type": "enemy",
+      "description": "Launched the full-scale invasion of Ukraine in February 2022.",
+      "start_year": 2022,
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: a foreign wartime leader whose centrist party does not map onto the U.S. left–right scale. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

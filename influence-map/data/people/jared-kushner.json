@@ -346,6 +346,29 @@
       "sources": [
         { "url": "https://www.wsj.com/business/media/paramount-netflix-warner-bros-battle-ellisons-a86fe15c", "title": "Behind Paramount's Relentless Campaign to Woo Warner Discovery and President Trump — The Wall Street Journal" }
       ]
+    },
+    {
+      "name": "Mohammed bin Salman",
+      "slug": "mohammed-bin-salman",
+      "relationship_type": "ally",
+      "description": "A leading White House backer of Mohammed bin Salman from 2017.",
+      "start_year": 2017,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.newyorker.com/magazine/2018/04/09/a-saudi-princes-quest-to-remake-the-middle-east", "title": "A Saudi Prince's Quest to Remake the Middle East — The New Yorker" }
+      ]
+    },
+    {
+      "name": "Kirill Dmitriev",
+      "slug": "kirill-dmitriev",
+      "relationship_type": "colleague",
+      "description": "Had contact with Putin envoy Kirill Dmitriev in Trump's first term.",
+      "start_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.ft.com/content/1138c633-7664-4a0b-af7e-8b343201ced1", "title": "The ex-Goldman banker who became Vladimir Putin's dealmaker — Financial Times" },
+        { "url": "https://www.reuters.com/world/europe/putins-investment-envoy-dmitriev-may-visit-washington-kremlin-says-2025-04-02/", "title": "Putin envoy Dmitriev, Trump envoy Witkoff meet in Washington — Reuters" }
+      ]
     }
   ],
   "source_conflicts": [

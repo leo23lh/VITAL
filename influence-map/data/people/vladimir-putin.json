@@ -1,0 +1,138 @@
+{
+  "name": "Vladimir Putin",
+  "aliases": ["Vladimir Vladimirovich Putin"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [],
+  "current_role": "President of Russia (since 2012; also 1999–2008)",
+  "summary": "Vladimir Putin, a former KGB officer, has led Russia since 1999 as president or prime minister. U.S. intelligence found he personally directed interference in the 2016 election against Hillary Clinton. He launched the full-scale invasion of Ukraine in 2022; Joe Biden called him a war criminal. In Trump's second term he has negotiated over the war through his envoy Kirill Dmitriev, and in 2026 lost a close European ally when Viktor Orbán was voted out.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1999,
+      "end_year": 2008,
+      "role": "President (acting from December 1999)",
+      "org": "Russian Federation",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2008,
+      "end_year": 2012,
+      "role": "Prime Minister",
+      "org": "Russian Federation",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2012,
+      "end_year": null,
+      "role": "President",
+      "org": "Russian Federation",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Volodymyr Zelenskyy",
+      "slug": "volodymyr-zelenskyy",
+      "relationship_type": "enemy",
+      "description": "Launched the full-scale invasion of Ukraine in February 2022.",
+      "start_year": 2022,
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "enemy",
+      "description": "U.S. intelligence officials said he was personally involved in 2016 hacking aimed at Clinton; his spokesman denied it.",
+      "start_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "http://www.cbsnews.com/news/russia-election-hack-vladimir-putin-personally-involved-us-intelligence-officials-say/", "title": "Vladimir Putin likely gave go-ahead for U.S. cyberattack, intelligence officials say — CBS News" }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "enemy",
+      "description": "Biden called him a war criminal and a \"murderous dictator\".",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/2022/03/16/biden-zelensky-speech-response-aid/", "title": "Biden calls Putin a 'war criminal' — The Washington Post" },
+        { "url": "https://edition.cnn.com/2022/03/17/politics/biden-putin-pure-thug/index.html", "title": "Biden calls Putin a 'murderous dictator' and 'pure thug' — CNN" }
+      ]
+    },
+    {
+      "name": "Xi Jinping",
+      "slug": "xi-jinping",
+      "relationship_type": "ally",
+      "description": "Close partner; visited Beijing in May 2026.",
+      "start_year": 2013,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Kirill Dmitriev",
+      "slug": "kirill-dmitriev",
+      "relationship_type": "employee",
+      "description": "Dmitriev runs his sovereign wealth fund and is his special envoy for economic cooperation and Ukraine talks with the U.S.",
+      "start_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Kirill_Dmitriev", "title": "Kirill Dmitriev — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "rival",
+      "description": "Negotiates with Trump over the Ukraine war through envoys; Trump withdrew from the INF treaty with Russia in his first term.",
+      "start_year": 2017,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Mohammed bin Salman",
+      "slug": "mohammed-bin-salman",
+      "relationship_type": "ally",
+      "description": "Has coordinated oil output with Putin's Russia and kept close ties despite Western sanctions.",
+      "start_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Mohamed bin Zayed",
+      "slug": "mohamed-bin-zayed",
+      "relationship_type": "ally",
+      "description": "Maintains a strong relationship with Putin and has brokered talks between Russia and the Trump administration.",
+      "start_year": 2016,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.politico.com/news/2020/02/05/erik-prince-doj-russia-110955", "title": "DOJ reviews allegation that Erik Prince misled Congress in Russia probe — Politico" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: an autocratic foreign leader whose politics do not map onto the U.S. left–right scale. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

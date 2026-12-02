@@ -1,0 +1,118 @@
+{
+  "name": "Tahnoun bin Zayed",
+  "aliases": ["Tahnoon bin Zayed Al Nahyan", "Tahnoun bin Zayed Al Nahyan"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["middle-east", "ai-race"],
+  "lean": [],
+  "current_role": "National Security Adviser of the UAE (since 2016) and Deputy Ruler of Abu Dhabi; chairman of G42 and MGX",
+  "summary": "Sheikh Tahnoun, brother of UAE president Mohamed bin Zayed, is the UAE's national security adviser and controls a roughly $1.3 trillion business portfolio, chairing the AI firms G42 and MGX. In 2025 his businesses bought 49% of the Trump family's World Liberty Financial for about $500 million and $2 billion of its USD1 stablecoin, while he won access to advanced U.S. AI chips in talks with David Sacks and Steve Witkoff.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Tahnoun_bin_Zayed_Al_Nahyan_(national_security_advisor)", "title": "Tahnoun bin Zayed Al Nahyan (national security advisor) — Wikipedia" },
+    { "url": "https://www.wsj.com/politics/policy/spy-sheikh-secret-stake-trump-crypto-tahnoon-ea4d97e8", "title": "‘Spy Sheikh’ Bought Secret Stake in Trump Company — The Wall Street Journal" }
+  ],
+  "timeline": [
+    {
+      "year": 2016,
+      "end_year": null,
+      "role": "National Security Adviser",
+      "org": "United Arab Emirates",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tahnoun_bin_Zayed_Al_Nahyan_(national_security_advisor)", "title": "Tahnoun bin Zayed Al Nahyan (national security advisor) — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": null,
+      "role": "Deputy Ruler",
+      "org": "Emirate of Abu Dhabi",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tahnoun_bin_Zayed_Al_Nahyan_(national_security_advisor)", "title": "Tahnoun bin Zayed Al Nahyan (national security advisor) — Wikipedia" }
+      ]
+    },
+    {
+      "year": null,
+      "end_year": null,
+      "role": "Chairman",
+      "org": "G42 and MGX",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tahnoun_bin_Zayed_Al_Nahyan_(national_security_advisor)", "title": "Tahnoun bin Zayed Al Nahyan (national security advisor) — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Steve Witkoff",
+      "slug": "steve-witkoff",
+      "relationship_type": "ally",
+      "description": "Became a business partner of Witkoff and the Trump family while Witkoff was a key Middle East envoy, per The New York Times.",
+      "start_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/09/15/us/politics/trump-uae-chips-witkoff-world-liberty.html", "title": "In Giant Deals, U.A.E. Got Chips, and Trump Team Got Crypto Riches — New York Times" }
+      ]
+    },
+    {
+      "name": "Zach Witkoff",
+      "slug": "zach-witkoff",
+      "relationship_type": "ally",
+      "description": "Zach Witkoff announced in May 2025 that Tahnoun committed $2 billion to World Liberty Financial.",
+      "start_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/05/01/us/politics/trump-cryptocurrency-usd1-dubai-conference-announcement.html", "title": "At a Dubai Conference, Trump's Conflicts Take Center Stage — The New York Times" }
+      ]
+    },
+    {
+      "name": "David Sacks",
+      "slug": "david-sacks",
+      "relationship_type": "colleague",
+      "description": "Negotiated the 2025 AI-chip deal for the UAE with Sacks and Steve Witkoff.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/09/15/us/politics/trump-uae-chips-witkoff-world-liberty.html", "title": "In Giant Deals, U.A.E. Got Chips, and Trump Team Got Crypto Riches — New York Times" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Met Trump at the White House in March 2025 seeking advanced AI chips, then invested in his family's crypto firm.",
+      "start_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tahnoun_bin_Zayed_Al_Nahyan_(national_security_advisor)", "title": "Tahnoun bin Zayed Al Nahyan (national security advisor) — Wikipedia" },
+        { "url": "https://foreignpolicy.com/2025/03/20/uae-sheikh-tahnoon-meeting-trump-artificial-intelligence-ai-china/", "title": "UAE sheikh Tahnoon meets Trump on AI — Foreign Policy" }
+      ]
+    },
+    {
+      "name": "Mohamed bin Zayed",
+      "slug": "mohamed-bin-zayed",
+      "relationship_type": "family",
+      "description": "Brother; Tahnoun is the UAE's national security adviser and deputy ruler of Abu Dhabi.",
+      "start_year": null,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan", "title": "Mohamed bin Zayed Al Nahyan — Wikipedia" }
+      ]
+    },
+    {
+      "name": "World Liberty Financial",
+      "slug": "world-liberty-financial",
+      "relationship_type": "funded_by",
+      "description": "UAE national security adviser. His vehicle Aryam Investment 1 agreed in January 2025, days before Trump’s inauguration, to buy 49% of the company for $500 million, per the Wall Street Journal; of the first $250 million, $187 million went to Trump family entities and about $31 million to Witkoff-linked firms, and Aryam and G42 got two board seats. A company spokesman confirmed the stake; Trump said he did not know of it.",
+      "start_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.theblock.co/news/deals/2026-02-01-uae-sheikh-secretly-acquired-49-of-trumps-world-liberty-financial-days-before-inauguration-wsj-387931", "title": "UAE sheikh secretly acquired 49% of Trump’s World Liberty Financial days before inauguration: WSJ — The Block" },
+        { "url": "https://cointelegraph.com/news/uae-backed-firm-buys-49-percent-trump-linked-world-liberty-wsj", "title": "UAE-backed firm buys 49% of Trump-linked World Liberty: WSJ — Cointelegraph" },
+        { "url": "https://www.theblock.co/news/deals/2026-02-03-president-trump-says-he-was-unaware-of-500-million-uae-investment-in-world-liberty-financial-388191", "title": "President Trump says he was unaware of $500 million UAE investment in World Liberty Financial — The Block" },
+        { "url": "https://www.wsj.com/politics/policy/spy-sheikh-secret-stake-trump-crypto-tahnoon-ea4d97e8", "title": "‘Spy Sheikh’ Bought Secret Stake in Trump Company — The Wall Street Journal" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: an autocratic foreign leader whose politics do not map onto the U.S. left–right scale. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

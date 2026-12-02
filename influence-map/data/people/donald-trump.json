@@ -3271,6 +3271,119 @@
         { "url": "https://www.usatoday.com/story/money/2021/01/20/biden-executive-order-overturns-trump-diversity-training-ban/4236891001/", "title": "President Joe Biden rescinds Donald Trump ban on diversity training about systemic racism — USA Today" },
         { "url": "https://www.newyorker.com/news/annals-of-inquiry/how-a-conservative-activist-invented-the-conflict-over-critical-race-theory", "title": "How a Conservative Activist Invented the Conflict Over Critical Race Theory — The New Yorker" }
       ]
+    },
+    {
+      "name": "Mohammed bin Salman",
+      "slug": "mohammed-bin-salman",
+      "relationship_type": "ally",
+      "description": "Close partner of Saudi crown prince Mohammed bin Salman since 2017.",
+      "start_year": 2017,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/trump-congratulates-newly-elevated-saudi-arabian-crown-prince/", "title": "Trump congratulates newly-elevated Saudi Arabian crown prince — CBS News" }
+      ]
+    },
+    {
+      "name": "Mohamed bin Zayed",
+      "slug": "mohamed-bin-zayed",
+      "relationship_type": "ally",
+      "description": "Close relationship with UAE leader Mohamed bin Zayed.",
+      "start_year": 2017,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.npr.org/2019/06/06/730339596/uaes-prince-mohammed-bin-zayed-s-growing-influence-on-the-u-s", "title": "UAE's Prince Mohammed Bin Zayed's Growing Influence On The U.S. — NPR" }
+      ]
+    },
+    {
+      "name": "Tahnoun bin Zayed",
+      "slug": "tahnoun-bin-zayed",
+      "relationship_type": "ally",
+      "description": "Hosted UAE security chief Tahnoun at the White House in 2025; his businesses invested in World Liberty Financial.",
+      "start_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tahnoun_bin_Zayed_Al_Nahyan_(national_security_advisor)", "title": "Tahnoun bin Zayed Al Nahyan (national security advisor) — Wikipedia" },
+        { "url": "https://foreignpolicy.com/2025/03/20/uae-sheikh-tahnoon-meeting-trump-artificial-intelligence-ai-china/", "title": "UAE sheikh Tahnoon meets Trump on AI — Foreign Policy" }
+      ]
+    },
+    {
+      "name": "Tamim bin Hamad Al Thani",
+      "slug": "tamim-bin-hamad",
+      "relationship_type": "ally",
+      "description": "Works with Qatar's emir as a Gulf partner and mediator.",
+      "start_year": 2017,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tamim_bin_Hamad_Al_Thani", "title": "Tamim bin Hamad Al Thani — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Xi Jinping",
+      "slug": "xi-jinping",
+      "relationship_type": "rival",
+      "description": "His main great-power rival across tariffs and technology.",
+      "start_year": 2017,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Xi_Jinping", "title": "Xi Jinping — Wikipedia" },
+        { "url": "https://www.economist.com/business/2025/12/09/donald-trumps-flawed-plan-to-get-china-hooked-on-nvidia-chips", "title": "Donald Trump's flawed plan to get China hooked on Nvidia chips — The Economist" }
+      ]
+    },
+    {
+      "name": "Vladimir Putin",
+      "slug": "vladimir-putin",
+      "relationship_type": "rival",
+      "description": "Negotiates with Putin over the Ukraine war through envoys.",
+      "start_year": 2017,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "slug": "volodymyr-zelenskyy",
+      "relationship_type": "rival",
+      "description": "Clashed with Zelenskyy in the Oval Office in February 2025.",
+      "start_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.bbc.com/news/articles/cn7vg0nvzkko", "title": "Zelenskyy to meet Trump in Washington to sign minerals deal — BBC News" },
+        { "url": "https://www.npr.org/2025/02/28/nx-s1-5313079/trump-zelenskyy-meeting", "title": "Zelenskyy leaves White House early after Trump argument — NPR" }
+      ]
+    },
+    {
+      "name": "Kirill Dmitriev",
+      "slug": "kirill-dmitriev",
+      "relationship_type": "colleague",
+      "description": "His administration negotiates with Putin envoy Kirill Dmitriev on Ukraine.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.wsj.com/world/russia/russia-u-s-peace-business-ties-4db9b290", "title": "Make Money Not War: Trump's Real Plan for Peace in Ukraine — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Ron Dermer",
+      "slug": "ron-dermer",
+      "relationship_type": "ally",
+      "description": "Worked closely with Israeli ambassador Ron Dermer.",
+      "start_year": 2016,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.newyorker.com/magazine/2018/06/18/donald-trumps-new-world-order", "title": "Donald Trump's New World Order — The New Yorker" }
+      ]
+    },
+    {
+      "name": "Javier Milei",
+      "slug": "javier-milei",
+      "relationship_type": "ally",
+      "description": "Close ally of Argentina's President Javier Milei.",
+      "start_year": 2023,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" }
+      ]
     }
   ],
   "source_conflicts": [

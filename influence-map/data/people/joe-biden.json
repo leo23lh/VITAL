@@ -397,6 +397,31 @@
         { "url": "https://www.cnbc.com/2024/04/16/biden-fund-gets-money-from-son-of-gop-donor-larry-ellison.html", "title": "Biden fund gets big donation from son of Republican megadonor Larry Ellison — CNBC" },
         { "url": "https://www.theguardian.com/media/2026/oct/06/skydance-david-ellison-trump", "title": "David Ellison denies he has 'politicized' Skydance despite close Trump links — The Guardian" }
       ]
+    },
+    {
+      "name": "Vladimir Putin",
+      "slug": "vladimir-putin",
+      "relationship_type": "enemy",
+      "description": "Called Putin a war criminal and a \"murderous dictator\".",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/2022/03/16/biden-zelensky-speech-response-aid/", "title": "Biden calls Putin a 'war criminal' — The Washington Post" },
+        { "url": "https://edition.cnn.com/2022/03/17/politics/biden-putin-pure-thug/index.html", "title": "Biden calls Putin a 'murderous dictator' and 'pure thug' — CNN" }
+      ]
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "slug": "volodymyr-zelenskyy",
+      "relationship_type": "ally",
+      "description": "Backed Ukraine and Zelenskyy after Russia's 2022 invasion.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy", "title": "Volodymyr Zelenskyy — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. Health matters are left out under the research rules.",

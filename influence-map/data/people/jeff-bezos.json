@@ -115,6 +115,18 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Jeff_Bezos", "title": "Jeff Bezos — Wikipedia" }
       ]
+    },
+    {
+      "name": "Mohammed bin Salman",
+      "slug": "mohammed-bin-salman",
+      "relationship_type": "enemy",
+      "description": "A 2019 forensic review tied the hack of Bezos's phone to Mohammed bin Salman's WhatsApp account; Saudi Arabia denied it.",
+      "start_year": 2018,
+      "end_year": 2019,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.ft.com/content/53a4861c-5359-11e9-91f9-b6515a54c5b1", "title": "Saudis hacked Amazon CEO's phone, says Bezos security chief — Financial Times" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
