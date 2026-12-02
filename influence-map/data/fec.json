@@ -188,9 +188,25 @@
       "employers": ["PLANTIR", "PALATIR"]
     },
     "alex-soros": { "large_usd": 10000 },
+    "andy-beal": {
+      "employers": ["REAL BANK"]
+    },
     "ben-horowitz": {
       "first": ["BENJAMIN"],
       "employers": ["AH CAPITAL", "A16Z", "ANDREESEN"]
+    },
+    "betsy-devos": {
+      "employers": ["WINDQUEST", "RDV"]
+    },
+    "bill-ackman": {
+      "first": ["WILLIAM"]
+    },
+    "bill-gates": {
+      "employers": ["BREAKTHROUGH ENERGY", "PHILANTHROPIST"]
+    },
+    "cameron-winklevoss": { "large_usd": 1 },
+    "chamath-palihapitiya": {
+      "employers": ["SOUTH CAPITAL"]
     },
     "chris-buskirk": {
       "first": ["CHRISTOPHER"],
@@ -204,6 +220,10 @@
     "david-sacks": {
       "employers": ["GENI"]
     },
+    "david-tepper": { "large_usd": 100000 },
+    "donald-sussman": {
+      "employers": ["TRUST ASSET MANAGEMENT"]
+    },
     "dustin-moskovitz": {
       "employers": ["ASAMA"],
       "large_usd": 100000,
@@ -214,23 +234,56 @@
       "large_usd": 10000,
       "also": ["ELON MUSK REVOCABLE TRUST"]
     },
+    "eric-schmidt": {
+      "employers": ["HILLSPIRE"]
+    },
+    "farris-wilks": { "large_usd": 20000 },
     "frank-bisignano": {
       "employers": ["J P MORGAN", "JPMORGAN", "FIRST DATA", "FISERV"]
+    },
+    "fred-eychaner": {
+      "employers": ["NEWS WEB"],
+      "large_usd": 5000
     },
     "george-soros": { "large_usd": 25000 },
     "greg-brockman": {
       "first": ["GREGORY"]
     },
+    "haim-saban": { "large_usd": 5000 },
+    "harlan-crow": { "large_usd": 25000 },
+    "harold-hamm": {
+      "employers": ["CLR"]
+    },
+    "isaac-perlmutter": { "large_usd": 100000 },
     "jacob-helberg": {
       "employers": ["STANFORD", "FOUNDERS FUND", "OUTBOUND"]
+    },
+    "jared-polis": {
+      "employers": ["HOUSE OF REPRESENTATIVES", "US GOVERNMENT", "CONGRESS"]
     },
     "jeff-yass": {
       "first": ["JEFFREY"],
       "employers": ["SIG", "S I G", "STG", "SUSQUEHANNA"]
     },
+    "jeffrey-katzenberg": {
+      "employers": ["DREAM WORKS", "SKG"]
+    },
+    "jeffrey-sprecher": {
+      "employers": ["I C E", "INTERCONTINENTIAL"]
+    },
     "jeremy-stoppelman": { "large_usd": 5000 },
     "joe-lonsdale": {
       "employers": ["8VC", "SVC"]
+    },
+    "joe-ricketts": { "large_usd": 100000 },
+    "john-catsimatidis": {
+      "employers": ["UNITED REFINING"]
+    },
+    "john-doerr": {
+      "employers": ["VENTURE CAPITALIST"]
+    },
+    "karla-jurvetson": {
+      "employers": ["PHYSICIAN"]
     },
     "keith-rabois": {
       "employers": ["KHOSTA", "KHOSIA", "KHOSHLA"],
@@ -239,6 +292,12 @@
     "ken-griffin": {
       "first": ["KENNETH"],
       "employers": ["CITIDEL"]
+    },
+    "ken-langone": {
+      "employers": ["INVEMED", "ENERMED"]
+    },
+    "lachlan-murdoch": {
+      "employers": ["FOX", "21CFA"]
     },
     "larry-ellison": {
       "first": ["LAWRENCE"],
@@ -255,13 +314,25 @@
     "marc-andreessen": {
       "employers": ["AH CAPITAL", "AH PARTNERS", "A16Z"]
     },
+    "marc-rowan": {
+      "employers": ["APOLLLO"]
+    },
+    "melinda-french-gates": {
+      "employers": ["PHILANTHROPIST"]
+    },
     "michael-bloomberg": {
       "employers": ["BLOOMBER"],
       "large_usd": 100000
     },
+    "michael-saylor": {
+      "employers": ["MICROSTRATEGEY"]
+    },
     "miriam-adelson": {
       "employers": ["PHYSICIAN", "INTERFACE GROUP", "SANDS"],
       "large_usd": 2000
+    },
+    "nelson-peltz": {
+      "employers": ["TRIARC"]
     },
     "norman-braman": {
       "employers": ["AUTOMOBILE", "AUTO DEALER", "DEALERSHIP"],
@@ -280,7 +351,16 @@
     "peter-thiel": {
       "employers": ["CLARIUM"]
     },
+    "phil-ruffin": {
+      "employers": ["WICHITA GREYHOUND"],
+      "large_usd": 50000
+    },
+    "pierre-omidyar": { "large_usd": 1 },
     "rebekah-mercer": { "large_usd": 2000 },
+    "reed-hastings": {
+      "employers": ["NETFILX"],
+      "large_usd": 20000
+    },
     "reid-hoffman": {
       "employers": ["LINKDIN", "GRAYLOCK", "GEYLOCK", "GREYLOCK"],
       "large_usd": 100000
@@ -289,20 +369,56 @@
       "employers": ["UIINE", "U LINE", "ULINE"],
       "large_usd": 5000
     },
+    "robert-bigelow": { "large_usd": 500000 },
     "robert-mercer": {
       "employers": ["RENAISSANCE", "RENASSIANCE", "RENASSINCE"],
       "large_usd": 50000
     },
+    "ron-conway": {
+      "employers": ["SVANGEL"]
+    },
+    "ronald-lauder": {
+      "employers": ["RSL MANAGEMENT"],
+      "large_usd": 100000
+    },
+    "rupert-murdoch": {
+      "employers": ["21ST CENTURY FOX", "NEWS CORPORATION", "21CFA"]
+    },
+    "safra-catz": { "large_usd": 1 },
     "sam-altman": {
       "first": ["SAMUEL"],
       "employers": ["OPEN AI", "OPENAI", "OAI", "Y COMBINATOR"]
     },
-    "steve-chen": { "skip": true },
+    "stanley-druckenmiller": { "large_usd": 1 },
+    "steve-chen": {
+      "skip": true
+    },
+    "steve-cohen": {
+      "employers": ["SAC CAPITAL"]
+    },
+    "steve-wynn": {
+      "employers": ["VALMORE"],
+      "large_usd": 500000
+    },
     "thomas-klingenstein": { "large_usd": 100000 },
+    "thomas-peterffy": {
+      "employers": ["KAMSON", "INTERACHIVE", "INTERACHRIVE"],
+      "large_usd": 5000
+    },
+    "tilman-fertitta": {
+      "employers": ["POST OAK"]
+    },
     "timothy-mellon": { "large_usd": 2000 },
     "tom-steyer": {
       "first": ["THOMAS", "THOMAS F."],
       "employers": ["GALVANIZE", "FARALLON", "NEXTGEN", "FAHR"]
+    },
+    "vinod-khosla": {
+      "employers": ["KHOLSA"]
+    },
+    "warren-stephens": {
+      "employers": ["DEPARTMENT OF STATE", "COURT OF ST JAMES"],
+      "large_usd": 25000
     },
     "zach-witkoff": {
       "first": ["ZACHARY"],
