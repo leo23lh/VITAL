@@ -96,6 +96,18 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" }
       ]
+    },
+    {
+      "name": "Jerome Powell",
+      "slug": "jerome-powell",
+      "relationship_type": "ally",
+      "description": "Backed blocking Fed nominees in January 2026 over the criminal probe of Jerome Powell.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.cnbc.com/2026/01/12/powell-investigation-gop-opposition-congress.html", "title": "Powell investigation: Drumbeat of Republican opposition grows on Capitol Hill — CNBC" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

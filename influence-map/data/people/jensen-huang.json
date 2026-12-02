@@ -1,0 +1,64 @@
+{
+  "name": "Jensen Huang",
+  "aliases": ["Jen-Hsun Huang"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race"],
+  "lean": [],
+  "current_role": "Co-founder, president and CEO of Nvidia (reinstated November 2026)",
+  "summary": "Jensen Huang co-founded Nvidia in 1993 and built it into one of the world's most valuable companies on the back of AI chips. Trump named him to his science and technology council (PCAST). In November 2026 he resigned as CEO after reports that U.S. officials believed a Chinese tech executive close to him had passed information to China's Ministry of State Security; the board reinstated him on November 23, saying input from senior U.S. officials gave it confidence there was no national security risk.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jensen_Huang", "title": "Jensen Huang — Wikipedia" },
+    { "url": "https://www.nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-investigation-rcna608148", "title": "Nvidia opens investigation after reports CEO Jensen Huang was targeted by Chinese intelligence — NBC News" }
+  ],
+  "timeline": [
+    {
+      "year": 1993,
+      "end_year": null,
+      "role": "Co-founder, president and CEO (resigned and reinstated in November 2026)",
+      "org": "Nvidia",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jensen_Huang", "title": "Jensen Huang — Wikipedia" },
+        { "url": "https://www.nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-investigation-rcna608148", "title": "Nvidia opens investigation after reports CEO Jensen Huang was targeted by Chinese intelligence — NBC News" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Trump appointed him to the President's Council of Advisors on Science and Technology; he attended Trump's September 2026 White House AI luncheon.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/", "title": "President Trump Announces Appointments to President's Council of Advisors on Science and Technology — The White House" }
+      ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "friend",
+      "description": "Swapped signature jackets with Zuckerberg in 2024; Zuckerberg called him the \"Taylor Swift\" of tech.",
+      "start_year": 2024,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.businessinsider.com/mark-zuckerberg-says-nvidias-jensen-huang-tech-taylor-swift-2024-3", "title": "Mark Zuckerberg says Nvidia CEO Jensen Huang is basically the Taylor Swift of tech — Business Insider" }
+      ]
+    },
+    {
+      "name": "Marc Andreessen",
+      "slug": "marc-andreessen",
+      "relationship_type": "colleague",
+      "description": "Fellow member of Trump's PCAST.",
+      "start_year": 2026,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/", "title": "President Trump Announces Appointments to President's Council of Advisors on Science and Technology — The White House" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: no partisan record found as of 2026-12-02. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

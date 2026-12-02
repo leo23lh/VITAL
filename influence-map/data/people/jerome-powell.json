@@ -1,0 +1,115 @@
+{
+  "name": "Jerome Powell",
+  "aliases": ["Jerome Hayden Powell", "Jay Powell"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A registered Republican who served as Fed chair under Trump and Biden and was named a governor by Obama; runs the Fed as a nonpartisan institution.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jerome_Powell", "title": "Jerome Powell — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Federal Reserve governor (term to January 2028); Fed chair 2018 – May 2026",
+  "summary": "Jerome Powell, a lawyer and investment banker, joined the Fed board in 2012 and was its chair from 2018 to May 22, 2026, appointed by Trump and reappointed by Biden; Kevin Warsh succeeded him and he stayed on as a governor. Trump turned on him over interest rates, calling him \"one of the worst choices\" he made, and in 2025–2026 Russ Vought's budget office, Bill Pulte's mortgage referral and federal prosecutors pursued him over the Fed's headquarters renovation.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jerome_Powell", "title": "Jerome Powell — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1992,
+      "end_year": 1993,
+      "role": "Under Secretary of the Treasury for Domestic Finance",
+      "org": "U.S. Treasury",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jerome_Powell", "title": "Jerome Powell — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2012,
+      "end_year": null,
+      "role": "Governor",
+      "org": "Federal Reserve Board",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jerome_Powell", "title": "Jerome Powell — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2018,
+      "end_year": 2026,
+      "role": "Chair",
+      "org": "Federal Reserve",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jerome_Powell", "title": "Jerome Powell — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Trump appointed him chair in 2018, then attacked him for years over interest rates, calling the pick \"one of the worst choices\" he made; his administration pursued Powell over the Fed renovation in 2025–2026.",
+      "start_year": 2018,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jerome_Powell", "title": "Jerome Powell — Wikipedia" },
+        { "url": "https://www.nytimes.com/2018/12/23/us/politics/fed-chairman-trump-jerome-powell.html", "title": "Stock Market Rout Has Trump Fixated on Fed Chair Powell — The New York Times" }
+      ]
+    },
+    {
+      "name": "Bill Pulte",
+      "slug": "bill-pulte",
+      "relationship_type": "enemy",
+      "description": "Pulte sent a criminal mortgage-fraud referral against him.",
+      "start_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Russ Vought",
+      "slug": "russ-vought",
+      "relationship_type": "enemy",
+      "description": "Vought's budget office investigated the Fed's $2.5 billion headquarters renovation in 2025.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.politico.com/news/2025/07/11/white-house-investigation-powell-trump-rates-00449789", "title": "'Huge deal': White House probe fuels speculation Trump could oust Powell — Politico" }
+      ]
+    },
+    {
+      "name": "Elizabeth Warren",
+      "slug": "elizabeth-warren",
+      "relationship_type": "rival",
+      "description": "Warren cast the lone Banking Committee vote against his nomination as chair in 2017.",
+      "start_year": 2017,
+      "end_year": 2017,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.latimes.com/business/la-fi-powell-federal-reserve-20171205-story.html", "title": "Senate panel OKs Trump's pick, Jerome Powell, for the next Federal Reserve chief — Los Angeles Times" }
+      ]
+    },
+    {
+      "name": "Lisa Murkowski",
+      "slug": "lisa-murkowski",
+      "relationship_type": "ally",
+      "description": "Murkowski backed blocking Fed nominees in January 2026 in protest at the criminal probe of Powell.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.cnbc.com/2026/01/12/powell-investigation-gop-opposition-congress.html", "title": "Powell investigation: Drumbeat of Republican opposition grows on Capitol Hill — CNBC" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

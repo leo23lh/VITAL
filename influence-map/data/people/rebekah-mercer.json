@@ -323,6 +323,19 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MERCER%2C+REBEKAH&committee_id=C00580100&two_year_transaction_period=2024", "title": "FEC receipts: MERCER, REBEKAH to Donald J. Trump for President, Inc." },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MERCER%2C+REBEKAH&committee_id=C00770941&two_year_transaction_period=2024", "title": "FEC receipts: MERCER, REBEKAH to Trump Save America Joint Fundraising Committee" }
       ]
+    },
+    {
+      "name": "Leonard Leo",
+      "slug": "leonard-leo",
+      "relationship_type": "funded_by",
+      "description": "Gave to Leonard Leo's network of groups, which raised over $250 million in 2014–2017.",
+      "start_year": 2014,
+      "end_year": 2017,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.opensecrets.org/news/2019/02/dark-money-group-led-by-trump-judicial-adviser-scotus-picks/", "title": "New 'dark money' group led by Trump judicial adviser tied to network promoting his court picks — OpenSecrets" },
+        { "url": "https://www.washingtonpost.com/graphics/2019/investigations/leonard-leo-federalists-society-courts/", "title": "A conservative activist's behind-the-scenes campaign to remake the nation's courts — The Washington Post" }
+      ]
     }
   ],
   "source_conflicts": [

@@ -98,6 +98,19 @@
         { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" },
         { "url": "https://www.govtrack.us/congress/members/lisa_murkowski/300075", "title": "Lisa Murkowski, Senator for Alaska - GovTrack.us — GovTrack.us" }
       ]
+    },
+    {
+      "name": "Amy Coney Barrett",
+      "slug": "amy-coney-barrett",
+      "relationship_type": "rival",
+      "description": "The only Republican to vote against confirming Amy Coney Barrett in 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.senate.gov/legislative/LIS/roll_call_lists/roll_call_vote_cfm.cfm?congress=116&session=2&vote=00224", "title": "U.S. Senate: U.S. Senate Roll Call Votes 116th Congress - 2nd Session — www.senate.gov" },
+        { "url": "https://www.nytimes.com/2020/10/26/us/politics/senate-confirms-barrett.html", "title": "Senate Confirms Barrett, Delivering for Trump and Reshaping the Court — The New York Times" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

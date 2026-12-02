@@ -1,0 +1,173 @@
+{
+  "name": "Leonard Leo",
+  "aliases": ["Leonard Anthony Leo"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Conservative legal activist; co-chair of the Federalist Society and builder of a donor-funded network of conservative groups.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Leonard_Leo", "title": "Leonard Leo — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Co-chair of the Federalist Society board; head of a conservative legal and political funding network (85 Fund, Concord Fund)",
+  "summary": "Leonard Leo spent decades as the Federalist Society's executive vice president and now co-chairs its board. He helped Clarence Thomas through his confirmation and ran campaigns for the nominations of John Roberts, Samuel Alito, Neil Gorsuch, Brett Kavanaugh and Amy Coney Barrett, and built a network of groups such as the 85 Fund and Concord Fund funded largely by anonymous donors. He advised Trump on judges in his first term, but Trump called him a \"sleazebag\" in May 2025 after a court ruled against his tariffs.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Leonard_Leo", "title": "Leonard Leo — Wikipedia" },
+    { "url": "https://www.newyorker.com/magazine/2017/04/17/the-conservative-pipeline-to-the-supreme-court", "title": "The Conservative Pipeline to the Supreme Court — The New Yorker" }
+  ],
+  "timeline": [
+    {
+      "year": 1991,
+      "end_year": null,
+      "role": "Executive vice president; now co-chairman of the board",
+      "org": "Federalist Society",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Leonard_Leo", "title": "Leonard Leo — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Clarence Thomas",
+      "slug": "clarence-thomas",
+      "relationship_type": "ally",
+      "description": "Helped Thomas through his 1991 confirmation hearings.",
+      "start_year": 1991,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Leonard_Leo", "title": "Leonard Leo — Wikipedia" },
+        { "url": "https://www.newyorker.com/magazine/2017/04/17/the-conservative-pipeline-to-the-supreme-court", "title": "The Conservative Pipeline to the Supreme Court — The New Yorker" }
+      ]
+    },
+    {
+      "name": "John Roberts",
+      "slug": "john-roberts",
+      "relationship_type": "ally",
+      "description": "Led the outside campaign supporting this nomination.",
+      "start_year": 2005,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Leonard_Leo", "title": "Leonard Leo — Wikipedia" },
+        { "url": "https://www.newyorker.com/magazine/2017/04/17/the-conservative-pipeline-to-the-supreme-court", "title": "The Conservative Pipeline to the Supreme Court — The New Yorker" }
+      ]
+    },
+    {
+      "name": "Samuel Alito",
+      "slug": "samuel-alito",
+      "relationship_type": "ally",
+      "description": "Led the outside campaign supporting this nomination.",
+      "start_year": 2005,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Leonard_Leo", "title": "Leonard Leo — Wikipedia" },
+        { "url": "https://www.newyorker.com/magazine/2017/04/17/the-conservative-pipeline-to-the-supreme-court", "title": "The Conservative Pipeline to the Supreme Court — The New Yorker" }
+      ]
+    },
+    {
+      "name": "Brett Kavanaugh",
+      "slug": "brett-kavanaugh",
+      "relationship_type": "ally",
+      "description": "Led the outside campaign supporting this nomination.",
+      "start_year": 2018,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Leonard_Leo", "title": "Leonard Leo — Wikipedia" },
+        { "url": "https://www.newyorker.com/magazine/2017/04/17/the-conservative-pipeline-to-the-supreme-court", "title": "The Conservative Pipeline to the Supreme Court — The New Yorker" }
+      ]
+    },
+    {
+      "name": "Amy Coney Barrett",
+      "slug": "amy-coney-barrett",
+      "relationship_type": "ally",
+      "description": "Led the outside campaign supporting this nomination.",
+      "start_year": 2020,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Leonard_Leo", "title": "Leonard Leo — Wikipedia" },
+        { "url": "https://www.newyorker.com/magazine/2017/04/17/the-conservative-pipeline-to-the-supreme-court", "title": "The Conservative Pipeline to the Supreme Court — The New Yorker" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "He and the Federalist Society advised Trump on judicial picks in his first term.",
+      "start_year": 2016,
+      "end_year": 2020,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://time.com/7289940/trump-federalist-society-leonard-leo-sleazebag-bad-advice-judges-tariffs/", "title": "Who Is Leonard Leo and Why Did Trump Call Him a 'Sleazebag'? — [[Time (magazine)" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Trump called Leo a \"sleazebag\" in May 2025 after a court struck down his tariffs.",
+      "start_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://time.com/7289940/trump-federalist-society-leonard-leo-sleazebag-bad-advice-judges-tariffs/", "title": "Trump attacks Federalist Society's Leonard Leo — Time" },
+        { "url": "https://www.axios.com/2025/05/30/trump-judges-supreme-court-leonard-leo", "title": "Trump turns on Leonard Leo over judges — Axios" }
+      ]
+    },
+    {
+      "name": "Mitch McConnell",
+      "slug": "mitch-mcconnell",
+      "relationship_type": "ally",
+      "description": "Worked with McConnell to block Obama's Supreme Court pick Merrick Garland in 2016.",
+      "start_year": 2016,
+      "end_year": 2017,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.politifact.com/factchecks/2019/sep/11/sheldon-whitehouse/its-true-millions-dark-money-has-been-spent-tilt-c/", "title": "It's true: millions in dark money has been spent to tilt courts right — PolitiFact" }
+      ]
+    },
+    {
+      "name": "Paul Singer",
+      "slug": "paul-singer",
+      "relationship_type": "ally",
+      "description": "Helped organize and attended the 2008 Alaska fishing trip with Justice Alito and Singer.",
+      "start_year": 2008,
+      "end_year": 2008,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court", "title": "Justice Samuel Alito Took Luxury Fishing Vacation With GOP Billionaire Who Later Had Cases Before the Court — ProPublica" }
+      ]
+    },
+    {
+      "name": "Rebekah Mercer",
+      "slug": "rebekah-mercer",
+      "relationship_type": "donor",
+      "description": "Mercer was among the donors to Leo-affiliated groups, which raised over $250 million from 2014 to 2017.",
+      "start_year": 2014,
+      "end_year": 2017,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.opensecrets.org/news/2019/02/dark-money-group-led-by-trump-judicial-adviser-scotus-picks/", "title": "New 'dark money' group led by Trump judicial adviser tied to network promoting his court picks — OpenSecrets" },
+        { "url": "https://www.washingtonpost.com/graphics/2019/investigations/leonard-leo-federalists-society-courts/", "title": "A conservative activist's behind-the-scenes campaign to remake the nation's courts — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Kellyanne Conway",
+      "slug": "kellyanne-conway",
+      "relationship_type": "colleague",
+      "description": "Had Conway's polling firm bill his Judicial Education Project $25,000 in 2012, which the firm passed on to Ginni Thomas, per The Washington Post.",
+      "start_year": 2012,
+      "end_year": 2012,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/investigations/2023/05/04/leonard-leo-clarence-ginni-thomas-conway/", "title": "Leonard Leo, Clarence and Ginni Thomas and Kellyanne Conway — The Washington Post" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

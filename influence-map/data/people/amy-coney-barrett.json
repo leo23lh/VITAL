@@ -1,0 +1,151 @@
+{
+  "name": "Amy Coney Barrett",
+  "aliases": ["Amy Vivian Coney"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Conservative justice nominated by Trump; former clerk to Antonin Scalia.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Amy_Coney_Barrett", "title": "Amy Coney Barrett — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Associate Justice of the Supreme Court (since October 2020)",
+  "summary": "Amy Coney Barrett clerked for Justice Antonin Scalia and taught at Notre Dame Law School before Trump put her on the Seventh Circuit in 2017. He nominated her to replace Ruth Bader Ginsburg weeks before the 2020 election; Lindsey Graham ran the hearings and every Republican except Susan Collins voted to confirm her.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Amy_Coney_Barrett", "title": "Amy Coney Barrett — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2002,
+      "end_year": 2017,
+      "role": "Professor",
+      "org": "Notre Dame Law School",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Amy_Coney_Barrett", "title": "Amy Coney Barrett — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": 2020,
+      "role": "Judge",
+      "org": "U.S. Court of Appeals for the Seventh Circuit",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Amy_Coney_Barrett", "title": "Amy Coney Barrett — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2020,
+      "end_year": null,
+      "role": "Associate Justice",
+      "org": "Supreme Court of the United States",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Amy_Coney_Barrett", "title": "Amy Coney Barrett — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Trump appointed her to the Seventh Circuit in 2017 and the Supreme Court in 2020.",
+      "start_year": 2017,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Amy_Coney_Barrett", "title": "Amy Coney Barrett — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Lindsey Graham",
+      "slug": "lindsey-graham",
+      "relationship_type": "ally",
+      "description": "As Judiciary chair, Graham scheduled and ran her October 2020 confirmation hearings.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.nationalreview.com/news/senator-graham-schedules-judiciary-comittee-hearings-for-amy-coney-barrett/", "title": "Senator Graham Schedules Judiciary Committee Hearings for Amy Coney Barrett — National Review" },
+        { "url": "https://www.nytimes.com/live/2020/10/12/us/amy-coney-barrett-live", "title": "'This is probably not about persuading each other.' Senators began four days of contentious hearings. — The New York Times" }
+      ]
+    },
+    {
+      "name": "Susan Collins",
+      "slug": "susan-collins",
+      "relationship_type": "rival",
+      "description": "Collins was the only Republican to vote against confirming her.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.senate.gov/legislative/LIS/roll_call_lists/roll_call_vote_cfm.cfm?congress=116&session=2&vote=00224", "title": "U.S. Senate: U.S. Senate Roll Call Votes 116th Congress - 2nd Session — www.senate.gov" },
+        { "url": "https://www.nytimes.com/2020/10/26/us/politics/senate-confirms-barrett.html", "title": "Senate Confirms Barrett, Delivering for Trump and Reshaping the Court — The New York Times" }
+      ]
+    },
+    {
+      "name": "John Roberts",
+      "slug": "john-roberts",
+      "relationship_type": "colleague",
+      "description": "Roberts appointed her to the appellate rules advisory committee in 2010; colleagues on the Court since 2020.",
+      "start_year": 2010,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://law.nd.edu/directory/amy-barrett/", "title": "Hon. Amy Coney Barrett — University of Notre Dame" }
+      ]
+    },
+    {
+      "name": "Clarence Thomas",
+      "slug": "clarence-thomas",
+      "relationship_type": "colleague",
+      "description": "Thomas administered her oath at the White House in October 2020.",
+      "start_year": 2020,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Amy_Coney_Barrett", "title": "Amy Coney Barrett — Wikipedia" },
+        { "url": "https://www.foxnews.com/politics/amy-coney-barrett-sworn-in-as-supreme-court-associated-justice-at-white-house", "title": "Amy Coney Barrett sworn in as Supreme Court associate justice at White House — Fox News" }
+      ]
+    },
+    {
+      "name": "Samuel Alito",
+      "slug": "samuel-alito",
+      "relationship_type": "colleague",
+      "description": "Fellow conservative justice.",
+      "start_year": 2020,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Amy_Coney_Barrett", "title": "Amy Coney Barrett — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Brett Kavanaugh",
+      "slug": "brett-kavanaugh",
+      "relationship_type": "colleague",
+      "description": "Fellow Trump appointee on the Court.",
+      "start_year": 2020,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Amy_Coney_Barrett", "title": "Amy Coney Barrett — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Leonard Leo",
+      "slug": "leonard-leo",
+      "relationship_type": "ally",
+      "description": "Leonard Leo led the outside campaign supporting his or her nomination.",
+      "start_year": 2020,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Leonard_Leo", "title": "Leonard Leo — Wikipedia" },
+        { "url": "https://www.newyorker.com/magazine/2017/04/17/the-conservative-pipeline-to-the-supreme-court", "title": "The Conservative Pipeline to the Supreme Court — The New Yorker" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

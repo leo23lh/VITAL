@@ -1,0 +1,104 @@
+{
+  "name": "Mike Davis",
+  "aliases": ["Michael Davis"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Conservative lawyer and strategist; a staunch Trump ally.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Davis_(American_lawyer)", "title": "Mike Davis (American lawyer) — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Founder and president of the Article III Project; lobbyist and Trump legal adviser",
+  "summary": "Mike Davis clerked for Neil Gorsuch, was chief counsel for nominations to Senate Judiciary chair Chuck Grassley during Brett Kavanaugh's confirmation and founded the Article III Project to push Trump's judicial and legal agenda. A combative Trump ally once floated for attorney general, he has become an antitrust lobbyist and says he helped place Andrew Ferguson as FTC chair.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Mike_Davis_(American_lawyer)", "title": "Mike Davis (American lawyer) — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2017,
+      "end_year": 2019,
+      "role": "Chief Counsel for Nominations to the Senate Judiciary Chairman",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Davis_(American_lawyer)", "title": "Mike Davis (American lawyer) — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": null,
+      "role": "Founder and president",
+      "org": "Article III Project",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Davis_(American_lawyer)", "title": "Mike Davis (American lawyer) — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "A staunch Trump ally, rumored as a candidate for attorney general.",
+      "start_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Davis_(American_lawyer)", "title": "Mike Davis (American lawyer) — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Andrew Ferguson",
+      "slug": "andrew-ferguson",
+      "relationship_type": "ally",
+      "description": "Says he helped place Ferguson as FTC chair.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.wsj.com/us-news/law/lobbyists-antitrust-trump-davis-f6a02e04", "title": "The Threats and Bare-Knuckle Tactics of MAGA's Top Antitrust Fixer — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Brett Kavanaugh",
+      "slug": "brett-kavanaugh",
+      "relationship_type": "ally",
+      "description": "As Grassley's chief counsel for nominations he managed the Senate floor push for Kavanaugh's 2018 confirmation.",
+      "start_year": 2018,
+      "end_year": 2018,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://fedsoc.org/contributors/mike-r-davis", "title": "Mike Davis — The Federalist Society" }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "enemy",
+      "description": "Called for indicting Biden, his son Hunter and his brother James.",
+      "start_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.bleedingheartland.com/2025/01/07/trump-ally-mike-davis-no-longer-on-u-iowa-alumni-board/", "title": "Trump ally Mike Davis no longer on U Iowa alumni board — bleedingheartland.com" }
+      ]
+    },
+    {
+      "name": "Will Chamberlain",
+      "slug": "will-chamberlain",
+      "relationship_type": "employee",
+      "description": "Chamberlain is senior counsel at the Article III Project, founded and led by Davis.",
+      "start_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://article3project.org/post/article-iii-project-adds-will-chamberlain-josh-hammer-as-senior-counsel", "title": "Article III Project adds Will Chamberlain, Josh Hammer as senior counsel" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

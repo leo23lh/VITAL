@@ -75,6 +75,29 @@
       "sources": [
         { "url": "https://www.scotusblog.com/2019/04/empirical-scotus-is-kavanaugh-as-conservative-as-expected/", "title": "Empirical SCOTUS: Is Kavanaugh as conservative as expected? — SCOTUSblog" }
       ]
+    },
+    {
+      "name": "Amy Coney Barrett",
+      "slug": "amy-coney-barrett",
+      "relationship_type": "colleague",
+      "description": "Appointed Amy Coney Barrett to a federal rules committee in 2010; colleagues on the Court since 2020.",
+      "start_year": 2010,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://law.nd.edu/directory/amy-barrett/", "title": "Hon. Amy Coney Barrett — University of Notre Dame" }
+      ]
+    },
+    {
+      "name": "Leonard Leo",
+      "slug": "leonard-leo",
+      "relationship_type": "ally",
+      "description": "Leonard Leo led the outside campaign supporting his or her nomination.",
+      "start_year": 2005,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Leonard_Leo", "title": "Leonard Leo — Wikipedia" },
+        { "url": "https://www.newyorker.com/magazine/2017/04/17/the-conservative-pipeline-to-the-supreme-court", "title": "The Conservative Pipeline to the Supreme Court — The New Yorker" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
