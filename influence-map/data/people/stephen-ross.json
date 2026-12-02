@@ -1,0 +1,95 @@
+{
+  "name": "Stephen Ross",
+  "aliases": [
+    "Stephen M. Ross"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Gives to both parties: Schumer, Nadler, Cuomo and Democratic committees as well as Republicans; hosted a 2019 Trump fundraiser.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross",
+          "title": "Stephen M. Ross — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Chairman of Related Companies; owner of the Miami Dolphins",
+  "summary": "Stephen Ross founded Related Companies, the developer of Hudson Yards, and owns the Miami Dolphins. He has given to both parties, including Chuck Schumer and Democratic committees, and drew a backlash in 2019 when he hosted a fundraiser for Trump's re-election at his Hamptons home.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross",
+      "title": "Stephen M. Ross — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1972,
+      "end_year": null,
+      "role": "Founder and chairman",
+      "org": "Related Companies",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross",
+          "title": "Stephen M. Ross — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "end_year": null,
+      "role": "Principal owner",
+      "org": "Miami Dolphins",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stephen_M._Ross",
+          "title": "Stephen M. Ross — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Hosted a major fundraiser for Trump's 2020 campaign at his Hamptons home in August 2019.",
+      "start_year": 2019,
+      "end_year": 2019,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/politics/trump-scheduled-to-headline-fundraisers-in-the-hamptons-where-tickets-run-as-high-as-250000/2019/08/06/47698530-b855-11e9-a091-6a96e67d9cce_story.html",
+          "title": "Trump scheduled to headline fundraisers in the Hamptons, where tickets run as high as $250,000 — The Washington Post"
+        },
+        {
+          "url": "https://www.wsj.com/articles/stephen-rosss-planned-trump-fundraiser-draws-calls-for-boycotts-11565221093",
+          "title": "Stephen Ross's Planned Trump Fundraiser Draws Calls for Boycotts — The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "funded_by",
+      "description": "Has given to Schumer, among other Democrats.",
+      "start_year": null,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.opensecrets.org/donor-lookup/results?name=stephen+ross&order=desc&page=2&sort=A",
+          "title": "Donor Lookup — Open Secrets"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

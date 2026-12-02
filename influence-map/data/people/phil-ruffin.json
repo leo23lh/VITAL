@@ -1,0 +1,83 @@
+{
+  "name": "Phil Ruffin",
+  "aliases": [
+    "Phillip Ruffin"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A Trump donor; gave $2 million to MAGA Inc. in 2023.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phil_Ruffin",
+          "title": "Phil Ruffin — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Owner of Treasure Island and Circus Circus casinos, Las Vegas",
+  "summary": "Phil Ruffin owns the Treasure Island and Circus Circus casinos in Las Vegas and businesses from oil to convenience stores. A longtime friend and business partner of Donald Trump, with whom he built Trump International Hotel Las Vegas, he had Trump as best man at his 2008 wedding and gave $2 million to MAGA Inc. in 2023.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Phil_Ruffin",
+      "title": "Phil Ruffin — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2009,
+      "end_year": null,
+      "role": "Owner",
+      "org": "Treasure Island Hotel and Casino",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phil_Ruffin",
+          "title": "Phil Ruffin — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "friend",
+      "description": "A longtime friend and business partner; Trump was best man at his 2008 wedding.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phil_Ruffin",
+          "title": "Phil Ruffin — Wikipedia"
+        },
+        {
+          "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/02/04/longtime-trump-friend-seeded-pro-trump-super-pac-with-1-million/",
+          "title": "Longtime Trump friend seeded pro-Trump super PAC with $1 million — The Washington Post"
+        }
+      ]
+    },
+    {
+      "name": "MAGA Inc.",
+      "slug": "maga-inc",
+      "relationship_type": "funded_by",
+      "description": "Gave $2 million to MAGA Inc. in 2023.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2023/07/31/politics/trump-operation-spending-legal-troubles/index.html",
+          "title": "Trump burns through donors' money as legal troubles mount {{! — CNN"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

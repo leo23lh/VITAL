@@ -3488,6 +3488,127 @@
         { "url": "https://en.wikipedia.org/wiki/Steven_Mnuchin", "title": "Steven Mnuchin — Wikipedia" },
         { "url": "https://home.treasury.gov/about/general-information/the-secretary", "title": "The Secretary — U.S. Treasury" }
       ]
+    },
+    {
+      "name": "Warren Stephens",
+      "slug": "warren-stephens",
+      "relationship_type": "employee",
+      "description": "Named donor Warren Stephens ambassador to the UK.",
+      "start_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Warren_Stephens", "title": "Warren Stephens — Wikipedia" },
+        { "url": "https://www.nytimes.com/interactive/2025/12/22/us/politics/trump-donors-fundraising-benefits.html", "title": "Hundreds of Big Post-Election Donors Have Benefited From Trump's Return to Office — The New York Times" }
+      ]
+    },
+    {
+      "name": "Woody Johnson",
+      "slug": "woody-johnson",
+      "relationship_type": "employee",
+      "description": "Made Jets owner Woody Johnson his ambassador to the UK, 2017–2021.",
+      "start_year": 2017,
+      "end_year": 2021,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Woody_Johnson", "title": "Woody Johnson — Wikipedia" },
+        { "url": "https://www.nytimes.com/2020/07/21/us/politics/trump-british-open-woody-johnson.html", "title": "Trump's Request of an Ambassador: Get the British Open for Me — The New York Times" }
+      ]
+    },
+    {
+      "name": "Stephen Ross",
+      "slug": "stephen-ross",
+      "relationship_type": "ally",
+      "description": "Was hosted at a 2019 fundraiser by Dolphins owner Stephen Ross.",
+      "start_year": 2019,
+      "end_year": 2019,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/trump-scheduled-to-headline-fundraisers-in-the-hamptons-where-tickets-run-as-high-as-250000/2019/08/06/47698530-b855-11e9-a091-6a96e67d9cce_story.html", "title": "Trump scheduled to headline fundraisers in the Hamptons, where tickets run as high as $250,000 — The Washington Post" },
+        { "url": "https://www.wsj.com/articles/stephen-rosss-planned-trump-fundraiser-draws-calls-for-boycotts-11565221093", "title": "Stephen Ross's Planned Trump Fundraiser Draws Calls for Boycotts — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Tilman Fertitta",
+      "slug": "tilman-fertitta",
+      "relationship_type": "employee",
+      "description": "Made Rockets owner Tilman Fertitta ambassador to Italy.",
+      "start_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tilman_Fertitta", "title": "Tilman Fertitta — Wikipedia" },
+        { "url": "https://frontofficesports.com/trump-inauguration-sports-donations/", "title": "Major Sports Figures Gave $15 Million to Trump Inauguration — Front Office Sports" },
+        { "url": "https://www.opensecrets.org/donor-lookup/results?name=tilman+fertitta&order=desc&sort=D", "title": "Donor Lookup: FERTITTA, TILMAN J — OpenSecrets" }
+      ]
+    },
+    {
+      "name": "Steve Wynn",
+      "slug": "steve-wynn",
+      "relationship_type": "ally",
+      "description": "Made casino owner Steve Wynn RNC finance chair in 2017.",
+      "start_year": 2016,
+      "end_year": 2018,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Steve_Wynn", "title": "Steve Wynn — Wikipedia" },
+        { "url": "http://www.ktnv.com/news/political/adelson-wynn-among-trumps-inaugural-committee", "title": "Adelson, Wynn among Trump's inaugural committee — KTNV" }
+      ]
+    },
+    {
+      "name": "Phil Ruffin",
+      "slug": "phil-ruffin",
+      "relationship_type": "friend",
+      "description": "Longtime friend and Las Vegas business partner of casino owner Phil Ruffin.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Phil_Ruffin", "title": "Phil Ruffin — Wikipedia" },
+        { "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/02/04/longtime-trump-friend-seeded-pro-trump-super-pac-with-1-million/", "title": "Longtime Trump friend seeded pro-Trump super PAC with $1 million — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Robert Bigelow",
+      "slug": "robert-bigelow",
+      "relationship_type": "donor",
+      "description": "Received $1 million from Robert Bigelow for legal fees, with $20 million more promised.",
+      "start_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.reuters.com/world/us/donor-bigelow-gave-trump-1-mln-legal-fees-donate-20-million-more-2024-01-30/", "title": "Exclusive: Hotelier Robert Bigelow gives Trump $1 million for legal fees — Reuters" }
+      ]
+    },
+    {
+      "name": "Andy Beal",
+      "slug": "andy-beal",
+      "relationship_type": "ally",
+      "description": "Had banker Andy Beal as a 2016 economic adviser.",
+      "start_year": 2016,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/news/wonk/wp/2016/08/05/donald-trumps-economic-team-the-ultra-rich-to-the-rescue/", "title": "Donald Trump's new team of billionaire advisers could threaten his populist message — Washington Post" }
+      ]
+    },
+    {
+      "name": "Joe Ricketts",
+      "slug": "joe-ricketts",
+      "relationship_type": "ally",
+      "description": "Was opposed by the Ricketts family in the 2016 primaries, then backed by Joe Ricketts with $1 million.",
+      "start_year": 2016,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/09/20/the-ricketts-family-was-a-big-backer-of-nevertrump-now-joe-ricketts-is-supporting-trump/", "title": "After opposing Trump in the primaries, Joe Ricketts will give at least $1 million to support him — Washington Post" }
+      ]
+    },
+    {
+      "name": "Farris Wilks",
+      "slug": "farris-wilks",
+      "relationship_type": "donor",
+      "description": "Received $300,350 from the Wilks brothers for his 2020 campaign.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/michelatindera/2021/02/19/here-are-the-billionaires-who-donated-to-donald-trumps-2020-presidential-campaign/", "title": "Here Are The Billionaires Who Donated To Donald Trump's 2020 Presidential Campaign — Forbes" }
+      ]
     }
   ],
   "source_conflicts": [

@@ -1,0 +1,128 @@
+{
+  "name": "Warren Stephens",
+  "aliases": [
+    "Warren Amerine Stephens"
+  ],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [
+    "trump-circle"
+  ],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A longtime Republican donor and Romney bundler; gave $6 million to Trump before being named ambassador.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Warren_Stephens",
+          "title": "Warren Stephens — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Ambassador to the United Kingdom",
+    "unit": "envoys",
+    "rank": 4,
+    "reports_to": "marco-rubio",
+    "since": "2025-05",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Warren_Stephens",
+        "title": "Warren Stephens — Wikipedia"
+      }
+    ]
+  },
+  "current_role": "U.S. Ambassador to the United Kingdom (since May 2025)",
+  "summary": "Warren Stephens ran the Arkansas investment bank Stephens Inc. and was a Republican megadonor and Romney bundler. He had given $6 million to Trump when Trump named him ambassador to the United Kingdom in December 2024, and gave a further $1 million to MAGA Inc. in 2025. The Senate confirmed him 59–39.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Warren_Stephens",
+      "title": "Warren Stephens — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1986,
+      "end_year": 2025,
+      "role": "President and CEO, later chairman",
+      "org": "Stephens Inc.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Warren_Stephens",
+          "title": "Warren Stephens — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Ambassador to the United Kingdom",
+      "org": "U.S. Department of State",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Warren_Stephens",
+          "title": "Warren Stephens — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Named ambassador to the UK by Trump after giving him $6 million.",
+      "start_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Warren_Stephens",
+          "title": "Warren Stephens — Wikipedia"
+        },
+        {
+          "url": "https://www.nytimes.com/interactive/2025/12/22/us/politics/trump-donors-fundraising-benefits.html",
+          "title": "Hundreds of Big Post-Election Donors Have Benefited From Trump's Return to Office — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "MAGA Inc.",
+      "slug": "maga-inc",
+      "relationship_type": "funded_by",
+      "description": "Gave to MAGA Inc. in 2024 and another $1 million in the first half of 2025.",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/timothy-mellon-trump-campaign-donation-b2599286.html",
+          "title": "Reclusive Republican megadonor drops $50m into Trump super PAC — Independent"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/trump-administration/trumps-super-pac-raises-massive-177-million-bolstering-political-influ-rcna222400",
+          "title": "Trump's super PAC raises a massive $177 million, bolstering his political influence — NBC News"
+        }
+      ]
+    },
+    {
+      "name": "Marco Rubio",
+      "slug": "marco-rubio",
+      "relationship_type": "employee",
+      "description": "Was sworn in as ambassador by Rubio, his superior at State.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Warren_Stephens",
+          "title": "Warren Stephens — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

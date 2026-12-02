@@ -1,0 +1,81 @@
+{
+  "name": "Woody Johnson",
+  "aliases": [
+    "Robert Wood Johnson IV"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A longtime Republican donor; national finance chair for Jeb Bush in 2015, then a Trump backer and Trump's ambassador to the UK.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Woody_Johnson",
+          "title": "Woody Johnson — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Owner and chairman of the New York Jets; Ambassador to the UK 2017–2021",
+  "summary": "Woody Johnson, an heir to the Johnson & Johnson fortune, has owned the New York Jets since 2000. A longtime Republican donor, he was Jeb Bush's national finance chair in 2015 before backing Trump, who made him ambassador to the United Kingdom from 2017 to 2021. A State Department watchdog looked into reports that Trump asked him to steer the British Open to a Trump golf course.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Woody_Johnson",
+      "title": "Woody Johnson — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2000,
+      "end_year": null,
+      "role": "Owner and chairman",
+      "org": "New York Jets",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Woody_Johnson",
+          "title": "Woody Johnson — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": 2021,
+      "role": "Ambassador to the United Kingdom",
+      "org": "U.S. Department of State",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Woody_Johnson",
+          "title": "Woody Johnson — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Backed Trump in 2016 and was his ambassador to the UK, 2017–2021.",
+      "start_year": 2017,
+      "end_year": 2021,
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Woody_Johnson",
+          "title": "Woody Johnson — Wikipedia"
+        },
+        {
+          "url": "https://www.nytimes.com/2020/07/21/us/politics/trump-british-open-woody-johnson.html",
+          "title": "Trump's Request of an Ambassador: Get the British Open for Me — The New York Times"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

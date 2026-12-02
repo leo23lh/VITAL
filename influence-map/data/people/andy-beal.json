@@ -1,0 +1,80 @@
+{
+  "name": "Andy Beal",
+  "aliases": [
+    "Andrew Beal",
+    "D. Andrew Beal"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A self-described libertarian; backed Rand Paul, then Trump in 2016.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrew_Beal",
+          "title": "Andrew Beal — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Founder and chairman of Beal Bank",
+  "summary": "Dallas banker Andy Beal founded Beal Bank and is known for the Beal conjecture in number theory. A libertarian, he gave $250,000 to Rand Paul's 2016 campaign, then endorsed Trump and served as an economic adviser to his 2016 campaign. The Wall Street Journal counted him among Trump's three friends in finance.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Andrew_Beal",
+      "title": "Andrew Beal — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1988,
+      "end_year": null,
+      "role": "Founder and chairman",
+      "org": "Beal Bank",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrew_Beal",
+          "title": "Andrew Beal — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Rand Paul",
+      "slug": "rand-paul",
+      "relationship_type": "funded_by",
+      "description": "Endorsed Paul and gave $250,000 to his 2016 campaign.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.wsj.com/articles/donald-trumps-three-friends-in-finance-1457192917",
+          "title": "Donald Trump's Three Friends in Finance — The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Endorsed Trump after Paul dropped out and was an economic adviser to his 2016 campaign.",
+      "start_year": 2016,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/news/wonk/wp/2016/08/05/donald-trumps-economic-team-the-ultra-rich-to-the-rescue/",
+          "title": "Donald Trump's new team of billionaire advisers could threaten his populist message — Washington Post"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

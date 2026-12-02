@@ -253,6 +253,31 @@
       "sources": [
         { "url": "https://www.ms.now/rachel-maddow-show/maddowblog/karoline-leavitt-fox-news-white-house-revolving-door", "title": "Karoline Leavitt lands at Fox News as the revolving door keeps spinning — MS NOW" }
       ]
+    },
+    {
+      "name": "Warren Stephens",
+      "slug": "warren-stephens",
+      "relationship_type": "donor",
+      "description": "Received money from Warren Stephens in 2024 and $1 million more in 2025.",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.independent.co.uk/news/world/americas/us-politics/timothy-mellon-trump-campaign-donation-b2599286.html", "title": "Reclusive Republican megadonor drops $50m into Trump super PAC — Independent" },
+        { "url": "https://www.nbcnews.com/politics/trump-administration/trumps-super-pac-raises-massive-177-million-bolstering-political-influ-rcna222400", "title": "Trump's super PAC raises a massive $177 million, bolstering his political influence — NBC News" }
+      ]
+    },
+    {
+      "name": "Phil Ruffin",
+      "slug": "phil-ruffin",
+      "relationship_type": "donor",
+      "description": "Received $2 million from Phil Ruffin in 2023.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.cnn.com/2023/07/31/politics/trump-operation-spending-legal-troubles/index.html", "title": "Trump burns through donors' money as legal troubles mount {{! — CNN" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files, plus Wikipedia, FactCheck.org and campaign-finance reporting. Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

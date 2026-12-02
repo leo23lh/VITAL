@@ -1,0 +1,127 @@
+{
+  "name": "Farris Wilks",
+  "aliases": [
+    "Farris Cullen Wilks"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "With his brother Dan, a major funder of conservative causes and candidates: Ted Cruz, Trump in 2020, the Heritage Foundation, PragerU and The Daily Wire.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
+          "title": "Farris Wilks — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Co-founder of Frac Tech; co-owner of Wilks Brothers",
+  "summary": "Farris Wilks and his brother Dan made billions from the fracking firm Frac Tech, selling their stake for $3.5 billion in 2011. The brothers are among the biggest funders of the religious right and conservative media: early investors in Ben Shapiro's Daily Wire, backers of PragerU, $15 million to a pro-Ted Cruz super PAC in 2016 and $300,000 to Trump's 2020 campaign. Farris also gives to the Heritage Foundation.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
+      "title": "Farris Wilks — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2002,
+      "end_year": 2011,
+      "role": "Co-founder",
+      "org": "Frac Tech",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
+          "title": "Farris Wilks — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Dan Wilks",
+      "slug": "dan-wilks",
+      "relationship_type": "family",
+      "description": "His brother and business partner; they founded Frac Tech and give to the same causes.",
+      "start_year": null,
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
+          "title": "Farris Wilks — Wikipedia"
+        }
+      ],
+      "public_figure_confirmed": true
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "funded_by",
+      "description": "With his brother, gave $15 million to a super PAC backing Cruz's 2016 presidential run.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
+          "title": "Farris Wilks — Wikipedia"
+        },
+        {
+          "url": "http://www.thedailybeast.com/cheats/2015/07/25/turkey-arrests-600-suspected-terrorists.html",
+          "title": "Big Money: Billionaire Brothers Give Ted Cruz $15M — The Daily Beast"
+        }
+      ]
+    },
+    {
+      "name": "Ben Shapiro",
+      "slug": "ben-shapiro",
+      "relationship_type": "funded_by",
+      "description": "With his brother, an early investor in Shapiro's Daily Wire.",
+      "start_year": 2015,
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://slate.com/news-and-politics/2018/01/is-ben-shapiro-a-conservative-liberals-can-count-on.html",
+          "title": "The Many Faces of Ben Shapiro — Slate"
+        }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "With his brother, gave $300,350 to Trump's 2020 campaign.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.forbes.com/sites/michelatindera/2021/02/19/here-are-the-billionaires-who-donated-to-donald-trumps-2020-presidential-campaign/",
+          "title": "Here Are The Billionaires Who Donated To Donald Trump's 2020 Presidential Campaign — Forbes"
+        }
+      ]
+    },
+    {
+      "name": "Heritage Foundation",
+      "slug": "heritage-foundation",
+      "relationship_type": "funded_by",
+      "description": "A donor to the Heritage Foundation.",
+      "start_year": null,
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Farris_Wilks",
+          "title": "Farris Wilks — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

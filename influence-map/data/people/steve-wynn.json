@@ -1,0 +1,149 @@
+{
+  "name": "Steve Wynn",
+  "aliases": [
+    "Stephen Alan Wynn"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": 2008,
+      "end_year": 2008,
+      "basis": "Supported Obama in 2008.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Wynn",
+          "title": "Steve Wynn — Wikipedia"
+        }
+      ]
+    },
+    {
+      "value": 2,
+      "start_year": 2011,
+      "end_year": null,
+      "basis": "Broke with Obama in 2011; RNC finance chair 2017–2018 and a prominent Republican donor.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Wynn",
+          "title": "Steve Wynn — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Casino developer; former CEO of Wynn Resorts (2002–2018)",
+  "summary": "Steve Wynn built the Mirage, Bellagio and Wynn Las Vegas and helped remake the Las Vegas Strip, financing the Mirage with Michael Milken's junk bonds. He backed Obama in 2008 but turned against him, became vice-chair of Trump's inauguration and RNC finance chair in 2017, and resigned from both the RNC and Wynn Resorts in 2018 amid sexual-misconduct allegations, which he denies.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Steve_Wynn",
+      "title": "Steve Wynn — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2002,
+      "end_year": 2018,
+      "role": "CEO",
+      "org": "Wynn Resorts",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Wynn",
+          "title": "Steve Wynn — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": 2018,
+      "role": "Finance chair",
+      "org": "Republican National Committee",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Wynn",
+          "title": "Steve Wynn — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Vice-chair of Trump's inauguration committee and RNC finance chair until resigning in 2018.",
+      "start_year": 2016,
+      "end_year": 2018,
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Wynn",
+          "title": "Steve Wynn — Wikipedia"
+        },
+        {
+          "url": "http://www.ktnv.com/news/political/adelson-wynn-among-trumps-inaugural-committee",
+          "title": "Adelson, Wynn among Trump's inaugural committee — KTNV"
+        }
+      ]
+    },
+    {
+      "name": "Michael Milken",
+      "slug": "michael-milken",
+      "relationship_type": "funded_by",
+      "description": "Financed the $630 million Mirage largely with junk bonds issued by Milken.",
+      "start_year": 1987,
+      "end_year": 1989,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Wynn",
+          "title": "Steve Wynn — Wikipedia"
+        },
+        {
+          "url": "https://www.chicagotribune.com/news/ct-xpm-1993-07-25-9307250077-story.html",
+          "title": "Circus With An Attitude — Chicago Tribune"
+        }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "rival",
+      "description": "Backed Obama in 2008, then attacked his economic policies from 2011.",
+      "start_year": 2011,
+      "confidence": 0.4,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Wynn",
+          "title": "Steve Wynn — Wikipedia"
+        },
+        {
+          "url": "https://money.cnn.com/2011/07/19/news/companies/wynn_obama/index.htm",
+          "title": "Casino magnate Steve Wynn trashes Obama — CNN Money"
+        }
+      ]
+    },
+    {
+      "name": "Steve Cohen",
+      "slug": "steve-cohen",
+      "relationship_type": "colleague",
+      "description": "Agreed to sell Picasso's Le Rêve to Cohen for $139 million in 2006, then put his elbow through it; Cohen bought it in 2013.",
+      "start_year": 2006,
+      "end_year": 2013,
+      "confidence": 0.4,
+      "sources": [
+        {
+          "url": "https://www.newyorker.com/magazine/2006/10/23/the-40-million-elbow",
+          "title": "Doh! Dept. — The New Yorker"
+        },
+        {
+          "url": "https://dealbook.nytimes.com/2013/04/03/suit-by-ex-wife-of-sacs-cohen-revived-on-appeal/",
+          "title": "Suit by Ex-Wife of SAC's Cohen Revived on Appeal — The New York Times Company"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

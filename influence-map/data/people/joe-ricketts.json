@@ -1,0 +1,79 @@
+{
+  "name": "Joe Ricketts",
+  "aliases": [
+    "John Joseph Ricketts"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A prominent donor to right-wing causes; opposed Trump in the 2016 primaries, then gave at least $1 million to back him.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_Ricketts",
+          "title": "Joe Ricketts — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Founder of TD Ameritrade; Ricketts family owns the Chicago Cubs",
+  "summary": "Joe Ricketts founded the online broker TD Ameritrade; his family has owned the Chicago Cubs since 2009. A major donor to right-wing causes, he funded efforts against Trump in the 2016 primaries, then gave at least $1 million to support him in the general election. Leaked emails in 2019 showed him passing on conspiracy theories about Barack Obama. His son Pete Ricketts is a U.S. senator from Nebraska.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Joe_Ricketts",
+      "title": "Joe Ricketts — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1975,
+      "end_year": 2006,
+      "role": "Founder, chairman and CEO",
+      "org": "TD Ameritrade (Ameritrade)",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_Ricketts",
+          "title": "Joe Ricketts — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Opposed Trump in the 2016 primaries, then gave at least $1 million to back him.",
+      "start_year": 2016,
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/09/20/the-ricketts-family-was-a-big-backer-of-nevertrump-now-joe-ricketts-is-supporting-trump/",
+          "title": "After opposing Trump in the primaries, Joe Ricketts will give at least $1 million to support him — Washington Post"
+        }
+      ]
+    },
+    {
+      "name": "Pete Ricketts",
+      "slug": "pete-ricketts",
+      "relationship_type": "family",
+      "description": "His son, U.S. Senator Pete Ricketts of Nebraska.",
+      "start_year": null,
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "http://www.windycitymediagroup.com/gay/lesbian/news/ARTICLE.php?AID=23357",
+          "title": "Lesbian makes history as Cubs owner — Windy City Times"
+        }
+      ],
+      "public_figure_confirmed": true
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}
