@@ -1,0 +1,81 @@
+{
+  "name": "Lara Trump",
+  "aliases": ["Lara Yunaska", "Lara Lea Trump"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican; co-chair of the Republican National Committee (2024–2025).",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Host of \"My View with Lara Trump\" on Fox News (since February 2025)",
+  "summary": "Lara Trump, married to Eric Trump, was a senior adviser to Trump's 2020 campaign and co-chaired the Republican National Committee from March 2024 to January 2025. She stepped down amid talk that she would be appointed to Marco Rubio's Senate seat, and since February 2025 hosts a weekend show on Fox News.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2024,
+      "end_year": 2025,
+      "role": "Co-chair",
+      "org": "Republican National Committee",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Host, My View with Lara Trump",
+      "org": "Fox News",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Eric Trump",
+      "slug": "eric-trump",
+      "relationship_type": "family",
+      "description": "Husband; married in 2014.",
+      "start_year": 2014,
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "family",
+      "description": "Father-in-law; she co-chaired his RNC in 2024.",
+      "start_year": 2014,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Fox News",
+      "slug": "fox-news",
+      "relationship_type": "employer",
+      "description": "Hosts \"My View with Lara Trump\" since February 2025.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

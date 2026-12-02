@@ -267,6 +267,19 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Ron_Klain", "title": "Ron Klain — Wikipedia" }
       ]
+    },
+    {
+      "name": "Tulsi Gabbard",
+      "slug": "tulsi-gabbard",
+      "relationship_type": "enemy",
+      "description": "Clinton suggested in 2019 that Gabbard was a \"Russian asset\"; Gabbard had accused the DNC of favoring Clinton in 2016.",
+      "start_year": 2019,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.theguardian.com/us-news/2019/oct/18/hillary-clinton-hints-russia-is-grooming-tulsi-gabbard-as-third-party-candidate", "title": "Hillary Clinton hints Russia is grooming Tulsi Gabbard as third-party candidate — The Guardian" },
+        { "url": "https://podcasts.apple.com/us/podcast/campaign-hq-with-david-plouffe/id1479487160?i=1000519270959&r=2134", "title": "From Campaign HQ with David Plouffe: Hillary Clinton — Campaign HQ with David Plouffe" }
+      ]
     }
   ],
   "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. Records for Obama, Warren and Pritzker mirror those already in their files.",

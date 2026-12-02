@@ -1,0 +1,151 @@
+{
+  "name": "Kristi Noem",
+  "aliases": ["Kristi Lynn Noem", "Kristi Arnold"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican congresswoman (2011–2019) and governor of South Dakota (2019–2025); Trump's homeland security secretary.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senior Advisor to the Deputy Secretary of State",
+    "unit": "state",
+    "rank": 3,
+    "reports_to": "christopher-landau",
+    "since": "2026-10",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" }
+    ]
+  },
+  "current_role": "Senior adviser to Deputy Secretary of State Christopher Landau (since October 2026); Homeland Security Secretary 2025–2026",
+  "summary": "Kristi Noem represented South Dakota in the House (2011–2019) and was its governor (2019–2025). As Trump's homeland security secretary she ran his mass-deportation push until Trump moved her out in March 2026, after controversy over a DHS ad campaign featuring her, making her the first cabinet member to leave. She became special envoy for the \"Shield of the Americas\" and, in October 2026, a senior adviser at the State Department.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" },
+    { "url": "https://www.nytimes.com/2026/03/05/us/politics/kristi-noem-markwayne-mullin-trump.html", "title": "Trump Announces He Is Replacing Noem with Oklahoma Senator — The New York Times" },
+    { "url": "https://www.theguardian.com/us-news/2026/mar/05/trump-kristi-noem-homeland-security", "title": "Trump ousts DHS secretary Kristi Noem and replaces her with Republican senator — The Guardian" }
+  ],
+  "timeline": [
+    {
+      "year": 2011,
+      "end_year": 2019,
+      "role": "U.S. Representative (South Dakota at-large)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": 2025,
+      "role": "Governor",
+      "org": "State of South Dakota",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2026,
+      "role": "Secretary of Homeland Security",
+      "org": "U.S. Department of Homeland Security",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": 2026,
+      "role": "Special Envoy for the Shield of the Americas",
+      "org": "U.S. Department of State",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/03/05/us/politics/kristi-noem-markwayne-mullin-trump.html", "title": "Trump Announces He Is Replacing Noem with Oklahoma Senator — The New York Times" },
+        { "url": "https://www.theguardian.com/us-news/2026/mar/05/trump-kristi-noem-homeland-security", "title": "Trump ousts DHS secretary Kristi Noem and replaces her with Republican senator — The Guardian" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": null,
+      "role": "Senior Advisor to the Deputy Secretary of State",
+      "org": "U.S. Department of State",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's homeland security secretary from January 2025 until he reassigned her in March 2026 as special envoy for the Shield of the Americas; she then became a senior State Department adviser.",
+      "start_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/03/05/us/politics/kristi-noem-markwayne-mullin-trump.html", "title": "Trump Announces He Is Replacing Noem with Oklahoma Senator — The New York Times" },
+        { "url": "https://www.theguardian.com/us-news/2026/mar/05/trump-kristi-noem-homeland-security", "title": "Trump ousts DHS secretary Kristi Noem and replaces her with Republican senator — The Guardian" }
+      ]
+    },
+    {
+      "name": "Markwayne Mullin",
+      "slug": "markwayne-mullin",
+      "relationship_type": "colleague",
+      "description": "Mullin succeeded her as homeland security secretary when Trump moved her out in March 2026.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/03/05/us/politics/kristi-noem-markwayne-mullin-trump.html", "title": "Trump Announces He Is Replacing Noem with Oklahoma Senator — The New York Times" },
+        { "url": "https://www.theguardian.com/us-news/2026/mar/05/trump-kristi-noem-homeland-security", "title": "Trump ousts DHS secretary Kristi Noem and replaces her with Republican senator — The Guardian" }
+      ]
+    },
+    {
+      "name": "Troy Edgar",
+      "slug": "troy-edgar",
+      "relationship_type": "employee",
+      "description": "Her deputy secretary at Homeland Security.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Christopher Landau",
+      "slug": "christopher-landau",
+      "relationship_type": "employer",
+      "description": "She reported to Landau as special envoy and, from October 2026, serves as his senior adviser.",
+      "start_year": 2026,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" }
+      ]
+    },
+    {
+      "name": "JD Vance",
+      "slug": "jd-vance",
+      "relationship_type": "ally",
+      "description": "Vance strongly backed Noem and ICE's aggressive enforcement during the January 2026 Minneapolis operations.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.reuters.com/world/us/vance-heads-minneapolis-amid-tension-over-ice-crackdown-2026-01-22/", "title": "Vance heads to Minneapolis amid tension over ICE crackdown — Reuters" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

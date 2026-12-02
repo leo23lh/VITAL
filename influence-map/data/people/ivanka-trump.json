@@ -63,6 +63,17 @@
         { "url": "https://en.wikipedia.org/wiki/Eric_Trump", "title": "Eric Trump — Wikipedia" },
         { "url": "https://www.cbsnews.com/pictures/donald-trump-kids-ivanka-eric-tiffany-barron/", "title": "Ivanka, Donald Jr. and the other Trump kids — CBS News" }
       ]
+    },
+    {
+      "name": "Melania Trump",
+      "slug": "melania-trump",
+      "relationship_type": "family",
+      "description": "Stepmother since her 2005 marriage to Donald Trump.",
+      "start_year": 2005,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melania_Trump", "title": "Melania Trump — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API.",

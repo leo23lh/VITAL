@@ -1,0 +1,127 @@
+{
+  "name": "Karoline Leavitt",
+  "aliases": ["Karoline Claire Leavitt"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican; 2022 House nominee in New Hampshire, MAGA Inc. spokeswoman and Trump's press secretary.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Karoline_Leavitt", "title": "Karoline Leavitt — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Fox News contributor (from November 2026) and outside adviser to Trump; White House press secretary 2025–2026",
+  "summary": "Karoline Leavitt worked in Trump's first-term press office and for Elise Stefanik, lost the 2022 New Hampshire House race to Chris Pappas, and was spokeswoman for MAGA Inc. and Trump's 2024 campaign. The youngest White House press secretary in history (2025–2026), she left in August 2026; Trump called her one of his \"outside advisors\", she took a role at MAGA Inc., and Fox News signed her as a contributor.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Karoline_Leavitt", "title": "Karoline Leavitt — Wikipedia" },
+    { "url": "https://www.cbsnews.com/news/karoline-leavitt-fox-news/", "title": "Former White House press secretary Karoline Leavitt joining Fox News as a contributor — CBS News" }
+  ],
+  "timeline": [
+    {
+      "year": 2020,
+      "end_year": 2021,
+      "role": "Assistant press secretary",
+      "org": "White House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Karoline_Leavitt", "title": "Karoline Leavitt — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2026,
+      "role": "White House Press Secretary",
+      "org": "White House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Karoline_Leavitt", "title": "Karoline Leavitt — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": null,
+      "role": "Contributor",
+      "org": "Fox News",
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/karoline-leavitt-fox-news/", "title": "Former White House press secretary Karoline Leavitt joining Fox News as a contributor — CBS News" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Assistant press secretary in his first term, his 2024 campaign press secretary and his White House press secretary (2025–August 2026); he calls her one of his outside advisers.",
+      "start_year": 2020,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Karoline_Leavitt", "title": "Karoline Leavitt — Wikipedia" }
+      ]
+    },
+    {
+      "name": "MAGA Inc.",
+      "slug": "maga-inc",
+      "relationship_type": "employer",
+      "description": "Spokeswoman for Trump's super PAC MAGA Inc. before the 2024 campaign; took a role there again in August 2026.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.ms.now/rachel-maddow-show/maddowblog/karoline-leavitt-fox-news-white-house-revolving-door", "title": "Karoline Leavitt lands at Fox News as the revolving door keeps spinning — MS NOW" }
+      ]
+    },
+    {
+      "name": "Fox News",
+      "slug": "fox-news",
+      "relationship_type": "employer",
+      "description": "Fox News signed her as a contributor from November 1, 2026.",
+      "start_year": 2026,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/karoline-leavitt-fox-news/", "title": "Former White House press secretary Karoline Leavitt joining Fox News as a contributor — CBS News" }
+      ]
+    },
+    {
+      "name": "Chris Pappas",
+      "slug": "chris-pappas",
+      "relationship_type": "rival",
+      "description": "Lost to Pappas, the Democratic incumbent, in New Hampshire's 1st district in 2022.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.nytimes.com/live/2022/11/08/us/election-midterms/karoline-leavitt-nh-house", "title": "Pappas wins re-election in New Hampshire, holding off a Trump acolyte. — The New York Times" }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "ally",
+      "description": "Endorsed her 2022 House run.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.nytimes.com/2022/09/09/us/elections/new-hampshire-house-republicans-trump.html", "title": "In New Hampshire, a MAGA Rivalry Is Splitting House Republicans — The New York Times" }
+      ]
+    },
+    {
+      "name": "Jim Jordan",
+      "slug": "jim-jordan",
+      "relationship_type": "ally",
+      "description": "Endorsed her 2022 House run.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.nytimes.com/2022/09/09/us/elections/new-hampshire-house-republicans-trump.html", "title": "In New Hampshire, a MAGA Rivalry Is Splitting House Republicans — The New York Times" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

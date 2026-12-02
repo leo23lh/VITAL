@@ -324,6 +324,30 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Tim_Walz", "title": "Tim Walz — Wikipedia" }
       ]
+    },
+    {
+      "name": "Melania Trump",
+      "slug": "melania-trump",
+      "relationship_type": "family",
+      "description": "Stepmother since her 2005 marriage to Donald Trump.",
+      "start_year": 2005,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melania_Trump", "title": "Melania Trump — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Charlie Kirk",
+      "slug": "charlie-kirk",
+      "relationship_type": "ally",
+      "description": "Charlie Kirk handled his travel and media during the 2016 campaign.",
+      "start_year": 2016,
+      "end_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.nytimes.com/2020/04/19/us/politics/charlie-kirk-conservatives-coronavirus.html", "title": "For Charlie Kirk, Conservative Activist, the Virus Is a Cudgel — The New York Times" },
+        { "url": "https://www.chronicle.com/article/Inside-a-Stealth-Plan-for/240008", "title": "Inside a Stealth Plan for Political Influence — The Chronicle of Higher Education" }
+      ]
     }
   ],
   "affiliations": [],

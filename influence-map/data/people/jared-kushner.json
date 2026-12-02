@@ -290,6 +290,29 @@
         { "url": "https://www.i24news.tv/en/news/international/americas/137466-170212-nyt-report-reveals-netanyahu-and-kushner-have-long-history-of-friendship", "title": "i24NEWS: NYT report reveals Netanyahu and Kushner have long history of friendship" },
         { "url": "https://www.jewishvirtuallibrary.org/jared-kushner", "title": "Jewish Virtual Library: Jared Kushner" }
       ]
+    },
+    {
+      "name": "Lee Zeldin",
+      "slug": "lee-zeldin",
+      "relationship_type": "ally",
+      "description": "Lee Zeldin nominated him for the Nobel Peace Prize for the Abraham Accords.",
+      "start_year": 2022,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://stljewishlight.org/news/world-news/lee-zeldin-nominates-jared-kushner-and-avi-berkowitz-for-nobel-peace-prize-for-work-on-abraham-accords/", "title": "Lee Zeldin nominates Jared Kushner and Avi Berkowitz for Nobel Peace Prize for work on Abraham Accords — St. Louis Jewish Light" }
+      ]
+    },
+    {
+      "name": "Jamieson Greer",
+      "slug": "jamieson-greer",
+      "relationship_type": "ally",
+      "description": "Supported Jamieson Greer's selection as trade representative in 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.nytimes.com/2026/02/16/business/economy/jamieson-greer-trump-trade.html", "title": "The Quiet Architect of Trump's Global Trade War — The New York Times" }
+      ]
     }
   ],
   "source_conflicts": [

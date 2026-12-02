@@ -1,0 +1,103 @@
+{
+  "name": "Lee Zeldin",
+  "aliases": ["Lee Michael Zeldin"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["trump-circle"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican congressman (2015–2023), 2022 nominee for New York governor and Trump's EPA administrator.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lee_Zeldin", "title": "Lee Zeldin — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Administrator, Environmental Protection Agency",
+    "unit": "agencies",
+    "rank": 1,
+    "reports_to": "donald-trump",
+    "since": "2025-01",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Lee_Zeldin", "title": "Lee Zeldin — Wikipedia" }
+    ]
+  },
+  "current_role": "Administrator of the Environmental Protection Agency (since January 2025)",
+  "summary": "Lee Zeldin represented eastern Long Island in Congress (2015–2023), defended Trump during his first impeachment and lost the 2022 New York governor's race to Kathy Hochul. As Trump's EPA administrator since January 2025 he has led a broad rollback of environmental rules; in April 2026 Trump reportedly weighed him to replace Pam Bondi as attorney general.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Lee_Zeldin", "title": "Lee Zeldin — Wikipedia" },
+    { "url": "https://www.nytimes.com/2026/04/01/us/politics/trump-pam-bondi-future.html", "title": "Trump Has Discussed Firing Attorney General Pam Bondi — The New York Times" }
+  ],
+  "timeline": [
+    {
+      "year": 2011,
+      "end_year": 2014,
+      "role": "State senator",
+      "org": "New York State Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lee_Zeldin", "title": "Lee Zeldin — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2015,
+      "end_year": 2023,
+      "role": "U.S. Representative (New York 1st district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lee_Zeldin", "title": "Lee Zeldin — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Administrator",
+      "org": "Environmental Protection Agency",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lee_Zeldin", "title": "Lee Zeldin — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's EPA administrator since January 2025; a close ally who defended him at his first impeachment.",
+      "start_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lee_Zeldin", "title": "Lee Zeldin — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jared Kushner",
+      "slug": "jared-kushner",
+      "relationship_type": "ally",
+      "description": "Nominated Kushner for the Nobel Peace Prize for the Abraham Accords.",
+      "start_year": 2022,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://stljewishlight.org/news/world-news/lee-zeldin-nominates-jared-kushner-and-avi-berkowitz-for-nobel-peace-prize-for-work-on-abraham-accords/", "title": "Lee Zeldin nominates Jared Kushner and Avi Berkowitz for Nobel Peace Prize for work on Abraham Accords — St. Louis Jewish Light" }
+      ]
+    },
+    {
+      "name": "Steve Bannon",
+      "slug": "steve-bannon",
+      "relationship_type": "ally",
+      "description": "Held fundraisers with Bannon for his 2018 reelection.",
+      "start_year": 2017,
+      "end_year": 2018,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.newsday.com/long-island/politics/lee-zeldin-bannon-fundraiser-g20409", "title": "Steve Bannon's appearance at Lee Zeldin fundraiser draws protests — Newsday" },
+        { "url": "https://riverheadlocal.com/2018/07/29/assault-on-the-press-hits-close-to-home/", "title": "Assault on the press hits close to home — Riverhead Local" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

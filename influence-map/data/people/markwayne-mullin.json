@@ -232,6 +232,20 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHWARZMAN%2C+STEPHEN&committee_id=C00498345&two_year_transaction_period=2026", "title": "FEC receipts: SCHWARZMAN, STEPHEN to Mullin for America" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHWARZMAN%2C+STEPHEN&committee_id=C00567545&two_year_transaction_period=2026", "title": "FEC receipts: SCHWARZMAN, STEPHEN to Boots Political Action Committee" }
       ]
+    },
+    {
+      "name": "Kristi Noem",
+      "slug": "kristi-noem",
+      "relationship_type": "colleague",
+      "description": "Succeeded Kristi Noem as homeland security secretary in March 2026.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/03/05/us/politics/kristi-noem-markwayne-mullin-trump.html", "title": "Trump Announces He Is Replacing Noem with Oklahoma Senator — The New York Times" },
+        { "url": "https://www.theguardian.com/us-news/2026/mar/05/trump-kristi-noem-homeland-security", "title": "Trump ousts DHS secretary Kristi Noem and replaces her with Republican senator — The Guardian" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL.",

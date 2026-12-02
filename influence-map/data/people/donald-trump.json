@@ -2503,6 +2503,101 @@
         { "url": "https://www.space.com/space-exploration/us-senate-confirms-jared-isaacman-as-new-nasa-administrator", "title": "US Senate confirms Jared Isaacman as new NASA administrator — Space.com" },
         { "url": "https://wbhm.org/npr-story/trump-says-he-will-withdraw-nomination-of-musk-associate-jared-isaacman-to-lead-nasa", "title": "Trump says he will withdraw nomination of Musk associate Jared Isaacman — NPR" }
       ]
+    },
+    {
+      "name": "Pam Bondi",
+      "slug": "pam-bondi",
+      "relationship_type": "employee",
+      "description": "Trump's attorney general from February 2025 until he fired her in April 2026.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/04/02/us/politics/trump-fires-bondi-attorney-general.html", "title": "Trump Fires Pam Bondi as Attorney General — The New York Times" },
+        { "url": "https://www.nbcnews.com/politics/justice-department/todd-blanche-says-americans-happy-trump-deeply-involved-doj-rcna331691", "title": "Todd Blanche says Americans should be 'happy' Trump is deeply involved in DOJ — NBC News" }
+      ]
+    },
+    {
+      "name": "Kristi Noem",
+      "slug": "kristi-noem",
+      "relationship_type": "employee",
+      "description": "Noem was his homeland security secretary (2025–2026) until he reassigned her to State Department roles.",
+      "start_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kristi_Noem", "title": "Kristi Noem — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/03/05/us/politics/kristi-noem-markwayne-mullin-trump.html", "title": "Trump Announces He Is Replacing Noem with Oklahoma Senator — The New York Times" },
+        { "url": "https://www.theguardian.com/us-news/2026/mar/05/trump-kristi-noem-homeland-security", "title": "Trump ousts DHS secretary Kristi Noem and replaces her with Republican senator — The Guardian" }
+      ]
+    },
+    {
+      "name": "Tulsi Gabbard",
+      "slug": "tulsi-gabbard",
+      "relationship_type": "employee",
+      "description": "Gabbard was his Director of National Intelligence (2025–2026) until she resigned in June 2026.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Karoline Leavitt",
+      "slug": "karoline-leavitt",
+      "relationship_type": "employee",
+      "description": "Karoline Leavitt was his press secretary (2025–2026) after working in his first-term press office and 2024 campaign.",
+      "start_year": 2020,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Karoline_Leavitt", "title": "Karoline Leavitt — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Lara Trump",
+      "slug": "lara-trump",
+      "relationship_type": "family",
+      "description": "Daughter-in-law (Eric's wife); co-chaired the RNC in 2024.",
+      "start_year": 2014,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Charlie Kirk",
+      "slug": "charlie-kirk",
+      "relationship_type": "ally",
+      "description": "Charlie Kirk was a key ally and MAGA voice until his assassination in 2025.",
+      "start_year": 2016,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Charlie_Kirk", "title": "Charlie Kirk — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Lee Zeldin",
+      "slug": "lee-zeldin",
+      "relationship_type": "employee",
+      "description": "Lee Zeldin is his EPA administrator (since 2025).",
+      "start_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lee_Zeldin", "title": "Lee Zeldin — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jamieson Greer",
+      "slug": "jamieson-greer",
+      "relationship_type": "employee",
+      "description": "Jamieson Greer is his trade representative (since 2025).",
+      "start_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamieson_Greer", "title": "Jamieson Greer — Wikipedia" }
+      ]
     }
   ],
   "source_conflicts": [

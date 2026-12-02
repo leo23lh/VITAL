@@ -320,6 +320,18 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KLINGENSTEIN%2C+THOMAS&committee_id=C00856120&two_year_transaction_period=2024", "title": "FEC receipts: KLINGENSTEIN, THOMAS to Kari Lake Victory Fund" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KLINGENSTEIN%2C+THOMAS&committee_id=C00852343&two_year_transaction_period=2024", "title": "FEC receipts: KLINGENSTEIN, THOMAS to Kari Lake for Senate" }
       ]
+    },
+    {
+      "name": "Tulsi Gabbard",
+      "slug": "tulsi-gabbard",
+      "relationship_type": "ally",
+      "description": "Tulsi Gabbard endorsed her 2022 run for Arizona governor.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://newrepublic.com/post/168438/tulsi-gabbard-endorsed-least-at-least-10-republicans-election-2022", "title": "Tulsi Gabbard Has Endorsed At Least 12 Republicans This Election Season — The New Republic" }
+      ]
     }
   ],
   "source_conflicts": [

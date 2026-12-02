@@ -65,6 +65,18 @@
       "sources": [
         { "url": "https://ballotpedia.org/Usha_Vance", "title": "Ballotpedia: Usha Vance" }
       ]
+    },
+    {
+      "name": "Melania Trump",
+      "slug": "melania-trump",
+      "relationship_type": "colleague",
+      "description": "First and Second Lady; visited Camp Lejeune together in November 2025.",
+      "start_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.witn.com/2025/11/16/first-lady-melania-trump-second-lady-usha-vance-set-visit-camp-lejeune/", "title": "First Lady Melania Trump and Second Lady Usha Vance set to visit Camp Lejeune — WITN-TV" },
+        { "url": "https://apnews.com/article/melania-trump-usha-vance-military-north-carolina-e208c5836eb8687f0950ad7625ab3203", "title": "Melania Trump and Usha Vance are making an early holiday visit with North Carolina military families — Associated Press" }
+      ]
     }
   ],
   "affiliations": [],

@@ -793,6 +793,41 @@
         { "url": "https://www.cbsnews.com/amp/news/erika-kirk-endorses-jd-vance-for-president", "title": "Erika Kirk endorses JD Vance for president — CBS News" },
         { "url": "https://www.pbs.org/newshour/amp/politics/erika-kirk-backs-jd-vances-potential-2028-presidential-bid-at-turning-point-usa-conference", "title": "Erika Kirk backs JD Vance's potential 2028 presidential bid — PBS NewsHour" }
       ]
+    },
+    {
+      "name": "Kristi Noem",
+      "slug": "kristi-noem",
+      "relationship_type": "ally",
+      "description": "Strongly backed Homeland Security Secretary Kristi Noem during the January 2026 Minneapolis ICE operations.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.reuters.com/world/us/vance-heads-minneapolis-amid-tension-over-ice-crackdown-2026-01-22/", "title": "Vance heads to Minneapolis amid tension over ICE crackdown — Reuters" }
+      ]
+    },
+    {
+      "name": "Tulsi Gabbard",
+      "slug": "tulsi-gabbard",
+      "relationship_type": "ally",
+      "description": "Tulsi Gabbard endorsed him in the 2022 Ohio Senate race.",
+      "start_year": 2022,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://newrepublic.com/post/168438/tulsi-gabbard-endorsed-least-at-least-10-republicans-election-2022", "title": "Tulsi Gabbard Has Endorsed At Least 12 Republicans This Election Season — The New Republic" }
+      ]
+    },
+    {
+      "name": "Charlie Kirk",
+      "slug": "charlie-kirk",
+      "relationship_type": "ally",
+      "description": "Kirk reached out to him in 2017 and was one of his earliest backers.",
+      "start_year": 2017,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Charlie_Kirk", "title": "Charlie Kirk — Wikipedia" }
+      ]
     }
   ],
   "source_conflicts": [],
