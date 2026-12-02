@@ -1,0 +1,102 @@
+{
+  "name": "Andrew Mountbatten-Windsor",
+  "aliases": [
+    "Prince Andrew",
+    "Duke of York"
+  ],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [],
+  "current_role": "Former Duke of York; UK trade envoy 2001–2011",
+  "summary": "Andrew Mountbatten-Windsor, formerly Prince Andrew and the brother of King Charles III, was Britain's special representative for trade from 2001 until 2011, when his friendship with Jeffrey Epstein forced him out. Virginia Giuffre accused him of sexual abuse when she was 17; he denied it and settled her lawsuit in 2022 without admitting liability. The King stripped him of his remaining titles in October 2025, and in February 2026 police arrested him on suspicion of misconduct in public office over material in the Epstein files; he was released under investigation.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Andrew_Mountbatten-Windsor",
+      "title": "Andrew Mountbatten-Windsor — Wikipedia"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-02-19/andrew-mountbatten-windsor-arrested-on-suspicion-of-misconduct",
+      "title": "Former Prince Andrew Arrested on Suspicion of Misconduct — Bloomberg"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1979,
+      "end_year": 2001,
+      "role": "Officer",
+      "org": "Royal Navy",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrew_Mountbatten-Windsor",
+          "title": "Andrew Mountbatten-Windsor — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "end_year": 2011,
+      "role": "Special Representative for International Trade and Investment",
+      "org": "United Kingdom",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrew_Mountbatten-Windsor",
+          "title": "Andrew Mountbatten-Windsor — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "A long-standing friend, photographed with Epstein in Central Park in 2010 after his conviction; the friendship ended his trade-envoy role in 2011.",
+      "start_year": 1999,
+      "end_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/uk-49411215",
+          "title": "Prince Andrew's links to Jeffrey Epstein — [[BBC News Online"
+        }
+      ]
+    },
+    {
+      "name": "Ghislaine Maxwell",
+      "slug": "ghislaine-maxwell",
+      "relationship_type": "friend",
+      "description": "A friend of Maxwell, through whom he came to know Epstein.",
+      "start_year": 1999,
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrew_Mountbatten-Windsor",
+          "title": "Andrew Mountbatten-Windsor — Wikipedia"
+        }
+      ]
+    },
+    {
+      "name": "Virginia Giuffre",
+      "slug": "virginia-giuffre",
+      "relationship_type": "enemy",
+      "description": "Accused Andrew of abuse; he denied it and settled her 2021 lawsuit in 2022 without admitting liability.",
+      "start_year": 2014,
+      "end_year": 2022,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2022/11/08/us/alan-dershowitz-virginia-giuffre-allegations-dropped",
+          "title": "Virginia Giuffre drops allegations against Alan Dershowitz, saying she 'may have made a mistake' — CNN"
+        },
+        {
+          "url": "https://www.nytimes.com/2022/02/15/nyregion/prince-andrew-virginia-giuffre-settlement.html",
+          "title": "Prince Andrew Settles Sexual Abuse Lawsuit With Virginia Giuffre — The New York Times"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. A royal, not a party figure: no partisan record.",
+  "last_researched": "2026-12-02"
+}

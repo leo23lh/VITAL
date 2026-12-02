@@ -89,6 +89,42 @@
         { "url": "https://news.yahoo.com/ghislaine-maxwell-father-dark-mysterious-022123781.html", "title": "Yahoo News: Ghislaine Maxwell’s father was a dark and mysterious figure" }
       ],
       "public_figure_confirmed": true
+    },
+    {
+      "name": "Andrew Mountbatten-Windsor",
+      "slug": "andrew-mountbatten-windsor",
+      "relationship_type": "friend",
+      "description": "Was a friend of the then Prince Andrew.",
+      "start_year": 1999,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_Mountbatten-Windsor", "title": "Andrew Mountbatten-Windsor — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Virginia Giuffre",
+      "slug": "virginia-giuffre",
+      "relationship_type": "enemy",
+      "description": "Recruited Virginia Giuffre in 2000, according to Giuffre, who sued her in 2015.",
+      "start_year": 2000,
+      "end_year": 2017,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/04/25/us/virginia-giuffre-dead.html", "title": "Virginia Giuffre, Voice in Epstein Sex Trafficking Scandal, Dies at 41 — The New York Times" }
+      ]
+    },
+    {
+      "name": "Doug Band",
+      "slug": "doug-band",
+      "relationship_type": "friend",
+      "description": "Was on friendly terms with Clinton aide Doug Band.",
+      "start_year": 2002,
+      "end_year": 2011,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nytimes.com/2026/02/08/us/politics/epstein-clintons-maxwell.html", "title": "Epstein Files Reveal Scope of Ghislaine Maxwell's Role in Clinton Circle — The New York Times" },
+        { "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files", "title": "List of people named in the Epstein files — Wikipedia" }
+      ]
     }
   ],
   "source_conflicts": [

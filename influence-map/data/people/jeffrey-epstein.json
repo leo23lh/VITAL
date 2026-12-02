@@ -127,9 +127,10 @@
       "slug": "andrew-mountbatten-windsor",
       "relationship_type": "friend",
       "description": "The former Prince Andrew was a friend of Epstein’s; King Charles III stripped him of his remaining titles in October 2025 over the Epstein ties, which Andrew had already paid to settle a civil suit over in 2022 while continuing to deny the allegations.",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "sources": [
-        { "url": "https://www.pbs.org/newshour/world/king-charles-iii-strips-prince-andrew-of-titles-evicts-him-from-royal-residence-over-epstein-ties", "title": "PBS NewsHour: King Charles III strips Prince Andrew of titles, evicts him from royal residence over Epstein ties" }
+        { "url": "https://www.pbs.org/newshour/world/king-charles-iii-strips-prince-andrew-of-titles-evicts-him-from-royal-residence-over-epstein-ties", "title": "PBS NewsHour: King Charles III strips Prince Andrew of titles, evicts him from royal residence over Epstein ties" },
+        { "url": "https://www.bbc.com/news/uk-49411215", "title": "Prince Andrew's links to Jeffrey Epstein — [[BBC News Online" }
       ],
       "public_figure_confirmed": true
     },
@@ -194,6 +195,303 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" },
         { "url": "https://www.nytimes.com/2019/10/12/business/jeffrey-epstein-bill-gates.html", "title": "Bill Gates Met With Jeffrey Epstein Many Times, Despite His Past — The New York Times" }
+      ]
+    },
+    {
+      "name": "Leon Black",
+      "slug": "leon-black",
+      "relationship_type": "donor",
+      "description": "Was paid $170 million by Leon Black in 2012–2017 for tax and estate work, his biggest client after Wexner.",
+      "start_year": 1997,
+      "end_year": 2018,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.finance.senate.gov/ranking-members-news/wyden-releases-new-information-on-financing-of-jeffrey-epsteins-operations-by-billionaire-leon-black-seeks-documents-from-trump-administration", "title": "Wyden Releases New Information on Financing of Jeffrey Epstein's Operations by Billionaire Leon Black — U.S. Senate Finance Committee" },
+        { "url": "https://www.nytimes.com/2020/10/12/business/leon-black-jeffrey-epstein.html", "title": "The Billionaire Who Stood by Jeffrey Epstein — The New York Times" }
+      ]
+    },
+    {
+      "name": "Jes Staley",
+      "slug": "jes-staley",
+      "relationship_type": "friend",
+      "description": "His banker and close friend at J.P. Morgan; Staley was later banned by Britain's FCA over the relationship.",
+      "start_year": 2000,
+      "end_year": 2019,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.cnn.com/2021/11/01/business/barclays-ceo-jes-staley-epstein/index.html", "title": "Barclays CEO Jes Staley quits after an investigation into links with Jeffrey Epstein — CNN" },
+        { "url": "https://www.fca.org.uk/news/press-releases/upper-tribunal-upholds-jes-staley-ban", "title": "Upper Tribunal upholds Jes Staley ban — Financial Conduct Authority" }
+      ]
+    },
+    {
+      "name": "Larry Summers",
+      "slug": "larry-summers",
+      "relationship_type": "friend",
+      "description": "Was friends with Larry Summers for two decades; pledged $25 million to Harvard during his presidency.",
+      "start_year": 1998,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://s3.documentcloud.org/documents/21165424/epstein-flight-logs-released-in-usa-vs-maxwell.pdf", "title": "Epstein Flight Logs Released in USA vs. Maxwell" },
+        { "url": "https://www.nytimes.com/2025/11/12/us/politics/epstein-larry-summers.html", "title": "Epstein Bantered Regularly With Larry Summers" }
+      ]
+    },
+    {
+      "name": "Ehud Barak",
+      "slug": "ehud-barak",
+      "relationship_type": "colleague",
+      "description": "Funded and brokered business for former Israeli PM Ehud Barak, including the start-up Carbyne.",
+      "start_year": 2010,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.timesofisrael.com/jeffrey-epstein-was-ehud-baraks-business-partner-as-late-as-2015-report/", "title": "Jeffrey Epstein was Ehud Barak's business partner as late as 2015 — The Times of Israel" },
+        { "url": "https://www.haaretz.com/israel-news/2019-07-11/ty-article/.premium/revealed-jeffrey-epstein-entered-million-dollar-partnership-with-ehud-barak-in-2015/0000017f-e376-d75c-a7ff-ffff11630000", "title": "Revealed: Jeffrey Epstein Entered Partnership Worth Millions With Ehud Barak in 2015 — Haaretz" },
+        { "url": "https://www.timesofisrael.com/barak-says-he-visited-epstein-at-home-but-didnt-attend-sex-parties/", "title": "Barak says he visited Epstein at home, but didn't attend sex parties — The Times of Israel" }
+      ]
+    },
+    {
+      "name": "Peter Mandelson",
+      "slug": "peter-mandelson",
+      "relationship_type": "friend",
+      "description": "Friend of Peter Mandelson, to whom files show he made payments and from whom he received UK government information.",
+      "start_year": 2002,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://news.sky.com/story/what-do-the-epstein-files-say-about-lord-peter-mandelson-13503651", "title": "What do the Epstein files say about Lord Peter Mandelson? — Sky News" },
+        { "url": "https://www.independent.co.uk/bulletin/news/mandelson-epstein-gordon-brown-government-labour-b2915727.html", "title": "Gordon Brown makes Mandelson admission amid Epstein controversy — The Independent" },
+        { "url": "https://www.npr.org/2026/02/23/g-s1-111196/uk-peter-mandelson-epstein-misconduct-investigation", "title": "U.K. arrests ex-ambassador to the U.S. on suspicion of misconduct over Epstein ties — NPR" }
+      ]
+    },
+    {
+      "name": "Alexander Acosta",
+      "slug": "alex-acosta",
+      "relationship_type": "rival",
+      "description": "Was spared federal charges by U.S. Attorney Alexander Acosta's 2007 non-prosecution deal.",
+      "start_year": 2006,
+      "end_year": 2008,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.bloomberg.com/features/2025-jeffrey-epstein-emails-money-laundering-charges/", "title": "Following Epstein’s Money — Bloomberg News" },
+        { "url": "https://www.cnn.com/2020/11/12/politics/department-of-justice-alex-acosta-epstein/index.html", "title": "DOJ review finds Alex Acosta used 'poor judgment' in Jeffrey Epstein deal — CNN" }
+      ]
+    },
+    {
+      "name": "Kathryn Ruemmler",
+      "slug": "kathryn-ruemmler",
+      "relationship_type": "friend",
+      "description": "Was close to Obama's former White House Counsel Kathryn Ruemmler, naming her a backup executor.",
+      "start_year": 2014,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.wsj.com/finance/epstein-once-listed-goldmans-general-counsel-as-an-executor-on-his-will-23d219d8?mod=hp_lead_pos3", "title": "Epstein Once Listed Goldman's General Counsel as an Executor on His Will — The Wall Street Journal" },
+        { "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00367495.pdf", "title": "June 23, 2014 meeting with Jeffrey Epstein email" },
+        { "url": "https://www.cnn.com/2025/12/11/politics/kfile-kathy-ruemmler-epstein-emails-epstein-files-invs-vis", "title": "Former Obama White House attorney dismissed report on abuse allegations and advised Epstein media strategy — CNN" }
+      ]
+    },
+    {
+      "name": "Alan Dershowitz",
+      "slug": "alan-dershowitz",
+      "relationship_type": "employee",
+      "description": "Hired his friend Alan Dershowitz to help negotiate the 2007 non-prosecution deal.",
+      "start_year": 2005,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.latimes.com/politics/story/2020-01-17/alan-dershowitz-named-to-trumps-impeachment-legal-team", "title": "Alan Dershowitz, marred by ties to Jeffrey Epstein, will defend Trump at impeachment trial — Los Angeles Times" }
+      ]
+    },
+    {
+      "name": "Glenn Dubin",
+      "slug": "glenn-dubin",
+      "relationship_type": "friend",
+      "description": "Was a close friend of hedge-fund manager Glenn Dubin, investing in his fund and serving as godfather to his child.",
+      "start_year": 1990,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/10/30/business/jpmorgan-jeffrey-epstein.html?smid=nytcore-ios-share&referringSource=articleShare", "title": "JPMorgan Alerted U.S. to Epstein Transfers Involving Wall St. Figures" }
+      ]
+    },
+    {
+      "name": "Thomas Pritzker",
+      "slug": "thomas-pritzker",
+      "relationship_type": "friend",
+      "description": "Stayed in regular contact with Hyatt chairman Thomas Pritzker after his 2008 plea.",
+      "start_year": 2008,
+      "end_year": 2019,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.nytimes.com/2026/02/16/us/politics/tom-pritzker-hyatt-epstein.html", "title": "Tom Pritzker, Citing Epstein Connection, Steps Down as Hyatt’s Executive Chairman — The New York Times" },
+        { "url": "https://www.pbs.org/newshour/nation/thomas-pritzker-steps-down-from-hyatt-board-saying-he-deeply-regrets-association-with-epstein", "title": "Thomas Pritzker steps down from Hyatt board, saying he deeply regrets association with Epstein — PBS NewsHour" }
+      ]
+    },
+    {
+      "name": "Virginia Giuffre",
+      "slug": "virginia-giuffre",
+      "relationship_type": "enemy",
+      "description": "His most prominent accuser, Virginia Giuffre, sued him and his associates.",
+      "start_year": 2000,
+      "end_year": 2019,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.bbc.com/news/uk-50607705", "title": "Prince Andrew accuser asks public to 'stand beside her' — BBC News" }
+      ]
+    },
+    {
+      "name": "Mortimer Zuckerman",
+      "slug": "mortimer-zuckerman",
+      "relationship_type": "colleague",
+      "description": "Partnered with Mort Zuckerman in media ventures and later did estate planning for him.",
+      "start_year": 2003,
+      "end_year": 2015,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/giacomotognini/2026/02/04/how-jeffrey-epstein-got-so-rich-two-more-billionaire-clients-mortimer-zuckerman-ariane-de-rothschild/", "title": "New Details On How Jeffrey Epstein Got So Rich — Forbes" },
+        { "url": "https://www.nytimes.com/2004/10/19/arts/radar-magazine-lines-up-financing.html", "title": "Radar Magazine Lines Up Financing — The New York Times" }
+      ]
+    },
+    {
+      "name": "Doug Band",
+      "slug": "doug-band",
+      "relationship_type": "colleague",
+      "description": "Arranged Clinton's 2002 Africa trip on his jet through aide Doug Band.",
+      "start_year": 2002,
+      "end_year": 2011,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://nymag.com/nymetro/news/people/n_7912/", "title": "Jeffrey Epstein: International Moneyman of Mystery “Terrific guy,” Donald Trump booms from a speakerphone. “He’s a lot of fun to be with.” — New York Magazine" }
+      ]
+    },
+    {
+      "name": "George Mitchell",
+      "slug": "george-mitchell",
+      "relationship_type": "friend",
+      "description": "Was friends with former Senate leader George Mitchell, who called it \"a blessing\".",
+      "start_year": 2003,
+      "end_year": 2013,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.bbc.com/news/articles/cz081ne3g25o", "title": "University urged to suspend links with 'known associates' of Epstein — BBC News" },
+        { "url": "https://www.bbc.com/news/articles/cvgdypxje6xo", "title": "George Mitchell Scholarship renamed over Epstein links — BBC News" },
+        { "url": "https://www.irishtimes.com/ireland/education/2026/02/02/george-mitchells-name-removed-from-us-ireland-scholarship-after-epstein-files-release/", "title": "Queen's University Belfast cuts ties with George Mitchell, denaming research centre — The Irish Times" }
+      ]
+    },
+    {
+      "name": "Lynn Forester de Rothschild",
+      "slug": "lynn-forester-de-rothschild",
+      "relationship_type": "friend",
+      "description": "Was introduced to Dershowitz, Prince Andrew and Mandelson by his friend Lynn Forester de Rothschild.",
+      "start_year": 1990,
+      "end_year": 2008,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.vanityfair.com/news/2019/08/curious-sociopathy-of-jeffrey-epstein-ex-girlfriends", "title": "\"I collect people, I own people, I can damage people\": The Curious Sociopathy of Jeffrey Epstein — Vanity Fair" }
+      ]
+    },
+    {
+      "name": "Sultan Ahmed bin Sulayem",
+      "slug": "sultan-bin-sulayem",
+      "relationship_type": "friend",
+      "description": "Was in close contact with DP World chief Sultan bin Sulayem and brokered introductions for him.",
+      "start_year": 2007,
+      "end_year": 2019,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sultan_Ahmed_bin_Sulayem", "title": "Sultan Ahmed bin Sulayem — Wikipedia" },
+        { "url": "https://www.bloomberg.com/news/features/2026-02-10/epstein-emails-show-dp-world-chairman-bin-sulayem-discussed-sex-business", "title": "One of Dubai's Most Powerful Executives Discussed Sex, Business With Epstein — Bloomberg" }
+      ]
+    },
+    {
+      "name": "JPMorgan Chase",
+      "slug": "jpmorgan-chase",
+      "relationship_type": "colleague",
+      "description": "Banked with JPMorgan until 2013; the bank later paid his victims $290 million.",
+      "start_year": 1998,
+      "end_year": 2013,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nytimes.com/2023/11/09/business/jeffrey-epstein-settlement-approved.html", "title": "Judge Approves JPMorgan's $290 Million Settlement With Epstein Victims — The New York Times" }
+      ]
+    },
+    {
+      "name": "Steve Bannon",
+      "slug": "steve-bannon",
+      "relationship_type": "friend",
+      "description": "Was close to Steve Bannon in 2018–19, lending him homes and his plane.",
+      "start_year": 2018,
+      "end_year": 2019,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.politico.com/news/2025/09/26/musk-bannon-thiel-epstein-documents-00582627", "title": "Musk, Bannon and Thiel named in new Epstein estate documents — Politico" },
+        { "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files", "title": "List of people named in the Epstein files — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Reid Hoffman",
+      "slug": "reid-hoffman",
+      "relationship_type": "colleague",
+      "description": "Was introduced to Peter Thiel by Reid Hoffman, who visited his island in 2014.",
+      "start_year": 2013,
+      "end_year": 2015,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://abcnews.com/US/linkedin-founder-reid-hoffmans-ties-jeffrey-epstein-face/story?id=127651719", "title": "LinkedIn co-founder Reid Hoffman's ties to Jeffrey Epstein face Trump-ordered investigation — ABC News" },
+        { "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein", "title": "Jeffrey Epstein — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Robert F. Kennedy Jr.",
+      "slug": "robert-f-kennedy-jr",
+      "relationship_type": "friend",
+      "description": "Flew Robert F. Kennedy Jr. on his plane and vacationed with him in 2012–13.",
+      "start_year": 1993,
+      "end_year": 2013,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.nbcnews.com/politics/justice-department/least-half-dozen-top-trump-administration-officials-appear-jeffrey-eps-rcna258749", "title": "At least half a dozen top Trump administration officials appear in the Jeffrey Epstein files — NBC News" },
+        { "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files", "title": "List of people named in the Epstein files — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Howard Lutnick",
+      "slug": "howard-lutnick",
+      "relationship_type": "colleague",
+      "description": "Was a neighbor and occasional co-investor of Howard Lutnick, who visited his island in 2012.",
+      "start_year": 2005,
+      "end_year": 2017,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.nbcnews.com/politics/congress/howard-lutnick-jeffrey-epstein-island-rcna258333", "title": "Under fire for Epstein ties, Commerce Secretary Howard Lutnick defends visiting his private island — NBC News" },
+        { "url": "https://www.ctvnews.ca/world/article/lutnicks-epstein-ties-raise-concerns-on-wall-street-but-not-in-the-white-house", "title": "Lutnick's Epstein ties raise concerns on Wall Street — but not in the White House — CTV News" }
+      ]
+    },
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "colleague",
+      "description": "Invested $40 million in Peter Thiel's Valar Ventures and met him repeatedly in 2014–2016.",
+      "start_year": 2014,
+      "end_year": 2018,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/06/04/business/jeffrey-epstein-peter-thiel-estate.html", "title": "Jeffrey Epstein Invested With Peter Thiel, and His Estate Is Reaping Millions — The New York Times" },
+        { "url": "https://stanforddaily.com/2026/02/05/epstein-peter-thiel-a-great-friend/", "title": "Epstein called Peter Thiel '89 a 'great friend,' offered financial advice — The Stanford Daily" }
+      ]
+    },
+    {
+      "name": "Marc Rowan",
+      "slug": "marc-rowan",
+      "relationship_type": "colleague",
+      "description": "Corresponded with Apollo's Marc Rowan about the firm's taxes.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.4,
+      "sources": [
+        { "url": "https://www.ft.com/content/092d9e44-ec17-4da7-8b58-e43bf09113ab", "title": "Apollo chief Marc Rowan consulted Epstein on firm's tax affairs — Financial Times" },
+        { "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files", "title": "List of people named in the Epstein files — Wikipedia" }
       ]
     }
   ],

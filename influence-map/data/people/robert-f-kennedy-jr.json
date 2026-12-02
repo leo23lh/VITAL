@@ -300,6 +300,19 @@
       "sources": [
         { "url": "https://www.nbcnews.com/politics/elections/democrats-potential-presidential-contenders-are-scoping-different-path-rcna200696", "title": "How Democrats' potential presidential contenders are scoping out different paths to 2028 — NBC News" }
       ]
+    },
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "Admitted flying on Epstein's plane; the files show he joined Epstein and Maxwell on two vacation trips in 2012–2013.",
+      "start_year": 1993,
+      "end_year": 2013,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.nbcnews.com/politics/justice-department/least-half-dozen-top-trump-administration-officials-appear-jeffrey-eps-rcna258749", "title": "At least half a dozen top Trump administration officials appear in the Jeffrey Epstein files — NBC News" },
+        { "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files", "title": "List of people named in the Epstein files — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL.",

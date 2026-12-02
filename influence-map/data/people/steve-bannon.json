@@ -392,6 +392,19 @@
       "sources": [
         { "url": "https://www.pbs.org/wgbh/frontline/interview/ben-shapiro/", "title": "Ben Shapiro — FRONTLINE" }
       ]
+    },
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "Exchanged thousands of texts with Epstein, used his Paris apartment, Palm Beach house and plane, and coached him on handling the press in early 2019.",
+      "start_year": 2018,
+      "end_year": 2019,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.politico.com/news/2025/09/26/musk-bannon-thiel-epstein-documents-00582627", "title": "Musk, Bannon and Thiel named in new Epstein estate documents — Politico" },
+        { "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files", "title": "List of people named in the Epstein files — Wikipedia" }
+      ]
     }
   ],
   "source_conflicts": [],

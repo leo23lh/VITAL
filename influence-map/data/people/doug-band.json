@@ -1,0 +1,127 @@
+{
+  "name": "Doug Band",
+  "aliases": [
+    "Douglas Band"
+  ],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Longtime aide to Bill Clinton and architect of his post-presidency.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doug_Band",
+          "title": "Doug Band — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Co-founder of Teneo; former counselor to Bill Clinton",
+  "summary": "Doug Band was Bill Clinton's body man and counselor, created the Clinton Global Initiative and co-founded the advisory firm Teneo. He suggested Clinton use Jeffrey Epstein's plane for a 2002 Africa trip, flew on it more than two dozen times himself and exchanged friendly emails with Ghislaine Maxwell, who with Epstein gave him a $35,000 watch. Band says he disliked Epstein and urged Clinton to cut ties.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Doug_Band",
+      "title": "Doug Band — Wikipedia"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/02/08/us/politics/epstein-clintons-maxwell.html",
+      "title": "Epstein Files Reveal Scope of Ghislaine Maxwell's Role in Clinton Circle — The New York Times"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1995,
+      "end_year": 2001,
+      "role": "Aide, later Deputy Assistant to the President",
+      "org": "Clinton White House",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doug_Band",
+          "title": "Doug Band — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "end_year": 2011,
+      "role": "Counselor",
+      "org": "Office of Bill Clinton",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doug_Band",
+          "title": "Doug Band — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "end_year": null,
+      "role": "Co-founder",
+      "org": "Teneo",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doug_Band",
+          "title": "Doug Band — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "employer",
+      "description": "Clinton's longtime aide and counselor who designed his post-presidency and the Clinton Global Initiative.",
+      "start_year": 1995,
+      "end_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doug_Band",
+          "title": "Doug Band — Wikipedia"
+        }
+      ]
+    },
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "colleague",
+      "description": "Suggested Clinton use Epstein's jet for the 2002 Africa trip and flew on it some two dozen times; says he disliked Epstein and urged Clinton to cut ties.",
+      "start_year": 2002,
+      "end_year": 2011,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://nymag.com/nymetro/news/people/n_7912/",
+          "title": "Jeffrey Epstein: International Moneyman of Mystery “Terrific guy,” Donald Trump booms from a speakerphone. “He’s a lot of fun to be with.” — New York Magazine"
+        }
+      ]
+    },
+    {
+      "name": "Ghislaine Maxwell",
+      "slug": "ghislaine-maxwell",
+      "relationship_type": "friend",
+      "description": "Exchanged friendly emails with Maxwell, who with Epstein gave him a $35,000 watch in 2005; dropped her from Clinton events in 2011.",
+      "start_year": 2002,
+      "end_year": 2011,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/02/08/us/politics/epstein-clintons-maxwell.html",
+          "title": "Epstein Files Reveal Scope of Ghislaine Maxwell's Role in Clinton Circle — The New York Times"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files",
+          "title": "List of people named in the Epstein files — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

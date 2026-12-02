@@ -4009,6 +4009,30 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STEPHENS%2C+WARREN&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: STEPHENS, WARREN to Trump 47 Committee, Inc." },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STEPHENS%2C+WARREN&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: STEPHENS, WARREN to Never Surrender, Inc." }
       ]
+    },
+    {
+      "name": "Alexander Acosta",
+      "slug": "alex-acosta",
+      "relationship_type": "employee",
+      "description": "Made Alexander Acosta Labor Secretary; Acosta quit in 2019 over his Epstein deal.",
+      "start_year": 2017,
+      "end_year": 2019,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.theguardian.com/us-news/2025/oct/17/alexander-acosta-epstein-trial", "title": "Epstein trial would have been ‘crapshoot’, plea-deal prosecutor tells Congress — The Guardian" }
+      ]
+    },
+    {
+      "name": "Alan Dershowitz",
+      "slug": "alan-dershowitz",
+      "relationship_type": "employee",
+      "description": "Had Alan Dershowitz on his team in the 2020 impeachment trial.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://apnews.com/56af92498f9a5f96433f36370a5dff56", "title": "Now on Trump's team, Dershowitz says, 'I haven't changed' — Associated Press" }
+      ]
     }
   ],
   "source_conflicts": [

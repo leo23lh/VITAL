@@ -1,0 +1,110 @@
+{
+  "name": "Virginia Giuffre",
+  "aliases": [
+    "Virginia Roberts Giuffre",
+    "Virginia Roberts"
+  ],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [],
+  "died": 2025,
+  "current_role": "Advocate for survivors of sex trafficking (1983–2025)",
+  "summary": "Virginia Giuffre was recruited by Ghislaine Maxwell in 2000 while working at Mar-a-Lago and became the most prominent accuser of Jeffrey Epstein. She sued Maxwell for defamation in 2015 (settled 2017) and Prince Andrew in 2021 (settled 2022, without admission of liability); she accused Alan Dershowitz and later withdrew that claim. Her suits and testimony drove much of what became public about Epstein's network. She died in Australia in April 2025. FBI records released in 2026 said investigators could not substantiate some of her claims.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Virginia_Giuffre",
+      "title": "Virginia Giuffre — Wikipedia"
+    }
+  ],
+  "timeline": [],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "enemy",
+      "description": "Recruited at 16 into Epstein's circle; became his most prominent accuser and sued him and his associates.",
+      "start_year": 2000,
+      "end_year": 2019,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://www.bbc.com/news/uk-50607705",
+          "title": "Prince Andrew accuser asks public to 'stand beside her' — BBC News"
+        }
+      ]
+    },
+    {
+      "name": "Ghislaine Maxwell",
+      "slug": "ghislaine-maxwell",
+      "relationship_type": "enemy",
+      "description": "Says Maxwell recruited her at Mar-a-Lago in 2000; sued her for defamation in 2015 and settled in 2017.",
+      "start_year": 2000,
+      "end_year": 2017,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/04/25/us/virginia-giuffre-dead.html",
+          "title": "Virginia Giuffre, Voice in Epstein Sex Trafficking Scandal, Dies at 41 — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Andrew Mountbatten-Windsor",
+      "slug": "andrew-mountbatten-windsor",
+      "relationship_type": "enemy",
+      "description": "Accused Andrew of abuse; he denied it and settled her 2021 lawsuit in 2022 without admitting liability.",
+      "start_year": 2014,
+      "end_year": 2022,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2022/11/08/us/alan-dershowitz-virginia-giuffre-allegations-dropped",
+          "title": "Virginia Giuffre drops allegations against Alan Dershowitz, saying she 'may have made a mistake' — CNN"
+        },
+        {
+          "url": "https://www.nytimes.com/2022/02/15/nyregion/prince-andrew-virginia-giuffre-settlement.html",
+          "title": "Prince Andrew Settles Sexual Abuse Lawsuit With Virginia Giuffre — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Alan Dershowitz",
+      "slug": "alan-dershowitz",
+      "relationship_type": "enemy",
+      "description": "Accused Alan Dershowitz of abuse, then withdrew the claim in 2022 after years of litigation.",
+      "start_year": 2015,
+      "end_year": 2022,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.miamiherald.com/news/state/florida/article232312102.html",
+          "title": "Dershowitz v. Boies: Jeffrey Epstein case unleashes war between two legal Goliaths — Miami Herald"
+        },
+        {
+          "url": "https://www.miamiherald.com/news/nation-world/article229277874.html",
+          "title": "New Jeffrey Epstein accuser goes public; defamation lawsuit targets Dershowitz — Miami Herald"
+        }
+      ]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "topic": "Reliability of Giuffre's allegations",
+      "details": "Giuffre said Epstein and Maxwell trafficked her to powerful men. A 2019 FBI memo released in 2026 said investigators could not substantiate that she was \"lent\" to other men and described \"shifting accounts\"; she withdrew her claim against Dershowitz in 2022 while Andrew settled her suit without admitting liability.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virginia_Giuffre",
+          "title": "Virginia Giuffre — Wikipedia"
+        },
+        {
+          "url": "https://apnews.com/article/jeffrey-epstein-client-list-sex-trafficking-049c96080a2ca2c12c84ac506437e50b",
+          "title": "FBI concluded Jeffrey Epstein wasn't running a sex trafficking ring for powerful men, files show — AP News"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. An advocate, not a party figure: no partisan record.",
+  "last_researched": "2026-12-02"
+}

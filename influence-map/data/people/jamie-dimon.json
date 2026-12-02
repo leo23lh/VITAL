@@ -58,6 +58,30 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Jamie_Dimon", "title": "Jamie Dimon — Wikipedia" }
       ]
+    },
+    {
+      "name": "Jes Staley",
+      "slug": "jes-staley",
+      "relationship_type": "employee",
+      "description": "Was Jes Staley's boss at J.P. Morgan; they fell out over Epstein around 2012.",
+      "start_year": 2005,
+      "end_year": 2013,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.nytimes.com/video/magazine/100000010376252/how-jpmorgan-financed-jeffrey-epstein.html", "title": "Video: How JPMorgan Financed Jeffrey Epstein — The New York Times" },
+        { "url": "https://www.nytimes.com/2025/09/08/magazine/jeffrey-epstein-jp-morgan.html", "title": "How JPMorgan Enabled the Crimes of Jeffrey Epstein" }
+      ]
+    },
+    {
+      "name": "JPMorgan Chase",
+      "slug": "jpmorgan-chase",
+      "relationship_type": "employer",
+      "description": "Chairman and CEO since 2005.",
+      "start_year": 2004,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase", "title": "JPMorgan Chase — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

@@ -209,6 +209,30 @@
       "sources": [
         { "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/10/20/hedge-fund-manager-s-donald-sussman-gave-21-million-to-pro-clinton-super-pac-priorities-usa/", "title": "Hedge-fund manager S. Donald Sussman gave $21 million to pro-Clinton super PAC Priorities USA — Washington Post" }
       ]
+    },
+    {
+      "name": "Larry Summers",
+      "slug": "larry-summers",
+      "relationship_type": "employee",
+      "description": "Made Larry Summers his Treasury Secretary in 1999.",
+      "start_year": 1993,
+      "end_year": 2001,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Larry_Summers", "title": "Larry Summers — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Doug Band",
+      "slug": "doug-band",
+      "relationship_type": "employee",
+      "description": "Employed Doug Band as aide and counselor for 16 years.",
+      "start_year": 1995,
+      "end_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Doug_Band", "title": "Doug Band — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were confirmed with Wikipedia source text and web searches tied to each cited URL.",

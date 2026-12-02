@@ -218,6 +218,31 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00536540&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Jobs, Freedom, and Security PAC" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: ROWAN, MARC to Ted Cruz for Senate" }
       ]
+    },
+    {
+      "name": "Leon Black",
+      "slug": "leon-black",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Apollo with Leon Black in 1990.",
+      "start_year": 1990,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Leon_Black", "title": "Leon Black — Wikipedia" },
+        { "url": "https://www.reuters.com/sustainability/boards-policy-regulation/apollo-leon-black-sued-allegedly-concealing-epstein-business-ties-shareholders-2026-03-03/", "title": "Apollo, Leon Black sued for allegedly concealing Epstein business ties from shareholders — Reuters" }
+      ]
+    },
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "colleague",
+      "description": "Corresponded with Epstein about Apollo's tax arrangements and met contacts at his townhouse in 2016; Apollo denies doing business with him.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.4,
+      "sources": [
+        { "url": "https://www.ft.com/content/092d9e44-ec17-4da7-8b58-e43bf09113ab", "title": "Apollo chief Marc Rowan consulted Epstein on firm's tax affairs — Financial Times" },
+        { "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files", "title": "List of people named in the Epstein files — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

@@ -1,0 +1,160 @@
+{
+  "name": "Alan Dershowitz",
+  "aliases": [
+    "Alan Morton Dershowitz"
+  ],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": 2015,
+      "basis": "A longtime Democrat who backed Clinton and Obama.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alan_Dershowitz",
+          "title": "Alan Dershowitz — Wikipedia"
+        }
+      ]
+    },
+    {
+      "value": 1,
+      "start_year": 2016,
+      "end_year": null,
+      "basis": "Still calls himself a liberal Democrat but defended Trump in his 2020 impeachment trial and has sided with him since.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alan_Dershowitz",
+          "title": "Alan Dershowitz — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Lawyer; Harvard Law professor emeritus; commentator",
+  "summary": "Alan Dershowitz, a Harvard Law professor for 50 years, was a friend of Jeffrey Epstein and helped negotiate his 2007 non-prosecution agreement. He later defended Donald Trump in his first impeachment trial. Virginia Giuffre accused him of abuse; he denied it and they sued each other, and in 2022 she dropped her claims, saying she \"may have made a mistake\" in identifying him.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alan_Dershowitz",
+      "title": "Alan Dershowitz — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1964,
+      "end_year": 2013,
+      "role": "Professor",
+      "org": "Harvard Law School",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alan_Dershowitz",
+          "title": "Alan Dershowitz — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "employer",
+      "description": "A friend through Lynn Forester de Rothschild who joined Epstein's defense team and helped negotiate the 2007 non-prosecution deal; he says he later kept only a legal relationship.",
+      "start_year": 2005,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://www.latimes.com/politics/story/2020-01-17/alan-dershowitz-named-to-trumps-impeachment-legal-team",
+          "title": "Alan Dershowitz, marred by ties to Jeffrey Epstein, will defend Trump at impeachment trial — Los Angeles Times"
+        }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Defended Trump in his first impeachment trial in 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://apnews.com/56af92498f9a5f96433f36370a5dff56",
+          "title": "Now on Trump's team, Dershowitz says, 'I haven't changed' — Associated Press"
+        }
+      ]
+    },
+    {
+      "name": "Virginia Giuffre",
+      "slug": "virginia-giuffre",
+      "relationship_type": "enemy",
+      "description": "Giuffre accused him of abuse; they sued each other until she withdrew the claim in 2022.",
+      "start_year": 2015,
+      "end_year": 2022,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.miamiherald.com/news/state/florida/article232312102.html",
+          "title": "Dershowitz v. Boies: Jeffrey Epstein case unleashes war between two legal Goliaths — Miami Herald"
+        },
+        {
+          "url": "https://www.miamiherald.com/news/nation-world/article229277874.html",
+          "title": "New Jeffrey Epstein accuser goes public; defamation lawsuit targets Dershowitz — Miami Herald"
+        }
+      ]
+    },
+    {
+      "name": "Lynn Forester de Rothschild",
+      "slug": "lynn-forester-de-rothschild",
+      "relationship_type": "friend",
+      "description": "Says Lynn Forester de Rothschild introduced him to Epstein.",
+      "start_year": 1990,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.newyorker.com/magazine/2019/08/05/alan-dershowitz-devils-advocate",
+          "title": "Alan Dershowitz, Devil's Advocate — The New Yorker"
+        }
+      ]
+    },
+    {
+      "name": "Miriam Adelson",
+      "slug": "miriam-adelson",
+      "relationship_type": "ally",
+      "description": "In December 2025 Adelson said Dershowitz had convinced her that Trump could legally run for a third term.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.nbcdfw.com/news/sports/dallas-mavericks/dallas-mavericks-owner-miriam-adelson-urges-trump-to-run-for-third-term/3958248/",
+          "title": "Dallas Mavericks owner Miriam Adelson urges Trump to run for third term — NBC DFW"
+        },
+        {
+          "url": "https://www.thedailybeast.com/megadonor-miriam-adelson-offers-donald-trump-250m-to-run-for-third-term",
+          "title": "Megadonor Miriam Adelson offers Donald Trump $250M to run for third term — Daily Beast"
+        }
+      ]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "topic": "Giuffre accusation",
+      "details": "Virginia Giuffre accused Dershowitz of sexual abuse arranged by Epstein; Dershowitz denied it, and in November 2022 she withdrew the claim, saying she may have been mistaken in identifying him.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alan_Dershowitz",
+          "title": "Alan Dershowitz — Wikipedia"
+        },
+        {
+          "url": "https://www.cnn.com/2022/11/08/us/alan-dershowitz-virginia-giuffre-allegations-dropped",
+          "title": "Virginia Giuffre drops allegations against Alan Dershowitz, saying she 'may have made a mistake' — CNN"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}
