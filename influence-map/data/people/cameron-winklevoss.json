@@ -1,0 +1,108 @@
+{
+  "name": "Cameron Winklevoss",
+  "aliases": [
+    "Cameron Howe Winklevoss",
+    "Winklevoss twins"
+  ],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": 2024,
+      "end_year": null,
+      "basis": "With his twin Tyler, backed Trump in 2024; each gave about $500,000 to MAGA Inc. in 2025.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss",
+          "title": "Cameron Winklevoss — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Co-founder and president of Gemini; co-founder of Winklevoss Capital",
+  "summary": "Cameron Winklevoss and his identical twin Tyler sued Mark Zuckerberg in 2004, claiming he stole their idea for Facebook, and settled. They rowed at the 2008 Olympics, became early bitcoin investors and in 2014 founded the crypto exchange Gemini. Leading crypto backers of Trump, each twin gave about $500,000 to MAGA Inc. in the first half of 2025.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss",
+      "title": "Cameron Winklevoss — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2012,
+      "end_year": null,
+      "role": "Co-founder",
+      "org": "Winklevoss Capital Management",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss",
+          "title": "Cameron Winklevoss — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "end_year": null,
+      "role": "Co-founder and president",
+      "org": "Gemini",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss",
+          "title": "Cameron Winklevoss — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Tyler Winklevoss",
+      "slug": "tyler-winklevoss",
+      "relationship_type": "family",
+      "description": "His identical twin brother and business partner at Gemini and Winklevoss Capital.",
+      "start_year": null,
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://nymag.com/intelligencer/2023/12/how-the-winkleviis-second-act-in-bitcoin-went-bad.html",
+          "title": "How the Winklevii's Second Act Went Bad — Intelligencer"
+        }
+      ],
+      "public_figure_confirmed": true
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "rival",
+      "description": "Sued Zuckerberg in 2004, claiming he stole their ConnectU idea to build Facebook; settled.",
+      "start_year": 2004,
+      "end_year": 2011,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss",
+          "title": "Cameron Winklevoss — Wikipedia"
+        }
+      ]
+    },
+    {
+      "name": "MAGA Inc.",
+      "slug": "maga-inc",
+      "relationship_type": "funded_by",
+      "description": "Gave about $500,000 to MAGA Inc. in the first half of 2025, as did his twin.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/trump-administration/trumps-super-pac-raises-massive-177-million-bolstering-political-influ-rcna222400",
+          "title": "Trump's super PAC raises a massive $177 million, bolstering his political influence — NBC News"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

@@ -177,6 +177,30 @@
       "sources": [
         { "url": "https://www.politico.com/story/2013/04/zuckerberg-immigration-group-puts-big-pieces-in-place-089929", "title": "Zuckerberg group lines up pieces — Politico" }
       ]
+    },
+    {
+      "name": "Brad Gerstner",
+      "slug": "brad-gerstner",
+      "relationship_type": "rival",
+      "description": "Was publicly pressed by investor Brad Gerstner in 2022 to cut costs.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.4,
+      "sources": [
+        { "url": "https://www.cnbc.com/2022/10/24/altimeter-capitals-brad-gerstner-calls-on-meta-to-slash-headcount.html", "title": "Meta shareholder writes critical open letter saying company needs to slash headcount and stop spending so much money on 'metaverse' — CNBC" }
+      ]
+    },
+    {
+      "name": "Cameron Winklevoss",
+      "slug": "cameron-winklevoss",
+      "relationship_type": "rival",
+      "description": "Was sued by the Winklevoss twins over the origins of Facebook.",
+      "start_year": 2004,
+      "end_year": 2011,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss", "title": "Cameron Winklevoss — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API. Lean sources were confirmed through web search results rather than opened pages (2026-11-20).",

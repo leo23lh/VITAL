@@ -1,0 +1,150 @@
+{
+  "name": "Antonio Gracias",
+  "aliases": [
+    "Antonio J. Gracias"
+  ],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [
+    "tech-right"
+  ],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": 2007,
+      "end_year": 2020,
+      "basis": "Gave to Obama (2007, 2012), Hillary Clinton (2007, 2016) and nearly $500,000 to Biden and the DNC in 2020.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Gracias",
+          "title": "Antonio Gracias — Wikipedia"
+        }
+      ]
+    },
+    {
+      "value": 2,
+      "start_year": 2024,
+      "end_year": null,
+      "basis": "Backed Trump through Musk's America PAC in 2024, worked in DOGE and gave $1 million to MAGA Inc. in 2025.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Gracias",
+          "title": "Antonio Gracias — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Founder and CEO of Valor Equity Partners",
+  "summary": "Antonio Gracias founded Valor Equity Partners, an early backer of Tesla, SpaceX, Anduril and Neuralink, and sat on Tesla's board from 2007 to 2021. A longtime Elon Musk ally, he gave to Obama, Clinton and Biden but moved to Trump in 2024, worked in Musk's Department of Government Efficiency until July 2025 and gave $1 million to MAGA Inc. in the first half of 2025.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Antonio_Gracias",
+      "title": "Antonio Gracias — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1995,
+      "end_year": null,
+      "role": "Founder and CEO",
+      "org": "Valor Equity Partners",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Gracias",
+          "title": "Antonio Gracias — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "end_year": 2021,
+      "role": "Director",
+      "org": "Tesla",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Gracias",
+          "title": "Antonio Gracias — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2025,
+      "role": "Official",
+      "org": "Department of Government Efficiency",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Gracias",
+          "title": "Antonio Gracias — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "ally",
+      "description": "A longtime Musk ally and backer of Tesla and SpaceX; sat on Tesla's board and worked in DOGE.",
+      "start_year": 2007,
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Gracias",
+          "title": "Antonio Gracias — Wikipedia"
+        },
+        {
+          "url": "https://www.cnbc.com/2025/07/24/high-ranking-doge-official-and-elon-musk-ally-antonio-gracias-has-left-government.html",
+          "title": "High-ranking DOGE official and Elon Musk ally, Antonio Gracias, has left government — CNBC"
+        }
+      ]
+    },
+    {
+      "name": "MAGA Inc.",
+      "slug": "maga-inc",
+      "relationship_type": "funded_by",
+      "description": "Gave $1 million to MAGA Inc. in the first half of 2025.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/trump-administration/trumps-super-pac-raises-massive-177-million-bolstering-political-influ-rcna222400",
+          "title": "Trump's super PAC raises a massive $177 million, bolstering his political influence — NBC News"
+        }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "funded_by",
+      "description": "Gave nearly $500,000 to Biden's campaign and the DNC in 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://chicagomaroon.com/46790/news/uchicago-trustee-joins-doge-targets-social-security/",
+          "title": "UChicago Trustee Joins DOGE, Targets Social Security — The Chicago Maroon"
+        }
+      ]
+    },
+    {
+      "name": "Anduril Industries",
+      "slug": "anduril-industries",
+      "relationship_type": "funded_by",
+      "description": "Valor Equity Partners is an investor in Anduril.",
+      "start_year": null,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.valorep.com/growth-investments",
+          "title": "Growth Investments — Valor"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

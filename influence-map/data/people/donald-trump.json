@@ -3704,6 +3704,74 @@
       "sources": [
         { "url": "http://fortune.com/2016/11/17/donald-trump-safra-catz/", "title": "Trump Is Considering This High-Tech Exec for Cabinet Post — Fortune" }
       ]
+    },
+    {
+      "name": "Doug Leone",
+      "slug": "doug-leone",
+      "relationship_type": "donor",
+      "description": "Received more than $700,000 from Doug Leone and his wife in 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.vox.com/recode/2021/1/13/22228203/doug-leone-donald-trump-sequoia-capital-capitol-riot", "title": "One of Donald Trump's biggest Silicon Valley backers is renouncing his support — Vox" }
+      ]
+    },
+    {
+      "name": "Shaun Maguire",
+      "slug": "shaun-maguire",
+      "relationship_type": "ally",
+      "description": "Was advised on intelligence picks by Sequoia's Shaun Maguire.",
+      "start_year": 2024,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.theatlantic.com/technology/archive/2024/10/silicon-valley-venture-capitalists-trump/680225/", "title": "What's With All the Trumpy VCs? — The Atlantic" },
+        { "url": "https://www.nytimes.com/interactive/2024/12/23/business/elon-musk-trump-family-friends-backers.html", "title": "The Men and Women Swirling Around Elon Musk — The New York Times" }
+      ]
+    },
+    {
+      "name": "Michael Saylor",
+      "slug": "michael-saylor",
+      "relationship_type": "ally",
+      "description": "Was offered crypto-policy advice by bitcoin promoter Michael Saylor.",
+      "start_year": 2024,
+      "confidence": 0.4,
+      "sources": [
+        { "url": "https://www.thestreet.com/crypto/policy/michael-saylor-says-hes-willing-to-advise-trump-administration-on-crypto-ive-met-with-a-lot-of-people-", "title": "Michael Saylor Says He's Willing to Advise Trump Administration on Crypto: 'I've Met With A Lot of People..' — TheStreet Crypto: Bitcoin and cryptocurrency news, advice, analysis and more" }
+      ]
+    },
+    {
+      "name": "Justin Sun",
+      "slug": "justin-sun",
+      "relationship_type": "ally",
+      "description": "Hosted crypto billionaire Justin Sun at his 2025 meme-coin dinner.",
+      "start_year": 2024,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/05/22/us/politics/trump-memecoin-dinner.html", "title": "Hundreds Join Trump at 'Exclusive' Dinner, With Dreams of Crypto Fortunes in Mind — The New York Times" }
+      ]
+    },
+    {
+      "name": "Changpeng Zhao",
+      "slug": "changpeng-zhao",
+      "relationship_type": "ally",
+      "description": "Pardoned Binance founder Changpeng Zhao in October 2025.",
+      "start_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.wsj.com/finance/currencies/trump-pardons-convicted-binance-founder-7509bd63", "title": "Exclusive {{! — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Paolo Ardoino",
+      "slug": "paolo-ardoino",
+      "relationship_type": "ally",
+      "description": "Acknowledged Tether CEO Paolo Ardoino at the GENIUS Act signing.",
+      "start_year": 2025,
+      "confidence": 0.4,
+      "sources": [
+        { "url": "https://www.politico.com/news/2025/07/18/trump-signs-landmark-crypto-bill-into-law-00463366", "title": "Trump signs landmark crypto bill into law — POLITICO" }
+      ]
     }
   ],
   "source_conflicts": [

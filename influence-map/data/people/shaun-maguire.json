@@ -1,0 +1,124 @@
+{
+  "name": "Shaun Maguire",
+  "aliases": [
+    "Shaun Maguire"
+  ],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [
+    "tech-right"
+  ],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": 2024,
+      "end_year": null,
+      "basis": "Backed Trump in 2024 and advised his second-term transition on intelligence picks.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shaun_Maguire",
+          "title": "Shaun Maguire — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Partner at Sequoia Capital",
+  "summary": "Shaun Maguire, a Sequoia Capital partner and former GV investor, is one of Silicon Valley's loudest Trump backers and part of Elon Musk's circle. He advised Trump on intelligence-community picks for the second term. His July 2025 post calling Zohran Mamdani part of \"a culture that lies about everything\" drew a petition from founders demanding Sequoia act; Sequoia's Roelof Botha defended him.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Shaun_Maguire",
+      "title": "Shaun Maguire — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": null,
+      "role": "Partner",
+      "org": "Sequoia Capital",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shaun_Maguire",
+          "title": "Shaun Maguire — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Advised Trump's second-term team on intelligence-community picks.",
+      "start_year": 2024,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.theatlantic.com/technology/archive/2024/10/silicon-valley-venture-capitalists-trump/680225/",
+          "title": "What's With All the Trumpy VCs? — The Atlantic"
+        },
+        {
+          "url": "https://www.nytimes.com/interactive/2024/12/23/business/elon-musk-trump-family-friends-backers.html",
+          "title": "The Men and Women Swirling Around Elon Musk — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "ally",
+      "description": "Part of the circle of friends and backers around Musk.",
+      "start_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.theatlantic.com/technology/archive/2024/10/silicon-valley-venture-capitalists-trump/680225/",
+          "title": "What's With All the Trumpy VCs? — The Atlantic"
+        },
+        {
+          "url": "https://www.nytimes.com/interactive/2024/12/23/business/elon-musk-trump-family-friends-backers.html",
+          "title": "The Men and Women Swirling Around Elon Musk — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Zohran Mamdani",
+      "slug": "zohran-mamdani",
+      "relationship_type": "enemy",
+      "description": "Attacked Mamdani in July 2025 as from \"a culture that lies about everything\".",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shaun_Maguire",
+          "title": "Shaun Maguire — Wikipedia"
+        },
+        {
+          "url": "https://www.nytimes.com/2025/07/08/business/dealbook/mamdani-sequoia-maguire.html",
+          "title": "A Prominent Investor Is Criticized Over Mamdani Comments — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Roelof Botha",
+      "slug": "roelof-botha",
+      "relationship_type": "colleague",
+      "description": "Sequoia colleague; Botha defended his Mamdani comments in 2025.",
+      "start_year": 2019,
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2025/10/27/roelof-botha-explains-why-sequoia-supports-shaun-maguire-after-coo-quit/",
+          "title": "Roelof Botha explains why Sequoia supports Shaun Maguire after COO quit — TechCrunch"
+        },
+        {
+          "url": "https://fortune.com/2025/11/04/roelof-botha-steps-aside-as-sequoias-steward-passing-the-role-to-alfred-lin-and-pat-grady/",
+          "title": "Roelof Botha steps aside as Sequoia's steward, passing the role to Alfred Lin and Pat Grady — Fortune"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}

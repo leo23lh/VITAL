@@ -1,0 +1,96 @@
+{
+  "name": "Doug Leone",
+  "aliases": [
+    "Douglas Leone"
+  ],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [
+    "tech-right"
+  ],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": 2020,
+      "end_year": null,
+      "basis": "With his wife gave more than $700,000 to Trump's 2020 campaign; backed Musk's pro-Trump America PAC in 2024.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doug_Leone",
+          "title": "Doug Leone — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Partner and former global managing partner of Sequoia Capital",
+  "summary": "Italian-born Doug Leone led Sequoia Capital as global managing partner until handing over to Roelof Botha in 2022. One of the few prominent Silicon Valley Trump donors in 2020, he and his wife gave more than $700,000 to Trump's re-election, and he backed Elon Musk's America PAC in 2024.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Doug_Leone",
+      "title": "Doug Leone — Wikipedia"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1988,
+      "end_year": null,
+      "role": "Partner; global managing partner 2012–2022",
+      "org": "Sequoia Capital",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doug_Leone",
+          "title": "Doug Leone — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "With his wife, gave more than $700,000 to Trump's 2020 re-election.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.vox.com/recode/2021/1/13/22228203/doug-leone-donald-trump-sequoia-capital-capitol-riot",
+          "title": "One of Donald Trump's biggest Silicon Valley backers is renouncing his support — Vox"
+        }
+      ]
+    },
+    {
+      "name": "America PAC",
+      "slug": "america-pac",
+      "relationship_type": "funded_by",
+      "description": "A backer of Musk's America PAC in 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2024/08/02/elon-musk-pac-voter-data-trump-harris.html",
+          "title": "How an Elon Musk PAC is using voter data to help Trump beat Harris in 2024 election — cnbc.com"
+        }
+      ]
+    },
+    {
+      "name": "Roelof Botha",
+      "slug": "roelof-botha",
+      "relationship_type": "colleague",
+      "description": "Handed leadership of Sequoia to Botha in 2022.",
+      "start_year": 2003,
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.forbes.com/profile/douglas-leone/",
+          "title": "Forbes profile: Douglas Leone — Forbes"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-02"
+}
