@@ -1050,8 +1050,12 @@ one, for as long as GitHub serves it.
   layout slides people to their lean in that year; it switches Now to All
   time while it plays. A family tie's start (often a birth or wedding) never
   times anyone's arrival, and undated ties appear when the later of their two
-  people first does. **Grow** (also "▶ Grow" in a person's panel) rings out
-  from one person a step at a time, people not linked to them last. **Money**
+  people first does. **Grow** (also "▶ Grow" in a person's panel) is one
+  person's own ties as a timeline: it opens their world (them in the middle)
+  and each connection pops in during the year that tie began, captioned with
+  what the tie is (labeled by the kind that began first), ended ties fading;
+  lines between two of their connections appear once both are on; undated
+  ties come last, captioned as such. **Money**
   opens Follow the money and plays its money ties by year, with pulses and
   the giving documented in the files adding up by cycle. Everyone stays in
   the layout from the start and is only hidden until their time, so nothing

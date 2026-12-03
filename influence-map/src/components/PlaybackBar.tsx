@@ -5,7 +5,7 @@ import { captionAt, clockLabel, formatUsd, givingAt, type PlayMode, type Schedul
 
 const MODES: { id: PlayMode; label: string; hint: string }[] = [
   { id: 'history', label: 'History', hint: 'People and ties appear in the year each tie began' },
-  { id: 'grow', label: 'Grow', hint: 'The network grows outward from one person, a step at a time' },
+  { id: 'grow', label: 'Grow', hint: "One person's own ties, appearing in the year each began" },
   { id: 'money', label: 'Money', hint: 'Money ties appear by year, with documented giving adding up' },
 ];
 
@@ -38,7 +38,7 @@ export default function PlaybackBar({ schedule, t, playing, speed, originName, o
             </button>
           ))}
         </span>
-        {schedule.mode === 'grow' && originName && <span className="player-origin">from {originName}</span>}
+        {schedule.mode === 'grow' && originName && <span className="player-origin">{originName}'s ties</span>}
         <button className="player-x" onClick={onClose} aria-label="Stop playback">
           ×
         </button>
@@ -56,7 +56,7 @@ export default function PlaybackBar({ schedule, t, playing, speed, originName, o
           step={0.01}
           value={Math.min(t, schedule.end)}
           onChange={(e) => onSeek(Number(e.target.value))}
-          aria-label={schedule.unit === 'year' ? 'Year' : 'Steps out'}
+          aria-label="Year"
         />
         <button
           className="player-speed"
@@ -72,9 +72,12 @@ export default function PlaybackBar({ schedule, t, playing, speed, originName, o
             {formatUsd(money)} given
           </span>
         )}
-        {caption || (schedule.unit === 'year' ? 'Earliest documented tie in each case, not when people met' : '')}
-        {atEnd && schedule.undated > 0 && (
-          <span className="player-note"> · {schedule.undated} undated ties placed with their people</span>
+        {caption || 'Earliest documented tie in each case, not when people met'}
+        {atEnd && schedule.mode !== 'grow' && schedule.undated > 0 && (
+          <span className="player-note">
+            {' '}
+            · {schedule.undated} undated {schedule.undated === 1 ? 'tie' : 'ties'} placed with their people
+          </span>
         )}
       </div>
     </div>

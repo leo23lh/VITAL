@@ -148,7 +148,7 @@ export function NodePanel({
         <div className="panel-actions">
           <button onClick={() => onWorld(node.id)}>Focus</button>
           {onGrow && (
-            <button onClick={() => onGrow(node.id)} title="Play the network growing outward from here">
+            <button onClick={() => onGrow(node.id)} title="Play their ties year by year">
               ▶ Grow
             </button>
           )}

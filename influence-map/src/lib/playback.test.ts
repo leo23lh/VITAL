@@ -128,24 +128,35 @@ describe('money playback', () => {
 });
 
 describe('growSchedule', () => {
-  const s = growSchedule(nodes, pairs, 'a');
+  const s = growSchedule(nodes, pairs, 'c', { now: 2026 });
 
-  it('rings out one step at a time from the origin', () => {
-    expect(s.nodeAt.get('a')).toBe(0);
-    expect(Math.floor(s.nodeAt.get('b')!)).toBe(1);
-    expect(Math.floor(s.nodeAt.get('d')!)).toBe(2);
-    expect(Math.floor(s.nodeAt.get('e')!)).toBe(3);
+  it('puts the person in the middle from the start and runs through this year', () => {
+    expect(s.unit).toBe('year');
+    expect(s.start).toBe(1999);
+    expect(s.end).toBe(2027);
+    expect(s.nodeAt.get('c')).toBe(1999);
   });
 
-  it('puts people not linked to the origin last', () => {
-    expect(Math.floor(s.nodeAt.get('f')!)).toBe(4);
-    expect(captionAt(s, 4.2)).toMatch(/not linked to A/);
+  it('brings in each of their ties in the year it began, labeled from their side', () => {
+    expect(Math.floor(s.nodeAt.get('a')!)).toBe(2000);
+    expect(captionAt(s, 2000.5)).toMatch(/1 new: A \(colleague\)/);
+    expect(s.pairAt.get(pid('a', 'c'))!.to).toBe(2005);
   });
 
-  it('draws a line once both its people are on', () => {
-    expect(s.pairAt.get(pid('c', 'd'))!.from).toBeGreaterThan(s.nodeAt.get('d')!);
-    expect(clockLabel(s, 2.4)).toBe('Step 2');
-    expect(clockLabel(s, 0.2)).toBe('Start');
+  it('puts their undated ties last and leaves out people not tied to them', () => {
+    expect(s.undated).toBe(1);
+    expect(s.nodeAt.get('d')!).toBeGreaterThanOrEqual(2026.5);
+    expect(captionAt(s, 2026.99)).toMatch(/1 with no start year: D \(friend\)/);
+    expect(s.nodeAt.has('e')).toBe(false);
+    expect(s.nodeAt.has('f')).toBe(false);
+  });
+
+  it('draws a tie between two of their connections once both are on', () => {
+    expect(s.pairAt.get(pid('a', 'b'))).toBeUndefined();
+    const g2 = growSchedule(nodes, pairs, 'a', { now: 2026 });
+    expect(g2.pairAt.get(pid('c', 'd'))).toBeUndefined();
+    expect(Math.floor(g2.nodeAt.get('b')!)).toBe(1990);
+    expect(clockLabel(g2, 1995.4)).toBe('1995');
   });
 });
 

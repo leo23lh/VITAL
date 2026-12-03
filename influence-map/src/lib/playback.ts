@@ -2,12 +2,12 @@
 //
 // Three modes, each turned into a schedule of when every dot and line appears:
 //   history — by the year each tie began (start_year), lines fading once a tie ended;
-//   grow    — outward from one person, one step of the network at a time;
+//   grow    — one person's own ties, appearing in the year each began;
 //   money   — history, money ties only, with the documented giving that has piled up.
 // The map keeps its final layout the whole time (everyone is in the simulation, just not
 // drawn yet), so nothing jumps around while it plays. Pure functions; tests in playback.test.ts.
 
-import { familyOf, linkEndId, type GraphLink, type GraphNode, type PairLink } from './graph';
+import { familyOf, linkEndId, roleOfOther, type GraphLink, type GraphNode, type PairLink } from './graph';
 
 export type PlayMode = 'history' | 'grow' | 'money';
 
@@ -24,10 +24,10 @@ export interface Caption {
 
 export interface Schedule {
   mode: PlayMode;
-  /** Clock range. Years for history and money; steps out from the origin for grow. */
+  /** Clock range, in years. */
   start: number;
   end: number;
-  unit: 'year' | 'step';
+  unit: 'year';
   /** When each dot appears (missing = never in this playback). */
   nodeAt: Map<string, number>;
   pairAt: Map<string, PairSpan>;
@@ -41,13 +41,13 @@ export interface Schedule {
   giving?: { year: number; usd: number }[];
 }
 
-/** Seconds of clock per unit at 1× (years for history and money, steps for grow). */
-export const PACE: Record<PlayMode, number> = { history: 0.6, grow: 1.6, money: 0.6 };
+/** Seconds per year at 1×. */
+export const PACE: Record<PlayMode, number> = { history: 0.6, grow: 0.8, money: 0.6 };
 /** Clock units a dot takes to pop in, and a line to draw itself. */
 export const POP = 0.5;
 export const DRAW = 0.6;
-/** Clock units a newcomer glows for (Grow brings in many at once, so a shorter glow). */
-export const GLOW: Record<PlayMode, number> = { history: 1.5, grow: 0.7, money: 1.5 };
+/** Clock units (years) a newcomer glows for. */
+export const GLOW: Record<PlayMode, number> = { history: 1.5, grow: 1.5, money: 1.5 };
 
 const isMoney = (l: GraphLink) => familyOf(l) === 'money';
 
@@ -105,11 +105,12 @@ export function historySchedule(
       const [a, b] = ends(p);
       year = Math.max(firstYear.get(a) ?? last, firstYear.get(b) ?? last);
     }
-    pairAt.set(p.id, { from: year + 0.85 * spread(p.id), to: r.to });
+    // The line starts just after its first dot, both inside the tie's year.
+    pairAt.set(p.id, { from: year + 0.03 + 0.85 * spread(p.id), to: r.to });
   }
   const nodeAt = new Map<string, number>();
   for (const p of used) {
-    const at = Math.max(0, pairAt.get(p.id)!.from - 0.02);
+    const at = pairAt.get(p.id)!.from - 0.03;
     for (const id of ends(p)) nodeAt.set(id, Math.min(nodeAt.get(id) ?? Infinity, at));
   }
   // In history, people with no line in this view still appear, at the end.
@@ -161,69 +162,75 @@ function yearCaptions(
 }
 
 /**
- * Grow: the origin first, then everyone one step out (best-connected first), then two steps,
- * and so on. A line appears once both its people are on. People not linked to the origin at
- * all come last.
+ * Grow: one person's own ties as a timeline. They stand in the middle from the start; each of
+ * their connections pops in during the year that tie began (family included: for one person,
+ * a marriage or a birth is part of their story), and a tie that ended fades. Lines between two
+ * of their connections appear once both are on and that tie has begun. Their undated ties come
+ * last. Anyone not tied to them directly never appears (the map shows their world).
  */
-export function growSchedule(nodes: GraphNode[], pairs: PairLink[], origin: string): Schedule {
-  const adj = new Map<string, string[]>();
-  for (const p of pairs) {
-    const [a, b] = ends(p);
-    if (!adj.has(a)) adj.set(a, []);
-    if (!adj.has(b)) adj.set(b, []);
-    adj.get(a)!.push(b);
-    adj.get(b)!.push(a);
-  }
-  const ring = new Map<string, number>([[origin, 0]]);
-  let frontier = [origin];
-  while (frontier.length) {
-    const next: string[] = [];
-    for (const id of frontier)
-      for (const o of adj.get(id) ?? [])
-        if (!ring.has(o)) {
-          ring.set(o, ring.get(id)! + 1);
-          next.push(o);
-        }
-    frontier = next;
-  }
-  const maxRing = Math.max(0, ...ring.values());
+export function growSchedule(
+  nodes: GraphNode[],
+  pairs: PairLink[],
+  origin: string,
+  opts: { now?: number; isOrg?: (id: string) => boolean } = {},
+): Schedule {
+  const now = opts.now ?? new Date().getFullYear();
   const byId = new Map(nodes.map((n) => [n.id, n]));
-  const unlinked = maxRing + 1;
-  for (const n of nodes) if (!ring.has(n.id)) ring.set(n.id, unlinked);
-  const members = new Map<number, GraphNode[]>();
-  for (const [id, k] of ring) {
-    const n = byId.get(id);
-    if (!n) continue;
-    if (!members.has(k)) members.set(k, []);
-    members.get(k)!.push(n);
-  }
-  const nodeAt = new Map<string, number>();
-  for (const [k, ms] of members) {
-    ms.sort((a, b) => Number(b.researched) - Number(a.researched) || b.degree - a.degree);
-    ms.forEach((n, i) => nodeAt.set(n.id, k + (k === 0 ? 0 : 0.85 * (i / ms.length))));
-  }
+  const isOrg = opts.isOrg ?? ((id: string) => !!byId.get(id)?.isOrg);
+  const own = pairs.filter((p) => ends(p).includes(origin));
+  const startOf = (p: PairLink) => {
+    const ys = p.links.map((l) => l.startYear).filter((y): y is number => y != null);
+    return ys.length ? Math.min(...ys) : null;
+  };
+  const endOf = (p: PairLink) => (p.links.every((l) => typeof l.endYear === 'number') ? Math.max(...p.links.map((l) => l.endYear as number)) : null);
+  const dated = own.map(startOf).filter((y): y is number => y != null);
+  const first = dated.length ? Math.min(...dated) : now;
+  const last = Math.max(now, ...dated);
+  const start = first - 1;
+  const nodeAt = new Map<string, number>([[origin, start]]);
   const pairAt = new Map<string, PairSpan>();
+  let undated = 0;
+  // Year by year: who joined, and as what (for the caption).
+  const joined = new Map<number, { name: string; role: string; degree: number }[]>();
+  const loose: { name: string; role: string; degree: number }[] = [];
+  for (const p of own) {
+    const other = ends(p).find((id) => id !== origin)!;
+    const year = startOf(p);
+    // Undated ties come in during the last half-year, captioned as undated, not as that year's.
+    const at = year == null ? last + 0.5 + 0.45 * spread(p.id) : year + 0.85 * spread(p.id);
+    if (year == null) undated++;
+    pairAt.set(p.id, { from: at + 0.03, to: endOf(p) });
+    nodeAt.set(other, Math.min(nodeAt.get(other) ?? Infinity, at));
+    const n = byId.get(other);
+    // Label the tie by the kind that began first (Musk co-founded OpenAI before he fought it).
+    const firstLink = [...p.links].sort((x, y) => (x.startYear ?? Infinity) - (y.startYear ?? Infinity))[0];
+    const entry = { name: n?.name ?? other, role: roleOfOther(firstLink, origin, isOrg), degree: n?.degree ?? 0 };
+    if (year == null) loose.push(entry);
+    else {
+      if (!joined.has(year)) joined.set(year, []);
+      joined.get(year)!.push(entry);
+    }
+  }
+  // Ties among their connections, once both are on and the tie itself has begun.
   for (const p of pairs) {
+    if (pairAt.has(p.id)) continue;
     const [a, b] = ends(p);
     const at = Math.max(nodeAt.get(a) ?? Infinity, nodeAt.get(b) ?? Infinity);
-    if (Number.isFinite(at)) pairAt.set(p.id, { from: at + 0.05, to: null });
+    if (!Number.isFinite(at)) continue;
+    pairAt.set(p.id, { from: Math.max(at + 0.1, startOf(p) ?? 0), to: endOf(p) });
   }
   const name = byId.get(origin)?.name ?? origin;
-  const captions: Caption[] = [{ at: 0, text: `Growing from ${name}` }];
-  for (let k = 1; k <= unlinked; k++) {
-    const count = members.get(k)?.length ?? 0;
-    if (!count) continue;
-    captions.push({
-      at: k,
-      text:
-        k === unlinked
-          ? `${count} not linked to ${name} in this view`
-          : k === 1
-            ? `${count} tied directly to ${name}`
-            : `${count} more, ${k} steps out`,
-    });
+  const captions: Caption[] = [{ at: start, text: `${name}'s ties, year by year` }];
+  for (const year of [...joined.keys()].sort((x, y) => x - y)) {
+    const list = joined.get(year)!.sort((x, y) => y.degree - x.degree);
+    const shown = list.slice(0, 4).map((j) => `${j.name} (${j.role})`).join(', ');
+    captions.push({ at: year, text: `${list.length} new: ${shown}${list.length > 4 ? '…' : ''}` });
   }
-  return { mode: 'grow', start: 0, end: unlinked + 1, unit: 'step', nodeAt, pairAt, captions, undated: 0, origin };
+  if (loose.length) {
+    const shown = loose.sort((x, y) => y.degree - x.degree).slice(0, 4).map((j) => `${j.name} (${j.role})`).join(', ');
+    captions.push({ at: last + 0.5, text: `${loose.length} with no start year: ${shown}${loose.length > 4 ? '…' : ''}` });
+  }
+  return { mode: 'grow', start, end: last + 1, unit: 'year', nodeAt, pairAt, captions, undated, origin };
 }
 
 /**
@@ -301,12 +308,8 @@ export function pairProgress(s: Schedule, id: string, t: number): { drawn: numbe
   return { drawn, alpha };
 }
 
-/** The clock as the player shows it: "1998" or "Step 2". */
+/** The clock as the player shows it: the year. */
 export function clockLabel(s: Schedule, t: number): string {
-  if (s.unit === 'step') {
-    const k = Math.min(Math.floor(t), s.end - 1);
-    return k <= 0 ? 'Start' : `Step ${k}`;
-  }
   return String(Math.min(Math.floor(t), s.end - 1));
 }
 

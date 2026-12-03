@@ -14,7 +14,7 @@ import SpotlightBar from './components/SpotlightBar';
 import TabBar from './components/TabBar';
 import ViewChips from './components/ViewChips';
 import PlaybackBar, { PlayButton } from './components/PlaybackBar';
-import { countsAt, scheduleFor, type PlayMode, type Schedule } from './lib/playback';
+import { bestConnected, countsAt, scheduleFor, type PlayMode, type Schedule } from './lib/playback';
 import { usePlaybackClock } from './lib/usePlayback';
 import { canExport, exportGraphPng } from './lib/exportPng';
 import { buildGraph, mergePairs, pairKey, yearSpan, workplaceIndex, type GraphNode, type YearRange } from './lib/graph';
@@ -191,15 +191,20 @@ export default function App() {
   const startPlayback = useCallback(
     (mode: PlayMode, origin: string | null = null) => {
       const r = restore.current ?? {};
-      if (mode === 'money' && view.kind !== 'money') {
+      // Money plays in Follow the money; Grow in the person's world (them in the middle, their
+      // ties around them); History in whatever view was open before playback.
+      if (mode === 'grow') origin ??= selectedNodeId ?? bestConnected(visible.nodes);
+      const want: View | null =
+        mode === 'money' ? { kind: 'money' } : mode === 'grow' && origin ? { kind: 'world', id: origin, depth: 1 } : null;
+      if (want) {
         r.view ??= view;
-        setView({ kind: 'money' });
-      } else if (mode !== 'money' && r.view) {
+        setView(want);
+      } else if (r.view) {
         setView(r.view);
         delete r.view;
       }
-      // History needs ended ties too, so Now switches to All time while it plays.
-      if (mode !== 'grow' && !years && timeMode === 'now') {
+      // Ended ties are part of the story, so Now switches to All time while it plays.
+      if (!years && timeMode === 'now') {
         r.timeMode ??= timeMode;
         setTimeMode('all');
       }
@@ -208,7 +213,7 @@ export default function App() {
       if (mode !== 'grow' || layout === 'sheet') setSelection(null);
       setPlayReq({ mode, origin });
     },
-    [view, years, timeMode, layout],
+    [view, years, timeMode, layout, selectedNodeId, visible.nodes],
   );
   const stopPlayback = useCallback(() => {
     setSchedule(null);
