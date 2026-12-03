@@ -16,6 +16,8 @@ interface Props {
   links: GraphLink[];
   onSelect: (s: Selection) => void;
   onWorld: (id: string) => void;
+  /** Play the network growing outward from this person. */
+  onGrow?: (id: string) => void;
   /** Set in the compare view; shown when nothing is selected. */
   comparison: Comparison | null;
   onCompare: (a: string, b: string) => void;
@@ -37,6 +39,7 @@ export default function SidePanel({
   links,
   onSelect,
   onWorld,
+  onGrow,
   comparison,
   onCompare,
   workplaces,
@@ -96,6 +99,7 @@ export default function SidePanel({
           hasFile={(id) => nodeById.has(id)}
           onSelect={onSelect}
           onWorld={onWorld}
+          onGrow={onGrow}
           others={nodes}
           onCompare={onCompare}
           nodeOf={(id) => nodeById.get(id)}

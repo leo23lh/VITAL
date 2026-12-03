@@ -1042,6 +1042,21 @@ one, for as long as GitHub serves it.
   From and To sliders; a link shows if any part of it falls inside the range
   (undated links always show; a link with no recorded end counts from its start
   onward).
+- **Playback (▶ Play).** A button at the map's bottom left opens a player
+  (`PlaybackBar.tsx`) with three modes, scheduled by `src/lib/playback.ts`
+  (tests in `playback.test.ts`): **History** brings people and lines in by
+  the year each tie began (spread across the year), fades a line after its
+  last tie ended, captions each year with its newcomers, and on the lean
+  layout slides people to their lean in that year; it switches Now to All
+  time while it plays. A family tie's start (often a birth or wedding) never
+  times anyone's arrival, and undated ties appear when the later of their two
+  people first does. **Grow** (also "▶ Grow" in a person's panel) rings out
+  from one person a step at a time, people not linked to them last. **Money**
+  opens Follow the money and plays its money ties by year, with pulses and
+  the giving documented in the files adding up by cycle. Everyone stays in
+  the layout from the start and is only hidden until their time, so nothing
+  jumps; the clock lives in a ref (`usePlayback.ts`) the map reads every
+  frame. Captions say "earliest documented tie", not when people met.
 - **Colors.** Relationship lines are colored by family from the start ("Color
   all lines" is on by default; turned off, lines stay grey until a person is
   selected). Families: Work, Money, Alliance, Current rivalry (yellow), Past

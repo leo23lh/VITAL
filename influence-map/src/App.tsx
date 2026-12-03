@@ -13,6 +13,9 @@ import Toolbar from './components/Toolbar';
 import SpotlightBar from './components/SpotlightBar';
 import TabBar from './components/TabBar';
 import ViewChips from './components/ViewChips';
+import PlaybackBar, { PlayButton } from './components/PlaybackBar';
+import { countsAt, scheduleFor, type PlayMode, type Schedule } from './lib/playback';
+import { usePlaybackClock } from './lib/usePlayback';
 import { canExport, exportGraphPng } from './lib/exportPng';
 import { buildGraph, mergePairs, pairKey, yearSpan, workplaceIndex, type GraphNode, type YearRange } from './lib/graph';
 import { findFactions, type Faction } from './lib/factions';
@@ -29,6 +32,7 @@ import {
   activeFilterCount,
   campSizes,
   comparisonFor,
+  compassSpots,
   familyCounts,
   filterLinks,
   fitKey,
@@ -177,6 +181,60 @@ export default function App() {
       }),
     [graph, byId, filteredLinks, view, comparison, spotlight, extras, selectedNodeId, workplaces, showOrgs, showSuggested, leanMode, years],
   );
+
+  // Playback (▶ Play): a request is turned into a schedule once the view it needs is on screen.
+  const [playReq, setPlayReq] = useState<{ mode: PlayMode; origin: string | null } | null>(null);
+  const [schedule, setSchedule] = useState<Schedule | null>(null);
+  // What playback switched (Follow the money for Money; All time for History), to put back after.
+  const restore = useRef<{ view?: View; timeMode?: TimeMode } | null>(null);
+  const clock = usePlaybackClock(schedule);
+  const startPlayback = useCallback(
+    (mode: PlayMode, origin: string | null = null) => {
+      const r = restore.current ?? {};
+      if (mode === 'money' && view.kind !== 'money') {
+        r.view ??= view;
+        setView({ kind: 'money' });
+      } else if (mode !== 'money' && r.view) {
+        setView(r.view);
+        delete r.view;
+      }
+      // History needs ended ties too, so Now switches to All time while it plays.
+      if (mode !== 'grow' && !years && timeMode === 'now') {
+        r.timeMode ??= timeMode;
+        setTimeMode('all');
+      }
+      restore.current = r;
+      // On a phone the details sheet would cover the map and the player, so it closes.
+      if (mode !== 'grow' || layout === 'sheet') setSelection(null);
+      setPlayReq({ mode, origin });
+    },
+    [view, years, timeMode, layout],
+  );
+  const stopPlayback = useCallback(() => {
+    setSchedule(null);
+    const r = restore.current;
+    restore.current = null;
+    if (r?.view) setView(r.view);
+    if (r?.timeMode) setTimeMode(r.timeMode);
+  }, []);
+  useEffect(() => {
+    if (!playReq) return;
+    setSchedule(scheduleFor(playReq.mode, visible.nodes, visible.pairs, playReq.origin));
+    setPlayReq(null);
+    // Frame the finished map: everyone is placed already, just not drawn yet.
+    window.setTimeout(() => fgRef.current?.zoomToFit(600, 40), 60);
+  }, [playReq, visible]);
+  const onMap = !['pull', 'backing', 'factions', 'about', 'org'].includes(view.kind);
+  useEffect(() => {
+    if (!onMap && schedule) stopPlayback();
+  }, [onMap, schedule, stopPlayback]);
+  // History on the lean layout: people slide to their lean in the year on the clock.
+  const playYear = schedule?.unit === 'year' ? Math.floor(clock.shown) : null;
+  const compass = useMemo(
+    () => (visible.compass && playYear != null ? compassSpots(visible.nodes, visible.pairs, playYear) : visible.compass),
+    [visible, playYear],
+  );
+  const playback = useMemo(() => (schedule ? { schedule, time: clock.time } : null), [schedule, clock.time]);
 
   const focusNode = useCallback(
     (id: string) => {
@@ -345,7 +403,7 @@ export default function App() {
               colorAll={colorAll}
               showPhotos={showPhotos}
               radial={visible.radial}
-              compass={visible.compass}
+              compass={compass}
               clusters={visible.clusters}
               spotlight={spotlightLens}
               forces={forces}
@@ -353,13 +411,18 @@ export default function App() {
               fgRef={fgRef}
               onSelect={setSelection}
               onBackgroundTap={layout === 'sheet' ? () => setFoldKey((k) => k + 1) : undefined}
+              playback={playback}
             />
           )}
 
           {loaded && !empty && !orgChart && !['pull', 'backing', 'factions', 'about'].includes(view.kind) && (
             <MapHud
-              people={visible.nodes.filter((n) => !n.isOrg).length}
-              ties={visible.pairs.length}
+              people={
+                schedule
+                  ? visible.nodes.filter((n) => !n.isOrg && (schedule.nodeAt.get(n.id) ?? Infinity) <= clock.shown).length
+                  : visible.nodes.filter((n) => !n.isOrg).length
+              }
+              ties={schedule ? countsAt(schedule, clock.shown).pairs : visible.pairs.length}
               updated={updates[0]?.date}
             />
           )}
@@ -378,6 +441,24 @@ export default function App() {
               onYears={setYears}
             />
           )}
+
+          {loaded && !empty && !orgChart && onMap &&
+            (schedule ? (
+              <PlaybackBar
+                schedule={schedule}
+                t={clock.shown}
+                playing={clock.playing}
+                speed={clock.speed}
+                originName={schedule.origin ? nameOf(schedule.origin) : null}
+                onMode={(m) => startPlayback(m, m === 'grow' ? (selectedNodeId ?? schedule.origin ?? null) : null)}
+                onPlay={clock.toggle}
+                onSeek={clock.seek}
+                onSpeed={clock.setSpeed}
+                onClose={stopPlayback}
+              />
+            ) : (
+              <PlayButton onClick={() => startPlayback('history')} />
+            ))}
 
           {loaded && !empty && spotlight && (
             <SpotlightBar members={spotlight.core.size} outsiders={spotlight.outsiders} added={extras} onToggle={toggleExtra} />
@@ -449,6 +530,7 @@ export default function App() {
           links={graph.links}
           onSelect={(s) => (s?.kind === 'node' ? focusNode(s.id) : setSelection(s))}
           onWorld={openWorld}
+          onGrow={(id) => startPlayback('grow', id)}
           comparison={comparison}
           onCompare={openCompare}
           workplaces={workplaces}

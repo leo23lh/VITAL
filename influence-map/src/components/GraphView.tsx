@@ -4,6 +4,7 @@ import { describeLink, familyOf, linkEndId, matchesQuery, type GraphNode, type P
 import { EDGE_FAMILY_BY_ID, GROUPS, ORG_KIND_LABEL, SECTOR_BY_ID, orgSideColor, type EdgeFamily } from '../lib/schema';
 import type { Compass, Forces, RadialLayout, Selection } from '../lib/view';
 import { isCleanTap, pickAt, type Pt } from '../lib/touch';
+import { GLOW, easeOutBack, nodeProgress, pairProgress, type Schedule } from '../lib/playback';
 
 export const BACKGROUND = '#08090b';
 /** The chrome's accent (--signal in styles.css): the selected person's target brackets. */
@@ -25,6 +26,12 @@ const COMPASS_PULL_X = 0.35;
 const INFERRED_PULL_X = 0.06;
 
 export type GraphHandle = ForceGraphMethods<GraphNode, PairLink> | undefined;
+
+/** Set while a playback runs: what appears when, and the clock (a ref, so the map reads it every frame without re-rendering). */
+export interface PlaybackRender {
+  schedule: Schedule;
+  time: { current: number };
+}
 
 interface Props {
   nodes: GraphNode[];
@@ -51,6 +58,8 @@ interface Props {
   onSelect: (s: Selection) => void;
   /** A clean tap on empty map on a touch screen; without it, the tap clears the selection. */
   onBackgroundTap?: () => void;
+  /** Playback (▶ Play): dots and lines appear on the schedule's clock. */
+  playback?: PlaybackRender | null;
 }
 
 /** A click the map library reports from a finger or pen (it passes the pointerup event). */
@@ -79,6 +88,7 @@ export default function GraphView({
   fgRef,
   onSelect,
   onBackgroundTap,
+  playback = null,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState({ width: 800, height: 600 });
@@ -162,6 +172,19 @@ export default function GraphView({
     () => ({ nodes: [...nodes].sort((a, b) => Number(b.researched) - Number(a.researched) || b.degree - a.degree), links: pairs }),
     [nodes, pairs],
   );
+  // Playback: a dot or line is on the map once its time has come.
+  const nodeShown = useCallback(
+    (n: GraphNode) => !playback || (nodeProgress(playback.schedule, n.id, playback.time.current) ?? 0) > 0,
+    [playback],
+  );
+  const pairShown = useCallback(
+    (p: PairLink) =>
+      !playback ||
+      (pairProgress(playback.schedule, p.id, playback.time.current) != null &&
+        nodeShown(p.source as GraphNode) &&
+        nodeShown(p.target as GraphNode)),
+    [playback, nodeShown],
+  );
   // Name boxes drawn so far this frame; a name that would overlap one is skipped.
   const labelBoxes = useRef<{ x0: number; y0: number; x1: number; y1: number }[]>([]);
   // Names are drawn after every dot (onRenderFramePost), so no dot covers one.
@@ -219,6 +242,16 @@ export default function GraphView({
       const x = node.x ?? 0;
       const y = node.y ?? 0;
       const r = nodeRadius(node);
+      // Playback: pop in (with a small overshoot) and glow for a moment after arriving.
+      let pop = 1;
+      let fresh = 0;
+      if (playback) {
+        const t = playback.time.current;
+        const p = nodeProgress(playback.schedule, node.id, t);
+        if (!p) return;
+        pop = p;
+        fresh = Math.max(0, 1 - (t - (playback.schedule.nodeAt.get(node.id) ?? t)) / GLOW[playback.schedule.mode]);
+      }
       const matched = query ? matchesQuery(node, query) : false;
       const inFocus = focus?.ids.has(node.id) ?? false;
       const inCore = radial ? radial.core.has(node.id) : true;
@@ -229,6 +262,19 @@ export default function GraphView({
 
       ctx.save();
       ctx.globalAlpha = alpha;
+      if (fresh > 0) {
+        ctx.beginPath();
+        ctx.arc(x, y, r + (3 + 9 * (1 - fresh)) / scale, 0, 2 * Math.PI);
+        ctx.lineWidth = 1.5 / scale;
+        ctx.strokeStyle = withAlpha(SIGNAL, 0.85 * fresh);
+        ctx.stroke();
+      }
+      if (pop < 1) {
+        const s = Math.max(0.001, easeOutBack(pop));
+        ctx.translate(x, y);
+        ctx.scale(s, s);
+        ctx.translate(-x, -y);
+      }
       if (node.isOrg) {
         // Organizations: a rounded square, dark inside, bordered in the color of the side it helps.
         const h = r * 0.9;
@@ -296,6 +342,8 @@ export default function GraphView({
       const mustLabel = node.id === hoverId || node.id === selectedNodeId || matched;
       const showLabel =
         mustLabel ||
+        // Playback: a researched newcomer shows their name while they glow (if there's room).
+        (fresh > 0 && node.researched) ||
         (focus
           ? inFocus
           : radial
@@ -330,13 +378,13 @@ export default function GraphView({
           y: ty,
           font: ctx.font,
           color: node.researched ? '#e6e9ef' : 'rgba(170, 180, 198, 0.9)',
-          alpha,
+          alpha: alpha * Math.min(1, pop * 1.5),
           scale,
         });
       }
       ctx.restore();
     },
-    [focus, hoverId, labeled, query, radial, spotlight, selectedNodeId, showPhotos, photo, photoTick],
+    [focus, hoverId, labeled, query, radial, spotlight, selectedNodeId, showPhotos, photo, photoTick, playback],
   );
 
   // Lines are quiet grey until they matter: the selected person's lines, a hovered or
@@ -382,6 +430,48 @@ export default function GraphView({
     [clusters, focus, hoverPairId, selectedPairId],
   );
 
+  const linkDash = useCallback(
+    (p: PairLink): number[] | null => {
+      const fam = lineFamily(p, radial);
+      if (fam === 'past-rivalry' || fam === 'past-enmity') return [1.5, 3];
+      return p.thin || p.confidence < 0.5 ? [4, 3] : null;
+    },
+    [radial],
+  );
+
+  // Playback: a line draws itself from one end to the other like a fuse, with a bright tip,
+  // and fades once the tie has ended.
+  const drawPlayLink = useCallback(
+    (p: PairLink, ctx: CanvasRenderingContext2D, scale: number) => {
+      if (!playback) return;
+      const pr = pairProgress(playback.schedule, p.id, playback.time.current);
+      const a = p.source as GraphNode;
+      const b = p.target as GraphNode;
+      if (!pr || a.x == null || a.y == null || b.x == null || b.y == null) return;
+      const ex = a.x + (b.x - a.x) * pr.drawn;
+      const ey = a.y + (b.y - a.y) * pr.drawn;
+      ctx.save();
+      ctx.globalAlpha = pr.alpha;
+      ctx.strokeStyle = linkColor(p);
+      ctx.lineWidth = linkWidth(p) / scale;
+      const dash = linkDash(p);
+      ctx.setLineDash(dash ? dash.map((d) => d / scale) : []);
+      ctx.beginPath();
+      ctx.moveTo(a.x, a.y);
+      ctx.lineTo(ex, ey);
+      ctx.stroke();
+      if (pr.drawn < 1) {
+        ctx.setLineDash([]);
+        ctx.fillStyle = withAlpha(SIGNAL, 0.9);
+        ctx.beginPath();
+        ctx.arc(ex, ey, 2.2 / scale, 0, 2 * Math.PI);
+        ctx.fill();
+      }
+      ctx.restore();
+    },
+    [playback, linkColor, linkWidth, linkDash],
+  );
+
   // Touch: the library's clicks and hover are made for a mouse. A wobbling finger counts as a
   // tap, a tap goes to whatever its hover canvas last saw under the finger, and a finger that
   // lifted keeps "hovering" whatever drifts under it. So on touch, hover is off and taps are
@@ -398,8 +488,8 @@ export default function GraphView({
       n && typeof n === 'object' && n.x != null && n.y != null ? fg.graph2ScreenCoords(n.x, n.y) : null;
     const hit = pickAt(
       p,
-      graphData.nodes,
-      pairs,
+      playback ? graphData.nodes.filter(nodeShown) : graphData.nodes,
+      playback ? pairs.filter(pairShown) : pairs,
       screen,
       (n) => nodeRadius(n) * k,
       (l) => {
@@ -485,13 +575,15 @@ export default function GraphView({
         nodeLabel={(n) => nodeTooltip(n)}
         nodeCanvasObject={drawNode}
         nodeCanvasObjectMode={() => 'replace'}
+        nodeVisibility={nodeShown}
+        linkVisibility={pairShown}
+        linkCanvasObjectMode={playback ? () => 'replace' : undefined}
+        linkCanvasObject={playback ? drawPlayLink : undefined}
+        // Playback redraws every frame, since the clock moves even when the layout is still.
+        autoPauseRedraw={!playback}
         linkColor={linkColor}
         linkWidth={linkWidth}
-        linkLineDash={(p) => {
-          const fam = lineFamily(p, radial);
-          if (fam === 'past-rivalry' || fam === 'past-enmity') return [1.5, 3];
-          return p.thin || p.confidence < 0.5 ? [4, 3] : null;
-        }}
+        linkLineDash={linkDash}
         linkDirectionalArrowLength={(p) => (p.directed && colored(p) ? 6 : 0)}
         linkDirectionalArrowRelPos={1}
         linkDirectionalArrowColor={linkColor}
@@ -499,7 +591,13 @@ export default function GraphView({
         // tapped or hovered person (and every money line in Follow the money).
         linkDirectionalParticles={(p) => {
           if (!p.directed || p.links[0].group !== 'funding') return 0;
-          const lit = p.id === selectedPairId || p.id === hoverPairId || focus?.pairIds.has(p.id) || radial?.emphasis?.includes('money') || spotlight?.lens?.includes('money');
+          const lit =
+            p.id === selectedPairId ||
+            p.id === hoverPairId ||
+            focus?.pairIds.has(p.id) ||
+            radial?.emphasis?.includes('money') ||
+            spotlight?.lens?.includes('money') ||
+            playback?.schedule.mode === 'money';
           return lit ? 2 : 0;
         }}
         linkDirectionalParticleSpeed={(p) => 0.004 + 0.004 * p.confidence}
@@ -558,7 +656,8 @@ export default function GraphView({
         onRenderFramePre={(ctx, scale) => {
           labelBoxes.current = [];
           labelQueue.current = [];
-          haloNames.current = halos.length ? drawHalos(ctx, scale, halos, hoverId ?? selectedNodeId) : [];
+          // No cluster washes during playback: they would give away who is still to come.
+          haloNames.current = halos.length && !playback ? drawHalos(ctx, scale, halos, hoverId ?? selectedNodeId) : [];
           // Cluster names claim their spot first, so people's names steer around them.
           for (const h of haloNames.current) labelBoxes.current.push(h.box);
           if (radial) drawRings(ctx, scale, radial);

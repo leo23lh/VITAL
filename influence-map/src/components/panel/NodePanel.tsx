@@ -18,6 +18,7 @@ export function NodePanel({
   hasFile,
   onSelect,
   onWorld,
+  onGrow,
   others,
   onCompare,
   nodeOf,
@@ -33,6 +34,7 @@ export function NodePanel({
   hasFile: (id: string) => boolean;
   onSelect: (s: Selection) => void;
   onWorld: (id: string) => void;
+  onGrow?: (id: string) => void;
   /** Everyone on the map, for the Compare picker. */
   others: GraphNode[];
   onCompare: (a: string, b: string) => void;
@@ -145,6 +147,11 @@ export function NodePanel({
         )}
         <div className="panel-actions">
           <button onClick={() => onWorld(node.id)}>Focus</button>
+          {onGrow && (
+            <button onClick={() => onGrow(node.id)} title="Play the network growing outward from here">
+              ▶ Grow
+            </button>
+          )}
           <button className={picking ? 'on' : ''} onClick={() => setPicking((v) => !v)} aria-expanded={picking}>
             Compare
           </button>
