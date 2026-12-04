@@ -149,6 +149,26 @@
           }
         ]
       }
-    ]
+    ],
+    "outlook": {
+      "cycle": 2028,
+      "summary": "Has courted Vance through his RNC fundraising.",
+      "sources": [
+        { "url": "https://www.forbes.com/sites/alisondurkee/2026/04/16/here-are-the-billionaires-cozying-up-to-jd-vance/", "title": "Forbes: J.D. Vance is raking in money from these billionaires" }
+      ],
+      "likely": [
+        {
+          "kind": "candidate",
+          "name": "JD Vance",
+          "slug": "jd-vance",
+          "side": "R",
+          "basis": "Attended an RNC fundraiser supporting Vance and gave the RNC $443,000 in May 2025, per the New York Times and FEC filings as reported by Forbes.",
+          "confidence": 0.4,
+          "sources": [
+            { "url": "https://www.forbes.com/sites/alisondurkee/2026/04/16/here-are-the-billionaires-cozying-up-to-jd-vance/", "title": "Forbes: J.D. Vance is raking in money from these billionaires" }
+          ]
+        }
+      ]
+    }
   }
 }

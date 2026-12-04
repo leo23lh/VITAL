@@ -21,7 +21,39 @@
     "sources": [
       { "url": "https://www.kjzz.org/politics/2026-09-21/kelly-says-he-wont-decide-on-a-presidential-run-until-after-the-2026-election", "title": "Kelly says he won't decide on a presidential run until after the 2026 election — KJZZ" },
       { "url": "https://www.thedailybeast.com/top-trump-foe-mark-kelly-floats-presidential-run-amid-pentagon-probe/", "title": "Top Trump foe Mark Kelly floats presidential run amid Pentagon probe — The Daily Beast" }
-    ]
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "second",
+      "factors": [
+        {
+          "kind": "record",
+          "sign": "+",
+          "text": "Former astronaut and Navy combat pilot who has won Senate races in Arizona, a swing state.",
+          "sources": [
+            { "url": "https://www.axios.com/local/phoenix/2026/10/22/mark-kelly-2028-senate-reelection-decision-presidential-race", "title": "Axios Phoenix: Mark Kelly's reelection plans for 2028 Senate race are still a mystery" },
+            { "url": "https://en.wikipedia.org/wiki/Mark_Kelly", "title": "Mark Kelly — Wikipedia" }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "~",
+          "text": "Under a Pentagon command investigation over a video urging troops to refuse illegal orders; the department sought to cut his retirement rank. Kelly calls it intimidation, and the fight has raised his national profile.",
+          "sources": [
+            { "url": "https://www.nbcnews.com/politics/congress/pentagon-seeking-reduce-sen-mark-kellys-retirement-rank-video-urging-t-rcna252363", "title": "NBC News: Pentagon seeks to reduce Sen. Mark Kelly's retirement rank over video urging troops to refuse illegal orders" }
+          ]
+        },
+        {
+          "kind": "polls",
+          "sign": "-",
+          "text": "Low single digits in national primary polls; will decide on the presidency on the same timeline as his 2028 Senate re-election.",
+          "sources": [
+            { "url": "https://www.axios.com/local/phoenix/2026/10/22/mark-kelly-2028-senate-reelection-decision-presidential-race", "title": "Axios Phoenix: Mark Kelly's reelection plans for 2028 Senate race are still a mystery" }
+          ]
+        }
+      ]
+    }
   },
   "office": {
     "title": "U.S. senator from Arizona",
@@ -167,6 +199,6 @@
       ]
     }
   ],
-  "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. The lawsuit's outcome after January 2026 was not found.",
-  "last_researched": "2026-11-19"
+  "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. The lawsuit's outcome after January 2026 was not found. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04"
 }

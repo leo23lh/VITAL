@@ -17,11 +17,53 @@
   ],
   "race_2028": {
     "role": "contender",
-    "basis": "Has not ruled out a second presidential run after his term ends in January 2027, and his team has been raising money; he polls in single digits (3–8%).",
+    "basis": "Weighing a second run as his term ends in January 2027: plans a policy nonprofit and is lining up fundraisers, with a political committee holding about $6.3 million; third in post-midterm prediction markets but single digits in polls.",
     "sources": [
       { "url": "https://thedispatch.com/?p=83540", "title": "The Dispatch: DeSantis and Casey DeSantis political futures" },
-      { "url": "https://floridapolitics.com/archives/790326-poll-marco-rubio-second-among-republicans-in-2028-while-ron-desantis-is-in-single-digits/", "title": "Florida Politics: Rubio second in 2028 poll, DeSantis in single digits" }
-    ]
+      { "url": "https://floridapolitics.com/archives/790326-poll-marco-rubio-second-among-republicans-in-2028-while-ron-desantis-is-in-single-digits/", "title": "Florida Politics: Rubio second in 2028 poll, DeSantis in single digits" },
+      { "url": "https://www.cnn.com/2026/11/30/politics/ron-desantis-2028-presidential-bid", "title": "CNN: As DeSantis weighs 2028 bid, has he learned from 2024 mistakes?" },
+      { "url": "https://www.newsweek.com/college-republicans-snub-vance-and-rubio-for-surprise-2028-pick-12712777", "title": "Newsweek: College Republicans snub Vance and Rubio for surprise 2028 pick" }
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "second",
+      "factors": [
+        {
+          "kind": "polls",
+          "sign": "-",
+          "text": "9% from a list in Emerson's Nov 14–16, 2026 poll, third behind Rubio and Vance.",
+          "sources": [
+            { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" }
+          ]
+        },
+        {
+          "kind": "markets",
+          "sign": "+",
+          "text": "Third on Polymarket at about 16% after the midterms, close behind Rubio (18%).",
+          "sources": [
+            { "url": "https://www.newsweek.com/college-republicans-snub-vance-and-rubio-for-surprise-2028-pick-12712777", "title": "Newsweek: College Republicans snub Vance and Rubio for surprise 2028 pick" }
+          ]
+        },
+        {
+          "kind": "record",
+          "sign": "+",
+          "text": "Florida largely escaped the Republican midterm wipeout, giving him a fresh argument as doubts grow about Vance.",
+          "sources": [
+            { "url": "https://www.cnn.com/2026/11/30/politics/ron-desantis-2028-presidential-bid", "title": "CNN: As DeSantis weighs 2028 bid, has he learned from 2024 mistakes?" },
+            { "url": "https://thehill.com/homenews/campaign/6202778-vance-trump-era-challenges/", "title": "The Hill: JD Vance takes GOP hits as Ron DeSantis, Ted Cruz emerge as early GOP winners for 2028" }
+          ]
+        },
+        {
+          "kind": "money",
+          "sign": "~",
+          "text": "A committee with about $6.3 million at the end of September 2026 and former donors asking \"Is this his time?\", but many 2024 donors rallied to Trump and may stay with Vance; his 2024 run burned through more than $150 million.",
+          "sources": [
+            { "url": "https://www.cnn.com/2026/11/30/politics/ron-desantis-2028-presidential-bid", "title": "CNN: As DeSantis weighs 2028 bid, has he learned from 2024 mistakes?" }
+          ]
+        }
+      ]
+    }
   },
   "photo": {
     "file": "ron-desantis.jpg",
@@ -368,6 +410,6 @@
     }
   ],
   "affiliations": [],
-  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL.",
-  "last_researched": "2026-11-07"
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04"
 }

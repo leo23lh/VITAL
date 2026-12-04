@@ -272,6 +272,52 @@ export interface Race2028 {
   contenders?: string[];
   basis: string;
   sources: SourceRef[];
+  /** For contenders: how strong a candidate they are, from reporting (see CLAUDE.md "2028 race"). */
+  strength?: Strength2028;
+}
+
+/** Keep in sync with scripts/validate.mjs. */
+export const STRENGTH_TIERS = ['front-runner', 'top', 'second', 'long-shot'] as const;
+export const STRENGTH_STATUSES = ['declared', 'exploring', 'considering', 'says-not-running', 'out'] as const;
+export const STRENGTH_KINDS = ['polls', 'markets', 'money', 'coalition', 'general', 'record', 'liability'] as const;
+
+export const STRENGTH_TIER_LABEL: Record<Strength2028['tier'], string> = {
+  'front-runner': 'Front-runner',
+  top: 'Top tier',
+  second: 'Second tier',
+  'long-shot': 'Long shot',
+};
+export const STRENGTH_STATUS_LABEL: Record<Strength2028['status'], string> = {
+  declared: 'Declared',
+  exploring: 'Exploring a run',
+  considering: 'Considering',
+  'says-not-running': 'Says not running',
+  out: 'Out',
+};
+export const STRENGTH_KIND_LABEL: Record<StrengthFactor['kind'], string> = {
+  polls: 'Polls',
+  markets: 'Betting markets',
+  money: 'Money',
+  coalition: 'Base',
+  general: 'General election',
+  record: 'Record',
+  liability: 'Liability',
+};
+
+export interface StrengthFactor {
+  kind: (typeof STRENGTH_KINDS)[number];
+  /** Whether it helps (+), hurts (-) or cuts both ways (~). */
+  sign: '+' | '-' | '~';
+  text: string;
+  sources: SourceRef[];
+}
+
+export interface Strength2028 {
+  /** When the block was last checked (YYYY-MM-DD). */
+  as_of: string;
+  status: (typeof STRENGTH_STATUSES)[number];
+  tier: (typeof STRENGTH_TIERS)[number];
+  factors: StrengthFactor[];
 }
 
 /**

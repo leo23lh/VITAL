@@ -635,6 +635,26 @@
         ],
         "recipients": []
       }
-    ]
+    ],
+    "outlook": {
+      "cycle": 2028,
+      "summary": "Tied to Vance through the Rockbridge Network.",
+      "sources": [
+        { "url": "https://www.forbes.com/sites/alisondurkee/2026/04/16/here-are-the-billionaires-cozying-up-to-jd-vance/", "title": "Forbes: J.D. Vance is raking in money from these billionaires" }
+      ],
+      "likely": [
+        {
+          "kind": "candidate",
+          "name": "JD Vance",
+          "slug": "jd-vance",
+          "side": "R",
+          "basis": "Attended an event of the Rockbridge Network, the donor group Vance co-founded; he and his brother have given the RNC $1.1 million since January 2025 (Forbes).",
+          "confidence": 0.45,
+          "sources": [
+            { "url": "https://www.forbes.com/sites/alisondurkee/2026/04/16/here-are-the-billionaires-cozying-up-to-jd-vance/", "title": "Forbes: J.D. Vance is raking in money from these billionaires" }
+          ]
+        }
+      ]
+    }
   }
 }

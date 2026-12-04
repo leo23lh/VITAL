@@ -2,7 +2,7 @@
 import { useMemo, useState } from 'react';
 import { backingReason, lastCycleUsd, type Backing, type BackingBoard, type ContenderSummary } from '../lib/backing';
 import type { GraphNode } from '../lib/graph';
-import { formatUsd } from '../lib/schema';
+import { STRENGTH_TIER_LABEL, formatUsd } from '../lib/schema';
 import Avatar from './Avatar';
 
 interface Props {
@@ -109,6 +109,11 @@ export default function BackingView({ nodes, board, of, onOf, selectedId, onSele
           <span className="org-text">
             <span className="org-name">{name(c.id)}</span>
             <span className="org-title">
+              {n?.person?.race_2028?.strength && (
+                <span className={`strength-tier tier-${n.person.race_2028.strength.tier}`}>
+                  {STRENGTH_TIER_LABEL[n.person.race_2028.strength.tier]}
+                </span>
+              )}{' '}
               {c.declared} in camp · {c.predicted} more predicted
               {c.donorMoney > 0 ? ` · their donors gave ${formatUsd(c.donorMoney)} last cycle` : ''}
             </span>

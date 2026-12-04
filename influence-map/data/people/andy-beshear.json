@@ -20,7 +20,40 @@
     "sources": [
       { "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4588683/beshear-southern-democrats-revival-midterms-2028/", "title": "Beshear touts Southern Democratic revival as party searches for 2028 message — Washington Examiner" },
       { "url": "https://www.yahoo.com/news/beshear-says-d-consider-2028-193440399.html", "title": "Beshear says he'd 'consider' 2028 White House run — The Hill via Yahoo" }
-    ]
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "second",
+      "factors": [
+        {
+          "kind": "record",
+          "sign": "+",
+          "text": "Twice elected governor of Kentucky, a state Trump won by 30 points, and pitches himself as a Democrat who wins red states.",
+          "sources": [
+            { "url": "https://www.nbcnews.com/politics/2028-election/andy-beshear-democratic-governor-state-trump-won-30-points-tests-2028-rcna218913", "title": "NBC News: Andy Beshear, a Democratic governor in a state Trump won by 30 points, tests a 2028 message in South Carolina" },
+            { "url": "https://en.wikipedia.org/wiki/Andy_Beshear", "title": "Andy Beshear — Wikipedia" }
+          ]
+        },
+        {
+          "kind": "polls",
+          "sign": "-",
+          "text": "Polls in low single digits nationally and was not among the top five in Emerson's November 2026 poll.",
+          "sources": [
+            { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "~",
+          "text": "Said he would decide only after his term as Democratic Governors Association chair, and has faced a \"nepo baby\" critique as the son of a former governor.",
+          "sources": [
+            { "url": "https://www.axios.com/2026/10/04/beshear-nepo-baby-hurdle", "title": "Axios: Andy Beshear's \"nepo baby\" hurdle" },
+            { "url": "https://thehill.com/homenews/campaign/5745769-beshear-considering-2028-presidential-run/", "title": "The Hill: Beshear on 2028: 'I will not leave a broken country'" }
+          ]
+        }
+      ]
+    }
   },
   "photo": {
     "file": "andy-beshear.jpg",
@@ -70,8 +103,8 @@
       ]
     }
   ],
-  "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL.",
-  "last_researched": "2026-11-08",
+  "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04",
   "asks": [
     {
       "date": "2025-02",

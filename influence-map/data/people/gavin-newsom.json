@@ -17,12 +17,55 @@
   ],
   "race_2028": {
     "role": "contender",
-    "basis": "Second in most national 2028 Democratic polls; said he would decide after the 2026 midterms and is building national infrastructure, though he has said he would not run if Harris did.",
+    "basis": "Polled first or second among Democrats through most of 2025–26 but fell to fifth (11%) in Emerson's November 2026 poll; says he will decide on a run in early January 2027, and earlier said he would not run if Harris did.",
     "sources": [
       { "url": "https://www.thewrap.com/gavin-newsom-admits-hell-decide-on-a-2028-presidential-bid-after-midterms-id-be-lying-if-i-said-otherwise-video/", "title": "TheWrap: Newsom will decide on a 2028 bid after the midterms" },
       { "url": "https://www.axios.com/local/san-francisco/2026/09/16/gavin-newsom-kamala-harris-2028-democratic-primary", "title": "Axios San Francisco: Newsom's 2028 plans could hinge on Harris' decision" },
-      { "url": "https://en.wikipedia.org/wiki/Statewide_opinion_polling_for_the_2028_Democratic_Party_presidential_primaries", "title": "Wikipedia: Opinion polling for the 2028 Democratic primaries" }
-    ]
+      { "url": "https://en.wikipedia.org/wiki/Statewide_opinion_polling_for_the_2028_Democratic_Party_presidential_primaries", "title": "Wikipedia: Opinion polling for the 2028 Democratic primaries" },
+      { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" },
+      { "url": "https://www.foxnews.com/politics/newsom-reveals-when-decide-2028-white-house-bid-growing-speculation", "title": "Fox News: Newsom reveals when he’ll decide on 2028 White House bid" }
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "top",
+      "factors": [
+        {
+          "kind": "polls",
+          "sign": "-",
+          "text": "Fifth at 11% in Emerson's Nov 14–16, 2026 national poll, behind Ossoff, Harris, Ocasio-Cortez and Buttigieg.",
+          "sources": [
+            { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" },
+            { "url": "https://thehill.com/homenews/campaign/6228848-rubio-ossoff-presidential-poll/", "title": "The Hill: Marco Rubio leads, Jon Ossoff rises in 2028 polling" }
+          ]
+        },
+        {
+          "kind": "markets",
+          "sign": "~",
+          "text": "Third on Kalshi at about 10% in late November 2026, behind Ossoff (27%) and Ocasio-Cortez (14%).",
+          "sources": [
+            { "url": "https://www.newsweek.com/jon-ossoff-president-website-2028-chances-12725602", "title": "Newsweek: New \"Jon Ossoff for president\" website launches as his 2028 chances surge" }
+          ]
+        },
+        {
+          "kind": "money",
+          "sign": "+",
+          "text": "The 2025 Prop. 50 redistricting campaign brought him tens of thousands of new donors nationwide; backers include Chris Larsen and Reed Hastings.",
+          "sources": [
+            { "url": "https://calmatters.org/politics/2025/11/proposition-50-newsom-spotlight/", "title": "CalMatters: Gavin Newsom 'light years ahead' in 2028 Democratic field after Prop. 50 win" }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "-",
+          "text": "Weak at home (33% approve, 42% disapprove among California voters in an April 2025 Emerson poll); a \"No to Newsom\" super PAC formed to stop him.",
+          "sources": [
+            { "url": "https://www.newsweek.com/gavin-newsom-trump-president-poll-democrats-2061500", "title": "Newsweek: California voters do not want Gavin Newsom to run for president — poll" },
+            { "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4818586/no-to-newsom-super-pac-2028/", "title": "Washington Examiner: No to Newsom super PAC launches to stymie governor’s 2028 hopes" }
+          ]
+        }
+      ]
+    }
   },
   "photo": {
     "file": "gavin-newsom.jpg",
@@ -194,8 +237,8 @@
     }
   ],
   "affiliations": [],
-  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL.",
-  "last_researched": "2026-11-07",
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04",
   "asks": [
     {
       "date": "2025-06",

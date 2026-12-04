@@ -3,7 +3,7 @@
   "aliases": ["Richard Lynn Scott", "Richard Lynn Myers"],
   "public_figure": true,
   "sector": "politics",
-  "groups": [],
+  "groups": ["2028-race"],
   "lean": [
     {
       "value": 2,
@@ -150,6 +150,46 @@
       ]
     }
   ],
-  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
-  "last_researched": "2026-12-02"
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04",
+  "race_2028": {
+    "role": "contender",
+    "basis": "Reported in late 2026 as a wild card for the 2028 Republican nomination after the midterm losses opened the field; did not rule out a run (\"I'm not thinking about running\"), and a spokesperson said he is considering how best to contribute. A book is due in May 2027.",
+    "sources": [
+      { "url": "https://www.axios.com/2026/12/01/rick-scott-book-2028-president", "title": "Axios: Rick Scott pens new book — and flirts with 2028 bid" },
+      { "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4820991/rick-scott-emerges-as-wild-card-in-2028-republican-primary-personal-wealth-boost-his-chances/", "title": "Washington Examiner: Rick Scott emerges as wild card in 2028 Republican primary" }
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "long-shot",
+      "factors": [
+        {
+          "kind": "money",
+          "sign": "+",
+          "text": "Among the richest members of the Senate (Axios estimates $509 million or more) and able to fund his own campaign, as he did in Florida.",
+          "sources": [
+            { "url": "https://www.axios.com/2026/12/01/rick-scott-book-2028-president", "title": "Axios: Rick Scott pens new book — and flirts with 2028 bid" },
+            { "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4820991/rick-scott-emerges-as-wild-card-in-2028-republican-primary-personal-wealth-boost-his-chances/", "title": "Washington Examiner: Rick Scott emerges as wild card in 2028 Republican primary" }
+          ]
+        },
+        {
+          "kind": "record",
+          "sign": "+",
+          "text": "Two-term Florida governor (2011–2019) and senator since 2019.",
+          "sources": [
+            { "url": "https://www.axios.com/2026/12/01/rick-scott-book-2028-president", "title": "Axios: Rick Scott pens new book — and flirts with 2028 bid" }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "-",
+          "text": "A run would revive the record $1.7 billion Medicare fraud fine against Columbia/HCA, whose fallout led to his ouster as its head in 1997; he would be the third Floridian in the race after Rubio and DeSantis.",
+          "sources": [
+            { "url": "https://www.axios.com/2026/12/01/rick-scott-book-2028-president", "title": "Axios: Rick Scott pens new book — and flirts with 2028 bid" }
+          ]
+        }
+      ]
+    }
+  }
 }

@@ -23,12 +23,75 @@
   ],
   "race_2028": {
     "role": "contender",
-    "basis": "Second in most 2028 Republican polls, and donors have discussed a \"draft Rubio\" effort, though he says he has \"no plans at this time\" to run and would back Vance.",
+    "basis": "Overtook Vance in Emerson's November 2026 poll and runs second in prediction markets; says he has \"no plans at this time\" to run, has stopped repeating that he would defer to Vance and now declines to discuss 2028.",
     "sources": [
       { "url": "https://www.denvergazette.com/2026/10/27/vance-leads-rubio-by-double-digits-in-early-2028-republican-poll/", "title": "Denver Gazette: Vance leads Rubio by double digits in early 2028 Republican poll" },
       { "url": "https://abcnews.com/Politics/gop-donors-plot-shadow-draft-rubio-2028-effort/story?id=131013014", "title": "ABC News: Some GOP donors plot shadow 'draft Rubio' 2028 effort" },
-      { "url": "https://www.ms.now/news/marco-rubio-president-2028-jd-vance", "title": "MS NOW: Will Marco Rubio run for president in 2028?" }
-    ]
+      { "url": "https://www.ms.now/news/marco-rubio-president-2028-jd-vance", "title": "MS NOW: Will Marco Rubio run for president in 2028?" },
+      { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" },
+      { "url": "https://www.cnn.com/2026/11/20/politics/marco-rubio-2028-race-vance-trump", "title": "CNN: Republicans face a pivot away from Trump’s dystopia in 2028" }
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "says-not-running",
+      "tier": "top",
+      "factors": [
+        {
+          "kind": "polls",
+          "sign": "+",
+          "text": "Led Vance 44% to 24% from a list and 36% to 20% open-ended in Emerson's Nov 14–16, 2026 poll, his first lead in that tracking; second (23%) in the October NYT/Siena poll.",
+          "sources": [
+            { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" },
+            { "url": "https://thehill.com/homenews/campaign/6228848-rubio-ossoff-presidential-poll/", "title": "The Hill: Marco Rubio leads, Jon Ossoff rises in 2028 polling" },
+            { "url": "https://www.denvergazette.com/2026/10/27/vance-leads-rubio-by-double-digits-in-early-2028-republican-poll/", "title": "Denver Gazette: Vance leads Rubio by double digits in early 2028 Republican poll" }
+          ]
+        },
+        {
+          "kind": "markets",
+          "sign": "~",
+          "text": "Second on Polymarket at about 18% after the midterms, well behind Vance.",
+          "sources": [
+            { "url": "https://www.newsweek.com/nikki-haley-rules-out-2028-bid-as-maga-succession-race-takes-shape-12702049", "title": "Newsweek: Nikki Haley takes herself out of 2028 race — where DeSantis, Rubio, Vance stand" },
+            { "url": "https://www.newsweek.com/college-republicans-snub-vance-and-rubio-for-surprise-2028-pick-12712777", "title": "Newsweek: College Republicans snub Vance and Rubio for surprise 2028 pick" }
+          ]
+        },
+        {
+          "kind": "general",
+          "sign": "+",
+          "text": "Ran ahead of Vance against Democrats in Emerson's August 2026 poll, leading Harris by 5 points.",
+          "sources": [
+            { "url": "https://emersoncollegepolling.com/august-2026-national-poll/", "title": "Emerson Polling: August 2026 national poll — Rubio outperforms Vance on 2028 ballot tests" }
+          ]
+        },
+        {
+          "kind": "money",
+          "sign": "+",
+          "text": "Donors discussed a \"draft Rubio\" effort to launch after the midterms; Forbes expects Wall Street and establishment money, as in 2016 (Ken Griffin, Norman Braman, Larry Ellison).",
+          "sources": [
+            { "url": "https://abcnews.com/Politics/gop-donors-plot-shadow-draft-rubio-2028-effort/story?id=131013014", "title": "ABC News: Some GOP donors plot shadow 'draft Rubio' 2028 effort" },
+            { "url": "https://www.forbes.com/sites/saradorn/2026/06/19/rubio-vs-vance-who-would-billionaires-support-in-2028/", "title": "Forbes: Rubio vs. Vance 2028 battle — who will billionaires support?" }
+          ]
+        },
+        {
+          "kind": "coalition",
+          "sign": "+",
+          "text": "In a post-midterm 60 Minutes interview Trump named only Rubio, \"great\", as a possible successor, though he expects Rubio to stay at State.",
+          "sources": [
+            { "url": "https://www.newsweek.com/trump-asked-who-should-succeed-him-what-he-said-12685327", "title": "Newsweek: Trump asked who should succeed him — here’s what he said" }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "-",
+          "text": "Says he has \"no plans\" to run; Trump-world aides say his inner circle insists he won't; running would mean leaving the State Department, and the department called reports he would resign a \"baseless hoax\".",
+          "sources": [
+            { "url": "https://www.nbcnews.com/politics/2028-election/marco-rubio-president-rcna596807", "title": "NBC News: Marco Rubio says he has 'no plans at this time' to run for president" },
+            { "url": "http://www.washingtonexaminer.com/news/white-house/4808988/despite-the-hype-trumpworld-isnt-betting-on-rubio-running-in-2028/", "title": "Washington Examiner: Despite the hype, Trumpworld isn't betting on Rubio 2028 run" },
+            { "url": "https://www.cnn.com/2026/11/20/politics/marco-rubio-2028-race-vance-trump", "title": "CNN: Republicans face a pivot away from Trump’s dystopia in 2028" }
+          ]
+        }
+      ]
+    }
   },
   "current_role": "U.S. Secretary of State (since January 2025) and National Security Adviser (acting from May 2025, made permanent September 22, 2026)",
   "summary": "Marco Rubio is a Florida Republican who was Speaker of the Florida House (2006–2008) and a U.S. senator (2011–2025). He co-wrote the 2013 bipartisan Gang of Eight immigration bill, which Jeff Sessions led the fight against, and ran for president in 2016 against Donald Trump. Confirmed 99–0 as secretary of state on Trump's first day back in office, he also took over as national security adviser in May 2025, the first person to hold both jobs since Henry Kissinger.",
@@ -783,8 +846,8 @@
     }
   ],
   "source_conflicts": [],
-  "notes": "Researched in a sandbox that could run web searches but not open pages; facts were checked against search results tied to each cited URL. The September 2026 permanent national security adviser appointment is reported by Colorado Politics and Fox News. Political lean added 2026-11-07; its sources were confirmed through web search results rather than by opening every page.",
-  "last_researched": "2026-11-07",
+  "notes": "Researched in a sandbox that could run web searches but not open pages; facts were checked against search results tied to each cited URL. The September 2026 permanent national security adviser appointment is reported by Colorado Politics and Fox News. Political lean added 2026-11-07; its sources were confirmed through web search results rather than by opening every page. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04",
   "office": {
     "title": "Secretary of State and National Security Adviser",
     "unit": "state",

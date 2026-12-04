@@ -22,7 +22,49 @@
       { "url": "https://abcnews.com/Politics/kamala-harris-eyes-2028-comeback-former-allies-fresh/story?id=133522340", "title": "ABC News: Kamala Harris eyes possible 2028 comeback" },
       { "url": "https://www.axios.com/2026/09/20/kamala-harris-ex-aides-2028-campaign", "title": "Axios: Many ex-aides to Harris betting against a 2028 run" },
       { "url": "https://en.wikipedia.org/wiki/Statewide_opinion_polling_for_the_2028_Democratic_Party_presidential_primaries", "title": "Wikipedia: Opinion polling for the 2028 Democratic primaries" }
-    ]
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "top",
+      "factors": [
+        {
+          "kind": "polls",
+          "sign": "+",
+          "text": "Near the top of a fragmented field: 16% in Emerson's Nov 14–16, 2026 poll, one point behind Ossoff and ahead of Ocasio-Cortez (15%), Buttigieg (14%) and Newsom (11%).",
+          "sources": [
+            { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" },
+            { "url": "https://thehill.com/homenews/campaign/6228848-rubio-ossoff-presidential-poll/", "title": "The Hill: Marco Rubio leads, Jon Ossoff rises in 2028 polling" }
+          ]
+        },
+        {
+          "kind": "general",
+          "sign": "~",
+          "text": "In Emerson's August 2026 matchups she led Vance by 4 points but trailed Rubio by 5.",
+          "sources": [
+            { "url": "https://emersoncollegepolling.com/august-2026-national-poll/", "title": "Emerson Polling: August 2026 national poll — Rubio outperforms Vance on 2028 ballot tests" }
+          ]
+        },
+        {
+          "kind": "money",
+          "sign": "~",
+          "text": "Keeps a valuable 2024 fundraising list, but many high-dollar donors do not want her to run again; Reid Hoffman, a major 2024 backer, called it \"a very challenging path\".",
+          "sources": [
+            { "url": "https://www.axios.com/2026/09/20/kamala-harris-ex-aides-2028-campaign", "title": "Axios: Many ex-aides to Harris betting against a 2028 run" },
+            { "url": "https://www.cnn.com/2026/09/17/politics/kamala-harris-2028-presidential-campaign-democrats", "title": "CNN: Kamala Harris is sticking to her own timeline on a 2028 decision" }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "-",
+          "text": "Lost the 2024 election; five of eight former aides surveyed by Axios expect her not to run, and the Wall Street Journal reported Doug Emhoff would prefer she not.",
+          "sources": [
+            { "url": "https://www.axios.com/2026/09/20/kamala-harris-ex-aides-2028-campaign", "title": "Axios: Many ex-aides to Harris betting against a 2028 run" },
+            { "url": "https://www.newsweek.com/kamala-harris-husband-reportedly-wary-of-2028-run-for-her-what-polls-show-12550177", "title": "Newsweek: Kamala Harris’ husband reportedly wary of 2028 run for her" }
+          ]
+        }
+      ]
+    }
   },
   "photo": {
     "file": "kamala-harris.jpg",
@@ -769,6 +811,6 @@
     }
   ],
   "affiliations": [],
-  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL.",
-  "last_researched": "2026-11-07"
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04"
 }

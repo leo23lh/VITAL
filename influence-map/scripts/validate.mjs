@@ -108,6 +108,10 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 /** A YYYY-MM or YYYY-MM-DD date that exists on the calendar (not 2026-13 or 2026-02-30). */
 export const ASK_KINDS = ['appointment', 'pardon', 'policy', 'regulatory', 'contract', 'deal', 'aid', 'other'];
 export const ASK_OUTCOMES = ['granted', 'partial', 'denied', 'pending'];
+// Keep in sync with src/lib/schema.ts (a test checks this). See CLAUDE.md "2028 race".
+export const STRENGTH_TIERS = ['front-runner', 'top', 'second', 'long-shot'];
+export const STRENGTH_STATUSES = ['declared', 'exploring', 'considering', 'says-not-running', 'out'];
+export const STRENGTH_KINDS = ['polls', 'markets', 'money', 'coalition', 'general', 'record', 'liability'];
 
 function realDate(s) {
   const m = typeof s === 'string' && /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(s);
@@ -277,6 +281,25 @@ export function validatePeople(records, opts = {}) {
         }
         if (typeof r.basis !== 'string' || !r.basis.trim()) err(file, 'race_2028.basis is required');
         checkSources(r.sources, 'race_2028');
+        if (r.strength !== undefined) {
+          const st = r.strength;
+          if (r.role !== 'contender') err(file, 'race_2028.strength is only for contenders');
+          if (!st || typeof st !== 'object') err(file, 'race_2028.strength must be an object');
+          else {
+            if (!/^\d{4}-\d{2}-\d{2}$/.test(st.as_of ?? '')) err(file, 'race_2028.strength.as_of must be YYYY-MM-DD');
+            if (!STRENGTH_STATUSES.includes(st.status)) err(file, `race_2028.strength.status must be one of ${STRENGTH_STATUSES.join(', ')}`);
+            if (!STRENGTH_TIERS.includes(st.tier)) err(file, `race_2028.strength.tier must be one of ${STRENGTH_TIERS.join(', ')}`);
+            if (!Array.isArray(st.factors) || !st.factors.length) err(file, 'race_2028.strength.factors must list at least one factor');
+            else
+              st.factors.forEach((f, i) => {
+                const where = `race_2028.strength.factors[${i}]`;
+                if (!STRENGTH_KINDS.includes(f?.kind)) err(file, `${where}.kind must be one of ${STRENGTH_KINDS.join(', ')}`);
+                if (!['+', '-', '~'].includes(f?.sign)) err(file, `${where}.sign must be "+", "-" or "~"`);
+                if (typeof f?.text !== 'string' || !f.text.trim()) err(file, `${where}.text is required`);
+                checkSources(f?.sources, where);
+              });
+          }
+        }
         if (!Array.isArray(p.groups) || !p.groups.includes('2028-race'))
           warn(file, 'Has race_2028 but not the "2028-race" group, so it won\'t show in the 2028 race view');
       }

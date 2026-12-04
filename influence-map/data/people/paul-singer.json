@@ -298,6 +298,18 @@
       "sources": [
         { "url": "https://www.freedomforallamericans.org/introducing-the-campaign-to-secure-non-discrimination-for-lgbt-americans", "title": "Freedom For All Americans — Freedom For All Americans" }
       ]
+    },
+    {
+      "name": "JD Vance",
+      "slug": "jd-vance",
+      "relationship_type": "ally",
+      "description": "Gave the RNC the $443,000 maximum in 2025 at Vance's request as RNC finance chair and speaks with him regularly (NYT via Forbes), though he backed Rubio in 2016.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/alisondurkee/2026/04/16/here-are-the-billionaires-cozying-up-to-jd-vance/", "title": "Forbes: J.D. Vance is raking in money from these billionaires" },
+        { "url": "https://www.forbes.com/sites/saradorn/2026/06/19/rubio-vs-vance-who-would-billionaires-support-in-2028/", "title": "Forbes: Rubio vs. Vance 2028 battle — who will billionaires support?" }
+      ]
     }
   ],
   "affiliations": [],
@@ -1529,9 +1541,10 @@
     ],
     "outlook": {
       "cycle": 2028,
-      "summary": "No 2028 pick reported. Singer was Rubio's top backer in 2016; Rubio has said he would defer to Vance if Vance runs. His steady pattern is the Republican congressional super PACs.",
+      "summary": "No 2028 pick reported. Singer was Rubio's top backer in 2016; Rubio has said he would defer to Vance if Vance runs. His steady pattern is the Republican congressional super PACs. He now also gives at Vance's request through the RNC.",
       "sources": [
-        { "url": "https://thehill.com/homenews/administration/5786733-gop-donor-rubio-vance-2028/", "title": "JD Vance-Marco Rubio rivalry put into sharp contrast by Iran war — The Hill" }
+        { "url": "https://thehill.com/homenews/administration/5786733-gop-donor-rubio-vance-2028/", "title": "JD Vance-Marco Rubio rivalry put into sharp contrast by Iran war — The Hill" },
+        { "url": "https://www.forbes.com/sites/alisondurkee/2026/04/16/here-are-the-billionaires-cozying-up-to-jd-vance/", "title": "Forbes: J.D. Vance is raking in money from these billionaires" }
       ],
       "likely": [
         {
@@ -1565,6 +1578,17 @@
           "sources": [
             { "url": "https://fortune.com/2024/07/13/ken-griffin-citadel-paul-singer-elliott-donald-trump-campaign-donation-meetings/", "title": "Griffin and Singer meet Trump about donating — Fortune" },
             { "url": "https://thehill.com/homenews/administration/5786733-gop-donor-rubio-vance-2028/", "title": "JD Vance-Marco Rubio rivalry put into sharp contrast by Iran war — The Hill" }
+          ]
+        },
+        {
+          "kind": "candidate",
+          "name": "JD Vance",
+          "slug": "jd-vance",
+          "side": "R",
+          "basis": "Backed Rubio in 2016 and was critical of Vance, but in 2025 gave the RNC the $443,000 maximum at Vance's request and speaks to him regularly, per the New York Times as reported by Forbes.",
+          "confidence": 0.5,
+          "sources": [
+            { "url": "https://www.forbes.com/sites/alisondurkee/2026/04/16/here-are-the-billionaires-cozying-up-to-jd-vance/", "title": "Forbes: J.D. Vance is raking in money from these billionaires" }
           ]
         }
       ]

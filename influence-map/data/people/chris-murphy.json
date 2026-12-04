@@ -21,7 +21,38 @@
     "sources": [
       { "url": "https://www.nbcnews.com/politics/congress/-become-party-status-quo-chris-murphy-makes-case-lead-democrats-forwar-rcna194027", "title": "Chris Murphy makes his case to lead Democrats forward — NBC News" },
       { "url": "https://www.coloradopolitics.com/2025/06/02/chris-murphy-launches-national-pac-to-fund-anti-trump-organizers-report-d304ec70-eac1-54a5-893a-d1e0f8cb4fa8", "title": "Chris Murphy launches national PAC to fund anti-Trump organizers — Colorado Politics (Washington Examiner)" }
-    ]
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "long-shot",
+      "factors": [
+        {
+          "kind": "money",
+          "sign": "+",
+          "text": "His American Mobilization PAC funds anti-Trump organizing nationally, a donor network he can draw on.",
+          "sources": [
+            { "url": "https://thehill.com/homenews/senate/5328626-chris-murphy-trump-american-mobilization-pac/", "title": "The Hill: Murphy announces PAC to oppose Trump actions" }
+          ]
+        },
+        {
+          "kind": "coalition",
+          "sign": "+",
+          "text": "One of the party's loudest anti-Trump messengers; NBC wrote that he sounds like someone eyeing a 2028 bid.",
+          "sources": [
+            { "url": "https://www.nbcnews.com/politics/congress/-become-party-status-quo-chris-murphy-makes-case-lead-democrats-forwar-rcna194027", "title": "NBC News: Chris Murphy makes his case to lead Democrats forward" }
+          ]
+        },
+        {
+          "kind": "polls",
+          "sign": "-",
+          "text": "Does not register among the leaders in national primary polls.",
+          "sources": [
+            { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" }
+          ]
+        }
+      ]
+    }
   },
   "office": {
     "title": "U.S. senator from Connecticut; deputy secretary of the Senate Democratic Caucus",
@@ -171,6 +202,6 @@
       ]
     }
   ],
-  "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. He has denied that his PAC is groundwork for a 2028 run.",
-  "last_researched": "2026-11-19"
+  "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. He has denied that his PAC is groundwork for a 2028 run. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04"
 }

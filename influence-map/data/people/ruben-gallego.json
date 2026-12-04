@@ -21,7 +21,33 @@
     "sources": [
       { "url": "https://www.deseret.com/politics/2025/08/12/ruben-gallego-jb-pritzker-2028-democratic-hopefuls", "title": "Ruben Gallego and JB Pritzker among 2028 Democratic hopefuls — Deseret News" },
       { "url": "https://www.spokesman.com/stories/2025/aug/23/gallego-gives-democrats-blunt-advice-in-new-hampsh", "title": "Gallego gives Democrats blunt advice in New Hampshire — Spokesman-Review (AP)" }
-    ]
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "long-shot",
+      "factors": [
+        {
+          "kind": "record",
+          "sign": "+",
+          "text": "Marine veteran who won a Senate seat in Arizona; argues he is one of few possible candidates who has won a red-leaning state, and two of the first four 2028 primaries are in neighboring states.",
+          "sources": [
+            { "url": "https://www.axios.com/local/phoenix/2026/07/28/senators-ruben-gallego-mark-kelly-president-2028", "title": "Axios Phoenix: Gallego, Kelly considering possible president runs in 2028" },
+            { "url": "https://ktar.com/arizona-politics-news/ruben-gallego-presidential-potential", "title": "KTAR: Ruben Gallego says he's considering running for president" },
+            { "url": "https://en.wikipedia.org/wiki/Ruben_Gallego", "title": "Ruben Gallego — Wikipedia" }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "-",
+          "text": "Describes his consideration as \"surface-level deeply\" and names family and workload as the main hurdle.",
+          "sources": [
+            { "url": "https://www.axios.com/local/phoenix/2026/07/28/senators-ruben-gallego-mark-kelly-president-2028", "title": "Axios Phoenix: Gallego, Kelly considering possible president runs in 2028" },
+            { "url": "https://ktar.com/arizona-politics-news/ruben-gallego-presidential-potential", "title": "KTAR: Ruben Gallego says he's considering running for president" }
+          ]
+        }
+      ]
+    }
   },
   "office": {
     "title": "U.S. senator from Arizona",
@@ -134,6 +160,6 @@
       ]
     }
   ],
-  "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. The Lake record mirrors the one already in her file.",
-  "last_researched": "2026-11-19"
+  "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. The Lake record mirrors the one already in her file. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04"
 }

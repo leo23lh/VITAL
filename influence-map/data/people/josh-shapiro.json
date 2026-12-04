@@ -17,12 +17,57 @@
   ],
   "race_2028": {
     "role": "contender",
-    "basis": "Won a second term by about 21 points in November 2026 with donors treating the race as an audition for 2028; polls in the top tier nationally.",
+    "basis": "Won a second term by about 21 points in November 2026 and launched a federal PAC in October, the strongest signal yet of a 2028 run, but polls only in low single digits nationally.",
     "sources": [
       { "url": "https://www.axios.com/local/pittsburgh/2026/11/04/josh-shapiro-wins-governor-second-term-pennsylvania", "title": "Axios Pittsburgh: Josh Shapiro reelected" },
       { "url": "https://www.spotlightpa.org/news/2026/07/josh-shapiro-pennsylvania-governor-2028-presidential-race-record/", "title": "Spotlight PA: Josh Shapiro may run for president" },
-      { "url": "https://www.axios.com/2026/02/08/bloomberg-shapiro-donation-pennsylvania-2028", "title": "Axios: Bloomberg bets big on Pennsylvania's Shapiro" }
-    ]
+      { "url": "https://www.axios.com/2026/02/08/bloomberg-shapiro-donation-pennsylvania-2028", "title": "Axios: Bloomberg bets big on Pennsylvania's Shapiro" },
+      { "url": "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-federal-pac-presidential-run-20261016.html", "title": "Philadelphia Inquirer: Shapiro launches a federal PAC — the strongest signal yet he’s eyeing a 2028 run" },
+      { "url": "https://www.axios.com/2025/12/07/shapiro-pennsylvania-strategy-midterms-2028", "title": "Axios: Shapiro's strategy for 2028 White House run starts with 2026" }
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "second",
+      "factors": [
+        {
+          "kind": "record",
+          "sign": "+",
+          "text": "Re-elected governor of Pennsylvania, the largest swing state, by about 21 points in November 2026.",
+          "sources": [
+            { "url": "https://www.axios.com/local/pittsburgh/2026/11/04/josh-shapiro-wins-governor-second-term-pennsylvania", "title": "Axios Pittsburgh: Josh Shapiro reelected" }
+          ]
+        },
+        {
+          "kind": "money",
+          "sign": "+",
+          "text": "Raised more than $60 million since taking office, including about $8.5 million in one year from some 240 CEOs and executives and $2.5 million from Michael Bloomberg; launched a federal PAC in October 2026.",
+          "sources": [
+            { "url": "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-campaign-fundraising-reelection-20260922.html", "title": "Philadelphia Inquirer: Shapiro has raised $60 million for his reelection campaign" },
+            { "url": "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-campaign-donors-pa-reelection-20260304.html", "title": "Philadelphia Inquirer: Shapiro’s business-friendly brand has drawn millions from CEOs" },
+            { "url": "https://www.axios.com/2026/02/08/bloomberg-shapiro-donation-pennsylvania-2028", "title": "Axios: Bloomberg bets big on Pennsylvania's Shapiro" },
+            { "url": "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-federal-pac-presidential-run-20261016.html", "title": "Philadelphia Inquirer: Shapiro launches a federal PAC — the strongest signal yet he’s eyeing a 2028 run" }
+          ]
+        },
+        {
+          "kind": "polls",
+          "sign": "-",
+          "text": "Around 4% in national primary polls in late 2025, behind better-known Democrats, and outside the top five in Emerson's November 2026 poll.",
+          "sources": [
+            { "url": "https://www.axios.com/2025/12/07/shapiro-pennsylvania-strategy-midterms-2028", "title": "Axios: Shapiro's strategy for 2028 White House run starts with 2026" },
+            { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "~",
+          "text": "Pennsylvania voters split 43% to 44% on whether he should run for president (Inquirer/NYT/Siena, September 2026), though 64% of Democrats want him to.",
+          "sources": [
+            { "url": "https://www.inquirer.com/politics/election/josh-shapiro-2028-campaign-pennsylvania-voter-poll-20260927.html", "title": "Philadelphia Inquirer: Pennsylvania voters are split on whether they want Shapiro to run for president" }
+          ]
+        }
+      ]
+    }
   },
   "photo": {
     "file": "josh-shapiro.jpg",
@@ -130,6 +175,6 @@
     }
   ],
   "affiliations": [],
-  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL.",
-  "last_researched": "2026-11-07"
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04"
 }

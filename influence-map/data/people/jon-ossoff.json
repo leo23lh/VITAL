@@ -16,13 +16,59 @@
   ],
   "race_2028": {
     "role": "contender",
-    "basis": "After his 2026 re-election, prediction markets made him a favorite for the Democratic nomination (Polymarket about 24%) and a national polling average put him fifth at 10.8%; he has said repeatedly that he is not running in 2028 and will serve his full term.",
+    "basis": "Favorite for the Democratic nomination in prediction markets and first in Emerson's November 2026 poll after winning re-election in Georgia, but has said repeatedly that he has \"zero interest\" in running in 2028 and pledged to serve his full Senate term.",
     "sources": [
       { "url": "https://www.yahoo.com/news/politics/articles/2028-presidential-contenders-democrats-republicans-212030114.html", "title": "2028 presidential contenders after the midterm election results — Yahoo News" },
       { "url": "https://dnyuz.com/2026/11/04/meet-the-democratic-rising-stars-who-could-shape-2028/", "title": "Meet the Democratic rising stars who could shape 2028 — Time, via DNyuz" },
       { "url": "https://www2.thedailybeast.com/jon-ossoff-emerges-as-new-2028-presidential-favorite", "title": "Rising star Dem emerges as 2028 presidential favorite — Daily Beast" },
-      { "url": "https://www.opb.org/article/2026/11/03/georgia-sen-jon-ossoff-wins-reelection-defeating-rep-mike-collins-to-hold-a-key-democratic-seat/", "title": "Georgia Sen. Jon Ossoff wins reelection, defeating Rep. Mike Collins — AP via OPB" }
-    ]
+      { "url": "https://www.opb.org/article/2026/11/03/georgia-sen-jon-ossoff-wins-reelection-defeating-rep-mike-collins-to-hold-a-key-democratic-seat/", "title": "Georgia Sen. Jon Ossoff wins reelection, defeating Rep. Mike Collins — AP via OPB" },
+      { "url": "https://www.newsweek.com/jon-ossoff-president-website-2028-chances-12725602", "title": "Newsweek: New \"Jon Ossoff for president\" website launches as his 2028 chances surge" },
+      { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" },
+      { "url": "https://www.nbcnews.com/politics/2026-election/heated-georgia-senate-debate-jon-ossoff-says-wont-run-president-2028-rcna603300", "title": "NBC News: In Georgia Senate debate, Jon Ossoff says he won't run for president in 2028" }
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "says-not-running",
+      "tier": "top",
+      "factors": [
+        {
+          "kind": "markets",
+          "sign": "+",
+          "text": "Favorite for the nomination on Kalshi (27%) and Polymarket (26%) in late November 2026, up more than 11 points since Election Day.",
+          "sources": [
+            { "url": "https://www.newsweek.com/jon-ossoff-president-website-2028-chances-12725602", "title": "Newsweek: New \"Jon Ossoff for president\" website launches as his 2028 chances surge" }
+          ]
+        },
+        {
+          "kind": "polls",
+          "sign": "+",
+          "text": "First at 17% in Emerson's Nov 14–16, 2026 poll, one point ahead of Harris, and first among open-ended answers.",
+          "sources": [
+            { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" },
+            { "url": "https://thehill.com/homenews/campaign/6228848-rubio-ossoff-presidential-poll/", "title": "The Hill: Marco Rubio leads, Jon Ossoff rises in 2028 polling" }
+          ]
+        },
+        {
+          "kind": "record",
+          "sign": "+",
+          "text": "Won re-election in Georgia, a state Trump carried, in November 2026.",
+          "sources": [
+            { "url": "https://www.newsweek.com/what-jon-ossoff-has-said-about-2028-as-he-beats-out-kamala-harris-in-poll-12759427", "title": "Newsweek: What Jon Ossoff has said about 2028 as he beats out Kamala Harris in poll" },
+            { "url": "https://www.opb.org/article/2026/11/03/georgia-sen-jon-ossoff-wins-reelection-defeating-rep-mike-collins-to-hold-a-key-democratic-seat/", "title": "OPB: Georgia Sen. Jon Ossoff wins reelection, defeating Rep. Mike Collins" }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "-",
+          "text": "Has \"zero interest in running for president in 2028\" and promised in a debate to serve the full six-year term; more than a third of Democrats could not rate him in a Reuters/Ipsos survey.",
+          "sources": [
+            { "url": "https://www.nbcnews.com/politics/2026-election/heated-georgia-senate-debate-jon-ossoff-says-wont-run-president-2028-rcna603300", "title": "NBC News: In Georgia Senate debate, Jon Ossoff says he won't run for president in 2028" },
+            { "url": "https://thehill.com/homenews/campaign/6146926-ossoff-senate-2028-president-bid-speculation/", "title": "The Hill: Jon Ossoff commits to full Senate term amid 2028 speculation" },
+            { "url": "https://www.newsweek.com/jon-ossoff-president-website-2028-chances-12725602", "title": "Newsweek: New \"Jon Ossoff for president\" website launches as his 2028 chances surge" }
+          ]
+        }
+      ]
+    }
   },
   "photo": {
     "file": "jon-ossoff.jpg",
@@ -151,8 +197,8 @@
       ]
     }
   ],
-  "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL.",
-  "last_researched": "2026-11-08",
+  "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04",
   "office": {
     "title": "Senator (D-GA)",
     "unit": "senate",

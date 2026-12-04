@@ -23,7 +23,57 @@
       { "url": "https://www.axios.com/2026/08/28/aoc-staff-changes-2028-decision", "title": "Axios: AOC shakes up team ahead of 2028 decision" },
       { "url": "https://www.cnn.com/2026/06/11/politics/alexandria-ocasio-cortez-2028-strategy", "title": "CNN: Inside Alexandria Ocasio-Cortez's strategy ahead of a potential 2028 campaign" },
       { "url": "https://www.newsweek.com/aoc-surges-lead-2028-primary-first-time-poll-11941529", "title": "Newsweek: AOC surges to lead in 2028 primary" }
-    ]
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "top",
+      "factors": [
+        {
+          "kind": "polls",
+          "sign": "+",
+          "text": "Third at 15% in Emerson's Nov 14–16, 2026 poll and second (12%) when voters named a choice unprompted.",
+          "sources": [
+            { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" },
+            { "url": "https://thehill.com/homenews/campaign/6228848-rubio-ossoff-presidential-poll/", "title": "The Hill: Marco Rubio leads, Jon Ossoff rises in 2028 polling" }
+          ]
+        },
+        {
+          "kind": "markets",
+          "sign": "+",
+          "text": "Second on Kalshi at about 14% in late November 2026, behind Ossoff.",
+          "sources": [
+            { "url": "https://www.newsweek.com/jon-ossoff-president-website-2028-chances-12725602", "title": "Newsweek: New \"Jon Ossoff for president\" website launches as his 2028 chances surge" }
+          ]
+        },
+        {
+          "kind": "money",
+          "sign": "+",
+          "text": "A national small-dollar machine: she paid her digital firm more than $6 million over two years and in 2026 gave $450,000 to Senate candidates plus $1 million to Abdul El-Sayed.",
+          "sources": [
+            { "url": "https://www.axios.com/2026/11/12/aoc-political-team-changes-2028", "title": "Axios: AOC shakes up team again as 2028 decision looms" },
+            { "url": "https://www.axios.com/2026/10/30/aoc-money-senate-campaigns", "title": "Axios: AOC gives $450K boost to Senate candidates" }
+          ]
+        },
+        {
+          "kind": "coalition",
+          "sign": "+",
+          "text": "Two draft groups (Ready for AOC and Run AOC) formed in November 2026 to push a presidential run; Bernie Sanders and Zohran Mamdani are in her camp.",
+          "sources": [
+            { "url": "https://thehill.com/homenews/campaign/6254524-run-aoc-pac-ocasio-cortez-launched/", "title": "The Hill: Ocasio-Cortez targeted by second group pushing 2028 presidential run" }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "~",
+          "text": "Still weighing a Senate challenge to Chuck Schumer instead; she says she will decide after the midterms based on \"where can I do the most good\".",
+          "sources": [
+            { "url": "https://www.axios.com/2026/08/09/aoc-2028-president-schumer-senate", "title": "Axios: AOC leaves open 2028 presidential run or Senate challenge to Chuck Schumer" },
+            { "url": "https://www.axios.com/2026/11/12/aoc-political-team-changes-2028", "title": "Axios: AOC shakes up team again as 2028 decision looms" }
+          ]
+        }
+      ]
+    }
   },
   "photo": {
     "file": "alexandria-ocasio-cortez.jpg",
@@ -187,8 +237,8 @@
     }
   ],
   "affiliations": [],
-  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL.",
-  "last_researched": "2026-11-07",
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04",
   "office": {
     "title": "Representative (D-NY)",
     "unit": "house",

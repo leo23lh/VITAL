@@ -17,11 +17,46 @@
   ],
   "race_2028": {
     "role": "contender",
-    "basis": "Has declined to rule out a 2028 presidential run (\"I can't rule anything out,\" Meet the Press, August 2025); reporting expects a decision during 2027.",
+    "basis": "Won a third term as Illinois governor in November 2026 (about 60%) and does not rule out a 2028 run; allies launched a \"Draft JB\" group, and NBC reports he has reached out to national fundraisers.",
     "sources": [
       { "url": "https://m.washingtontimes.com/news/2025/aug/10/illinois-gov-jb-pritzker-wont-rule-2028-democratic-presidential-run/", "title": "Illinois Gov. JB Pritzker won't rule out 2028 Democratic presidential run — The Washington Times" },
-      { "url": "https://www.cbsnews.com/chicago/news/2028-presidential-run-illinois-gov-jb-pritzker-comments/", "title": "Pritzker comments on a 2028 presidential run — CBS Chicago" }
-    ]
+      { "url": "https://www.cbsnews.com/chicago/news/2028-presidential-run-illinois-gov-jb-pritzker-comments/", "title": "Pritzker comments on a 2028 presidential run — CBS Chicago" },
+      { "url": "https://thehill.com/homenews/campaign/6252100-new-group-pushes-pritzker-presidential-race/", "title": "The Hill: New group urges Illinois Governor JB Pritzker to enter 2028 presidential race" },
+      { "url": "https://www.nbcnews.com/politics/2028-election/billionaire-illinois-gov-jb-pritzker-not-fully-self-finance-2028-run-rcna343122", "title": "NBC News: Billionaire JB Pritzker explores something new in a 2028 run: raising money" }
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "second",
+      "factors": [
+        {
+          "kind": "money",
+          "sign": "+",
+          "text": "A billionaire (about $4.3 billion per Forbes) who spent $171 million of his own money in 2018 and $140 million in 2022; reportedly would not fully self-fund a presidential run and has sounded out national fundraisers.",
+          "sources": [
+            { "url": "https://www.nbcnews.com/politics/2028-election/billionaire-illinois-gov-jb-pritzker-not-fully-self-finance-2028-run-rcna343122", "title": "NBC News: Billionaire JB Pritzker explores something new in a 2028 run: raising money" }
+          ]
+        },
+        {
+          "kind": "record",
+          "sign": "+",
+          "text": "Re-elected to a third term in November 2026 with about 60% to 37%; a power broker in Illinois politics.",
+          "sources": [
+            { "url": "https://thehill.com/homenews/campaign/6252100-new-group-pushes-pritzker-presidential-race/", "title": "The Hill: New group urges Illinois Governor JB Pritzker to enter 2028 presidential race" },
+            { "url": "https://www.nbcnews.com/politics/2028-election/illinois-results-solidify-jb-pritzkers-powerhouse-role-set-white-house-rcna263890", "title": "NBC News: Illinois results solidify JB Pritzker's 'powerhouse' role — and set up a White House run" }
+          ]
+        },
+        {
+          "kind": "polls",
+          "sign": "-",
+          "text": "3% among Democrats in Emerson's November 2026 poll.",
+          "sources": [
+            { "url": "https://thehill.com/homenews/campaign/6252100-new-group-pushes-pritzker-presidential-race/", "title": "The Hill: New group urges Illinois Governor JB Pritzker to enter 2028 presidential race" },
+            { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" }
+          ]
+        }
+      ]
+    }
   },
   "photo": {
     "file": "jb-pritzker.jpg",
@@ -163,7 +198,7 @@
       ]
     }
   ],
-  "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. Reports differ on how much Griffin spent against the 2020 tax amendment. Wikipedia reports Pritzker's November 2026 re-election; no news page confirming the result was found by search.",
+  "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. Reports differ on how much Griffin spent against the 2020 tax amendment. Wikipedia reports Pritzker's November 2026 re-election; no news page confirming the result was found by search. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
   "source_conflicts": [
     {
       "topic": "Griffin's spending against the 2020 graduated income tax",
@@ -174,5 +209,5 @@
       ]
     }
   ],
-  "last_researched": "2026-11-19"
+  "last_researched": "2026-12-04"
 }

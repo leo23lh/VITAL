@@ -1,7 +1,7 @@
 // Details panel for one person or organization: overview, ties, money and record tabs.
 import { useMemo, useState } from 'react';
 import { bond, familyOf, leanAt, linkEndId, matchesQuery, type WorkplaceIndex, pairKey, roleOfOther, yearRange, type GraphLink, type GraphNode } from '../../lib/graph';
-import { EDGE_FAMILY_BY_ID, GROUPS, ORG_KIND_LABEL, RECIPIENT_KIND_LABEL, SECTOR_BY_ID, formatUsd, leanLabel, orgSideColor, sourceUrl, type Affiliation, type Giving, type GivingSide, type OrgFinance } from '../../lib/schema';
+import { EDGE_FAMILY_BY_ID, GROUPS, ORG_KIND_LABEL, RECIPIENT_KIND_LABEL, SECTOR_BY_ID, STRENGTH_KIND_LABEL, STRENGTH_STATUS_LABEL, STRENGTH_TIER_LABEL, formatUsd, leanLabel, orgSideColor, sourceUrl, type Affiliation, type Giving, type GivingSide, type OrgFinance } from '../../lib/schema';
 import type { Selection } from '../../lib/view';
 import { Confidence, CopyCommand, ShareButton, SourceList, dedupeSources, otherEnd, uniqueDescriptions } from './parts';
 import { IS_WEB } from '../../lib/platform';
@@ -229,6 +229,26 @@ export function NodePanel({
             <span className="muted"> · {p.race_2028.basis}</span>
           </p>
           <SourceList sources={p.race_2028.sources} compact />
+          {p.race_2028.strength && (
+            <div className="strength">
+              <p>
+                <span className={`strength-tier tier-${p.race_2028.strength.tier}`}>{STRENGTH_TIER_LABEL[p.race_2028.strength.tier]}</span>{' '}
+                <span className="muted">
+                  {STRENGTH_STATUS_LABEL[p.race_2028.strength.status]} · checked {p.race_2028.strength.as_of}
+                </span>
+              </p>
+              <ul className="strength-factors">
+                {p.race_2028.strength.factors.map((f, i) => (
+                  <li key={i} className={`strength-factor sign-${f.sign === '+' ? 'plus' : f.sign === '-' ? 'minus' : 'mixed'}`}>
+                    <span className="strength-sign" aria-hidden>
+                      {f.sign === '~' ? '±' : f.sign === '-' ? '−' : '+'}
+                    </span>{' '}
+                    <strong>{STRENGTH_KIND_LABEL[f.kind]}:</strong> {f.text} <SourceList sources={f.sources} compact />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </section>
       )}
 

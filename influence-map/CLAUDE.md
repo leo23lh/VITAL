@@ -284,6 +284,31 @@ People in the 2028 presidential race carry a `race_2028` field and the
 - **Views:** besides the "2028 race" group, Views lists one "2028 camps" entry
   per contender (built from `race_2028`, no extra tagging), which puts the
   contender and their camp in the middle.
+- **Strength** (contenders only, optional): how strong a candidate they are,
+  from reporting. Every factor needs its own source; the tier is a judgment
+  that must follow from the factors, never from the map's own scores.
+
+  ```json
+  "strength": { "as_of": "2026-12-04", "status": "considering", "tier": "top",
+    "factors": [
+      { "kind": "polls", "sign": "+", "text": "Second in the RealClearPolitics average (21%).", "sources": [{ "url": "https://…" }] },
+      { "kind": "liability", "sign": "-", "text": "…", "sources": [{ "url": "https://…" }] } ] }
+  ```
+
+  - `status`: `declared`, `exploring` (committee or formal steps), `considering`
+    (says it's possible), `says-not-running` (still polled or drafted), `out`.
+  - `tier`: `front-runner` (clear poll and market lead in their party), `top`
+    (consistently in the top three or four of polls or markets), `second`
+    (low single digits but a real base, money or office), `long-shot`.
+  - `kind`: `polls`, `markets` (prediction markets), `money` (PACs, cash, donor
+    network), `coalition` (who their base is), `general` (favorability and
+    head-to-heads), `record` (office and results), `liability` (scandals,
+    controversies, weaknesses). `sign`: `+` helps, `-` hurts, `~` cuts both ways.
+  - Polls and markets move: set `as_of` to the day you checked and give the
+    poll's date in the text. Allegations stay allegations; a political attack
+    is reported as an attack, not as a weakness proved.
+  - The panel shows the tier, status and factors; the 2028 backing board shows
+    the tier beside each contender.
 - Update these as candidates declare or drop out (`/refresh-person`).
 
 The viewer also has three views that need no tagging: **Follow the money**

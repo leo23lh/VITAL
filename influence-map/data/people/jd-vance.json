@@ -54,7 +54,7 @@
   ],
   "race_2028": {
     "role": "contender",
-    "basis": "Front-runner for the 2028 Republican nomination: led the October 2026 NYT-Siena poll with 33% to Rubio's 23%; as RNC finance chair he courts the party's top donors.",
+    "basis": "Still the favorite for the 2028 Republican nomination in prediction markets and most polls, though his lead narrowed after the November 2026 midterms; says he will decide in 2027. As RNC finance chair he courts the party's top donors.",
     "sources": [
       {
         "url": "https://www.denvergazette.com/2026/10/27/vance-leads-rubio-by-double-digits-in-early-2028-republican-poll/",
@@ -63,8 +63,113 @@
       {
         "url": "https://thedispatch.com/article/vance-rnc-finance-chair/",
         "title": "The Dispatch: J.D. Vance secures an inside lane to 2028"
+      },
+      {
+        "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/",
+        "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)"
+      },
+      {
+        "url": "https://www.axios.com/2026/11/27/vance-rubio-trump-downside-2028",
+        "title": "Axios: Vance and Rubio learn the price of loyalty to Trump"
       }
-    ]
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "considering",
+      "tier": "front-runner",
+      "factors": [
+        {
+          "kind": "polls",
+          "sign": "~",
+          "text": "Led the NYT/Siena poll (Oct 12–19, 2026) with 33% to Rubio's 23%, but trailed Rubio for the first time in Emerson's tracking (Nov 14–16: 24% to 44% from a list, 20% to 36% open-ended), down from 52% to 20% in February.",
+          "sources": [
+            {
+              "url": "https://www.denvergazette.com/2026/10/27/vance-leads-rubio-by-double-digits-in-early-2028-republican-poll/",
+              "title": "Denver Gazette: Vance leads Rubio by double digits in early 2028 Republican poll"
+            },
+            {
+              "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/",
+              "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)"
+            },
+            {
+              "url": "https://thehill.com/homenews/campaign/6228848-rubio-ossoff-presidential-poll/",
+              "title": "The Hill: Marco Rubio leads, Jon Ossoff rises in 2028 polling"
+            }
+          ]
+        },
+        {
+          "kind": "markets",
+          "sign": "+",
+          "text": "Favorite on Polymarket at 31–32% in the days after the midterms, ahead of Rubio (18%) and DeSantis (16%), but down from 56% when the market opened in July 2025.",
+          "sources": [
+            {
+              "url": "https://www.newsweek.com/nikki-haley-rules-out-2028-bid-as-maga-succession-race-takes-shape-12702049",
+              "title": "Newsweek: Nikki Haley takes herself out of 2028 race — where DeSantis, Rubio, Vance stand"
+            },
+            {
+              "url": "https://www.newsweek.com/college-republicans-snub-vance-and-rubio-for-surprise-2028-pick-12712777",
+              "title": "Newsweek: College Republicans snub Vance and Rubio for surprise 2028 pick"
+            }
+          ]
+        },
+        {
+          "kind": "money",
+          "sign": "+",
+          "text": "First sitting vice president to chair RNC finance (since March 2025); donors are told giving to the party is the way to register interest in his 2028 run. Paul Singer gave the RNC the $443,000 maximum at his request, Sergey Brin attended a fundraiser for him and Joe Lonsdale hosted one.",
+          "sources": [
+            {
+              "url": "https://www.forbes.com/sites/alisondurkee/2026/04/16/here-are-the-billionaires-cozying-up-to-jd-vance/",
+              "title": "Forbes: J.D. Vance is raking in money from these billionaires"
+            },
+            {
+              "url": "https://thedispatch.com/article/vance-rnc-finance-chair/",
+              "title": "The Dispatch: J.D. Vance secures an inside lane to 2028"
+            }
+          ]
+        },
+        {
+          "kind": "coalition",
+          "sign": "+",
+          "text": "Backed by the tech right (Thiel, Sacks, Lonsdale) and, per Forbes, Musk, who predicted a \"great 12-year span\" of Trump and then two Vance terms; Trump reportedly told donors \"we need to elect JD\".",
+          "sources": [
+            {
+              "url": "https://www.forbes.com/sites/saradorn/2026/06/19/rubio-vs-vance-who-would-billionaires-support-in-2028/",
+              "title": "Forbes: Rubio vs. Vance 2028 battle — who will billionaires support?"
+            },
+            {
+              "url": "https://www.foxnews.com/politics/trump-told-donors-we-need-elect-jd-source-confirms-weighs-vance-rubio-2028",
+              "title": "Fox News: Trump told donors 'we need to elect JD,' source confirms"
+            }
+          ]
+        },
+        {
+          "kind": "general",
+          "sign": "-",
+          "text": "Runs weaker than Rubio against Democrats: in Emerson's August 2026 poll Harris led Vance by 4 points but trailed Rubio by 5.",
+          "sources": [
+            {
+              "url": "https://emersoncollegepolling.com/august-2026-national-poll/",
+              "title": "Emerson Polling: August 2026 national poll — Rubio outperforms Vance on 2028 ballot tests"
+            }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "-",
+          "text": "Publicly blamed the Iran war for the November 2026 midterm losses; in a 60 Minutes interview afterward Trump named only Rubio as a possible successor and would not commit to endorsing anyone.",
+          "sources": [
+            {
+              "url": "https://www.axios.com/2026/11/04/jd-vance-iran-war-trump-election",
+              "title": "Axios: Trump's VP says the Iran war cost them the midterms"
+            },
+            {
+              "url": "https://www.newsweek.com/trump-asked-who-should-succeed-him-what-he-said-12685327",
+              "title": "Newsweek: Trump asked who should succeed him — here’s what he said"
+            }
+          ]
+        }
+      ]
+    }
   },
   "current_role": "50th Vice President of the United States (since January 20, 2025)",
   "summary": "JD Vance, a Marine veteran and Yale Law graduate, became known for his 2016 memoir Hillbilly Elegy, worked for Peter Thiel's Mithril Capital, and won Ohio's Senate seat in 2022 with $15 million in super PAC backing from Thiel. Trump chose him as his 2024 running mate; he took office as vice president in January 2025. Rubio has said he would back Vance for the 2028 nomination, though the Republicans' November 2026 midterm losses raised doubts about his standing.",
@@ -1495,11 +1600,29 @@
           "title": "JD Vance has a message for Silicon Valley: The Trump administration is 'working with you' — Fortune"
         }
       ]
+    },
+    {
+      "name": "Paul Singer",
+      "slug": "paul-singer",
+      "relationship_type": "ally",
+      "description": "Longtime Rubio backer who, at Vance's request as RNC finance chair, gave the RNC the $443,000 maximum in 2025; the two speak regularly (NYT via Forbes).",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.forbes.com/sites/alisondurkee/2026/04/16/here-are-the-billionaires-cozying-up-to-jd-vance/",
+          "title": "Forbes: J.D. Vance is raking in money from these billionaires"
+        },
+        {
+          "url": "https://www.forbes.com/sites/saradorn/2026/06/19/rubio-vs-vance-who-would-billionaires-support-in-2028/",
+          "title": "Forbes: Rubio vs. Vance 2028 battle — who will billionaires support?"
+        }
+      ]
     }
   ],
   "source_conflicts": [],
-  "notes": "Researched in a sandbox that could run web searches but not open pages; facts were checked against search results tied to each cited URL. Records for Thiel, Trump and Sacks mirror the records already in their files. Political lean added 2026-11-07; its sources were confirmed through web search results rather than by opening every page.",
-  "last_researched": "2026-11-07",
+  "notes": "Researched in a sandbox that could run web searches but not open pages; facts were checked against search results tied to each cited URL. Records for Thiel, Trump and Sacks mirror the records already in their files. Political lean added 2026-11-07; its sources were confirmed through web search results rather than by opening every page. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04",
   "office": {
     "title": "Vice President",
     "unit": "white-house",

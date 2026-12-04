@@ -29,6 +29,9 @@ import {
   RECIPIENT_KINDS,
   RELATIONSHIP_TYPES,
   SECTORS,
+  STRENGTH_KINDS,
+  STRENGTH_STATUSES,
+  STRENGTH_TIERS,
   formatUsd,
   type Org,
   type OrgFile,
@@ -195,6 +198,9 @@ describe('validatePeople', () => {
     expect(validator.ASK_OUTCOMES).toEqual([...ASK_OUTCOMES]);
     expect(validator.ORG_RELATIONSHIP_TYPES).toEqual([...ORG_RELATIONSHIP_TYPES]);
     expect(validator.OFFICE_UNITS).toEqual(OFFICE_UNITS.map((u) => u.id));
+    expect(validator.STRENGTH_TIERS).toEqual([...STRENGTH_TIERS]);
+    expect(validator.STRENGTH_STATUSES).toEqual([...STRENGTH_STATUSES]);
+    expect(validator.STRENGTH_KINDS).toEqual([...STRENGTH_KINDS]);
   });
 
   it("allows a family link only to the owner's self-added file", () => {

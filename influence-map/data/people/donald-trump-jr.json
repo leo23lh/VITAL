@@ -22,7 +22,31 @@
     "sources": [
       { "url": "https://www.pollcheck.co.uk/us/primaries/republican/", "title": "PollCheck: 2028 Republican primary polls, national average" },
       { "url": "https://www.washingtonexaminer.com/?p=4502540", "title": "Washington Examiner: The road to the 2028 GOP nomination" }
-    ]
+    ],
+    "strength": {
+      "as_of": "2026-12-04",
+      "status": "says-not-running",
+      "tier": "second",
+      "factors": [
+        {
+          "kind": "polls",
+          "sign": "~",
+          "text": "6% from a list in Emerson's Nov 14–16, 2026 poll and fourth in a Reuters/Ipsos poll (Nov 6–9) where 38% of Republicans rated him a poor candidate; his best result was 24% in Harvard CAPS/Harris in late September.",
+          "sources": [
+            { "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/", "title": "Emerson Polling: Rubio leads 2028 GOP nomination contest, Ossoff rises among Democrats (Nov 14–16, 2026)" },
+            { "url": "https://thehill.com/homenews/campaign/6219167-rubio-vance-buttigieg-ossoff-2028-poll/", "title": "The Hill: Vance, Rubio top 2028 list for Republicans, Ossoff and Buttigieg get nod in polling of Democrats" }
+          ]
+        },
+        {
+          "kind": "liability",
+          "sign": "-",
+          "text": "Says he has \"ZERO interest\" in running in 2028, though he will not rule it out entirely.",
+          "sources": [
+            { "url": "https://thehill.com/homenews/campaign/6219167-rubio-vance-buttigieg-ossoff-2028-poll/", "title": "The Hill: Vance, Rubio top 2028 list for Republicans, Ossoff and Buttigieg get nod in polling of Democrats" }
+          ]
+        }
+      ]
+    }
   },
   "photo": {
     "file": "donald-trump-jr.jpg",
@@ -426,6 +450,6 @@
     }
   ],
   "affiliations": [],
-  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL.",
-  "last_researched": "2026-11-07"
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",
+  "last_researched": "2026-12-04"
 }

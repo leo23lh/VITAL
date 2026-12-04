@@ -3045,3 +3045,26 @@ a.source-chip:hover {
     padding: 3px 7px;
   }
 }
+
+/* 2028 strength: tier chip and sourced factors */
+.strength { margin-top: 8px; }
+.strength-tier {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 1px 6px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  color: var(--fg-dim);
+}
+.strength-tier.tier-front-runner { background: var(--signal); border-color: var(--signal); color: var(--on-signal); }
+.strength-tier.tier-top { border-color: var(--signal); color: var(--signal); }
+.strength-factors { list-style: none; margin: 6px 0 0; padding: 0; }
+.strength-factor { padding: 4px 0; border-top: 1px solid var(--line); }
+.strength-factor .sources.compact { display: inline; }
+.strength-sign { font-family: var(--mono); display: inline-block; width: 1em; }
+.strength-factor.sign-plus .strength-sign { color: var(--signal); }
+.strength-factor.sign-minus .strength-sign { color: var(--alert); }
+.strength-factor.sign-mixed .strength-sign { color: var(--fg-dim); }
