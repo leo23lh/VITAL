@@ -213,6 +213,18 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00495028&two_year_transaction_period=2026", "title": "FEC receipts: KHOSLA, VINOD to HMP" }
       ]
+    },
+    {
+      "name": "Jeff Horing",
+      "slug": "jeff-horing",
+      "relationship_type": "donor",
+      "description": "FEC filings show $10,000 from Jeff Horing to House Majority PAC in the 2018 cycle.",
+      "start_year": 2018,
+      "end_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HORING%2C+JEFF&committee_id=C00495028&two_year_transaction_period=2018", "title": "FEC receipts: HORING, JEFF to House Majority PAC" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files plus campaign-finance reporting (Public Citizen, Issue One, FEC-based news coverage). Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

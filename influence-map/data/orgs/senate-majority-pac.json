@@ -298,6 +298,18 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00484642&two_year_transaction_period=2026", "title": "FEC receipts: KHOSLA, VINOD to SMP" }
       ]
+    },
+    {
+      "name": "Jeff Horing",
+      "slug": "jeff-horing",
+      "relationship_type": "donor",
+      "description": "FEC filings show $250,000 from Jeff Horing to SMP in the 2026 cycle.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HORING%2C+JEFF&committee_id=C00484642&two_year_transaction_period=2026", "title": "FEC receipts: HORING, JEFF to SMP" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files plus campaign-finance reporting (Public Citizen, Issue One, FEC-based news coverage). Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

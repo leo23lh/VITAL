@@ -78,7 +78,8 @@
       "confidence": 0.95,
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
-        { "url": "https://stripe.com/newsroom/information", "title": "Stripe Newsroom &#124; Information and assets" }
+        { "url": "https://stripe.com/newsroom/information", "title": "Stripe Newsroom &#124; Information and assets" },
+        { "url": "https://en.wikipedia.org/wiki/Patrick_Collison", "title": "Patrick Collison — Wikipedia" }
       ]
     },
     {
@@ -90,7 +91,8 @@
       "confidence": 0.95,
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
-        { "url": "https://stripe.com/newsroom/information", "title": "Stripe Newsroom &#124; Information and assets" }
+        { "url": "https://stripe.com/newsroom/information", "title": "Stripe Newsroom &#124; Information and assets" },
+        { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" }
       ]
     },
     {
@@ -127,6 +129,19 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
         { "url": "https://www.thetimes.com/business-money/technology/article/stripe-was-smart-spot-for-irish-tycoon-liam-casey-xc5tg6zmk", "title": "Stripe was smart spot for Irish tycoon Liam Casey — The Times" }
+      ]
+    },
+    {
+      "name": "Daniela Amodei",
+      "slug": "daniela-amodei",
+      "relationship_type": "employee",
+      "description": "An early employee (2013–2018) before OpenAI and Anthropic.",
+      "start_year": 2013,
+      "end_year": 2018,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://www.businessinsider.com/anthropic-cofounder-daniela-amodei-trust-safety-generative-artificial-intelligence-2023-4", "title": "How Anthropic cofounder Daniela Amodei plans to turn trust and safety into a feature, not a bug — Business Insider" }
       ]
     }
   ],
