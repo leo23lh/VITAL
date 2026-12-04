@@ -1,0 +1,136 @@
+{
+  "name": "Anthropic",
+  "aliases": ["Anthropic PBC"],
+  "kind": "company",
+  "founded": 2021,
+  "groups": ["ai-race"],
+  "summary": "An AI company founded in 2021 by Dario Amodei, Daniela Amodei and other former OpenAI staff; it makes the Claude models. Its backers include Lightspeed, which led its March 2025 round, and General Catalyst, Sequoia, Founders Fund, Dragoneer and Insight among many others. In early 2026 the Trump administration ordered agencies to stop using its products after a dispute with the Pentagon; it filed for an IPO in October 2026.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Anthropic", "title": "Anthropic — Wikipedia" },
+    { "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation", "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation — Anthropic" }
+  ],
+  "connections": [
+    {
+      "name": "Sequoia Capital",
+      "slug": "sequoia-capital",
+      "relationship_type": "donor",
+      "description": "Raised from Sequoia in 2026, which helped lead its $65 billion May round.",
+      "start_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation", "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation — Anthropic" },
+        { "url": "https://news.crunchbase.com/ai/anthropic-raises-30b-second-largest-deal-all-time/", "title": "Anthropic raises $30B in second-largest deal of all time — Crunchbase News" }
+      ]
+    },
+    {
+      "name": "Insight Partners",
+      "slug": "insight-partners",
+      "relationship_type": "donor",
+      "description": "Counts Insight Partners among its investors.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Insight_Partners", "title": "Insight Partners — Wikipedia" },
+        { "url": "https://insightpartners.com/sectors/cybersecurity/", "title": "Insight Partners" }
+      ]
+    },
+    {
+      "name": "Lightspeed Venture Partners",
+      "slug": "lightspeed-venture-partners",
+      "relationship_type": "donor",
+      "description": "Raised $3.5 billion in March 2025 in a round led by Lightspeed, which co-led its next round too.",
+      "start_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation", "title": "Anthropic raises Series E at $61.5B post-money valuation — Anthropic" },
+        { "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation", "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation — Anthropic" }
+      ]
+    },
+    {
+      "name": "General Catalyst",
+      "slug": "general-catalyst",
+      "relationship_type": "donor",
+      "description": "Counts General Catalyst among its investors.",
+      "start_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation", "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation — Anthropic" },
+        { "url": "https://www.forbes.com/profile/hemant-taneja/", "title": "Hemant Taneja — Forbes" }
+      ]
+    },
+    {
+      "name": "Dragoneer Investment Group",
+      "slug": "dragoneer-investment-group",
+      "relationship_type": "donor",
+      "description": "Raised from Dragoneer, a co-lead of its February 2026 round and a lead of its May 2026 round.",
+      "start_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation", "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation — Anthropic" },
+        { "url": "https://the-decoder.com/anthropic-raises-30-billion-pushing-valuation-to-380-billion/", "title": "Anthropic raises $30 billion, pushing valuation to $380 billion — The Decoder" }
+      ]
+    },
+    {
+      "name": "Founders Fund",
+      "slug": "founders-fund",
+      "relationship_type": "donor",
+      "description": "Raised from Founders Fund, a co-lead of its February 2026 round.",
+      "start_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation", "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation — Anthropic" },
+        { "url": "https://the-decoder.com/anthropic-raises-30-billion-pushing-valuation-to-380-billion/", "title": "Anthropic raises $30 billion, pushing valuation to $380 billion — The Decoder" }
+      ]
+    },
+    {
+      "name": "Dario Amodei",
+      "slug": "dario-amodei",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (2021) and chief executive.",
+      "start_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Anthropic", "title": "Anthropic — Wikipedia" },
+        { "url": "https://time.com/collection/time100-ai/6309047/daniela-and-dario-amodei/", "title": "TIME100 AI 2023: Dario and Daniela Amodei — Time" }
+      ]
+    },
+    {
+      "name": "Daniela Amodei",
+      "slug": "daniela-amodei",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (2021) and president.",
+      "start_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Anthropic", "title": "Anthropic — Wikipedia" },
+        { "url": "https://time.com/collection/time100-ai/6309047/daniela-and-dario-amodei/", "title": "TIME100 AI 2023: Dario and Daniela Amodei — Time" }
+      ]
+    },
+    {
+      "name": "Dustin Moskovitz",
+      "slug": "dustin-moskovitz",
+      "relationship_type": "donor",
+      "description": "Invested in its first major round in 2021.",
+      "start_year": 2021,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.cnbc.com/2023/06/24/asanas-dustin-moskovitz-is-bullish-on-ai-but-concerned-about-risks.html", "title": "Asana's Dustin Moskovitz is bullish on AI but concerned about risks — CNBC" }
+      ]
+    },
+    {
+      "name": "Pete Hegseth",
+      "slug": "pete-hegseth",
+      "relationship_type": "enemy",
+      "description": "As defense secretary, designated Anthropic a supply-chain risk in February–March 2026; Anthropic sued.",
+      "start_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.npr.org/2026/03/06/g-s1-112713/pentagon-labels-ai-company-anthropic-a-supply-chain-risk", "title": "Pentagon labels AI company Anthropic a supply chain risk — NPR" },
+        { "url": "https://www.npr.org/2026/03/09/nx-s1-5742548/anthropic-pentagon-lawsuit-amodai-hegseth", "title": "Anthropic sues the Trump administration over 'supply chain risk' label — NPR" },
+        { "url": "https://www.cnbc.com/2026/03/05/anthropic-ceo-says-no-choice-but-to-challenge-trump-admins-supply-chain-risk-designation-in-court.html", "title": "Anthropic CEO says 'no choice' but to challenge supply chain risk designation in court — CNBC" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,120 @@
+{
+  "name": "General Catalyst",
+  "aliases": ["GC"],
+  "kind": "investment-firm",
+  "founded": 2000,
+  "groups": ["ai-race", "defense-tech"],
+  "summary": "A Cambridge, Massachusetts, venture firm founded in 2000 by Joel Cutler and David Fialkow and run by CEO Hemant Taneja, with former American Express CEO Ken Chenault as chairman. Its portfolio includes Stripe, Airbnb, Anthropic, Anduril and the European defense firm Helsing; it raised $8 billion in 2024, bought the Ohio hospital system Summa Health, and agreed in 2025 with Nelson Peltz's Trian to buy Janus Henderson. Dealroom puts its regulatory assets at about $45.5 billion.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/General_Catalyst", "title": "General Catalyst — Wikipedia" },
+    { "url": "https://dealroom.net/blog/top-venture-capital-firms", "title": "Top Venture Capital Firms 2026: 18 Largest by AUM, Exits — Dealroom" }
+  ],
+  "connections": [
+    {
+      "name": "Thrive Capital",
+      "slug": "thrive-capital",
+      "relationship_type": "funded_by",
+      "description": "Seeded Thrive Capital with $5 million in 2010 and anchored its 2011 fund.",
+      "start_year": 2010,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/mattdurot/2022/04/05/thrives-josh-kushner-the-other-brother-becomes-familys-first-billionaire/", "title": "Thrive's Josh Kushner: The Other Brother Becomes Family's First Billionaire — Forbes" }
+      ]
+    },
+    {
+      "name": "Hemant Taneja",
+      "slug": "hemant-taneja",
+      "relationship_type": "employee",
+      "description": "Chief executive since 2021.",
+      "start_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/General_Catalyst", "title": "General Catalyst — Wikipedia" },
+        { "url": "https://www.forbes.com/profile/hemant-taneja/", "title": "Hemant Taneja — Forbes" }
+      ]
+    },
+    {
+      "name": "Ken Chenault",
+      "slug": "ken-chenault",
+      "relationship_type": "employee",
+      "description": "Chairman and managing director since 2018.",
+      "start_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.generalcatalyst.com/team/ken-chenault", "title": "Ken Chenault. Chairman & Managing Director. Investment Team." }
+      ]
+    },
+    {
+      "name": "Joel Cutler",
+      "slug": "joel-cutler",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (2000); gave Josh Kushner the first $5 million for Thrive Capital.",
+      "start_year": 2000,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/General_Catalyst", "title": "General Catalyst — Wikipedia" },
+        { "url": "https://www.forbes.com/sites/mattdurot/2022/04/05/thrives-josh-kushner-the-other-brother-becomes-familys-first-billionaire/", "title": "Thrive's Josh Kushner: The Other Brother Becomes Family's First Billionaire — Forbes" }
+      ]
+    },
+    {
+      "name": "Katherine Boyle",
+      "slug": "katherine-boyle",
+      "relationship_type": "employee",
+      "description": "Joined in 2016 and helped fund Anduril before moving to Andreessen Horowitz.",
+      "start_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://a16z.com/katherine-boyle/", "title": "Katherine Boyle — Andreessen Horowitz" }
+      ]
+    },
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "relationship_type": "funded_by",
+      "description": "A Stripe investor; Hemant Taneja led the investment.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/General_Catalyst", "title": "General Catalyst — Wikipedia" },
+        { "url": "https://www.forbes.com/profile/hemant-taneja/", "title": "Hemant Taneja — Forbes" }
+      ]
+    },
+    {
+      "name": "Anduril Industries",
+      "slug": "anduril-industries",
+      "relationship_type": "funded_by",
+      "description": "An Anduril investor; Hemant Taneja led the investment.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/General_Catalyst", "title": "General Catalyst — Wikipedia" },
+        { "url": "https://www.forbes.com/profile/hemant-taneja/", "title": "Hemant Taneja — Forbes" }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "relationship_type": "funded_by",
+      "description": "An Anthropic investor, including in its February 2026 round.",
+      "start_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation", "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation — Anthropic" },
+        { "url": "https://www.forbes.com/profile/hemant-taneja/", "title": "Hemant Taneja — Forbes" }
+      ]
+    },
+    {
+      "name": "Nelson Peltz",
+      "slug": "nelson-peltz",
+      "relationship_type": "ally",
+      "description": "Partnered with Peltz's Trian Partners in December 2025 to buy the asset manager Janus Henderson for about $7.4 billion, raised to about $8 billion in March 2026.",
+      "start_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.reuters.com/legal/transactional/trian-general-catalyst-buy-janus-henderson-74-billion-2025-12-22/", "title": "Trian, General Catalyst to buy Janus Henderson for $7.4 billion — Reuters" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

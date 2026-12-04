@@ -57,6 +57,18 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00492785&two_year_transaction_period=2026", "title": "FEC receipts: ARMSTRONG, BRIAN to Ted Cruz for Senate" }
       ]
+    },
+    {
+      "name": "Coinbase",
+      "slug": "coinbase",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Coinbase in 2012 and runs it.",
+      "start_year": 2012,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Coinbase", "title": "Coinbase — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

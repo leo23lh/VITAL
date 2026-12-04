@@ -201,6 +201,42 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss", "title": "Cameron Winklevoss — Wikipedia" }
       ]
+    },
+    {
+      "name": "Tiger Global Management",
+      "slug": "tiger-global-management",
+      "relationship_type": "donor",
+      "description": "Had Tiger Global as an early investor in Facebook.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2018-04-03/tiger-global-among-top-spotify-holders-with-1-9-billion-stake", "title": "Tiger Global Among Top Spotify Holders With $1.9 Billion Stake — Bloomberg.com" },
+        { "url": "https://www.tigerglobal.com/ourstory", "title": "Our Story — Tiger Global" }
+      ]
+    },
+    {
+      "name": "Accel",
+      "slug": "accel",
+      "relationship_type": "donor",
+      "description": "Took $12.7 million from Accel for 10% of Facebook in 2005.",
+      "start_year": 2005,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.cnbc.com/id/47387334", "title": "Jim Breyer (via Accel Partners) — CNBC" },
+        { "url": "https://money.cnn.com/2012/02/01/technology/facebook_ipo_zuckerberg/", "title": "Zuckerberg's Facebook stake is worth at least $16 billion — CNNMoney" }
+      ]
+    },
+    {
+      "name": "Jim Breyer",
+      "slug": "jim-breyer",
+      "relationship_type": "donor",
+      "description": "Took Facebook's 2005 investment from Accel, led by Jim Breyer.",
+      "start_year": 2005,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.cnbc.com/id/47387334", "title": "Jim Breyer (via Accel Partners) — CNBC" },
+        { "url": "https://money.cnn.com/2012/02/01/technology/facebook_ipo_zuckerberg/", "title": "Zuckerberg's Facebook stake is worth at least $16 billion — CNNMoney" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API. Lean sources were confirmed through web search results rather than opened pages (2026-11-20).",

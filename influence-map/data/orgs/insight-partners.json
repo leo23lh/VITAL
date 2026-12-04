@@ -1,0 +1,88 @@
+{
+  "name": "Insight Partners",
+  "aliases": ["Insight Venture Partners", "Insight Venture Management"],
+  "kind": "investment-firm",
+  "founded": 1995,
+  "groups": [],
+  "summary": "A New York venture and private-equity firm founded in 1995 by Jeff Horing and Jerry Murdock that invests in software; Dealroom ranks it second among venture firms with about $92 billion in regulatory assets. It has backed more than 875 companies, including OpenAI, Anthropic, Databricks, Wiz and Shopify. Managing director Deven Parekh is a leading Democratic fundraiser, and in 2025 it added former NSA director Timothy Haugh to its government advisory board.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Insight_Partners", "title": "Insight Partners — Wikipedia" },
+    { "url": "https://dealroom.net/blog/top-venture-capital-firms", "title": "Top Venture Capital Firms 2026: 18 Largest by AUM, Exits — Dealroom" },
+    { "url": "https://www.prnewswire.com/news-releases/insight-partners-appoints-general-timothy-haugh-usaf-ret-and-former-nsa-director-to-its-government-advisory-board-302638289.html", "title": "Insight Partners Appoints General Timothy Haugh, USAF (Ret.) and Former NSA Director, to Its Government Advisory Board — PR Newswire" }
+  ],
+  "connections": [
+    {
+      "name": "Deven Parekh",
+      "slug": "deven-parekh",
+      "relationship_type": "employee",
+      "description": "Managing director since 2000; a leading Democratic fundraiser.",
+      "start_year": 2000,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Insight_Partners", "title": "Insight Partners — Wikipedia" },
+        { "url": "https://www.indiawest.com/news/global_indian/trump-plans-to-nominate-indian-american-executive-deven-parekh-to-idfc-board/article_a541c178-b457-11ea-9ffe-dfb66eefbbe8.html", "title": "Trump Plans to Nominate Indian American Executive Deven Parekh to IDFC Board — India West" }
+      ]
+    },
+    {
+      "name": "Jeff Horing",
+      "slug": "jeff-horing",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (1995) and managing director.",
+      "start_year": 1995,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Insight_Partners", "title": "Insight Partners — Wikipedia" },
+        { "url": "https://www.cnbc.com/2017/08/27/how-to-beat-amazon-insight-venture-partners-deven-parekh.html", "title": "How to beat Amazon, according to Insight Venture Partners' Deven Parekh — CNBC" }
+      ]
+    },
+    {
+      "name": "Jerry Murdock",
+      "slug": "jerry-murdock",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (1995).",
+      "start_year": 1995,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Insight_Partners", "title": "Insight Partners — Wikipedia" }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "relationship_type": "funded_by",
+      "description": "Lists OpenAI among its more than 875 portfolio companies.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Insight_Partners", "title": "Insight Partners — Wikipedia" },
+        { "url": "https://insightpartners.com/sectors/cybersecurity/", "title": "Insight Partners" }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "relationship_type": "funded_by",
+      "description": "Lists Anthropic among its more than 875 portfolio companies.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Insight_Partners", "title": "Insight Partners — Wikipedia" },
+        { "url": "https://insightpartners.com/sectors/cybersecurity/", "title": "Insight Partners" }
+      ]
+    },
+    {
+      "name": "Databricks",
+      "slug": "databricks",
+      "relationship_type": "funded_by",
+      "description": "Lists Databricks among its more than 875 portfolio companies.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Insight_Partners", "title": "Insight Partners — Wikipedia" },
+        { "url": "https://insightpartners.com/sectors/cybersecurity/", "title": "Insight Partners" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

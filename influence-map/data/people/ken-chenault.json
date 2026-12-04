@@ -1,0 +1,78 @@
+{
+  "name": "Ken Chenault",
+  "aliases": ["Kenneth Chenault", "Kenneth Irvine Chenault"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": 2024,
+      "end_year": null,
+      "basis": "Spoke at the 2024 Democratic National Convention for Kamala Harris.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kenneth_Chenault", "title": "Kenneth Chenault — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "ken-chenault.jpg",
+    "credit": "USEmbassyMEX",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Kenneth_Chenault.jpg", "title": "File:Kenneth Chenault.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Chairman and managing director of General Catalyst; former CEO of American Express",
+  "summary": "Ken Chenault ran American Express from 2001 to 2018, becoming the third Black CEO of a Fortune 500 company, and has been chairman of General Catalyst since 2018. He sits on Berkshire Hathaway's board and spoke for Kamala Harris at the 2024 Democratic National Convention.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Kenneth_Chenault", "title": "Kenneth Chenault — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2001,
+      "end_year": 2018,
+      "role": "Chairman and CEO",
+      "org": "American Express",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kenneth_Chenault", "title": "Kenneth Chenault — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2018,
+      "end_year": null,
+      "role": "Chairman and managing director",
+      "org": "General Catalyst",
+      "sources": [
+        { "url": "https://www.generalcatalyst.com/team/ken-chenault", "title": "Ken Chenault. Chairman & Managing Director. Investment Team." }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "General Catalyst",
+      "slug": "general-catalyst",
+      "relationship_type": "employer",
+      "description": "Chairman and managing director since 2018.",
+      "start_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.generalcatalyst.com/team/ken-chenault", "title": "Ken Chenault. Chairman & Managing Director. Investment Team." }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Spoke for her at the 2024 Democratic National Convention.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://chicago.suntimes.com/2024-democratic-national-convention/2024/08/20/dnc-2024-tuesday-second-day-full-speaker-list", "title": "Here's who's scheduled to speak at the DNC on Tuesday — Chicago Sun-Times" },
+        { "url": "https://www.semafor.com/article/10/01/2024/ex-amex-ceo-ken-chenault-is-a-top-candidate-for-jobs-in-a-harris-administration", "title": "Ex-Amex CEO Ken Chenault is a top candidate for jobs in a Harris administration — Semafor" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

@@ -157,10 +157,11 @@
       "description": "Kupor was Andreessen Horowitz's first hire and its managing partner for about 16 years before becoming director of the Office of Personnel Management in July 2025.",
       "start_year": 2009,
       "end_year": 2025,
-      "confidence": 0.9,
+      "confidence": 0.95,
       "sources": [
         { "url": "https://www.opm.gov/news/scott-kupor-sworn-in-as-opm-director", "title": "Scott Kupor sworn in as OPM director — U.S. Office of Personnel Management" },
-        { "url": "https://fortune.com/2025/04/03/trump-appointee-scott-kupor-resigns-some-a16z-funds-boards-opm-confirmation/", "title": "Trump appointee Scott Kupor resigns from some a16z funds, boards — Fortune" }
+        { "url": "https://fortune.com/2025/04/03/trump-appointee-scott-kupor-resigns-some-a16z-funds-boards-opm-confirmation/", "title": "Trump appointee Scott Kupor resigns from some a16z funds, boards — Fortune" },
+        { "url": "https://www.axios.com/2025/09/03/musk-ai-doge-scott-kupor-opm", "title": "Trump's OPM director: \"Stability\" is a \"terrible way to attract\" federal workers — Axios" }
       ]
     },
     {
@@ -299,6 +300,18 @@
       "confidence": 0.95,
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HOROWITZ%2C+BEN&committee_id=C00826362&two_year_transaction_period=2026", "title": "FEC receipts: HOROWITZ, BEN to Winning for America PAC" }
+      ]
+    },
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "co-founder",
+      "description": "Co-founded it with Marc Andreessen in 2009.",
+      "start_year": 2009,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andreessen_Horowitz", "title": "Andreessen Horowitz — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Ben_Horowitz", "title": "Ben Horowitz — Wikipedia" }
       ]
     }
   ],

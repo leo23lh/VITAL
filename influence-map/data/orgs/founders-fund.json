@@ -147,6 +147,66 @@
       "sources": [
         { "url": "https://thebaffler.com/latest/the-moldbug-variations-pein", "title": "The Moldbug Variations {{! — The Baffler" }
       ]
+    },
+    {
+      "name": "SpaceX",
+      "slug": "spacex",
+      "relationship_type": "funded_by",
+      "description": "SpaceX's first institutional investor ($20 million in 2008) and among the biggest winners from its 2026 IPO.",
+      "start_year": 2008,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Founders_Fund", "title": "Founders Fund — Wikipedia" },
+        { "url": "https://fortune.com/2026/06/12/founders-fund-andreessen-horowitz-valor-and-the-biggest-vc-winners-from-spacexs-ipo/", "title": "Founders Fund, Andreessen Horowitz, Valor and the biggest VC winners from SpaceX's IPO — Fortune" }
+      ]
+    },
+    {
+      "name": "Anduril Industries",
+      "slug": "anduril-industries",
+      "relationship_type": "funded_by",
+      "description": "Seeded Anduril in 2017 and led its 2025 round at a $30.5 billion valuation.",
+      "start_year": 2017,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Founders_Fund", "title": "Founders Fund — Wikipedia" },
+        { "url": "https://fortune.com/2025/06/05/anduril-palmer-luckey-funding-30-billion-valuation-founders-fund/", "title": "Anduril raises at $30.5 billion valuation, led by Founders Fund — Fortune" },
+        { "url": "https://siliconangle.com/2026/05/13/anduril-doubles-valuation-61b-new-5b-funding-round/", "title": "Anduril doubles valuation to $61B with new $5B funding round — SiliconANGLE" }
+      ]
+    },
+    {
+      "name": "Palantir Technologies",
+      "slug": "palantir-technologies",
+      "relationship_type": "funded_by",
+      "description": "Palantir's first institutional investor.",
+      "start_year": 2005,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Founders_Fund", "title": "Founders Fund — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Polymarket",
+      "slug": "polymarket",
+      "relationship_type": "funded_by",
+      "description": "Invested in Polymarket's 2024 rounds and led a 2025 round at about a $1 billion valuation.",
+      "start_year": 2024,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Polymarket", "title": "Polymarket — Wikipedia" },
+        { "url": "https://thenextweb.com/news/polymarket-1789-capital-1bn-round-21bn", "title": "Trump Jr's fund 1789 Capital leads a $1bn round valuing Polymarket at $21bn — The Next Web" }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "relationship_type": "funded_by",
+      "description": "Co-led Anthropic's $30 billion round in February 2026.",
+      "start_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation", "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation — Anthropic" },
+        { "url": "https://the-decoder.com/anthropic-raises-30-billion-pushing-valuation-to-380-billion/", "title": "Anthropic raises $30 billion, pushing valuation to $380 billion — The Decoder" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files, plus Wikipedia, FactCheck.org and news reporting. Most news pages could not be opened in the research sandbox, so facts were confirmed with web searches tied to each cited URL.",

@@ -290,11 +290,12 @@
       "description": "Kupor was Andreessen Horowitz's first hire and its managing partner for about 16 years before Trump picked him to lead the Office of Personnel Management; he was sworn in in July 2025.",
       "start_year": 2009,
       "end_year": 2025,
-      "confidence": 0.9,
+      "confidence": 0.95,
       "sources": [
         { "url": "https://www.opm.gov/news/scott-kupor-sworn-in-as-opm-director", "title": "Scott Kupor sworn in as OPM director — U.S. Office of Personnel Management" },
         { "url": "https://fortune.com/2025/04/03/trump-appointee-scott-kupor-resigns-some-a16z-funds-boards-opm-confirmation/", "title": "Trump appointee Scott Kupor resigns from some a16z funds, boards — Fortune" },
-        { "url": "https://thenightly.com.au/politics/us-politics/the-washington-post-elon-musk-isnt-the-only-tech-leader-helping-shape-the-donald-trump-administration-c-17384346", "title": "Elon Musk isn't the only tech leader helping shape the Donald Trump administration — The Washington Post (via The Nightly)" }
+        { "url": "https://thenightly.com.au/politics/us-politics/the-washington-post-elon-musk-isnt-the-only-tech-leader-helping-shape-the-donald-trump-administration-c-17384346", "title": "Elon Musk isn't the only tech leader helping shape the Donald Trump administration — The Washington Post (via The Nightly)" },
+        { "url": "https://www.axios.com/2025/09/03/musk-ai-doge-scott-kupor-opm", "title": "Trump's OPM director: \"Stability\" is a \"terrible way to attract\" federal workers — Axios" }
       ]
     },
     {
@@ -468,6 +469,42 @@
       "confidence": 0.45,
       "sources": [
         { "url": "https://www.nytimes.com/2025/01/18/magazine/curtis-yarvin-interview.html", "title": "Curtis Yarvin Says Democracy Is Done. Powerful Conservatives Are Listening. — The New York Times" }
+      ]
+    },
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "co-founder",
+      "description": "Co-founded it with Ben Horowitz in 2009.",
+      "start_year": 2009,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andreessen_Horowitz", "title": "Andreessen Horowitz — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Marc_Andreessen", "title": "Marc Andreessen — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Ben_Horowitz", "title": "Ben Horowitz — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Coinbase",
+      "slug": "coinbase",
+      "relationship_type": "employer",
+      "description": "Has sat on Coinbase's board since 2020.",
+      "start_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://news.bloomberglaw.com/litigation/andreessen-coinbase-directors-face-trading-suit-for-now", "title": "Andreessen, Coinbase Directors Face Insider Suit for Now (1)" }
+      ]
+    },
+    {
+      "name": "Chris Dixon",
+      "slug": "chris-dixon",
+      "relationship_type": "colleague",
+      "description": "Partner Chris Dixon runs his firm's crypto funds.",
+      "start_year": 2012,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://a16z.com/podcast/marc-andreessen-and-chris-dixon-whats-at-stake-in-crypto-regulation/", "title": "Marc Andreessen and Chris Dixon: what's at stake in crypto regulation — a16z" },
+        { "url": "http://bits.blogs.nytimes.com/2012/11/19/andreessen-horowitz-hires-chris-dixon-away-from-ebay/", "title": "Andreessen Horowitz Hires Chris Dixon Away From EBay — The New York Times" }
       ]
     }
   ],

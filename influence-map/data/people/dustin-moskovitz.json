@@ -150,6 +150,17 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MOSKOVITZ%2C+DUSTIN&committee_id=C00484642&two_year_transaction_period=2026", "title": "FEC receipts: MOSKOVITZ, DUSTIN to SMP" }
       ]
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "relationship_type": "funded_by",
+      "description": "Invested in Anthropic's first major round in 2021.",
+      "start_year": 2021,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.cnbc.com/2023/06/24/asanas-dustin-moskovitz-is-bullish-on-ai-but-concerned-about-risks.html", "title": "Asana's Dustin Moskovitz is bullish on AI but concerned about risks — CNBC" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened and OpenSecrets was blocked; facts were confirmed with web searches tied to each cited URL and with the Wikipedia article via its API. Cari Tuna is a suggested connection only.",

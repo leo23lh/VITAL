@@ -656,6 +656,30 @@
         { "url": "https://www.nytimes.com/2025/06/04/business/jeffrey-epstein-peter-thiel-estate.html", "title": "Jeffrey Epstein Invested With Peter Thiel, and His Estate Is Reaping Millions — The New York Times" },
         { "url": "https://stanforddaily.com/2026/02/05/epstein-peter-thiel-a-great-friend/", "title": "Epstein called Peter Thiel '89 a 'great friend,' offered financial advice — The Stanford Daily" }
       ]
+    },
+    {
+      "name": "Thrive Capital",
+      "slug": "thrive-capital",
+      "relationship_type": "funded_by",
+      "description": "Invested in Josh Kushner's Thrive Capital's first fund in 2011.",
+      "start_year": 2011,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://dealbook.nytimes.com/2011/08/22/joshua-kushners-thrive-capital-raises-40-million/", "title": "Joshua Kushner's Thrive Capital Raises $40 Million — DealBook" },
+        { "url": "https://www.scmp.com/magazines/style/celebrity/article/3176770/joshua-kushner-his-familys-first-billionaire-not-jared", "title": "How Joshua Kushner – not Jared – became his family's first billionaire — South China Morning Post" }
+      ]
+    },
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "relationship_type": "funded_by",
+      "description": "Invested in Stripe's 2011 seed round.",
+      "start_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://www.thetimes.com/business-money/technology/article/stripe-was-smart-spot-for-irish-tycoon-liam-casey-xc5tg6zmk", "title": "Stripe was smart spot for Irish tycoon Liam Casey — The Times" }
+      ]
     }
   ],
   "source_conflicts": [

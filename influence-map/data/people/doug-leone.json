@@ -85,6 +85,41 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LEONE%2C+DOUG&committee_id=C00571703&two_year_transaction_period=2022", "title": "FEC receipts: LEONE, DOUG to Senate Leadership Fund" }
       ]
+    },
+    {
+      "name": "Sequoia Capital",
+      "slug": "sequoia-capital",
+      "relationship_type": "employer",
+      "description": "Partner from 1988 and its global managing partner 2012–2022.",
+      "start_year": 1988,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.nytimes.com/2019/10/25/obituaries/don-valentine-sequoia-capital.html", "title": "Don Valentine, Founder of Sequoia Capital, Is Dead at 87 — The New York Times" },
+        { "url": "https://en.wikipedia.org/wiki/Doug_Leone", "title": "Doug Leone — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Michael Moritz",
+      "slug": "michael-moritz",
+      "relationship_type": "colleague",
+      "description": "Co-led Sequoia with Michael Moritz from 1996 to 2012.",
+      "start_year": 1988,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.nytimes.com/2019/10/25/obituaries/don-valentine-sequoia-capital.html", "title": "Don Valentine, Founder of Sequoia Capital, Is Dead at 87 — The New York Times" },
+        { "url": "https://techcrunch.com/2025/10/27/roelof-botha-explains-why-sequoia-supports-shaun-maguire-after-coo-quit/", "title": "Roelof Botha explains why Sequoia supports Shaun Maguire after COO quit — TechCrunch" }
+      ]
+    },
+    {
+      "name": "Alfred Lin",
+      "slug": "alfred-lin",
+      "relationship_type": "colleague",
+      "description": "Sequoia partners; Leone backed the 2025 push that made Lin co-steward.",
+      "start_year": 2010,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.ft.com/content/d3c9c946-1ba8-4611-a45a-a22db4db3de1", "title": "Sequoia chief Roelof Botha steps down from Silicon Valley venture firm — Financial Times" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

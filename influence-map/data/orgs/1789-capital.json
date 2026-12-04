@@ -87,6 +87,18 @@
         { "url": "https://axios.com/2023/10/17/tucker-carlson-new-media-company-15-million", "title": "Tucker Carlson's new media company raises $15 million — Axios" },
         { "url": "https://www.axios.com/2025/06/13/tucker-carlson-investors", "title": "Tucker Carlson buys out investors in his media company — Axios" }
       ]
+    },
+    {
+      "name": "Polymarket",
+      "slug": "polymarket",
+      "relationship_type": "funded_by",
+      "description": "Invested in Polymarket in 2025 and about $300 million more in 2026.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.axios.com/2025/08/26/trump-jr-vc-fund-polymarket", "title": "Scoop: Donald Trump Jr.'s VC firm bets on Polymarket — Axios" },
+        { "url": "https://thenextweb.com/news/polymarket-1789-capital-1bn-round-21bn", "title": "Trump Jr's fund 1789 Capital leads a $1bn round valuing Polymarket at $21bn — The Next Web" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files, plus Wikipedia, FactCheck.org and campaign-finance reporting. Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

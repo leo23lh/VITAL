@@ -186,6 +186,18 @@
         { "url": "https://en.wikipedia.org/wiki/Dario_Amodei", "title": "Dario Amodei — Wikipedia" },
         { "url": "https://en.wikipedia.org/wiki/OpenAI", "title": "OpenAI — Wikipedia" }
       ]
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Anthropic in 2021 and runs it.",
+      "start_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Anthropic", "title": "Anthropic — Wikipedia" },
+        { "url": "https://time.com/collection/time100-ai/6309047/daniela-and-dario-amodei/", "title": "TIME100 AI 2023: Dario and Daniela Amodei — Time" }
+      ]
     }
   ],
   "source_conflicts": [

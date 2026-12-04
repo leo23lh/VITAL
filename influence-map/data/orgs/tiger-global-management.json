@@ -1,0 +1,89 @@
+{
+  "name": "Tiger Global Management",
+  "aliases": ["Tiger Global", "Tiger Technology"],
+  "kind": "investment-firm",
+  "founded": 2001,
+  "groups": [],
+  "summary": "A New York hedge fund and venture investor founded in 2001 by Chase Coleman III, a protégé of Julian Robertson; Scott Shleifer built its private-investing arm from 2003 until 2023. It raised more venture capital than any other firm from 2007 to 2017 and was an early backer of Facebook, LinkedIn, Stripe, Databricks and Coinbase, then lost heavily in 2022. Dealroom puts its regulatory assets at about $78 billion, roughly $41 billion of it venture.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Tiger_Global_Management", "title": "Tiger Global Management — Wikipedia" },
+    { "url": "https://dealroom.net/blog/top-venture-capital-firms", "title": "Top Venture Capital Firms 2026: 18 Largest by AUM, Exits — Dealroom" },
+    { "url": "https://www.tigerglobal.com/ourstory", "title": "Our Story — Tiger Global" }
+  ],
+  "connections": [
+    {
+      "name": "Chase Coleman III",
+      "slug": "chase-coleman",
+      "relationship_type": "co-founder",
+      "description": "Founder (2001), with money entrusted to him by Julian Robertson.",
+      "start_year": 2001,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tiger_Global_Management", "title": "Tiger Global Management — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Chase_Coleman_III", "title": "Chase Coleman III — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Scott Shleifer",
+      "slug": "scott-shleifer",
+      "relationship_type": "employee",
+      "description": "Built and ran its private-investing arm from 2003 until moving to an advisory role in November 2023.",
+      "start_year": 2003,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.forbes.com/profile/scott-shleifer/", "title": "Scott Shleifer — Forbes" },
+        { "url": "https://techcrunch.com/2023/11/21/tiger-global-chieftain-scott-shleifer-transitions-to-advisory-role-after-wild-ride", "title": "Tiger Global chieftain Scott Shleifer transitions to advisory role after wild ride — TechCrunch" }
+      ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "funded_by",
+      "description": "An early investor in Zuckerberg's Facebook, selling its stake in 2013.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2018-04-03/tiger-global-among-top-spotify-holders-with-1-9-billion-stake", "title": "Tiger Global Among Top Spotify Holders With $1.9 Billion Stake — Bloomberg.com" },
+        { "url": "https://www.tigerglobal.com/ourstory", "title": "Our Story — Tiger Global" }
+      ]
+    },
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "relationship_type": "funded_by",
+      "description": "Led Stripe's $245 million round in 2018.",
+      "start_year": 2018,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://techcrunch.com/2018/09/26/stripe-is-now-valued-at-20b-after-raising-another-245m-led-by-tiger-global/", "title": "Stripe is now valued at $20B after raising another $245M led by Tiger Global — TechCrunch" },
+        { "url": "https://www.tigerglobal.com/ourstory", "title": "Our Story — Tiger Global" }
+      ]
+    },
+    {
+      "name": "Databricks",
+      "slug": "databricks",
+      "relationship_type": "funded_by",
+      "description": "A Databricks investor since its 2019 round.",
+      "start_year": 2019,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tiger_Global_Management", "title": "Tiger Global Management — Wikipedia" },
+        { "url": "https://www.tigerglobal.com/ourstory", "title": "Our Story — Tiger Global" }
+      ]
+    },
+    {
+      "name": "Coinbase",
+      "slug": "coinbase",
+      "relationship_type": "funded_by",
+      "description": "Bought into Coinbase around its 2021 listing.",
+      "start_year": 2021,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tiger_Global_Management", "title": "Tiger Global Management — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

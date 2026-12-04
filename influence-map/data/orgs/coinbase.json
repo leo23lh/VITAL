@@ -1,0 +1,73 @@
+{
+  "name": "Coinbase",
+  "aliases": ["Coinbase Global"],
+  "kind": "company",
+  "founded": 2012,
+  "groups": [],
+  "summary": "The largest U.S. cryptocurrency exchange, founded in 2012 by Brian Armstrong and Fred Ehrsam and public since 2021. Andreessen Horowitz led its 2013 round and became its biggest investor; Marc Andreessen sits on its board. It is a founding funder of the crypto super PAC Fairshake; the SEC dropped its lawsuit against it in February 2025, and it gave to the White House ballroom project that October.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Coinbase", "title": "Coinbase — Wikipedia" }
+  ],
+  "connections": [
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "donor",
+      "description": "Took a $25 million round led by Andreessen Horowitz in 2013; it became its biggest investor.",
+      "start_year": 2013,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://techcrunch.com/2013/12/12/coinbase-raises-25m-from-andreessen-horowitz-to-build-its-bitcoin-wallet-and-merchant-services/", "title": "Coinbase Raises $25M Led By Andreessen Horowitz To Build Its Bitcoin Wallet And Merchant Services — TechCrunch" },
+        { "url": "https://techcrunch.com/2013/12/12/coinbase-raises-25m-from-andreessen-horowitz-to-build-its-bitcoin-wallet-and-merchant-services/", "title": "Coinbase Raises $25M Led By Andreessen Horowitz To Build Its Bitcoin Wallet And Merchant Services — TechCrunch" }
+      ]
+    },
+    {
+      "name": "Tiger Global Management",
+      "slug": "tiger-global-management",
+      "relationship_type": "donor",
+      "description": "Counts Tiger Global among its investors.",
+      "start_year": 2021,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tiger_Global_Management", "title": "Tiger Global Management — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Brian Armstrong",
+      "slug": "brian-armstrong",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (2012) and chief executive.",
+      "start_year": 2012,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Coinbase", "title": "Coinbase — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Marc Andreessen",
+      "slug": "marc-andreessen",
+      "relationship_type": "employee",
+      "description": "Board member since 2020.",
+      "start_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://news.bloomberglaw.com/litigation/andreessen-coinbase-directors-face-trading-suit-for-now", "title": "Andreessen, Coinbase Directors Face Insider Suit for Now (1)" }
+      ]
+    },
+    {
+      "name": "Fairshake",
+      "slug": "fairshake",
+      "relationship_type": "donor",
+      "description": "A founding and main funder of the crypto super PAC.",
+      "start_year": 2023,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Fairshake", "title": "Fairshake — Wikipedia" },
+        { "url": "https://www.coindesk.com/policy/2026/11/01/crypto-pacs-made-big-republican-push-in-final-weeks-before-november-3-election", "title": "Crypto PACs spent $170 million, with most going to Republicans in final weeks — CoinDesk" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

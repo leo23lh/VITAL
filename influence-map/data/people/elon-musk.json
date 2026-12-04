@@ -927,6 +927,55 @@
       "sources": [
         { "url": "https://www.businessinsider.com/elon-musk-twitter-deal-binance-ceo-investment-business-plan-crypto-2022-5", "title": "Crypto CEO says Elon Musk has no plan for Twitter, and reveals why he wrote him a $500 million 'blank check' — Business Insider" }
       ]
+    },
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "donor",
+      "description": "Took money from Andreessen Horowitz for his 2022 Twitter purchase.",
+      "start_year": 2022,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.businessinsider.in/tech/news/elon-musks-private-signal-chats-with-famed-investor-marc-andreessen-show-how-short-and-sweet-deal-making-can-be-if-youre-a-big-fish/articleshow/94542099.cms", "title": "Elon Musk's private Signal chats with Marc Andreessen — Business Insider" },
+        { "url": "https://fortune.com/2024/12/05/marc-andreessen-department-of-government-efficiency-trump-musk-bezos-recruiter-staff/", "title": "Marc Andreessen is recruiting for DOGE — Fortune" },
+        { "url": "https://thenightly.com.au/politics/us-politics/the-washington-post-elon-musk-isnt-the-only-tech-leader-helping-shape-the-donald-trump-administration-c-17384346", "title": "Elon Musk isn't the only tech leader helping shape the Donald Trump administration — The Washington Post (via The Nightly)" }
+      ]
+    },
+    {
+      "name": "SpaceX",
+      "slug": "spacex",
+      "relationship_type": "co-founder",
+      "description": "Founded SpaceX in 2002 and runs it.",
+      "start_year": 2002,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/SpaceX", "title": "SpaceX — Wikipedia" },
+        { "url": "https://www.britannica.com/money/Elon-Musk", "title": "Elon Musk — Britannica" }
+      ]
+    },
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "relationship_type": "funded_by",
+      "description": "Invested in Stripe's 2011 seed round.",
+      "start_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://www.thetimes.com/business-money/technology/article/stripe-was-smart-spot-for-irish-tycoon-liam-casey-xc5tg6zmk", "title": "Stripe was smart spot for Irish tycoon Liam Casey — The Times" }
+      ]
+    },
+    {
+      "name": "Scott Kupor",
+      "slug": "scott-kupor",
+      "relationship_type": "rival",
+      "description": "Saw his DOGE \"five things\" emails ended by OPM director Scott Kupor in 2025.",
+      "start_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nytimes.com/live/2025/08/05/us/trump-news#musk-5-things-email-doge-trump", "title": "Federal workers are told they can dispense with memos listing their weekly accomplishments. — The New York Times" },
+        { "url": "https://www.yahoo.com/news/trump-hr-czar-immediately-turns-101119091.html", "title": "Trump's New HR Czar Immediately Turns Fire on Musk — Yahoo News" }
+      ]
     }
   ],
   "source_conflicts": [

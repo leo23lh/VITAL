@@ -1,0 +1,69 @@
+{
+  "name": "Alfred Lin",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race"],
+  "photo": {
+    "file": "alfred-lin.jpg",
+    "credit": "TechCrunch",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2019_-_Day_3_Alfred_Lin_1_cropped.jpg", "title": "File:TechCrunch Disrupt San Francisco 2019 - Day 3 Alfred Lin 1 cropped.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-steward (co-head) of Sequoia Capital",
+  "summary": "Alfred Lin was chief operating officer, CFO and chairman of the online retailer Zappos before joining Sequoia Capital as a partner in 2010; his investments include Airbnb and Uber. In November 2025 he and Pat Grady replaced Roelof Botha as the firm's co-stewards after partners pushed for a change.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Alfred_Lin", "title": "Alfred Lin — Wikipedia" },
+    { "url": "https://www.wsj.com/finance/investing/sequoia-capital-leader-steps-down-from-vc-giant-e599103b", "title": "Sequoia Capital Leader Exits in VC Shake-Up — The Wall Street Journal" }
+  ],
+  "timeline": [
+    {
+      "year": 2010,
+      "end_year": null,
+      "role": "Partner; co-steward since November 2025",
+      "org": "Sequoia Capital",
+      "sources": [
+        { "url": "https://venturebeat.com/business/alfred-lin-zappos-sequoia-capital", "title": "Alfred Lin leaves Zappos for Sequoia Capital — VentureBeat" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Sequoia Capital",
+      "slug": "sequoia-capital",
+      "relationship_type": "employer",
+      "description": "Partner since 2010 and co-steward (co-head) since November 2025.",
+      "start_year": 2010,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.ft.com/content/d3c9c946-1ba8-4611-a45a-a22db4db3de1", "title": "Sequoia chief Roelof Botha steps down from Silicon Valley venture firm — Financial Times" },
+        { "url": "https://venturebeat.com/business/alfred-lin-zappos-sequoia-capital", "title": "Alfred Lin leaves Zappos for Sequoia Capital — VentureBeat" }
+      ]
+    },
+    {
+      "name": "Doug Leone",
+      "slug": "doug-leone",
+      "relationship_type": "colleague",
+      "description": "Sequoia partners; Leone backed the 2025 push that made Lin co-steward.",
+      "start_year": 2010,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.ft.com/content/d3c9c946-1ba8-4611-a45a-a22db4db3de1", "title": "Sequoia chief Roelof Botha steps down from Silicon Valley venture firm — Financial Times" }
+      ]
+    },
+    {
+      "name": "Roelof Botha",
+      "slug": "roelof-botha",
+      "relationship_type": "colleague",
+      "description": "Sequoia partners; Lin and Pat Grady succeeded Botha as the firm's leaders in November 2025.",
+      "start_year": 2010,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://fortune.com/2025/11/04/roelof-botha-steps-aside-as-sequoias-steward-passing-the-role-to-alfred-lin-and-pat-grady/", "title": "Roelof Botha steps aside as Sequoia's steward — Fortune" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

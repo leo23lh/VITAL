@@ -128,6 +128,65 @@
       "sources": [
         { "url": "https://www.cbsnews.com/news/larry-summers-resigns-openai-board-jeffrey-epstein-emails", "title": "Larry Summers resigns from OpenAI board and other roles after Epstein emails released — CBS News" }
       ]
+    },
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "donor",
+      "description": "Counts Andreessen Horowitz among its investors.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://techfundingnews.com/a16z-expands-growth-fund-to-8-5b-after-backing-databricks-openai-spacex-and-others/", "title": "a16z expands growth fund to $8.5B after backing Databricks, OpenAI, SpaceX and others — Tech Funding News" },
+        { "url": "https://www.notboring.co/a16z-the-power-brokers", "title": "a16z: The Power Brokers — Not Boring" }
+      ]
+    },
+    {
+      "name": "Sequoia Capital",
+      "slug": "sequoia-capital",
+      "relationship_type": "donor",
+      "description": "Counts Sequoia among its investors.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sequoia_Capital", "title": "Sequoia Capital — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Insight Partners",
+      "slug": "insight-partners",
+      "relationship_type": "donor",
+      "description": "Counts Insight Partners among its investors.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Insight_Partners", "title": "Insight Partners — Wikipedia" },
+        { "url": "https://insightpartners.com/sectors/cybersecurity/", "title": "Insight Partners" }
+      ]
+    },
+    {
+      "name": "Thrive Capital",
+      "slug": "thrive-capital",
+      "relationship_type": "donor",
+      "description": "Took $130 million from Thrive Capital at a $29 billion valuation, then the only offer it had, and counts Thrive among its biggest backers.",
+      "start_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://joincolossus.com/article/joshua-kushner-thrive-new-world/", "title": "Josh Kushner, Thrive, and the New World — Colossus" },
+        { "url": "https://fortune.com/2024/11/12/joshua-kushner-why-bet-on-open-ai/", "title": "Joshua Kushner on why he bet on OpenAI — Fortune" }
+      ]
+    },
+    {
+      "name": "Dragoneer Investment Group",
+      "slug": "dragoneer-investment-group",
+      "relationship_type": "donor",
+      "description": "Raised $8.3 billion in August 2025 in a round led by Dragoneer.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://fortune.com/2025/08/01/openai-funding-oversubscribed-early-investors-new-partners-dragoneer/", "title": "OpenAI funding oversubscribed as Dragoneer leads — Fortune" },
+        { "url": "https://siliconangle.com/2025/08/01/openai-reportedly-raises-8-3b-funding-annualized-revenue-tops-13b/", "title": "OpenAI reportedly raises $8.3B as annualized revenue tops $13B — SiliconANGLE" }
+      ]
     }
   ],
   "source_conflicts": [],

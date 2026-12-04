@@ -62,6 +62,55 @@
       "sources": [
         { "url": "https://www.valorep.com/growth-investments", "title": "Growth Investments — Valor" }
       ]
+    },
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "donor",
+      "description": "Raised $5 billion at a $61 billion valuation in May 2026 in a round co-led by Andreessen Horowitz and Thrive.",
+      "start_year": 2019,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/", "title": "Anduril raises $5B, doubles valuation to $61B — TechCrunch" },
+        { "url": "https://siliconangle.com/2026/05/13/anduril-doubles-valuation-61b-new-5b-funding-round/", "title": "Anduril doubles valuation to $61B with new $5B funding round — SiliconANGLE" }
+      ]
+    },
+    {
+      "name": "Thrive Capital",
+      "slug": "thrive-capital",
+      "relationship_type": "donor",
+      "description": "Raised $5 billion in May 2026 in a round co-led by Thrive Capital and Andreessen Horowitz.",
+      "start_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/", "title": "Anduril raises $5B, doubles valuation to $61B — TechCrunch" },
+        { "url": "https://www.theinformation.com/articles/josh-kushners-budding-empire?rc=k76oqi", "title": "Josh Kushner's Budding Empire — The Information" }
+      ]
+    },
+    {
+      "name": "General Catalyst",
+      "slug": "general-catalyst",
+      "relationship_type": "donor",
+      "description": "Counts General Catalyst among its investors.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/General_Catalyst", "title": "General Catalyst — Wikipedia" },
+        { "url": "https://www.forbes.com/profile/hemant-taneja/", "title": "Hemant Taneja — Forbes" }
+      ]
+    },
+    {
+      "name": "Founders Fund",
+      "slug": "founders-fund",
+      "relationship_type": "donor",
+      "description": "Seeded by Founders Fund in 2017; its partner Trae Stephens is a co-founder.",
+      "start_year": 2017,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Founders_Fund", "title": "Founders Fund — Wikipedia" },
+        { "url": "https://fortune.com/2025/06/05/anduril-palmer-luckey-funding-30-billion-valuation-founders-fund/", "title": "Anduril raises at $30.5 billion valuation, led by Founders Fund — Fortune" },
+        { "url": "https://siliconangle.com/2026/05/13/anduril-doubles-valuation-61b-new-5b-funding-round/", "title": "Anduril doubles valuation to $61B with new $5B funding round — SiliconANGLE" }
+      ]
     }
   ],
   "source_conflicts": [],

@@ -1,0 +1,86 @@
+{
+  "name": "Databricks",
+  "aliases": [],
+  "kind": "company",
+  "founded": 2013,
+  "groups": ["ai-race"],
+  "summary": "A data and AI software company founded in 2013 by the creators of Apache Spark and run by Ali Ghodsi since 2016. Andreessen Horowitz led its first round; Thrive, Insight, Tiger Global and Dragoneer are among its later investors. A 2026 round valued it at about $190 billion.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Databricks", "title": "Databricks — Wikipedia" }
+  ],
+  "connections": [
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "donor",
+      "description": "Raised its first $14 million from Andreessen Horowitz in 2013.",
+      "start_year": 2013,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Databricks", "title": "Databricks — Wikipedia" },
+        { "url": "https://gigaom.com/2013/09/25/databricks-raises-14m-from-andreessen-horowitz-wants-to-take-on-mapreduce-with-spark/", "title": "Databricks raises $14M from Andreessen Horowitz, wants to take on MapReduce with Spark" },
+        { "url": "https://www.reuters.com/article/business/mysterious-big-data-startup-databricks-gets-14m-from-andreessen-horowitz-idUS4185682366/", "title": "Mysterious ‘big data’ startup Databricks gets $14M from Andreessen Horowitz" }
+      ]
+    },
+    {
+      "name": "Insight Partners",
+      "slug": "insight-partners",
+      "relationship_type": "donor",
+      "description": "Counts Insight Partners among its investors.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Insight_Partners", "title": "Insight Partners — Wikipedia" },
+        { "url": "https://insightpartners.com/sectors/cybersecurity/", "title": "Insight Partners" }
+      ]
+    },
+    {
+      "name": "Tiger Global Management",
+      "slug": "tiger-global-management",
+      "relationship_type": "donor",
+      "description": "Counts Tiger Global among its investors.",
+      "start_year": 2019,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tiger_Global_Management", "title": "Tiger Global Management — Wikipedia" },
+        { "url": "https://www.tigerglobal.com/ourstory", "title": "Our Story — Tiger Global" }
+      ]
+    },
+    {
+      "name": "Thrive Capital",
+      "slug": "thrive-capital",
+      "relationship_type": "donor",
+      "description": "Counts Thrive Capital among its investors.",
+      "start_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.theinformation.com/articles/josh-kushners-budding-empire?rc=k76oqi", "title": "Josh Kushner's Budding Empire — The Information" }
+      ]
+    },
+    {
+      "name": "Dragoneer Investment Group",
+      "slug": "dragoneer-investment-group",
+      "relationship_type": "donor",
+      "description": "Counts Dragoneer among its investors.",
+      "start_year": 2019,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dragoneer_Investment_Group", "title": "Dragoneer Investment Group — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Ali Ghodsi",
+      "slug": "ali-ghodsi",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (2013) and chief executive since 2016.",
+      "start_year": 2013,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Databricks", "title": "Databricks — Wikipedia" },
+        { "url": "https://gigaom.com/2013/09/25/databricks-raises-14m-from-andreessen-horowitz-wants-to-take-on-mapreduce-with-spark/", "title": "Databricks raises $14M from Andreessen Horowitz, wants to take on MapReduce with Spark" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

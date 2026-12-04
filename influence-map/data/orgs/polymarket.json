@@ -1,0 +1,65 @@
+{
+  "name": "Polymarket",
+  "aliases": [],
+  "kind": "company",
+  "founded": 2020,
+  "groups": [],
+  "summary": "A crypto-based prediction market founded by Shayne Coplan. Barred from U.S. customers from 2022, it returned in 2025 as the Trump administration eased rules; Donald Trump Jr. joined its advisory board after his firm 1789 Capital invested. Founders Fund led a 2025 round, Intercontinental Exchange put in $2 billion, and 1789 Capital later added about $300 million to a round valuing it near $21 billion.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Polymarket", "title": "Polymarket — Wikipedia" },
+    { "url": "https://www.axios.com/2025/08/26/trump-jr-vc-fund-polymarket", "title": "Scoop: Donald Trump Jr.'s VC firm bets on Polymarket — Axios" },
+    { "url": "https://thenextweb.com/news/polymarket-1789-capital-1bn-round-21bn", "title": "Trump Jr's fund 1789 Capital leads a $1bn round valuing Polymarket at $21bn — The Next Web" }
+  ],
+  "connections": [
+    {
+      "name": "Founders Fund",
+      "slug": "founders-fund",
+      "relationship_type": "donor",
+      "description": "Backed by Founders Fund, which led a 2025 round.",
+      "start_year": 2024,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Polymarket", "title": "Polymarket — Wikipedia" },
+        { "url": "https://thenextweb.com/news/polymarket-1789-capital-1bn-round-21bn", "title": "Trump Jr's fund 1789 Capital leads a $1bn round valuing Polymarket at $21bn — The Next Web" }
+      ]
+    },
+    {
+      "name": "Shayne Coplan",
+      "slug": "shayne-coplan",
+      "relationship_type": "co-founder",
+      "description": "Founder and chief executive.",
+      "start_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Polymarket", "title": "Polymarket — Wikipedia" },
+        { "url": "https://www.bloomberg.com/news/articles/2024-11-13/polymarket-investigated-by-doj-for-letting-us-users-bet-on-platform", "title": "Polymarket Investigated by DOJ for Allegedly Letting US Users Bet on Platform — Bloomberg.com" }
+      ]
+    },
+    {
+      "name": "Donald Trump Jr.",
+      "slug": "donald-trump-jr",
+      "relationship_type": "employee",
+      "description": "Joined its advisory board in 2025 after his firm 1789 Capital invested.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.wsj.com/finance/regulation/polymarket-prediction-markets-kalshi-dd4702d6", "title": "The Wild Markets Behind Polymarket's 'Truth Machine' — The Wall Street Journal" },
+        { "url": "https://www.axios.com/2025/08/26/trump-jr-vc-fund-polymarket", "title": "Scoop: Donald Trump Jr.'s VC firm bets on Polymarket — Axios" }
+      ]
+    },
+    {
+      "name": "1789 Capital",
+      "slug": "1789-capital",
+      "relationship_type": "donor",
+      "description": "Invested in 2025 and put about $300 million more into a 2026 round valuing Polymarket near $21 billion.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.axios.com/2025/08/26/trump-jr-vc-fund-polymarket", "title": "Scoop: Donald Trump Jr.'s VC firm bets on Polymarket — Axios" },
+        { "url": "https://thenextweb.com/news/polymarket-1789-capital-1bn-round-21bn", "title": "Trump Jr's fund 1789 Capital leads a $1bn round valuing Polymarket at $21bn — The Next Web" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

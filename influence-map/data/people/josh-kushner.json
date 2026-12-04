@@ -1,0 +1,81 @@
+{
+  "name": "Josh Kushner",
+  "aliases": ["Joshua Kushner"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Described as a lifelong Democrat.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joshua_Kushner", "title": "Joshua Kushner — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "josh-kushner.jpg",
+    "credit": "SWinxy",
+    "license": "CC BY 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_289_(Joshua_Kushner).jpg", "title": "File:Guests at the 2026 Met Gala 289 (Joshua Kushner).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Founder and managing partner of Thrive Capital; co-founder of Oscar Health",
+  "summary": "Josh Kushner, Jared Kushner's younger brother, founded Thrive Capital in 2009 and co-founded the insurer Oscar Health. Thrive's early bet on OpenAI made it one of the company's biggest backers, and Forbes estimates his fortune at about $16.7 billion; in 2026 he and Bob Iger bought the Los Angeles Lakers for $12.5 billion. Described as a lifelong Democrat, he co-owns the real-estate firm JK2 and co-founded Cadre with his brother.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Joshua_Kushner", "title": "Joshua Kushner — Wikipedia" },
+    { "url": "https://www.forbes.com/sites/giacomotognini/2026/08/23/josh-kushners-fortune-tripled-this-year-thanks-to-stakes-in-openai-spacex-and-more/", "title": "Josh Kushner's Fortune Tripled This Year Thanks To Stakes In OpenAI, SpaceX And More — Forbes" }
+  ],
+  "timeline": [
+    {
+      "year": 2009,
+      "end_year": null,
+      "role": "Founder and managing partner",
+      "org": "Thrive Capital",
+      "sources": [
+        { "url": "https://dealbook.nytimes.com/2011/08/22/joshua-kushners-thrive-capital-raises-40-million/", "title": "Joshua Kushner's Thrive Capital Raises $40 Million — DealBook" }
+      ]
+    },
+    {
+      "year": 2012,
+      "end_year": null,
+      "role": "Co-founder and vice-chairman",
+      "org": "Oscar Health",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joshua_Kushner", "title": "Joshua Kushner — Wikipedia" },
+        { "url": "https://www.forbes.com/profile/josh-kushner/", "title": "Josh Kushner — Forbes" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Thrive Capital",
+      "slug": "thrive-capital",
+      "relationship_type": "co-founder",
+      "description": "Founded it in 2009 and runs it.",
+      "start_year": 2009,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://dealbook.nytimes.com/2011/08/22/joshua-kushners-thrive-capital-raises-40-million/", "title": "Joshua Kushner's Thrive Capital Raises $40 Million — DealBook" },
+        { "url": "https://en.wikipedia.org/wiki/Joshua_Kushner", "title": "Joshua Kushner — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jared Kushner",
+      "slug": "jared-kushner",
+      "relationship_type": "family",
+      "description": "His older brother; Jared sold his Thrive stake when he joined the White House in 2017, and the brothers co-own the real-estate firm JK2.",
+      "start_year": 1985,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joshua_Kushner", "title": "Joshua Kushner — Wikipedia" },
+        { "url": "https://www.forbes.com/profile/josh-kushner/", "title": "Josh Kushner — Forbes" },
+        { "url": "https://www.forbes.com/sites/stevenbertoni/2017/04/10/josh-kushners-complicated-world-how-jareds-brother-runs-a-billion-dollar-fund-in-the-age-of-trump/", "title": "Josh Kushner's Complex World: How Jared's Liberal Brother Runs A Billion Dollar Fund In Trump Era — Forbes" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

@@ -371,6 +371,31 @@
         { "url": "https://www.wsj.com/politics/policy/trump-presidential-pardon-process-dda97c15", "title": "Inside the New Fast Track to a Presidential Pardon — The Wall Street Journal" },
         { "url": "https://www.wsj.com/finance/currencies/trump-pardons-convicted-binance-founder-7509bd63", "title": "Exclusive {{! — The Wall Street Journal" }
       ]
+    },
+    {
+      "name": "Kalshi",
+      "slug": "kalshi",
+      "relationship_type": "employer",
+      "description": "Was a paid strategic adviser to Kalshi from January 2025 until it ended the role in 2026 over his Polymarket investment.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nytimes.com/2026/08/27/technology/prediction-markets-states-kalshi-polymarket-lawsuits.html", "title": "Prediction Markets and States Clashed, Setting Off a Furious Political Battle — The New York Times" },
+        { "url": "https://wjla.com/news/nation-world/kalshi-ends-trump-jrs-advisory-role-after-polymarket-investment", "title": "Kalshi ends Trump Jr.'s advisory role after Polymarket investment — WJLA" }
+      ]
+    },
+    {
+      "name": "Polymarket",
+      "slug": "polymarket",
+      "relationship_type": "employer",
+      "description": "Joined Polymarket's advisory board in 2025.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.wsj.com/finance/regulation/polymarket-prediction-markets-kalshi-dd4702d6", "title": "The Wild Markets Behind Polymarket's 'Truth Machine' — The Wall Street Journal" },
+        { "url": "https://www.axios.com/2025/08/26/trump-jr-vc-fund-polymarket", "title": "Scoop: Donald Trump Jr.'s VC firm bets on Polymarket — Axios" }
+      ]
     }
   ],
   "affiliations": [],
