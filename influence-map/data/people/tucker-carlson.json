@@ -74,7 +74,7 @@
     }
   },
   "current_role": "Host of The Tucker Carlson Show and co-founder of the Tucker Carlson Network (since 2023)",
-  "summary": "Tucker Carlson is a conservative commentator who co-hosted CNN's Crossfire, hosted shows on MSNBC, and from 2016 to 2023 hosted Tucker Carlson Tonight, Fox News's top-rated show, until Fox dropped him. He co-founded the Daily Caller in 2010 and launched his own network in 2023. A leading Trump backer who helped push JD Vance onto the 2024 ticket and connected Trump with Robert F. Kennedy Jr., he broke with Trump over the Iran war in 2025–2026 and said Trump should be removed from office.",
+  "summary": "Tucker Carlson is a conservative commentator who co-hosted CNN's Crossfire, hosted shows on MSNBC, and from 2016 to 2023 hosted Tucker Carlson Tonight, Fox News's top-rated show, until Fox dropped him. He co-founded the Daily Caller in 2010 and launched his own network in 2023. A leading Trump backer who helped push JD Vance onto the 2024 ticket and connected Trump with Robert F. Kennedy Jr., he broke with Trump over the Iran war in 2025–2026 and said Trump should be removed from office. After college he applied to join the CIA and, by his own account to The New Yorker in 2017, was turned down.",
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Tucker_Carlson",
@@ -87,6 +87,14 @@
     {
       "url": "https://jewishinsider.com/2026/05/tucker-carlson-new-york-times-marco-rubio-donald-trump-jd-vance/",
       "title": "Jewish Insider: Carlson touts Vance, slams Trump and Rubio in NYT interview"
+    },
+    {
+      "url": "https://www.newsweek.com/putin-trolls-tucker-carlson-over-cia-rejection-1868471",
+      "title": "Newsweek: Putin trolls Tucker Carlson over CIA rejection"
+    },
+    {
+      "url": "https://www.yahoo.com/news/tucker-carlson-went-cia-reject-184029759.html",
+      "title": "Yahoo News: How Tucker Carlson went from a CIA reject to the most-watched person on cable news"
     }
   ],
   "timeline": [
@@ -891,6 +899,24 @@
         }
       ],
       "public_figure_confirmed": true
+    },
+    {
+      "name": "Tulsi Gabbard",
+      "slug": "tulsi-gabbard",
+      "relationship_type": "ally",
+      "description": "One of Gabbard's main backers in pro-Trump media: he interviewed her often on Fox News and was credited with pushing Trump's controversial 2024 nominations, including hers as intelligence chief.",
+      "start_year": 2024,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.axios.com/2024/11/13/trump-tulsi-gabbard-national-intelligence",
+          "title": "Axios: Trump names Tulsi Gabbard as pick for head of National Intelligence"
+        },
+        {
+          "url": "https://thehill.com/homenews/administration/5021494-trump-cabinet-nominations-carville-tucker-carlson/",
+          "title": "The Hill: Carville says Tucker Carlson is driving controversial Trump nominations"
+        }
+      ]
     }
   ],
   "source_conflicts": [
@@ -909,7 +935,7 @@
       ]
     }
   ],
-  "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly through its API, and other facts were checked against search results tied to each cited URL. The Musk and RFK Jr. links rest on reporting Carlson has partly disputed.",
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly through its API, and other facts were checked against search results tied to each cited URL. The Musk and RFK Jr. links rest on reporting Carlson has partly disputed. December 2026: claims from tuckerandthecia.com (an opinion site the research sandbox could not open) were treated as leads only and kept only where web searches restricted to established outlets confirmed them.",
   "last_researched": "2026-11-08",
   "asks": [
     {
