@@ -1,0 +1,81 @@
+{
+  "name": "Masayoshi Son",
+  "aliases": ["Son Jeong-ui", "Masayoshi Yasumoto"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race"],
+  "lean": [],
+  "photo": {
+    "file": "masayoshi-son.jpg",
+    "credit": "European Communities, 2025 / EC - Audiovisual Service",
+    "license": "CC BY 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Masayoshi_Son_(P066533-522034,_cropped).jpg", "title": "File:Masayoshi Son (P066533-522034, cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Founder, chairman and CEO of SoftBank Group; chairman of Arm Holdings and Stargate LLC",
+  "summary": "Masayoshi Son founded SoftBank, whose early $20 million bet on Alibaba made him one of the world's richest people, and runs its giant tech funds. In January 2025 SoftBank formed Stargate, the AI data-center venture, with OpenAI, Oracle and the UAE's MGX; Son chairs it.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Masayoshi_Son", "title": "Masayoshi Son — Wikipedia" },
+    { "url": "https://www.theregister.com/2025/01/22/openai_stargate_ai_datacenter_company/", "title": "OpenAI to blow through $500B on AI infrastructure for itself with help from pals — The Register" }
+  ],
+  "timeline": [
+    {
+      "year": 1981,
+      "end_year": null,
+      "role": "Founder, chairman and CEO",
+      "org": "SoftBank Group",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Masayoshi_Son", "title": "Masayoshi Son — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Chairman",
+      "org": "Stargate LLC",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Masayoshi_Son", "title": "Masayoshi Son — Wikipedia" },
+        { "url": "https://www.theregister.com/2025/01/22/openai_stargate_ai_datacenter_company/", "title": "OpenAI to blow through $500B on AI infrastructure for itself with help from pals — The Register" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "relationship_type": "ally",
+      "description": "SoftBank formed the Stargate AI-infrastructure venture with OpenAI, Oracle and MGX in January 2025.",
+      "start_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.theregister.com/2025/01/22/openai_stargate_ai_datacenter_company/", "title": "OpenAI to blow through $500B on AI infrastructure for itself with help from pals — The Register" }
+      ]
+    },
+    {
+      "name": "Larry Ellison",
+      "slug": "larry-ellison",
+      "relationship_type": "colleague",
+      "description": "Stargate partners: SoftBank and Ellison's Oracle formed it with OpenAI in 2025.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.theregister.com/2025/01/22/openai_stargate_ai_datacenter_company/", "title": "OpenAI to blow through $500B on AI infrastructure for itself with help from pals — The Register" }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "slug": "sam-altman",
+      "relationship_type": "colleague",
+      "description": "Partners in Stargate, announced at the White House on January 21, 2025; Son chairs the venture and SoftBank has financial responsibility while OpenAI has operational responsibility.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/trump-announces-private-sector-ai-infrastructure-investment", "title": "Trump announces private-sector AI infrastructure investment — CBS News" },
+        { "url": "https://www.aljazeera.com/news/2025/1/22/trump-announces-500bn-stargate-venture-to-build-up-ai-infrastucture", "title": "Trump announces $500bn 'Stargate' venture to build up AI infrastructure — Al Jazeera" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: no U.S. partisan record found as of 2026-12-02. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

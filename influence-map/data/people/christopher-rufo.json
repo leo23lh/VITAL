@@ -1,0 +1,114 @@
+{
+  "name": "Christopher Rufo",
+  "aliases": ["Chris Rufo"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["natcon"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Conservative activist at the Manhattan Institute; a former Claremont and Heritage fellow.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Christopher_Rufo", "title": "Christopher Rufo — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "christopher-rufo.jpg",
+    "credit": "ReasonTV",
+    "license": "CC BY 3.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Chris_Rufo_2022.jpg", "title": "File:Chris Rufo 2022.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Senior fellow at the Manhattan Institute; New College of Florida trustee",
+  "summary": "Christopher Rufo, a former documentary filmmaker, led the conservative campaign against critical race theory; his Fox News appearances with Tucker Carlson are credited with prompting Trump's 2020 order restricting federal diversity training. Ron DeSantis appointed him to remake New College of Florida, and he spoke at the 2021 National Conservatism conference.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Christopher_Rufo", "title": "Christopher Rufo — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": null,
+      "end_year": null,
+      "role": "Senior fellow",
+      "org": "Manhattan Institute",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Christopher_Rufo", "title": "Christopher Rufo — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": null,
+      "role": "Trustee",
+      "org": "New College of Florida",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Christopher_Rufo", "title": "Christopher Rufo — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "His campaign against critical race theory prompted Trump's 2020 executive order on diversity training.",
+      "start_year": 2020,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.usatoday.com/story/money/2021/01/20/biden-executive-order-overturns-trump-diversity-training-ban/4236891001/", "title": "President Joe Biden rescinds Donald Trump ban on diversity training about systemic racism — USA Today" },
+        { "url": "https://www.newyorker.com/news/annals-of-inquiry/how-a-conservative-activist-invented-the-conflict-over-critical-race-theory", "title": "How a Conservative Activist Invented the Conflict Over Critical Race Theory — The New Yorker" }
+      ]
+    },
+    {
+      "name": "Tucker Carlson",
+      "slug": "tucker-carlson",
+      "relationship_type": "ally",
+      "description": "His appearances on Carlson's show spread his campaign against critical race theory.",
+      "start_year": 2020,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.usatoday.com/story/money/2021/01/20/biden-executive-order-overturns-trump-diversity-training-ban/4236891001/", "title": "President Joe Biden rescinds Donald Trump ban on diversity training about systemic racism — USA Today" },
+        { "url": "https://www.newyorker.com/news/annals-of-inquiry/how-a-conservative-activist-invented-the-conflict-over-critical-race-theory", "title": "How a Conservative Activist Invented the Conflict Over Critical Race Theory — The New Yorker" }
+      ]
+    },
+    {
+      "name": "Ron DeSantis",
+      "slug": "ron-desantis",
+      "relationship_type": "ally",
+      "description": "A DeSantis ally whom the governor named to the New College of Florida board.",
+      "start_year": 2023,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Christopher_Rufo", "title": "Christopher Rufo — Wikipedia" },
+        { "url": "https://www.theguardian.com/world/2024/feb/21/chris-rufo-im-1776-far-right-desantis", "title": "Ron DeSantis ally Chris Rufo has close ties with dissident right magazine — The Guardian" }
+      ]
+    },
+    {
+      "name": "Claremont Institute",
+      "slug": "claremont-institute",
+      "relationship_type": "ally",
+      "description": "A former Claremont Institute fellow.",
+      "start_year": null,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Christopher_Rufo", "title": "Christopher Rufo — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Edmund Burke Foundation",
+      "slug": "edmund-burke-foundation",
+      "relationship_type": "ally",
+      "description": "Spoke at the 2021 National Conservatism Conference.",
+      "start_year": 2021,
+      "end_year": 2021,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Christopher_Rufo", "title": "Christopher Rufo — Wikipedia" },
+        { "url": "https://www.motherjones.com/politics/2023/06/chris-rufo-launched-crt-panic-he-isnt-done/", "title": "Christopher Rufo launched the CRT panic. He isn't done — Mother Jones" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

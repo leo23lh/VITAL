@@ -1,0 +1,113 @@
+{
+  "name": "Katie Miller",
+  "aliases": ["Katie Waldman", "Katherine Miller"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican communications aide to Pence, the NRSC and DHS; worked for DOGE.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Katie_Miller", "title": "Katie Miller — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "katie-miller.jpg",
+    "credit": "Office of the Vice President",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Katiewaldman.jpg", "title": "File:Katiewaldman.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Host of a podcast for Republican women (since August 2025)",
+  "summary": "Katie Miller was a DHS spokeswoman and Mike Pence's press secretary and communications director (2019–2021). She is married to Stephen Miller. In 2025 she worked for the Department of Government Efficiency and stayed with Elon Musk after her government stint ended, then left in August 2025 to launch a podcast.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Katie_Miller", "title": "Katie Miller — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": 2021,
+      "role": "Press secretary, then communications director to the Vice President",
+      "org": "Office of Vice President Mike Pence",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Katie_Miller", "title": "Katie Miller — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2025,
+      "role": "Adviser",
+      "org": "Department of Government Efficiency",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Katie_Miller", "title": "Katie Miller — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Podcast host",
+      "org": "The Katie Miller Podcast",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Katie_Miller", "title": "Katie Miller — Wikipedia" },
+        { "url": "https://www.axios.com/2025/08/07/katie-miller-leaves-elon-musk-podcast", "title": "Katie Miller leaves Musk full-time, launches podcast — Axios" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Stephen Miller",
+      "slug": "stephen-miller",
+      "relationship_type": "family",
+      "description": "Husband; married in February 2020.",
+      "start_year": 2020,
+      "confidence": 0.97,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Katie_Miller", "title": "Katie Miller — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Mike Pence",
+      "slug": "mike-pence",
+      "relationship_type": "employer",
+      "description": "His press secretary (2019–2020) and communications director (2020–2021).",
+      "start_year": 2019,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Katie_Miller", "title": "Katie Miller — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "employer",
+      "description": "Worked for DOGE and stayed with Musk after her government stint ended in May 2025, leaving in August 2025.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Katie_Miller", "title": "Katie Miller — Wikipedia" },
+        { "url": "https://www.wsj.com/politics/policy/trump-administration-special-government-employees-75b2b6e5", "title": "The Trump Staffers Who Get Paid by Private Clients — The Wall Street Journal" },
+        { "url": "https://subscriber.politicopro.com/article/eenews/2024/12/23/trump-names-picks-for-doge-workforce-management-posts-00195900", "title": "Trump names picks for DOGE, workforce management posts — Politico Pro" }
+      ]
+    },
+    {
+      "name": "Robert F. Kennedy Jr.",
+      "slug": "robert-f-kennedy-jr",
+      "relationship_type": "employer",
+      "description": "Handled media for Kennedy's nomination as health secretary during the 2024–25 transition.",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://subscriber.politicopro.com/article/2024/11/former-pence-comms-director-leading-hhs-comms-for-kennedy-00191015", "title": "Former Pence comms director leading HHS comms for Kennedy — Politico Pro" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Jennifer Siebel Newsom",
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["2028-race"],
+  "race_2028": {
+    "role": "camp",
+    "contenders": ["gavin-newsom"],
+    "basis": "His wife and First Partner of California.",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Jennifer_Siebel_Newsom", "title": "Wikipedia: Jennifer Siebel Newsom" }
+    ]
+  },
+  "photo": {
+    "file": "jennifer-siebel-newsom.png",
+    "credit": "Cali gov",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:JSN-Headshots-2021-Bio_(cropped).png", "title": "File:JSN-Headshots-2021-Bio (cropped).png — Wikimedia Commons" }
+  },
+  "current_role": "First Partner of California (since 2019); documentary filmmaker",
+  "summary": "Jennifer Siebel Newsom is a documentary filmmaker (The Mask You Live In) who has been First Partner of California since 2019, after serving as second lady of California and first lady of San Francisco. On June 15, 2026 Gavin Newsom said the Justice Department was investigating him and his wife, with records subpoenaed from their businesses and nonprofits; he called it a politically motivated \"fishing expedition.\" Reports differ on the target: a source told CNN only Siebel Newsom was under investigation, and ABC reported the probe was looking at her taxes. No charges had been reported.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jennifer_Siebel_Newsom", "title": "Wikipedia: Jennifer Siebel Newsom" },
+    { "url": "https://www.cbsnews.com/news/gavin-newsom-justice-department-investigation/", "title": "CBS News: Gavin Newsom says Justice Department is investigating him and his wife (June 15, 2026)" },
+    { "url": "https://wtop.com/national/2026/06/california-gov-gavin-newsom-says-trumps-justice-department-is-investigating-him-and-his-wife/", "title": "WTOP (AP): California Gov. Gavin Newsom says Trump's Justice Department is investigating him and his wife (June 2026)" },
+    { "url": "https://m.washingtontimes.com/news/2026/jun/15/gavin-newsom-fumes-doj-investigating-wife-calls-trump-political/", "title": "Washington Times: Gavin Newsom fumes as DOJ investigates wife, calls it political (June 15, 2026)" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": null,
+      "role": "First Partner of California",
+      "org": "State of California",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jennifer_Siebel_Newsom", "title": "Wikipedia: Jennifer Siebel Newsom" }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "name": "Gavin Newsom",
+      "slug": "gavin-newsom",
+      "relationship_type": "family",
+      "description": "Her husband.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.99,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jennifer_Siebel_Newsom", "title": "Wikipedia: Jennifer Siebel Newsom" },
+        { "url": "https://www.gov.ca.gov/about/first-partner/about-first-partner/", "title": "Jennifer Siebel Newsom, First Partner — Office of the Governor of California" }
+      ]
+    }
+  ],
+  "aliases": [],
+  "affiliations": [],
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. Lean sources were confirmed through web search results rather than opened pages (2026-11-20). December 2026 news check: updated from web searches restricted to established outlets (news pages could not be opened directly).",
+  "last_researched": "2026-12-04",
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democrat; First Partner of California, married to Democratic governor Gavin Newsom; endorsed Elizabeth Warren for president in 2020.",
+      "sources": [
+        { "url": "https://preview-prod.w.sfchronicle.com/politics/article/Jennifer-Siebel-Newsom-endorses-Elizabeth-Warren-15093393.php", "title": "Jennifer Siebel Newsom endorses Elizabeth Warren — San Francisco Chronicle" },
+        { "url": "https://www.democracyinaction.us/2020/warren/warrencaendorse.html", "title": "Elizabeth Warren California endorsements — Democracy in Action" }
+      ]
+    }
+  ]
+}

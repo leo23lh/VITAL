@@ -1,0 +1,131 @@
+{
+  "name": "Tom Emmer",
+  "aliases": ["Thomas Earl Emmer Jr."],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican congressman from Minnesota and House Republican whip.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Emmer", "title": "Tom Emmer — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "House Majority Whip; Republican whip for the minority from January 2027",
+    "unit": "house",
+    "rank": 3,
+    "since": "2023-01",
+    "verified": "2026-12-02",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Tom_Emmer", "title": "Tom Emmer — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "tom-emmer.jpg",
+    "credit": "Eric Connolly, House Creative Services",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Tom_Emmer_Congressional_Photo_2_(1).jpg", "title": "File:Tom Emmer Congressional Photo 2 (1).jpg — Wikimedia Commons" }
+  },
+  "current_role": "House Majority Whip (since 2023); minority whip-designate from January 2027",
+  "summary": "Tom Emmer, a Minnesota congressman since 2015 and a leading crypto advocate in Congress, chaired the NRCC in 2019–2023 and has been House majority whip since 2023. Trump sank his October 2023 bid for speaker, calling him a \"Globalist RINO\". He will be whip for House Republicans in the minority from January 2027.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Tom_Emmer", "title": "Tom Emmer — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2015,
+      "end_year": null,
+      "role": "U.S. Representative (Minnesota 6th district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Emmer", "title": "Tom Emmer — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": 2023,
+      "role": "Chair",
+      "org": "National Republican Congressional Committee",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Emmer", "title": "Tom Emmer — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": null,
+      "role": "House Republican Whip",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Emmer", "title": "Tom Emmer — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Trump torpedoed his October 2023 speaker bid, calling him \"totally out-of-touch\" and a \"Globalist RINO\".",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.politico.com/news/2023/10/24/i-killed-him-how-trump-torpedoed-tom-emmers-speaker-bid-00123329", "title": "'I killed him': How Trump torpedoed Tom Emmer's speaker bid — POLITICO" }
+      ]
+    },
+    {
+      "name": "Steve Scalise",
+      "slug": "steve-scalise",
+      "relationship_type": "colleague",
+      "description": "Whip under Majority Leader Scalise.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Emmer", "title": "Tom Emmer — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Steve_Scalise", "title": "Steve Scalise — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Mike Johnson",
+      "slug": "mike-johnson",
+      "relationship_type": "colleague",
+      "description": "Whip under Speaker Johnson.",
+      "start_year": 2023,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Emmer", "title": "Tom Emmer — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jim Jordan",
+      "slug": "jim-jordan",
+      "relationship_type": "colleague",
+      "description": "Will be whip under Jordan as minority leader from January 2027.",
+      "start_year": 2027,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Emmer", "title": "Tom Emmer — Wikipedia" }
+      ]
+    },
+    {
+      "name": "George Soros",
+      "slug": "george-soros",
+      "relationship_type": "enemy",
+      "description": "As NRCC chair wrote that Soros, Bloomberg and Steyer \"bought\" Congress for Democrats, drawing charges of antisemitism.",
+      "start_year": 2018,
+      "end_year": 2018,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/rep-emmer-accused-of-anti-semitism-after-letter-claiming-bloomberg-steyer-and-soros-bought-control-of-congress/2019/08/07/01655154-b91d-11e9-b3b4-2bb69e8c4e39_story.html", "title": "Head of House GOP campaign arm accused of anti-Semitism after letter claiming Bloomberg, Steyer and Soros 'bought' control of Congress — The Washington Post" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

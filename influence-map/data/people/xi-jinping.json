@@ -1,0 +1,82 @@
+{
+  "name": "Xi Jinping",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [],
+  "photo": {
+    "file": "xi-jinping.jpg",
+    "credit": "Simon Dawson / UK Prime Minister's Office",
+    "license": "CC BY 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_visits_China_(55066713683)_(cropped%2Bangle).jpg", "title": "File:Prime Minister Keir Starmer visits China (55066713683) (cropped+angle).jpg — Wikimedia Commons" }
+  },
+  "current_role": "General Secretary of the Chinese Communist Party (since 2012) and President of China (since 2013)",
+  "summary": "Xi Jinping has led China since 2012 as head of the Communist Party, the military commission and the state, and is its most powerful leader in decades. His rivalry with Trump runs through tariffs, technology and AI-chip export controls; he has deepened ties with Vladimir Putin, hosting him in Beijing in May 2026. On November 19, 2026, at the APEC summit in Shenzhen, Xi hosted Donald Trump and Vladimir Putin in what held the first-ever three-way meeting of the U.S., Chinese and Russian leaders, talking for more than an hour about nuclear arms and the war in Ukraine; no concrete agreement was reported.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Xi_Jinping", "title": "Xi Jinping — Wikipedia" },
+    { "url": "https://www.cp24.com/news/world/2026/11/19/trump-xi-and-putin-hold-first-ever-three-way-talks-discussing-nuclear-arms-and-the-war-in-ukraine/", "title": "CP24 (AP): Trump, Xi and Putin hold first-ever three-way talks on nuclear arms and the war in Ukraine (Nov 19, 2026)" },
+    { "url": "https://www.al-monitor.com/originals/2026/11/trump-xi-putin-begin-historic-meeting-ukraine-war-agenda", "title": "Al-Monitor: Trump, Xi, Putin begin historic meeting with Ukraine war on agenda (Nov 2026)" }
+  ],
+  "timeline": [
+    {
+      "year": 2012,
+      "end_year": null,
+      "role": "General Secretary",
+      "org": "Chinese Communist Party",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Xi_Jinping", "title": "Xi Jinping — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2013,
+      "end_year": null,
+      "role": "President",
+      "org": "People's Republic of China",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Xi_Jinping", "title": "Xi Jinping — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "rival",
+      "description": "Rival of Trump across tariffs, trade and technology, including fights over Nvidia AI-chip exports.",
+      "start_year": 2017,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Xi_Jinping", "title": "Xi Jinping — Wikipedia" },
+        { "url": "https://www.economist.com/business/2025/12/09/donald-trumps-flawed-plan-to-get-china-hooked-on-nvidia-chips", "title": "Donald Trump's flawed plan to get China hooked on Nvidia chips — The Economist" }
+      ]
+    },
+    {
+      "name": "Vladimir Putin",
+      "slug": "vladimir-putin",
+      "relationship_type": "ally",
+      "description": "Close partner of Putin; hosted him in Beijing in May 2026.",
+      "start_year": 2013,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Xi_Jinping", "title": "Xi Jinping — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Mohammed bin Salman",
+      "slug": "mohammed-bin-salman",
+      "relationship_type": "ally",
+      "description": "Rolled out the red carpet for Xi in Riyadh in December 2022.",
+      "start_year": 2022,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" },
+        { "url": "https://www.bloomberg.com/news/articles/2022-12-06/xi-s-riyadh-trip-showcases-deeper-china-mideast-ties-and-signals-shift", "title": "Saudis roll out red carpet for Xi Jinping as Gulf looks past US — Bloomberg" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: an autocratic foreign leader whose politics do not map onto the U.S. left–right scale. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: updated from web searches restricted to established outlets (news pages could not be opened directly).",
+  "last_researched": "2026-12-04"
+}

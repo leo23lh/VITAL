@@ -1,0 +1,773 @@
+{
+  "name": "Eric Schmidt",
+  "aliases": ["Eric Emerson Schmidt"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": 2008,
+      "end_year": null,
+      "basis": "Campaigned for Obama in 2008, invested in a firm serving Clinton's 2016 campaign, and shaped Biden's science and AI policy.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Eric_Schmidt", "title": "Eric Schmidt — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "CEO of Relativity Space; former CEO and executive chairman of Google",
+  "summary": "Eric Schmidt ran Google as CEO from 2001 to 2011 and chaired it and Alphabet until 2017. He campaigned for Obama in 2008, invested in The Groundwork, a tech firm serving Clinton's 2016 campaign, and had a major hand in Biden's science and AI policy. He chaired the National Security Commission on AI and has funded defense-tech ventures; since 2025 he has run Relativity Space.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Eric_Schmidt", "title": "Eric Schmidt — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2001,
+      "end_year": 2011,
+      "role": "CEO",
+      "org": "Google",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Eric_Schmidt", "title": "Eric Schmidt — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2011,
+      "end_year": 2017,
+      "role": "Executive chairman",
+      "org": "Google / Alphabet",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Eric_Schmidt", "title": "Eric Schmidt — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "CEO",
+      "org": "Relativity Space",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Eric_Schmidt", "title": "Eric Schmidt — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "ally",
+      "description": "Campaigned for Obama in 2008 while Google chairman.",
+      "start_year": 2008,
+      "end_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.wsj.com/article/SB122446734650049199", "title": "Google CEO Backs Obama — The Wall Street Journal" },
+        { "url": "https://www.wsj.com/articles/SB122446734650049199", "title": "Google CEO Backs Obama — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "ally",
+      "description": "Had a major influence on the Biden administration's science and AI policy.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.politico.com/news/2022/03/28/google-billionaire-joe-biden-science-office-00020712", "title": "A Google billionaire's fingerprints are all over Biden's science office — Politico" },
+        { "url": "https://www.politico.com/newsletters/digital-future-daily/2024/05/09/dcs-new-ai-matchmaker-eric-schmidt-00157117", "title": "DC's new AI matchmaker: Eric Schmidt — Politico" }
+      ]
+    },
+    {
+      "name": "Sergey Brin",
+      "slug": "sergey-brin",
+      "relationship_type": "colleague",
+      "description": "Was brought in by Brin and Page to run Google in 2001.",
+      "start_year": 2001,
+      "end_year": 2017,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Eric_Schmidt", "title": "Eric Schmidt — Wikipedia" }
+      ]
+    },
+    {
+      "name": "John Doerr",
+      "slug": "john-doerr",
+      "relationship_type": "colleague",
+      "description": "Was recruited to Google under the guidance of investor John Doerr.",
+      "start_year": 2001,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Eric_Schmidt", "title": "Eric Schmidt — Wikipedia" },
+        { "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504142742/ds1a.htm", "title": "Google Form S-1 Registration Statement — SEC" }
+      ]
+    },
+    {
+      "name": "Sundar Pichai",
+      "slug": "sundar-pichai",
+      "relationship_type": "colleague",
+      "description": "Was Alphabet executive chairman while Pichai ran Google.",
+      "start_year": 2015,
+      "end_year": 2017,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Eric_Schmidt", "title": "Eric Schmidt — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $11,200 from Eric Schmidt to Friends of Schumer in 2 cycles (2016–2022).",
+      "start_year": 2015,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Friends of Schumer" }
+      ]
+    },
+    {
+      "name": "Nancy Pelosi",
+      "slug": "nancy-pelosi",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $205,600 from Eric Schmidt to Nancy Pelosi Victory Fund, PAC to the Future, Nancy Pelosi for Congress in 3 cycles (2018–2022).",
+      "start_year": 2018,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00492421&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Nancy Pelosi Victory Fund" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00344234&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to PAC to the Future" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00213512&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Nancy Pelosi for Congress" }
+      ]
+    },
+    {
+      "name": "Future Forward PAC",
+      "slug": "future-forward",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $4,131,375 from Eric Schmidt to FF PAC in 2 cycles (2020–2024).",
+      "start_year": 2020,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to FF PAC" }
+      ]
+    },
+    {
+      "name": "Senate Majority PAC",
+      "slug": "senate-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $9,208,000 from Eric Schmidt to SMP in 3 cycles (2020–2024).",
+      "start_year": 2020,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00484642&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to SMP" }
+      ]
+    },
+    {
+      "name": "Hakeem Jeffries",
+      "slug": "hakeem-jeffries",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $11,600 from Eric Schmidt to Jobs, Education, & Families First  Jeff PAC, Jeffries for Congress in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00617803&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to Jobs, Education, & Families First  Jeff PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00503052&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to Jeffries for Congress" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 29100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&two_year_transaction_period=2026", "title": "FEC itemized receipts: SCHMIDT, ERIC, 2026 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 8629339,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&two_year_transaction_period=2024", "title": "FEC itemized receipts: SCHMIDT, ERIC, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 4800000,
+            "fec_usd": 4800000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $4,800,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00484642&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to SMP, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Future Forward PAC",
+            "org": "future-forward",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1600000,
+            "fec_usd": 1600000,
+            "fec_ids": ["C00669259"],
+            "description": "Per FEC filings: FF PAC $1,600,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to FF PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 595950,
+            "fec_usd": 595950,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00000935&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to DCCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Harris Victory Fund",
+            "kind": "pac",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to Harris Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 330400,
+            "fec_usd": 330400,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00042366&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to DSCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Human Rights Campaign Equality Votes",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00508440"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00508440&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to Human Rights Campaign Equality Votes, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Jeffries Victory Fund",
+            "kind": "pac",
+            "amount_usd": 70650,
+            "fec_usd": 70650,
+            "fec_ids": ["C00768200"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00768200&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to Jeffries Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 41300,
+            "fec_usd": 41300,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00010603&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to DNC Services Corp / Democratic National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 11600,
+            "fec_usd": 11600,
+            "fec_ids": ["C00503052", "C00617803"],
+            "description": "Per FEC filings: Jeffries for Congress $6,600; Jobs, Education, & Families First  Jeff PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00503052&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to Jeffries for Congress, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00617803&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to Jobs, Education, & Families First  Jeff PAC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 7083720,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&two_year_transaction_period=2022", "title": "FEC itemized receipts: SCHMIDT, ERIC, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 2800000,
+            "fec_usd": 2800000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $2,800,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00484642&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to SMP, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 1475000,
+            "fec_usd": 1475000,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00010603&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to DNC Services Corp / Democratic National Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Fair Fight",
+            "kind": "super-pac",
+            "amount_usd": 400000,
+            "fec_usd": 400000,
+            "fec_ids": ["C00693515"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00693515&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Fair Fight, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Somos PAC",
+            "kind": "super-pac",
+            "amount_usd": 323000,
+            "fec_usd": 323000,
+            "fec_ids": ["C00724203"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00724203&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Somos PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 255500,
+            "fec_usd": 255500,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00042366&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to DSCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Lcv Victory Fund",
+            "kind": "super-pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00486845"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00486845&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Lcv Victory Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Tech for Campaigns",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00636027"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00636027&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Tech for Campaigns, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Nancy Pelosi",
+            "slug": "nancy-pelosi",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 110200,
+            "fec_usd": 110200,
+            "fec_ids": ["C00213512", "C00344234", "C00492421"],
+            "description": "Per FEC filings: Nancy Pelosi Victory Fund $94,400; PAC to the Future $10,000; Nancy Pelosi for Congress $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00492421&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Nancy Pelosi Victory Fund, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00344234&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to PAC to the Future, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00213512&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Nancy Pelosi for Congress, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 78600,
+            "fec_usd": 78600,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00000935&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to DCCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Maine Democratic Party",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33900,
+            "fec_usd": 33900,
+            "fec_ids": ["C00179408"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00179408&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Maine Democratic Party, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Orange County PAC",
+            "kind": "super-pac",
+            "amount_usd": 32000,
+            "fec_usd": 32000,
+            "fec_ids": ["C00754192"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00754192&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Orange County PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "New Hampshire Democratic Party",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 30000,
+            "fec_usd": 30000,
+            "fec_ids": ["C00178038"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00178038&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to New Hampshire Democratic Party, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: SCHMIDT, ERIC to Friends of Schumer, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 6895270,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&two_year_transaction_period=2020", "title": "FEC itemized receipts: SCHMIDT, ERIC, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Future Forward PAC",
+            "org": "future-forward",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 2531375,
+            "fec_usd": 2531375,
+            "fec_ids": ["C00669259"],
+            "description": "Per FEC filings: FF PAC $2,531,375.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00669259&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to FF PAC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1608000,
+            "fec_usd": 1608000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $1,608,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00484642&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to SMP, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 710000,
+            "fec_usd": 710000,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00010603&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to DNC Services Corp / Democratic National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Democratic Grassroots Victory Fund",
+            "kind": "pac",
+            "amount_usd": 523950,
+            "fec_usd": 523950,
+            "fec_ids": ["C00658476"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00658476&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to Democratic Grassroots Victory Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Civic Innovation USA Inc",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00550566"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00550566&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to Civic Innovation USA Inc, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "One Vote At a Time",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00627158"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00627158&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to One Vote At a Time, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Casa in Action PAC",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00685693"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00685693&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to Casa in Action PAC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Digidems PAC",
+            "kind": "super-pac",
+            "amount_usd": 88800,
+            "fec_usd": 88800,
+            "fec_ids": ["C00679191"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00679191&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to Digidems PAC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Democratic Party Committee Abroad",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 70500,
+            "fec_usd": 70500,
+            "fec_ids": ["C00216614"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00216614&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to Democratic Party Committee Abroad, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Nancy Pelosi",
+            "slug": "nancy-pelosi",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 46100,
+            "fec_usd": 46100,
+            "fec_ids": ["C00213512", "C00344234", "C00492421"],
+            "description": "Per FEC filings: Nancy Pelosi Victory Fund $35,500; Nancy Pelosi for Congress $5,600; PAC to the Future $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00492421&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to Nancy Pelosi Victory Fund, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00213512&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to Nancy Pelosi for Congress, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00344234&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to PAC to the Future, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 35500,
+            "fec_usd": 35500,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00042366&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to DSCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Jon Ossoff",
+            "slug": "jon-ossoff",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 7267,
+            "fec_usd": 7267,
+            "fec_ids": ["C00718866"],
+            "description": "Per FEC filings: Jon Ossoff for Senate $7,267.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00718866&two_year_transaction_period=2020", "title": "FEC receipts: SCHMIDT, ERIC to Jon Ossoff for Senate, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 392132,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&two_year_transaction_period=2018", "title": "FEC itemized receipts: SCHMIDT, ERIC, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 67800,
+            "fec_usd": 67800,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00000935&two_year_transaction_period=2018", "title": "FEC receipts: SCHMIDT, ERIC to DCCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Nancy Pelosi",
+            "slug": "nancy-pelosi",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 49300,
+            "fec_usd": 49300,
+            "fec_ids": ["C00213512", "C00344234", "C00492421"],
+            "description": "Per FEC filings: Nancy Pelosi Victory Fund $41,600; PAC to the Future $5,000; Nancy Pelosi for Congress $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00492421&two_year_transaction_period=2018", "title": "FEC receipts: SCHMIDT, ERIC to Nancy Pelosi Victory Fund, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00344234&two_year_transaction_period=2018", "title": "FEC receipts: SCHMIDT, ERIC to PAC to the Future, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00213512&two_year_transaction_period=2018", "title": "FEC receipts: SCHMIDT, ERIC to Nancy Pelosi for Congress, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33900,
+            "fec_usd": 33900,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00075820&two_year_transaction_period=2018", "title": "FEC receipts: SCHMIDT, ERIC to NRCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33900,
+            "fec_usd": 33900,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00042366&two_year_transaction_period=2018", "title": "FEC receipts: SCHMIDT, ERIC to DSCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33900,
+            "fec_usd": 33900,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00027466&two_year_transaction_period=2018", "title": "FEC receipts: SCHMIDT, ERIC to NRSC, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 280964,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&two_year_transaction_period=2016", "title": "FEC itemized receipts: SCHMIDT, ERIC, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 66800,
+            "fec_usd": 66800,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00000935&two_year_transaction_period=2016", "title": "FEC receipts: SCHMIDT, ERIC to DCCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: SCHMIDT, ERIC to NRCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00027466&two_year_transaction_period=2016", "title": "FEC receipts: SCHMIDT, ERIC to NRSC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00042366&two_year_transaction_period=2016", "title": "FEC receipts: SCHMIDT, ERIC to DSCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5400,
+            "fec_usd": 5400,
+            "fec_ids": ["C00571919"],
+            "description": "Per FEC filings: Kamala Harris for Senate $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00571919&two_year_transaction_period=2016", "title": "FEC receipts: SCHMIDT, ERIC to Kamala Harris for Senate, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5400,
+            "fec_usd": 5400,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00346312&two_year_transaction_period=2016", "title": "FEC receipts: SCHMIDT, ERIC to Friends of Schumer, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2700,
+            "fec_usd": 2700,
+            "fec_ids": ["C00409581"],
+            "description": "Per FEC filings: Friends of John Thune $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00409581&two_year_transaction_period=2016", "title": "FEC receipts: SCHMIDT, ERIC to Friends of John Thune, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

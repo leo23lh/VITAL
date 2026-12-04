@@ -1,0 +1,69 @@
+{
+  "name": "Kalshi",
+  "aliases": ["KalshiEX"],
+  "kind": "company",
+  "founded": 2018,
+  "groups": [],
+  "summary": "A CFTC-regulated prediction market founded by Tarek Mansour and Luana Lopes Lara. Sequoia and Andreessen Horowitz led or joined its rounds as its valuation rose from $2 billion in mid-2025 to $22 billion in 2026. It hired Donald Trump Jr. as a strategic adviser in January 2025 and ended the role in 2026 after his firm invested in rival Polymarket.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Kalshi", "title": "Kalshi — Wikipedia" },
+    { "url": "https://www.theblock.co/post/374155/kalshis-300m-raise-values-firm-at-5b-as-it-tops-polymarket-in-global-market-share", "title": "Kalshi's $300M raise values firm at $5B as it tops Polymarket in global market share — The Block" },
+    { "url": "https://www.bloomberg.com/news/articles/2026-05-07/kalshi-secures-22-billion-valuation-in-coatue-led-round", "title": "Kalshi secures $22 billion valuation in Coatue-led round — Bloomberg" }
+  ],
+  "connections": [
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "donor",
+      "description": "Raised from Andreessen Horowitz, which co-led its October 2025 round with Sequoia.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.theblock.co/post/374155/kalshis-300m-raise-values-firm-at-5b-as-it-tops-polymarket-in-global-market-share", "title": "Kalshi's $300M raise values firm at $5B as it tops Polymarket in global market share — The Block" },
+        { "url": "https://techcrunch.com/2025/11/20/source-kalshis-valuation-jumps-to-11b-after-raising-massive-1b-round", "title": "Kalshi's valuation jumps to $11B after raising massive $1B round — TechCrunch" },
+        { "url": "https://www.bloomberg.com/news/articles/2026-05-07/kalshi-secures-22-billion-valuation-in-coatue-led-round", "title": "Kalshi secures $22 billion valuation in Coatue-led round — Bloomberg" }
+      ]
+    },
+    {
+      "name": "Sequoia Capital",
+      "slug": "sequoia-capital",
+      "relationship_type": "donor",
+      "description": "Has Sequoia as a lead backer since 2025.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.theblock.co/post/374155/kalshis-300m-raise-values-firm-at-5b-as-it-tops-polymarket-in-global-market-share", "title": "Kalshi's $300M raise values firm at $5B as it tops Polymarket in global market share — The Block" },
+        { "url": "https://techcrunch.com/2025/11/20/source-kalshis-valuation-jumps-to-11b-after-raising-massive-1b-round", "title": "Kalshi's valuation jumps to $11B after raising massive $1B round — TechCrunch" },
+        { "url": "https://www.bloomberg.com/news/articles/2026-05-07/kalshi-secures-22-billion-valuation-in-coatue-led-round", "title": "Kalshi secures $22 billion valuation in Coatue-led round — Bloomberg" }
+      ]
+    },
+    {
+      "name": "Tarek Mansour",
+      "slug": "tarek-mansour",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (2018, with Luana Lopes Lara) and chief executive.",
+      "start_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.forbes.com/profile/kalshi/", "title": "Kalshi — Forbes" },
+        { "url": "https://en.wikipedia.org/wiki/Tarek_Mansour", "title": "Tarek Mansour — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Kalshi", "title": "Kalshi — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump Jr.",
+      "slug": "donald-trump-jr",
+      "relationship_type": "employee",
+      "description": "Hired him as a paid strategic adviser in January 2025; ended the role in 2026 after his firm 1789 Capital invested in rival Polymarket.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nytimes.com/2026/08/27/technology/prediction-markets-states-kalshi-polymarket-lawsuits.html", "title": "Prediction Markets and States Clashed, Setting Off a Furious Political Battle — The New York Times" },
+        { "url": "https://wjla.com/news/nation-world/kalshi-ends-trump-jrs-advisory-role-after-polymarket-investment", "title": "Kalshi ends Trump Jr.'s advisory role after Polymarket investment — WJLA" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

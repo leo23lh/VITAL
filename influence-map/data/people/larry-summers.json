@@ -1,0 +1,122 @@
+{
+  "name": "Larry Summers",
+  "aliases": ["Lawrence Henry Summers"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democratic economist: Treasury Secretary under Clinton and National Economic Council director under Obama, from the party's centrist wing.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Larry_Summers", "title": "Larry Summers — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "larry-summers.jpg",
+    "credit": "Ralph Alswang Photography",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Lawrence_Summers_2012_(cropped).jpg", "title": "File:Lawrence Summers 2012 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Economist; former Treasury Secretary and Harvard president",
+  "summary": "Larry Summers was Bill Clinton's Treasury Secretary, Harvard's president and Barack Obama's top economic adviser. His friendship with Jeffrey Epstein ran from before his Treasury years: Epstein pledged $25 million to Harvard during his presidency and Summers flew on Epstein's plane at least four times. Emails released by Congress in November 2025 showed him seeking Epstein's advice until the day before Epstein's 2019 arrest. He quit OpenAI's board that month and in February 2026 said he would leave Harvard. He called the association \"a major error of judgement\".",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Larry_Summers", "title": "Larry Summers — Wikipedia" },
+    { "url": "https://www.cbsnews.com/news/larry-summers-resigns-openai-board-jeffrey-epstein-emails", "title": "Larry Summers resigns from OpenAI board and other roles after Epstein emails released — CBS News" }
+  ],
+  "timeline": [
+    {
+      "year": 1999,
+      "end_year": 2001,
+      "role": "Secretary of the Treasury",
+      "org": "U.S. Treasury",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Larry_Summers", "title": "Larry Summers — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2001,
+      "end_year": 2006,
+      "role": "President",
+      "org": "Harvard University",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Larry_Summers", "title": "Larry Summers — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2009,
+      "end_year": 2010,
+      "role": "Director",
+      "org": "National Economic Council",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Larry_Summers", "title": "Larry Summers — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": 2025,
+      "role": "Board member",
+      "org": "OpenAI",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Larry_Summers", "title": "Larry Summers — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "A friend from the late 1990s: flew on Epstein's plane at least four times, received a $25 million Harvard pledge during his presidency and emailed him for advice until July 2019. Summers called it \"a major error of judgement\".",
+      "start_year": 1998,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://s3.documentcloud.org/documents/21165424/epstein-flight-logs-released-in-usa-vs-maxwell.pdf", "title": "Epstein Flight Logs Released in USA vs. Maxwell" },
+        { "url": "https://www.nytimes.com/2025/11/12/us/politics/epstein-larry-summers.html", "title": "Epstein Bantered Regularly With Larry Summers" }
+      ]
+    },
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "employer",
+      "description": "Clinton's Treasury Secretary, 1999–2001, after serving as deputy secretary.",
+      "start_year": 1993,
+      "end_year": 2001,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Larry_Summers", "title": "Larry Summers — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "employer",
+      "description": "Director of Obama's National Economic Council, 2009–2010.",
+      "start_year": 2009,
+      "end_year": 2010,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Larry_Summers", "title": "Larry Summers — Wikipedia" }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "relationship_type": "employer",
+      "description": "Joined OpenAI's board after Sam Altman's 2023 reinstatement; resigned in November 2025 over the Epstein emails.",
+      "start_year": 2023,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/larry-summers-resigns-openai-board-jeffrey-epstein-emails", "title": "Larry Summers resigns from OpenAI board and other roles after Epstein emails released — CBS News" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

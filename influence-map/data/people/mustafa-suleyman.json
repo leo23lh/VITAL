@@ -1,0 +1,94 @@
+{
+  "name": "Mustafa Suleyman",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "ai-defense",
+  "groups": ["ai-race"],
+  "lean": [],
+  "current_role": "CEO of Microsoft AI (since 2024)",
+  "summary": "Mustafa Suleyman co-founded DeepMind with Demis Hassabis and ran its applied AI work, then co-founded Inflection AI with Reid Hoffman in 2022. Microsoft hired him and most of Inflection's staff in 2024 to lead its consumer AI division.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman", "title": "Mustafa Suleyman — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2010,
+      "end_year": 2019,
+      "role": "Co-founder and head of applied AI",
+      "org": "DeepMind",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman", "title": "Mustafa Suleyman — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2022,
+      "end_year": 2024,
+      "role": "Co-founder and CEO",
+      "org": "Inflection AI",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman", "title": "Mustafa Suleyman — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2024,
+      "end_year": null,
+      "role": "CEO",
+      "org": "Microsoft AI",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman", "title": "Mustafa Suleyman — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Satya Nadella",
+      "slug": "satya-nadella",
+      "relationship_type": "employer",
+      "description": "Leads Microsoft AI under CEO Nadella.",
+      "start_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman", "title": "Mustafa Suleyman — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Reid Hoffman",
+      "slug": "reid-hoffman",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Inflection AI together; Suleyman is described as a longtime friend and Greylock colleague.",
+      "start_year": 2022,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Reid_Hoffman", "title": "Reid Hoffman — Wikipedia" },
+        { "url": "https://www.cnbc.com/2022/03/08/reid-hoffman-has-set-up-a-new-ai-company-with-deepminds-co-founder.html", "title": "Reid Hoffman has set up a new AI company with DeepMind's co-founder — CNBC" },
+        { "url": "https://techcrunch.com/2024/03/19/microsoft-hires-inflection-founders-to-run-new-consumer-ai-division/", "title": "Microsoft hires Inflection founders to run new consumer AI division — TechCrunch" }
+      ]
+    },
+    {
+      "name": "Reid Hoffman",
+      "slug": "reid-hoffman",
+      "relationship_type": "friend",
+      "description": "Suleyman is described as a longtime friend of Hoffman’s as well as his Inflection AI co-founder.",
+      "start_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Reid_Hoffman", "title": "Reid Hoffman — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Demis Hassabis",
+      "slug": "demis-hassabis",
+      "relationship_type": "co-founder",
+      "description": "Co-founded DeepMind with Suleyman and Shane Legg in 2010; they met through Hassabis's younger brother.",
+      "start_year": 2010,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman", "title": "Mustafa Suleyman — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: no U.S. partisan record found as of 2026-12-02. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,812 @@
+{
+  "name": "Jeffrey Katzenberg",
+  "aliases": ["Jeffrey Katzenberg"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "One of the Democratic Party's top fundraisers; co-chaired Biden's and then Harris's 2024 campaigns.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jeffrey_Katzenberg", "title": "Jeffrey Katzenberg — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "jeffrey-katzenberg.jpg",
+    "credit": "Collision Conf",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Jeffrey_Katzenberg_(52166167548)_(cropped).jpg", "title": "File:Jeffrey Katzenberg (52166167548) (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-founder of WndrCo; co-founder of DreamWorks Animation",
+  "summary": "Jeffrey Katzenberg ran Walt Disney Studios, co-founded DreamWorks SKG and now runs the investment firm WndrCo. One of Hollywood's top Democratic fundraisers for Barack Obama and Hillary Clinton, he co-chaired Joe Biden's 2024 re-election campaign and then Kamala Harris's.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jeffrey_Katzenberg", "title": "Jeffrey Katzenberg — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1984,
+      "end_year": 1994,
+      "role": "Chairman",
+      "org": "Walt Disney Studios",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jeffrey_Katzenberg", "title": "Jeffrey Katzenberg — Wikipedia" }
+      ]
+    },
+    {
+      "year": 1994,
+      "end_year": 2016,
+      "role": "Co-founder and CEO",
+      "org": "DreamWorks",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jeffrey_Katzenberg", "title": "Jeffrey Katzenberg — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": null,
+      "role": "Co-founder",
+      "org": "WndrCo",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jeffrey_Katzenberg", "title": "Jeffrey Katzenberg — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "ally",
+      "description": "Co-chaired Biden's 2024 re-election campaign.",
+      "start_year": 2020,
+      "end_year": 2024,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.politico.com/news/2023/07/16/joe-biden-campaign-funding-00106503", "title": "Joe Biden is redefining presidential campaign frugality — POLITICO" }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Co-chaired Harris's 2024 campaign.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.politico.com/news/2023/07/16/joe-biden-campaign-funding-00106503", "title": "Joe Biden is redefining presidential campaign frugality — POLITICO" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "ally",
+      "description": "One of Obama's top Hollywood fundraisers.",
+      "start_year": 2007,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.hollywoodreporter.com/news/politics-news/hillary-clinton-2016-jeffrey-katzenberg-651474/", "title": "Jeffrey Katzenberg's Secret Call to Hillary Clinton: Hollywood's 2016 Support Assured — The Hollywood Reporter" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "ally",
+      "description": "A top Democratic fundraiser who backed Clinton's campaigns.",
+      "start_year": 2007,
+      "end_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.hollywoodreporter.com/news/politics-news/hillary-clinton-2016-jeffrey-katzenberg-651474/", "title": "Jeffrey Katzenberg's Secret Call to Hillary Clinton: Hollywood's 2016 Support Assured — The Hollywood Reporter" }
+      ]
+    },
+    {
+      "name": "Senate Majority PAC",
+      "slug": "senate-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $4,650,000 from Jeffrey Katzenberg to SMP in 5 cycles (2016–2024).",
+      "start_year": 2015,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00484642&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to SMP" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $11,200 from Jeffrey Katzenberg to Friends of Schumer in 2 cycles (2016–2022).",
+      "start_year": 2015,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to Friends of Schumer" }
+      ]
+    },
+    {
+      "name": "House Majority PAC",
+      "slug": "house-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $700,000 from Jeffrey Katzenberg to HMP in 3 cycles (2018–2024).",
+      "start_year": 2018,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to HMP" }
+      ]
+    },
+    {
+      "name": "Nancy Pelosi",
+      "slug": "nancy-pelosi",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,076,400 from Jeffrey Katzenberg to Nancy Pelosi Victory Fund, PAC to the Future, Nancy Pelosi for Congress in 2 cycles (2020–2022).",
+      "start_year": 2019,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00492421&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to Nancy Pelosi Victory Fund" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00344234&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to PAC to the Future" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00213512&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to Nancy Pelosi for Congress" }
+      ]
+    },
+    {
+      "name": "Hakeem Jeffries",
+      "slug": "hakeem-jeffries",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $11,400 from Jeffrey Katzenberg to Jeffries for Congress in 2 cycles (2020–2022).",
+      "start_year": 2019,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00503052&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to Jeffries for Congress" }
+      ]
+    },
+    {
+      "name": "Future Forward PAC",
+      "slug": "future-forward",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,000,000 from Jeffrey Katzenberg to FF PAC in the 2024 cycle.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to FF PAC" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2024,
+        "total_usd": 4435564,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&two_year_transaction_period=2024", "title": "FEC itemized receipts: KATZENBERG, JEFFREY, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Future Forward PAC",
+            "org": "future-forward",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00669259"],
+            "description": "Per FEC filings: FF PAC $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to FF PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Harris Victory Fund",
+            "kind": "pac",
+            "amount_usd": 919600,
+            "fec_usd": 919600,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to Harris Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 600000,
+            "fec_usd": 600000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $600,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00484642&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to SMP, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Harris Action Fund",
+            "kind": "pac",
+            "amount_usd": 413000,
+            "fec_usd": 413000,
+            "fec_ids": ["C00838912"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00838912&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to Harris Action Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 413000,
+            "fec_usd": 413000,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00010603&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to DNC Services Corp / Democratic National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 350000,
+            "fec_usd": 350000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: HMP $350,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to HMP, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 82600,
+            "fec_usd": 82600,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00000935&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to DCCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 41300,
+            "fec_usd": 41300,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00042366&two_year_transaction_period=2024", "title": "FEC receipts: KATZENBERG, JEFFREY to DSCC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 3419594,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&two_year_transaction_period=2022", "title": "FEC itemized receipts: KATZENBERG, JEFFREY, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1100000,
+            "fec_usd": 1100000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $1,100,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00484642&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to SMP, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Nancy Pelosi",
+            "slug": "nancy-pelosi",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 542600,
+            "fec_usd": 542600,
+            "fec_ids": ["C00213512", "C00344234", "C00492421"],
+            "description": "Per FEC filings: Nancy Pelosi Victory Fund $526,800; PAC to the Future $10,000; Nancy Pelosi for Congress $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00492421&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to Nancy Pelosi Victory Fund, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00344234&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to PAC to the Future, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00213512&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to Nancy Pelosi for Congress, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 511000,
+            "fec_usd": 511000,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00000935&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to DCCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 249500,
+            "fec_usd": 249500,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00010603&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to DNC Services Corp / Democratic National Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Democratic Grassroots Victory Fund",
+            "kind": "pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00658476"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00658476&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to Democratic Grassroots Victory Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 182500,
+            "fec_usd": 182500,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00042366&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to DSCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: House Majority PAC $100,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00495028&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to House Majority PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Fair Fight",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00693515"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00693515&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to Fair Fight, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "California Senate Victory 2022",
+            "kind": "pac",
+            "amount_usd": 42300,
+            "fec_usd": 42300,
+            "fec_ids": ["C00777953"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00777953&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to California Senate Victory 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to Friends of Schumer, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00503052"],
+            "description": "Per FEC filings: Jeffries for Congress $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00503052&two_year_transaction_period=2022", "title": "FEC receipts: KATZENBERG, JEFFREY to Jeffries for Congress, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 4893200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&two_year_transaction_period=2020", "title": "FEC itemized receipts: KATZENBERG, JEFFREY, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 2250000,
+            "fec_usd": 2250000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $2,250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00484642&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to SMP, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Biden Victory Fund",
+            "kind": "pac",
+            "amount_usd": 727800,
+            "fec_usd": 727800,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00744946&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to Biden Victory Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Nancy Pelosi",
+            "slug": "nancy-pelosi",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 533800,
+            "fec_usd": 533800,
+            "fec_ids": ["C00213512", "C00344234", "C00492421"],
+            "description": "Per FEC filings: Nancy Pelosi Victory Fund $518,200; PAC to the Future $10,000; Nancy Pelosi for Congress $5,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00492421&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to Nancy Pelosi Victory Fund, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00344234&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to PAC to the Future, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00213512&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to Nancy Pelosi for Congress, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 254100,
+            "fec_usd": 254100,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00000935&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to DCCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 142000,
+            "fec_usd": 142000,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00010603&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to DNC Services Corp / Democratic National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "The Lincoln Project",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00725820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00725820&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to The Lincoln Project, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Pacronym",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00646877"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00646877&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to Pacronym, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Priorities USA Action",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00495861"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00495861&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to Priorities USA Action, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 71000,
+            "fec_usd": 71000,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00042366&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to DSCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Impact 2020",
+            "kind": "pac",
+            "amount_usd": 52300,
+            "fec_usd": 52300,
+            "fec_ids": ["C00698548"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00698548&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to Senate Impact 2020, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Jon Ossoff",
+            "slug": "jon-ossoff",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5600,
+            "fec_usd": 5600,
+            "fec_ids": ["C00718866"],
+            "description": "Per FEC filings: Jon Ossoff for Senate $5,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00718866&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to Jon Ossoff for Senate, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5600,
+            "fec_usd": 5600,
+            "fec_ids": ["C00503052"],
+            "description": "Per FEC filings: Jeffries for Congress $5,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00503052&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to Jeffries for Congress, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2800,
+            "fec_usd": 2800,
+            "fec_ids": ["C00694455"],
+            "description": "Per FEC filings: Kamala Harris for the People $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00694455&two_year_transaction_period=2020", "title": "FEC receipts: KATZENBERG, JEFFREY to Kamala Harris for the People, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 1329700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&two_year_transaction_period=2018", "title": "FEC itemized receipts: KATZENBERG, JEFFREY, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00484642&two_year_transaction_period=2018", "title": "FEC receipts: KATZENBERG, JEFFREY to SMP, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: House Majority PAC $250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00495028&two_year_transaction_period=2018", "title": "FEC receipts: KATZENBERG, JEFFREY to House Majority PAC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Red to Blue Victory Fund",
+            "kind": "pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00686535"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00686535&two_year_transaction_period=2018", "title": "FEC receipts: KATZENBERG, JEFFREY to Red to Blue Victory Fund, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 169500,
+            "fec_usd": 169500,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00000935&two_year_transaction_period=2018", "title": "FEC receipts: KATZENBERG, JEFFREY to DCCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 67800,
+            "fec_usd": 67800,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00042366&two_year_transaction_period=2018", "title": "FEC receipts: KATZENBERG, JEFFREY to DSCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "McCaskill 2018 Victory",
+            "kind": "pac",
+            "amount_usd": 49300,
+            "fec_usd": 49300,
+            "fec_ids": ["C00667337"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00667337&two_year_transaction_period=2018", "title": "FEC receipts: KATZENBERG, JEFFREY to McCaskill 2018 Victory, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33900,
+            "fec_usd": 33900,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00010603&two_year_transaction_period=2018", "title": "FEC receipts: KATZENBERG, JEFFREY to DNC Services Corp./dem. Nat'l Committee, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Democratic Victory Fund",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00660985"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00660985&two_year_transaction_period=2018", "title": "FEC receipts: KATZENBERG, JEFFREY to Democratic Victory Fund, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00629071"],
+            "description": "Per FEC filings: Fearless for the People PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00629071&two_year_transaction_period=2018", "title": "FEC receipts: KATZENBERG, JEFFREY to Fearless for the People PAC, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 3451600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&two_year_transaction_period=2016", "title": "FEC itemized receipts: KATZENBERG, JEFFREY, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Priorities USA Action",
+            "kind": "super-pac",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00495861"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00495861&two_year_transaction_period=2016", "title": "FEC receipts: KATZENBERG, JEFFREY to Priorities USA Action, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Hillary Victory Fund",
+            "kind": "pac",
+            "amount_usd": 769500,
+            "fec_usd": 769500,
+            "fec_ids": ["C00586537"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00586537&two_year_transaction_period=2016", "title": "FEC receipts: KATZENBERG, JEFFREY to Hillary Victory Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 450000,
+            "fec_usd": 450000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: Senate Majority PAC $450,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00484642&two_year_transaction_period=2016", "title": "FEC receipts: KATZENBERG, JEFFREY to Senate Majority PAC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Hillary Action Fund",
+            "kind": "pac",
+            "amount_usd": 200400,
+            "fec_usd": 200400,
+            "fec_ids": ["C00619411"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00619411&two_year_transaction_period=2016", "title": "FEC receipts: KATZENBERG, JEFFREY to Hillary Action Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 167000,
+            "fec_usd": 167000,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: KATZENBERG, JEFFREY to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 66800,
+            "fec_usd": 66800,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00042366&two_year_transaction_period=2016", "title": "FEC receipts: KATZENBERG, JEFFREY to DSCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00000935&two_year_transaction_period=2016", "title": "FEC receipts: KATZENBERG, JEFFREY to DCCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Massachusetts Democratic State Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 30000,
+            "fec_usd": 30000,
+            "fec_ids": ["C00089243"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00089243&two_year_transaction_period=2016", "title": "FEC receipts: KATZENBERG, JEFFREY to Massachusetts Democratic State Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5400,
+            "fec_usd": 5400,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KATZENBERG%2C+JEFFREY&committee_id=C00346312&two_year_transaction_period=2016", "title": "FEC receipts: KATZENBERG, JEFFREY to Friends of Schumer, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

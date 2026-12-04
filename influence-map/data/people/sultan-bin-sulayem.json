@@ -1,0 +1,61 @@
+{
+  "name": "Sultan Ahmed bin Sulayem",
+  "aliases": ["Sultan bin Sulayem"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": ["middle-east"],
+  "lean": [],
+  "photo": {
+    "file": "sultan-bin-sulayem.png",
+    "credit": "World Economic Forum",
+    "license": "CC BY 3.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Sultan_Ahmed_bin_Sulayem_(born_1955)_at_World_Economic_Forum_Annual_Meeting_2025.png", "title": "File:Sultan Ahmed bin Sulayem (born 1955) at World Economic Forum Annual Meeting 2025.png — Wikimedia Commons" }
+  },
+  "current_role": "CEO of MMC Ports; chairman and CEO of DP World until February 2026",
+  "summary": "Sultan Ahmed bin Sulayem ran Dubai's global port operator DP World and its ports and free-zone authority. The 2026 Epstein files showed he was in contact with Jeffrey Epstein from 2007 to well after his conviction, that Epstein brokered his lobbying of UK Business Secretary Peter Mandelson over the London Gateway port in 2009 and introduced him to Ehud Barak. He was replaced at DP World in February 2026.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Sultan_Ahmed_bin_Sulayem", "title": "Sultan Ahmed bin Sulayem — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2007,
+      "end_year": 2026,
+      "role": "Chairman and CEO",
+      "org": "DP World",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sultan_Ahmed_bin_Sulayem", "title": "Sultan Ahmed bin Sulayem — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "In close contact with Epstein from 2007, long after his conviction; Epstein brokered his UK lobbying and introductions. Replaced at DP World in 2026.",
+      "start_year": 2007,
+      "end_year": 2019,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sultan_Ahmed_bin_Sulayem", "title": "Sultan Ahmed bin Sulayem — Wikipedia" },
+        { "url": "https://www.bloomberg.com/news/features/2026-02-10/epstein-emails-show-dp-world-chairman-bin-sulayem-discussed-sex-business", "title": "One of Dubai's Most Powerful Executives Discussed Sex, Business With Epstein — Bloomberg" }
+      ]
+    },
+    {
+      "name": "Peter Mandelson",
+      "slug": "peter-mandelson",
+      "relationship_type": "colleague",
+      "description": "Lobbied Business Secretary Mandelson over the London Gateway port in 2009 with Epstein's help.",
+      "start_year": 2009,
+      "end_year": 2014,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sultan_Ahmed_bin_Sulayem", "title": "Sultan Ahmed bin Sulayem — Wikipedia" },
+        { "url": "https://www.telegraph.co.uk/business/2026/02/02/epstein-helped-dubai-businessman-lobby-mandelson/", "title": "Epstein helped Dubai businessman lobby Mandelson — The Telegraph" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Foreign businessman: no U.S. partisan record. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

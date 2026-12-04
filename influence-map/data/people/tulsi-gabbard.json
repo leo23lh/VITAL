@@ -1,0 +1,207 @@
+{
+  "name": "Tulsi Gabbard",
+  "aliases": ["Tulsi Gabbard Williams"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": 2021,
+      "basis": "Democratic congresswoman from Hawaii (2013–2021), DNC vice chair (2013–2016) and 2020 Democratic presidential candidate.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" }
+      ]
+    },
+    {
+      "value": 1,
+      "start_year": 2022,
+      "end_year": 2023,
+      "basis": "Left the Democratic Party in 2022, became an independent and endorsed Republican candidates including JD Vance and Kari Lake.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" },
+        { "url": "https://newrepublic.com/post/168438/tulsi-gabbard-endorsed-least-at-least-10-republicans-election-2022", "title": "Tulsi Gabbard Has Endorsed At Least 12 Republicans This Election Season — The New Republic" }
+      ]
+    },
+    {
+      "value": 2,
+      "start_year": 2024,
+      "end_year": null,
+      "basis": "Joined the Republican Party in 2024 and served as Trump's Director of National Intelligence (2025–2026).",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "tulsi-gabbard.jpg",
+    "credit": "Office of the Director of National Intelligence",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Director_Tulsi_Gabbard_Official_Portrait.jpg", "title": "File:Director Tulsi Gabbard Official Portrait.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Former Director of National Intelligence (February 2025 – June 2026)",
+  "summary": "Tulsi Gabbard, an Army officer who served in Iraq, was a Democratic congresswoman from Hawaii (2013–2021) and ran for president in 2020. She left the Democratic Party in 2022, joined the Republicans in 2024 and became Trump's Director of National Intelligence in February 2025. Sidelined over her anti-interventionist views, including on Iran, she resigned effective June 19, 2026, citing family reasons.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2013,
+      "end_year": 2021,
+      "role": "U.S. Representative (Hawaii 2nd district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2013,
+      "end_year": 2016,
+      "role": "Vice chair",
+      "org": "Democratic National Committee",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2026,
+      "role": "Director of National Intelligence (resigned June 2026)",
+      "org": "Office of the Director of National Intelligence",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's Director of National Intelligence from February 2025; increasingly sidelined over her opposition to foreign interventions, including on Iran, she resigned effective June 19, 2026.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Bernie Sanders",
+      "slug": "bernie-sanders",
+      "relationship_type": "ally",
+      "description": "Resigned as DNC vice chair in 2016 to endorse Sanders for president.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" },
+        { "url": "https://www.reuters.com/article/us-usa-election-sanders-gabbard-idUSMTZSAPEC2S9JDNKG", "title": "Congresswoman quits Democratic National Committee, endorses Bernie Sanders — Reuters" },
+        { "url": "https://www.politico.com/story/2016/02/tulsi-gabbard-backs-sanders-219928", "title": "Tulsi Gabbard backs Sanders — Politico" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "enemy",
+      "description": "Clinton suggested in 2019 that Gabbard was a \"Russian asset\"; Gabbard had earlier accused the DNC of favoring Clinton in 2016.",
+      "start_year": 2019,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.theguardian.com/us-news/2019/oct/18/hillary-clinton-hints-russia-is-grooming-tulsi-gabbard-as-third-party-candidate", "title": "Hillary Clinton hints Russia is grooming Tulsi Gabbard as third-party candidate — The Guardian" },
+        { "url": "https://podcasts.apple.com/us/podcast/campaign-hq-with-david-plouffe/id1479487160?i=1000519270959&r=2134", "title": "From Campaign HQ with David Plouffe: Hillary Clinton — Campaign HQ with David Plouffe" }
+      ]
+    },
+    {
+      "name": "JD Vance",
+      "slug": "jd-vance",
+      "relationship_type": "ally",
+      "description": "Endorsed Vance in his 2022 Ohio Senate race.",
+      "start_year": 2022,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://newrepublic.com/post/168438/tulsi-gabbard-endorsed-least-at-least-10-republicans-election-2022", "title": "Tulsi Gabbard Has Endorsed At Least 12 Republicans This Election Season — The New Republic" }
+      ]
+    },
+    {
+      "name": "Kari Lake",
+      "slug": "kari-lake",
+      "relationship_type": "ally",
+      "description": "Endorsed Lake for Arizona governor in 2022.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://newrepublic.com/post/168438/tulsi-gabbard-endorsed-least-at-least-10-republicans-election-2022", "title": "Tulsi Gabbard Has Endorsed At Least 12 Republicans This Election Season — The New Republic" }
+      ]
+    },
+    {
+      "name": "Bill Pulte",
+      "slug": "bill-pulte",
+      "relationship_type": "colleague",
+      "description": "Trump named Pulte acting DNI on her departure in June 2026.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tulsi_Gabbard", "title": "Tulsi Gabbard — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Mike Lee",
+      "slug": "mike-lee",
+      "relationship_type": "ally",
+      "description": "Backed her confirmation as DNI in 2025.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2024-12-20/trump-s-spy-pick-gabbard-faces-a-tricky-climb-for-senate-backing?embedded-checkout=true", "title": "Trump's Spy Pick Gabbard Faces a Tricky Climb for Senate Backing — Bloomberg.com" },
+        { "url": "https://www.nationalreview.com/2024/12/tulsi-gabbard-is-right-for-director-of-national-intelligence/", "title": "Tulsi Gabbard Is Right for Director of National Intelligence — National Review" }
+      ]
+    },
+    {
+      "name": "Joe Kent",
+      "slug": "joe-kent",
+      "relationship_type": "employee",
+      "description": "Kent led the National Counterterrorism Center under her as DNI from July 2025 until he resigned over the Iran war in March 2026.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://thehill.com/homenews/administration/5787478-trump-aide-joe-kent-resigns-iran-war/", "title": "The Hill: Top Tulsi Gabbard aide Joe Kent resigns over Iran war" },
+        { "url": "https://thehill.com/homenews/administration/5787863-trump-official-resigns-over-iran/", "title": "The Hill: Who is Joe Kent, top counterterror official who resigned over Iran war?" }
+      ]
+    },
+    {
+      "name": "Tucker Carlson",
+      "slug": "tucker-carlson",
+      "relationship_type": "ally",
+      "description": "Carlson, who often interviewed her on Fox News, was among her main backers in pro-Trump media when Trump named her intelligence chief in November 2024.",
+      "start_year": 2024,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.axios.com/2024/11/13/trump-tulsi-gabbard-national-intelligence", "title": "Axios: Trump names Tulsi Gabbard as pick for head of National Intelligence" },
+        { "url": "https://thehill.com/homenews/administration/5021494-trump-cabinet-nominations-carville-tucker-carlson/", "title": "The Hill: Carville says Tucker Carlson is driving controversial Trump nominations" }
+      ]
+    },
+    {
+      "name": "Glenn Greenwald",
+      "slug": "glenn-greenwald",
+      "relationship_type": "enemy",
+      "description": "Greenwald accused Gabbard of \"craven careerism\" for staying on as DNI after Joe Kent quit over the Iran war in March 2026.",
+      "start_year": 2026,
+      "end_year": null,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://greenwald.substack.com/p/joe-kents-courage-and-conscience", "title": "Joe Kent's Courage and Conscience, and the Craven Careerism of Tulsi Gabbard — Glenn Greenwald" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

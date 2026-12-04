@@ -1,0 +1,134 @@
+{
+  "name": "Jeff Bezos",
+  "aliases": ["Jeffrey Preston Bezos"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": null,
+      "basis": "No party affiliation; feuded with Trump in his first term, then blocked The Washington Post's endorsement of Kamala Harris in 2024 and courted Trump's second administration.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jeff_Bezos", "title": "Jeff Bezos — Wikipedia" },
+        { "url": "https://www.cnn.com/2024/10/25/media/washington-post-wont-endorse-presidential-candidate/index.html", "title": "Washington Post won't endorse a presidential candidate — CNN" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "jeff-bezos.jpg",
+    "credit": "SECWAR",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg", "title": "File:260202-D-PM193-2205 SECWAR Arsenal of Freedom Tour - Florida (3x4 cropped on Bezos and rotated).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Founder and executive chairman of Amazon; owner of The Washington Post and Blue Origin",
+  "summary": "Jeff Bezos founded Amazon in 1994, started Blue Origin in 2000 and bought The Washington Post in 2013. Trump attacked him and Amazon throughout his first term. In 2024 Bezos blocked the Post's planned endorsement of Kamala Harris; he attended Trump's 2025 inauguration, and Amazon MGM paid for and released a documentary about Melania Trump.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jeff_Bezos", "title": "Jeff Bezos — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1994,
+      "end_year": null,
+      "role": "Founder; CEO until 2021, now executive chairman",
+      "org": "Amazon",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jeff_Bezos", "title": "Jeff Bezos — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2000,
+      "end_year": null,
+      "role": "Founder",
+      "org": "Blue Origin",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jeff_Bezos", "title": "Jeff Bezos — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2013,
+      "end_year": null,
+      "role": "Owner",
+      "org": "The Washington Post",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jeff_Bezos", "title": "Jeff Bezos — Wikipedia" },
+        { "url": "https://www.washingtonpost.com/national/washington-post-to-be-sold-to-jeff-bezos/2013/08/05/ca537c9e-fe0c-11e2-9711-3708310f6f4d_story.html", "title": "Washington Post to be sold to Jeff Bezos — The Washington Post" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Trump repeatedly attacked Bezos and Amazon over taxes, postal rates and the Post in his first term.",
+      "start_year": 2015,
+      "end_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.vanityfair.com/news/2018/03/forget-zuckerberg-trump-is-obsessed-with-breaking-jeff-bezos", "title": "Forget Zuckerberg: Why Trump Is \"Obsessed\" with Breaking Bezos — The Hive" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Blocked the Post's 2024 Harris endorsement, attended Trump's 2025 inauguration and backed Amazon's deal for a Melania Trump documentary.",
+      "start_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jeff_Bezos", "title": "Jeff Bezos — Wikipedia" },
+        { "url": "https://www.nytimes.com/interactive/2025/01/20/us/politics/trump-inauguration-attendees.html", "title": "A Closer Look At Who Attended Trump's Second Inauguration — The New York Times" }
+      ]
+    },
+    {
+      "name": "Melania Trump",
+      "slug": "melania-trump",
+      "relationship_type": "ally",
+      "description": "Amazon MGM paid for and released her documentary; Bezos defended it in May 2026 as \"a very wise business decision\".",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://variety.com/2026/film/news/jeff-bezos-defends-melania-documentary-influence-trump-1236754971/", "title": "Jeff Bezos Defends 'Melania' Documentary as a 'Very Wise Business Decision,' Denies It Was a 'Way of Buying Influence' With Trump Administration — Variety" }
+      ]
+    },
+    {
+      "name": "Bernie Sanders",
+      "slug": "bernie-sanders",
+      "relationship_type": "enemy",
+      "description": "Sanders introduced the \"Stop BEZOS Act\" in 2018 attacking Amazon's low wages.",
+      "start_year": 2018,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/business/2018/09/05/bernie-sanders-introduces-stop-bezos-act-senate/", "title": "Bernie Sanders introduces 'Stop BEZOS Act' — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "rival",
+      "description": "Rival space billionaires: Blue Origin competes with Musk's SpaceX.",
+      "start_year": 2004,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jeff_Bezos", "title": "Jeff Bezos — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Mohammed bin Salman",
+      "slug": "mohammed-bin-salman",
+      "relationship_type": "enemy",
+      "description": "A 2019 forensic review tied the hack of Bezos's phone to Mohammed bin Salman's WhatsApp account; Saudi Arabia denied it.",
+      "start_year": 2018,
+      "end_year": 2019,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.ft.com/content/53a4861c-5359-11e9-91f9-b6515a54c5b1", "title": "Saudis hacked Amazon CEO's phone, says Bezos security chief — Financial Times" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

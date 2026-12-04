@@ -1,0 +1,87 @@
+{
+  "name": "Ron Dermer",
+  "aliases": ["Ron Dermer"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["middle-east"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Likud politician and Netanyahu's closest adviser, known as \"Bibi's brain\".",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Dermer", "title": "Ron Dermer — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "ron-dermer.jpg",
+    "credit": "Avi Ohayon",
+    "license": "CC BY-SA 3.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Ron_Dermer.jpg", "title": "File:Ron Dermer.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Netanyahu's top envoy (Minister of Strategic Affairs 2022–2025; led hostage negotiations and 2026 Lebanon talks)",
+  "summary": "Ron Dermer, born in Miami Beach, has been Benjamin Netanyahu's closest adviser since 2000, served as Israel's ambassador to Washington (2013–2021) and as minister of strategic affairs (2022–2025), and led hostage negotiations in 2025. During the 2026 Iran war he represented Israel on Lebanon, opposite Trump adviser Massad Boulos.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Ron_Dermer", "title": "Ron Dermer — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2013,
+      "end_year": 2021,
+      "role": "Ambassador to the United States",
+      "org": "State of Israel",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Dermer", "title": "Ron Dermer — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2022,
+      "end_year": 2025,
+      "role": "Minister of Strategic Affairs",
+      "org": "Government of Israel",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Dermer", "title": "Ron Dermer — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Benjamin Netanyahu",
+      "slug": "benjamin-netanyahu",
+      "relationship_type": "employer",
+      "description": "His closest adviser since 2000 (\"Bibi's brain\"), ambassador and minister.",
+      "start_year": 2000,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.tabletmag.com/sections/israel-middle-east/articles/bibis-brain", "title": "Bibi's Brain: Meet Ron Dermer, Israel's new ambassador to the U.S — Tablet" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "As ambassador he worked closely with Trump's first administration.",
+      "start_year": 2016,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.newyorker.com/magazine/2018/06/18/donald-trumps-new-world-order", "title": "Donald Trump's New World Order — The New Yorker" }
+      ]
+    },
+    {
+      "name": "Massad Boulos",
+      "slug": "massad-boulos",
+      "relationship_type": "colleague",
+      "description": "Boulos was his U.S. counterpart on Lebanon during the 2026 Iran war.",
+      "start_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.axios.com/2026/03/14/israel-lebanon-ground-invasion-hezbollah", "title": "Israel planning massive ground invasion of Lebanon, officials say — Axios" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

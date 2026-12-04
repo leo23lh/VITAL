@@ -1,0 +1,147 @@
+{
+  "name": "Bill Ackman",
+  "aliases": ["William Albert Ackman"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": 2022,
+      "basis": "Long-time donor to Democrats, including Chuck Schumer, the DNC and the DSCC.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Ackman", "title": "Bill Ackman — Wikipedia" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=william+ackman&contributor_city=New+York", "title": "Browse Individual Contributions — Federal Election Commission" }
+      ]
+    },
+    {
+      "value": 2,
+      "start_year": 2024,
+      "end_year": null,
+      "basis": "Endorsed Trump in 2024 and became an outspoken Republican-aligned donor.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Ackman", "title": "Bill Ackman — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Founder and CEO of Pershing Square Capital Management",
+  "summary": "Bill Ackman, an activist hedge-fund manager, gave to Democrats for decades before backing Robert F. Kennedy Jr. in 2023 and endorsing Donald Trump in 2024. A vocal supporter of Israel and critic of campus protests, he defended Elon Musk on X and spent heavily against Zohran Mamdani in the 2025 New York mayoral race.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Bill_Ackman", "title": "Bill Ackman — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2004,
+      "end_year": null,
+      "role": "Founder and CEO",
+      "org": "Pershing Square Capital Management",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Ackman", "title": "Bill Ackman — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Endorsed Trump in 2024 after a lifetime of Democratic giving.",
+      "start_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Ackman", "title": "Bill Ackman — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Robert F. Kennedy Jr.",
+      "slug": "robert-f-kennedy-jr",
+      "relationship_type": "funded_by",
+      "description": "Gave to Kennedy's 2024 presidential campaign and praised his views.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Ackman", "title": "Bill Ackman — Wikipedia" },
+        { "url": "https://www.cnbc.com/2023/07/14/bill-ackman-david-sacks-pac-donated-to-rfk-jr.html", "title": "Investor Bill Ackman, David Sacks' PAC donated to RFK Jr.'s presidential campaign — CNBC" }
+      ]
+    },
+    {
+      "name": "Zohran Mamdani",
+      "slug": "zohran-mamdani",
+      "relationship_type": "enemy",
+      "description": "Backed Andrew Cuomo and was an outspoken critic of Mamdani in the 2025 mayoral race.",
+      "start_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://time.com/7331119/zohran-mamdani-billionaires-ackman-bloomberg/", "title": "The Billionaires Who Tried—and Failed—to Stop Zohran Mamdani — TIME" },
+        { "url": "https://www.nj.com/politics/2025/11/pro-trump-billionaire-just-offered-an-olive-branch-to-mamdani.html", "title": "Pro-Trump billionaire just offered an olive branch to Mamdani — NJ.com" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "funded_by",
+      "description": "A long-time donor to Schumer.",
+      "start_year": null,
+      "end_year": 2022,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=william+ackman&contributor_city=New+York", "title": "Browse Individual Contributions — Federal Election Commission" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "ally",
+      "description": "Defended Musk in November 2023 amid the antisemitism controversy over his X post.",
+      "start_year": 2023,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.businessinsider.com/bill-ackman-harvard-upenn-antisemitism-elon-musk-x-2023-12", "title": "Why Bill Ackman says Harvard needs to answer for antisemitism, but says Elon Musk's comments are OK — Business Insider" }
+      ]
+    },
+    {
+      "name": "Jamie Dimon",
+      "slug": "jamie-dimon",
+      "relationship_type": "ally",
+      "description": "Urged Jamie Dimon to run for president in 2023.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.cnn.com/2023/05/31/economy/jamie-dimon-politics/index.html", "title": "JPMorgan Chase CEO Jamie Dimon hints at future in politics {{! — CNN" },
+        { "url": "https://www.axios.com/2023/05/31/wall-street-boosts-jamie-dimon-presidential-run", "title": "Wall Street boosts Jamie Dimon presidential run — Axios" }
+      ]
+    },
+    {
+      "name": "Dan Loeb",
+      "slug": "dan-loeb",
+      "relationship_type": "rival",
+      "description": "Was opposed by Dan Loeb over Herbalife.",
+      "start_year": 2012,
+      "end_year": 2013,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniel_S._Loeb", "title": "Daniel S. Loeb — Wikipedia" },
+        { "url": "https://www.businessinsider.com/who-is-dan-loeb-2013-1", "title": "The Fabulous Life Of Dan Loeb – The Hedge Fund Manager At War Against Bill Ackman — Business Insider" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2020,
+        "total_usd": 11200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ACKMAN%2C+BILL&two_year_transaction_period=2020", "title": "FEC itemized receipts: ACKMAN, BILL, 2020 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
+}

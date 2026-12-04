@@ -1,0 +1,91 @@
+{
+  "name": "Justin Sun",
+  "aliases": ["Sun Yuchen"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [],
+  "photo": {
+    "file": "justin-sun.jpg",
+    "credit": "World Trade Organization",
+    "license": "CC BY-SA 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Head_of_the_Grenadian_Delegation_to_the_12th_World_Trade_Organization_Ministerial_Conference_Justin_Sun.jpg", "title": "File:Head of the Grenadian Delegation to the 12th World Trade Organization Ministerial Conference Justin Sun.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Founder of Tron; owner of BitTorrent; adviser to HTX",
+  "summary": "Chinese-born Justin Sun founded the Tron blockchain and owns BitTorrent. Sued by the SEC for fraud in 2023, he became the Trump family's biggest crypto backer, buying heavily into World Liberty Financial and spending over $40 million on the $TRUMP meme coin, which won him a seat at Trump's May 2025 dinner for top holders; the SEC case was later paused. World Liberty froze his tokens in September 2025 and he sued it in April 2026.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Justin_Sun", "title": "Justin Sun — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2017,
+      "end_year": null,
+      "role": "Founder",
+      "org": "Tron",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Justin_Sun", "title": "Justin Sun — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": 2023,
+      "role": "Permanent Representative of Grenada to the WTO",
+      "org": "Grenada",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Justin_Sun", "title": "Justin Sun — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "World Liberty Financial",
+      "slug": "world-liberty-financial",
+      "relationship_type": "funded_by",
+      "description": "One of World Liberty's anchor investors, buying WLFI tokens from 2024.",
+      "start_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.aljazeera.com/economy/2026/4/22/blockchain-billionaire-sun-takes-trump-familys-crypto-firm-to-court", "title": "Blockchain billionaire Sun takes Trump family’s crypto firm to court — Al Jazeera (Reuters, April 2026)" },
+        { "url": "https://decrypt.co/365106/justin-sun-sues-trump-backed-world-liberty-financial-over-frozen-tokens", "title": "Justin Sun sues Trump-backed World Liberty Financial over frozen tokens — Decrypt" }
+      ]
+    },
+    {
+      "name": "World Liberty Financial",
+      "slug": "world-liberty-financial",
+      "relationship_type": "enemy",
+      "description": "World Liberty froze his tokens in September 2025; he sued it in April 2026.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.aljazeera.com/economy/2026/4/22/blockchain-billionaire-sun-takes-trump-familys-crypto-firm-to-court", "title": "Blockchain billionaire Sun takes Trump family’s crypto firm to court — Al Jazeera (Reuters, April 2026)" },
+        { "url": "https://decrypt.co/365106/justin-sun-sues-trump-backed-world-liberty-financial-over-frozen-tokens", "title": "Justin Sun sues Trump-backed World Liberty Financial over frozen tokens — Decrypt" },
+        { "url": "https://www.theblock.co/amp/post/369601/justin-sun-wlfi", "title": "“I am innocent”: Justin Sun calls for World Liberty Financial to unfreeze his WLFI tokens — The Block" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Spent over $40 million on the $TRUMP coin and attended Trump's May 2025 dinner for top holders.",
+      "start_year": 2024,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/05/22/us/politics/trump-memecoin-dinner.html", "title": "Hundreds Join Trump at 'Exclusive' Dinner, With Dreams of Crypto Fortunes in Mind — The New York Times" }
+      ]
+    },
+    {
+      "name": "Elizabeth Warren",
+      "slug": "elizabeth-warren",
+      "relationship_type": "enemy",
+      "description": "Warren, on the Senate Banking Committee, criticized the pause in the SEC's case against him.",
+      "start_year": 2025,
+      "confidence": 0.4,
+      "sources": [
+        { "url": "https://www.reuters.com/legal/government/justin-sun-settles-sec-fraud-case-10-million-2026-03-05/", "title": "Crypto entrepreneur Justin Sun settles SEC fraud case for $10 million — Reuters" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

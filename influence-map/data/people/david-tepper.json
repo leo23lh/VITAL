@@ -1,0 +1,264 @@
+{
+  "name": "David Tepper",
+  "aliases": ["David Alan Tepper"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Gives to both parties: in 2015 to both Chuck Schumer and John Boehner.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/David_Tepper", "title": "David Tepper — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Founder and president of Appaloosa Management; owner of the Carolina Panthers",
+  "summary": "David Tepper founded the distressed-debt hedge fund Appaloosa Management and owns the NFL's Carolina Panthers and MLS's Charlotte FC. His giving crosses party lines; in 2015 he gave to both Senate Democrat Chuck Schumer and Republican House Speaker John Boehner.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/David_Tepper", "title": "David Tepper — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1993,
+      "end_year": null,
+      "role": "Founder and president",
+      "org": "Appaloosa Management",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/David_Tepper", "title": "David Tepper — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2018,
+      "end_year": null,
+      "role": "Owner",
+      "org": "Carolina Panthers",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/David_Tepper", "title": "David Tepper — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "funded_by",
+      "description": "Gave to Schumer in 2015 (and to John Boehner).",
+      "start_year": 2015,
+      "end_year": 2015,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/sports/david-tepper-is-buying-the-carolina-panthers-hes-nothing-like-an-nfl-owner/2018/06/01/d67fc200-6434-11e8-99d2-0d678ec08c2f_story.html", "title": "David Tepper is buying the Carolina Panthers. He's nothing like an NFL owner. — Washington Post" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2024,
+        "total_usd": 3287323,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&two_year_transaction_period=2024", "title": "FEC itemized receipts: TEPPER, DAVID, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Sfa Fund, Inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 2355000,
+            "fec_usd": 2355000,
+            "fec_ids": ["C00828061"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00828061&two_year_transaction_period=2024", "title": "FEC receipts: TEPPER, DAVID to Sfa Fund, Inc, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Tell It Like It Is PAC",
+            "kind": "super-pac",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00841593"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00841593&two_year_transaction_period=2024", "title": "FEC receipts: TEPPER, DAVID to Tell It Like It Is PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Hogan Victory Fund",
+            "kind": "pac",
+            "amount_usd": 190000,
+            "fec_usd": 190000,
+            "fec_ids": ["C00869024"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00869024&two_year_transaction_period=2024", "title": "FEC receipts: TEPPER, DAVID to Hogan Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 181700,
+            "fec_usd": 181700,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00027466&two_year_transaction_period=2024", "title": "FEC receipts: TEPPER, DAVID to NRSC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Team Stand for America",
+            "kind": "pac",
+            "amount_usd": 33200,
+            "fec_usd": 33200,
+            "fec_ids": ["C00828152"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00828152&two_year_transaction_period=2024", "title": "FEC receipts: TEPPER, DAVID to Team Stand for America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ron DeSantis",
+            "slug": "ron-desantis",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 3168,
+            "fec_usd": 3168,
+            "fec_ids": ["C00841130"],
+            "description": "Per FEC filings: Restore Our Nation (Ron PAC) $3,168.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00841130&two_year_transaction_period=2024", "title": "FEC receipts: TEPPER, DAVID to Restore Our Nation (Ron PAC), 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 359630,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&two_year_transaction_period=2022", "title": "FEC itemized receipts: TEPPER, DAVID, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican Accountability PAC",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00804856"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00804856&two_year_transaction_period=2022", "title": "FEC receipts: TEPPER, DAVID to Republican Accountability PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Alaskans for L.i.s.a. (Leadership in a Strong Alaska)",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00793869"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00793869&two_year_transaction_period=2022", "title": "FEC receipts: TEPPER, DAVID to Alaskans for L.i.s.a. (Leadership in a Strong Alaska), 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Principled Leadership for Michigan",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00806208"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00806208&two_year_transaction_period=2022", "title": "FEC receipts: TEPPER, DAVID to Principled Leadership for Michigan, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 200765,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&two_year_transaction_period=2020", "title": "FEC itemized receipts: TEPPER, DAVID, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "American Unity PAC Inc",
+            "kind": "super-pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00523589"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00523589&two_year_transaction_period=2020", "title": "FEC receipts: TEPPER, DAVID to American Unity PAC Inc, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 5000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&two_year_transaction_period=2018", "title": "FEC itemized receipts: TEPPER, DAVID, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 1037200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&two_year_transaction_period=2016", "title": "FEC itemized receipts: TEPPER, DAVID, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "New Day for America",
+            "kind": "super-pac",
+            "amount_usd": 750000,
+            "fec_usd": 750000,
+            "fec_ids": ["C00581868"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00581868&two_year_transaction_period=2016", "title": "FEC receipts: TEPPER, DAVID to New Day for America, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Right to Rise USA",
+            "kind": "super-pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00571372"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00571372&two_year_transaction_period=2016", "title": "FEC receipts: TEPPER, DAVID to Right to Rise USA, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5400,
+            "fec_usd": 5400,
+            "fec_ids": ["C00620518"],
+            "description": "Per FEC filings: Marco Rubio for Senate 2016 $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00620518&two_year_transaction_period=2016", "title": "FEC receipts: TEPPER, DAVID to Marco Rubio for Senate 2016, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00346312&two_year_transaction_period=2016", "title": "FEC receipts: TEPPER, DAVID to Friends of Schumer, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

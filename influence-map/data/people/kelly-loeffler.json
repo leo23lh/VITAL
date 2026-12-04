@@ -1,0 +1,138 @@
+{
+  "name": "Kelly Loeffler",
+  "aliases": ["Kelly Lynn Loeffler"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["trump-circle"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican senator from Georgia (2020–2021) and Trump's Small Business Administration chief; gave mostly to Republicans, with about 3% to Democrats.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler", "title": "Kelly Loeffler — Wikipedia" },
+        { "url": "https://www.foxbusiness.com/money/georgia-kelly-loeffler-donations-republicans-democrats", "title": "Georgia's Kelly Loeffler and her husband have donated to Republican and Democratic candidates — FOX Business" },
+        { "url": "https://www.opensecrets.org/news/2019/12/gop-senate-appointee-kelly-loeffler-has-extensive-history-of-givin/", "title": "GOP Senate appointee Kelly Loeffler has extensive history of giving to Republicans – and a few Democrats — OpenSecrets" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Administrator, Small Business Administration",
+    "unit": "agencies",
+    "rank": 1,
+    "reports_to": "donald-trump",
+    "since": "2025-02",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler", "title": "Kelly Loeffler — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "kelly-loeffler.jpg",
+    "credit": "Small Business Administration",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Kelly_Loeffler,_official_portrait_(2025).jpg", "title": "File:Kelly Loeffler, official portrait (2025).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Administrator of the Small Business Administration (since February 2025)",
+  "summary": "Kelly Loeffler ran Bakkt, the crypto subsidiary of Intercontinental Exchange, whose CEO Jeffrey Sprecher is her husband, and co-owned the WNBA's Atlanta Dream. Governor Brian Kemp appointed her to the Senate in 2020 over Trump's preferred pick, Doug Collins; she lost the January 2021 runoff to Raphael Warnock. A major Trump donor, she co-chaired his 2025 inaugural committee and runs the SBA.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler", "title": "Kelly Loeffler — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2018,
+      "end_year": 2019,
+      "role": "Chief executive",
+      "org": "Bakkt (Intercontinental Exchange)",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler", "title": "Kelly Loeffler — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2020,
+      "end_year": 2021,
+      "role": "U.S. Senator (Georgia, appointed)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler", "title": "Kelly Loeffler — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Administrator",
+      "org": "Small Business Administration",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler", "title": "Kelly Loeffler — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's SBA administrator since February 2025 and a major donor.",
+      "start_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler", "title": "Kelly Loeffler — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Doug Collins",
+      "slug": "doug-collins",
+      "relationship_type": "rival",
+      "description": "Kemp chose her for the Senate seat over Trump's pick, Collins, and the two then fought for it in the 2020 special election.",
+      "start_year": 2019,
+      "end_year": 2020,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.ajc.com/blog/politics/georgia-senate-high-profile-executive-raises-her-hand-for-isakson-job/2J2lFgwRvGjzwZDIpuDKrO/", "title": "Georgia Senate: A high-profile executive raises her hand for Isakson's job — The Atlanta Journal-Constitution" },
+        { "url": "https://www.ajc.com/blog/politics/georgia-governor-recently-met-with-trump-over-senate-pick/MEyBIlZE5lLZy8pDxXLmtK/#", "title": "In secretive trip, Georgia governor tried to sell Trump on Senate pick — The Atlanta Journal-Constitution" }
+      ]
+    },
+    {
+      "name": "Marjorie Taylor Greene",
+      "slug": "marjorie-taylor-greene",
+      "relationship_type": "ally",
+      "description": "Touted Greene's endorsement during her 2020 campaign.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.politico.com/news/2020/10/15/kelly-loeffler-marjorie-taylor-greene-endorsement-429635", "title": "Loeffler touts endorsement from House candidate who praised QAnon conspiracy theory — Politico" },
+        { "url": "https://nymag.com/intelligencer/2020/10/loeffler-endorsed-by-Marjorie-Greene.html", "title": "Kelly Loeffler Races to Far Right With Endorsement From Marjorie Taylor Greene — New York Magazine" }
+      ]
+    },
+    {
+      "name": "Jeffrey Sprecher",
+      "slug": "jeffrey-sprecher",
+      "relationship_type": "family",
+      "description": "Husband; chief executive of Intercontinental Exchange, owner of the New York Stock Exchange.",
+      "start_year": 2004,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler", "title": "Kelly Loeffler — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher", "title": "Jeffrey Sprecher — Wikipedia" }
+      ],
+      "public_figure_confirmed": true
+    },
+    {
+      "name": "Raphael Warnock",
+      "slug": "raphael-warnock",
+      "relationship_type": "rival",
+      "description": "Lost her Senate seat to Raphael Warnock in the January 2021 runoff.",
+      "start_year": 2020,
+      "end_year": 2021,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Raphael_Warnock", "title": "Raphael Warnock — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler", "title": "Kelly Loeffler — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

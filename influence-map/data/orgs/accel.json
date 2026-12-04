@@ -1,0 +1,41 @@
+{
+  "name": "Accel",
+  "aliases": ["Accel Partners"],
+  "kind": "investment-firm",
+  "founded": 1983,
+  "groups": [],
+  "summary": "A Palo Alto venture firm founded in 1983 by Arthur Patterson and Jim Swartz. Under Jim Breyer it paid $12.7 million for 10% of Facebook in 2005, one of the most lucrative bets in venture history; it later backed Slack, Spotify and many European and Indian start-ups. Dealroom puts its regulatory assets at about $46.8 billion across its U.S. and U.K. arms.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Accel_(company)", "title": "Accel (company) — Wikipedia" },
+    { "url": "https://dealroom.net/blog/top-venture-capital-firms", "title": "Top Venture Capital Firms 2026: 18 Largest by AUM, Exits — Dealroom" }
+  ],
+  "connections": [
+    {
+      "name": "Jim Breyer",
+      "slug": "jim-breyer",
+      "relationship_type": "employee",
+      "description": "Joined in 1987 and became managing partner; led the 2005 Facebook investment before scaling back in 2014.",
+      "start_year": 1987,
+      "end_year": 2014,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://fortune.com/2014/03/20/exclusive-jim-breyer-reducing-role-at-accel-partners/", "title": "Exclusive: Jim Breyer reducing role at Accel Partners — Fortune" },
+        { "url": "https://fortune.com/2014/03/20/exclusive-jim-breyer-reducing-role-at-accel-partners/", "title": "Exclusive: Jim Breyer reducing role at Accel Partners — Fortune" }
+      ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "funded_by",
+      "description": "Paid $12.7 million for 10% of Facebook in 2005, a stake worth $6.6 billion at the 2012 IPO; it was Facebook's biggest outside shareholder.",
+      "start_year": 2005,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.cnbc.com/id/47387334", "title": "Jim Breyer (via Accel Partners) — CNBC" },
+        { "url": "https://money.cnn.com/2012/02/01/technology/facebook_ipo_zuckerberg/", "title": "Zuckerberg's Facebook stake is worth at least $16 billion — CNNMoney" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

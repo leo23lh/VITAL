@@ -1,0 +1,140 @@
+{
+  "name": "Richard Grenell",
+  "aliases": ["Ric Grenell", "Richard Allen Grenell"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["trump-circle"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican; held several posts under Trump, including acting DNI and ambassador to Germany.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Richard_Grenell", "title": "Richard Grenell — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Special Presidential Envoy for Special Missions",
+    "unit": "envoys",
+    "rank": 2,
+    "reports_to": "donald-trump",
+    "since": "2025-01",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Richard_Grenell", "title": "Richard Grenell — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "richard-grenell.jpg",
+    "credit": "Office of the Director of National Intelligence",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Richard_Grenell_official_portrait.jpg", "title": "File:Richard Grenell official portrait.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Special Presidential Envoy for Special Missions (since January 2025)",
+  "summary": "Richard Grenell was Trump's ambassador to Germany (2018–2020), envoy for Serbia–Kosovo talks and acting Director of National Intelligence in 2020, the first openly gay acting cabinet-level official. In the second term he is special envoy for special missions, including back-channel talks with Venezuela that Marco Rubio's camp opposed, and ran the Kennedy Center from February 2025 until Trump announced his exit in March 2026.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Richard_Grenell", "title": "Richard Grenell — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2018,
+      "end_year": 2020,
+      "role": "Ambassador to Germany",
+      "org": "U.S. Department of State",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Richard_Grenell", "title": "Richard Grenell — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2020,
+      "end_year": 2020,
+      "role": "Acting Director of National Intelligence",
+      "org": "Office of the Director of National Intelligence",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Richard_Grenell", "title": "Richard Grenell — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Special Presidential Envoy for Special Missions",
+      "org": "White House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Richard_Grenell", "title": "Richard Grenell — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2026,
+      "role": "President",
+      "org": "John F. Kennedy Center for the Performing Arts",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Richard_Grenell", "title": "Richard Grenell — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Has held a string of posts under Trump: ambassador to Germany, acting DNI, envoy, Kennedy Center president and special envoy.",
+      "start_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Richard_Grenell", "title": "Richard Grenell — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Kash Patel",
+      "slug": "kash-patel",
+      "relationship_type": "employee",
+      "description": "Patel was one of his deputies when he was acting DNI in 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Richard_Grenell", "title": "Richard Grenell — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Marco Rubio",
+      "slug": "marco-rubio",
+      "relationship_type": "rival",
+      "description": "A hardline faction led by Rubio overrode the deal with Venezuela that Grenell had relayed, per the Miami Herald.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.miamiherald.com/news/nation-world/world/americas/venezuela/article312516272.html", "title": "Exclusive: Venezuelan leaders offered U.S. a path to stay in power without Maduro — Miami Herald" }
+      ]
+    },
+    {
+      "name": "John Ratcliffe",
+      "slug": "john-ratcliffe",
+      "relationship_type": "colleague",
+      "description": "Ratcliffe succeeded him as Director of National Intelligence in May 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Richard_Grenell", "title": "Richard Grenell — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Massad Boulos",
+      "slug": "massad-boulos",
+      "relationship_type": "ally",
+      "description": "Campaigned with Massad Boulos for Trump in Arab American communities in 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://today.lorientlejour.com/article/1435080/lebanons-massad-boulos-trumps-new-middle-east-insider.html", "title": "Lebanon's Massad Boulos: Trump's new Middle East insider? — L'Orient Today" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

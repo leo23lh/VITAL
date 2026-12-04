@@ -1,0 +1,95 @@
+{
+  "name": "Larry Fink",
+  "aliases": ["Laurence Douglas Fink"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democrat; hoped to be Hillary Clinton's Treasury secretary in 2016, but said in 2024 that it \"really doesn't matter\" for markets whether Trump or Harris won.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Larry_Fink", "title": "Larry Fink — Wikipedia" },
+        { "url": "https://www.foxbusiness.com/features/blackrocks-fink-hoping-hillary-is-ticket-to-treasury-post", "title": "BlackRock's Fink Hoping Hillary is Ticket to Treasury Post — FOXBusiness" }
+      ]
+    }
+  ],
+  "current_role": "Co-founder, chairman and CEO of BlackRock; co-chairman of the World Economic Forum",
+  "summary": "Larry Fink co-founded BlackRock in 1988 and built it into the world's largest money manager. A Democrat who hoped to serve as Hillary Clinton's Treasury secretary, he has courted both parties; he became co-chairman of the World Economic Forum in 2025.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Larry_Fink", "title": "Larry Fink — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1988,
+      "end_year": null,
+      "role": "Co-founder, chairman and CEO",
+      "org": "BlackRock",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Larry_Fink", "title": "Larry Fink — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Co-chairman",
+      "org": "World Economic Forum",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Larry_Fink", "title": "Larry Fink — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "ally",
+      "description": "Hoped to become Clinton's Treasury secretary in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.foxbusiness.com/features/blackrocks-fink-hoping-hillary-is-ticket-to-treasury-post", "title": "BlackRock's Fink Hoping Hillary is Ticket to Treasury Post — FOXBusiness" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2022,
+        "total_usd": 7100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FINK%2C+LARRY&two_year_transaction_period=2022", "title": "FEC itemized receipts: FINK, LARRY, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 30700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FINK%2C+LARRY&two_year_transaction_period=2016", "title": "FEC itemized receipts: FINK, LARRY, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 30700,
+            "fec_usd": 30700,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FINK%2C+LARRY&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: FINK, LARRY to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

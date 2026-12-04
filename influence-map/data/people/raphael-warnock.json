@@ -1,0 +1,94 @@
+{
+  "name": "Raphael Warnock",
+  "aliases": ["Raphael Gamaliel Warnock"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democratic senator from Georgia and a reliable supporter of Biden's agenda.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Raphael_Warnock", "title": "Raphael Warnock — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senator (D-GA)",
+    "unit": "senate",
+    "rank": 4,
+    "since": "2021-01",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Raphael_Warnock", "title": "Raphael Warnock — Wikipedia" }
+    ]
+  },
+  "current_role": "U.S. Senator from Georgia (since 2021); senior pastor of Ebenezer Baptist Church",
+  "summary": "Raphael Warnock, senior pastor of Atlanta's Ebenezer Baptist Church, beat Kelly Loeffler in the January 2021 runoff; his and Jon Ossoff's wins gave Democrats the Senate. He won a full term in 2022.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Raphael_Warnock", "title": "Raphael Warnock — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2005,
+      "end_year": null,
+      "role": "Senior pastor",
+      "org": "Ebenezer Baptist Church",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Raphael_Warnock", "title": "Raphael Warnock — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": null,
+      "role": "U.S. Senator (Georgia)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Raphael_Warnock", "title": "Raphael Warnock — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Kelly Loeffler",
+      "slug": "kelly-loeffler",
+      "relationship_type": "rival",
+      "description": "Beat Loeffler in the January 2021 Georgia Senate runoff.",
+      "start_year": 2020,
+      "end_year": 2021,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Raphael_Warnock", "title": "Raphael Warnock — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler", "title": "Kelly Loeffler — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jon Ossoff",
+      "slug": "jon-ossoff",
+      "relationship_type": "colleague",
+      "description": "Georgia's two Democratic senators; their January 2021 runoff wins flipped the Senate.",
+      "start_year": 2021,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.politico.com/news/2021/01/06/warnock-celebrates-runoff-win-455308", "title": "Democrats retake the Senate with Georgia sweep — POLITICO" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2016,
+        "total_usd": 1000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARNOCK%2C+RAPHAEL&two_year_transaction_period=2016", "title": "FEC itemized receipts: WARNOCK, RAPHAEL, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
+}

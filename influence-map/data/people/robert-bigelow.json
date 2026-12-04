@@ -1,0 +1,270 @@
+{
+  "name": "Robert Bigelow",
+  "aliases": ["Robert Thomas Bigelow"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": 2022,
+      "end_year": null,
+      "basis": "Gave $10 million to Ron DeSantis in 2022 and pledged $20 million to a pro-Trump super PAC in 2024.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Robert_Bigelow", "title": "Robert Bigelow — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Owner of Budget Suites of America; founder of Bigelow Aerospace",
+  "summary": "Robert Bigelow owns the Budget Suites hotel chain and founded Bigelow Aerospace, and has funded research into UFOs and life after death. He was Ron DeSantis's biggest donor in 2022 with $10 million, then switched to Trump, giving $1 million toward his legal fees in January 2024 and promising $20 million more to his super PAC.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Robert_Bigelow", "title": "Robert Bigelow — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1999,
+      "end_year": null,
+      "role": "Founder",
+      "org": "Bigelow Aerospace",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Robert_Bigelow", "title": "Robert Bigelow — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Ron DeSantis",
+      "slug": "ron-desantis",
+      "relationship_type": "funded_by",
+      "description": "Gave $10 million to DeSantis in 2022, the largest gift of his re-election bid. FEC filings show $20,000,500 from Robert Bigelow to Never Back Down Inc. in the 2024 cycle.",
+      "start_year": 2022,
+      "end_year": 2023,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.miamiherald.com/news/politics-government/article266417946.html", "title": "Birth of a mega-donor: Big DeSantis check part of surge in giving by Robert Bigelow — Miami Herald" },
+        { "url": "https://www.bloomberg.com/news/articles/2022-10-25/desantis-s-biggest-donor-is-budget-hotel-tycoon-with-ufo-passion", "title": "Ron DeSantis's Biggest Donor Is a Budget Hotel Tycoon With a Passion for UFOs — Bloomberg News" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00834077&two_year_transaction_period=2024", "title": "FEC receipts: BIGELOW, ROBERT to Never Back Down Inc." }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "Gave Trump $1 million toward legal fees in January 2024 and promised $20 million more to his super PAC. FEC filings show $836,200 from Robert Bigelow to Trump 47 Committee, Inc., Save America, Never Surrender, Inc. in the 2024 cycle.",
+      "start_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.reuters.com/world/us/donor-bigelow-gave-trump-1-mln-legal-fees-donate-20-million-more-2024-01-30/", "title": "Exclusive: Hotelier Robert Bigelow gives Trump $1 million for legal fees — Reuters" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: BIGELOW, ROBERT to Trump 47 Committee, Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: BIGELOW, ROBERT to Save America" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: BIGELOW, ROBERT to Never Surrender, Inc." }
+      ]
+    },
+    {
+      "name": "MAGA Inc.",
+      "slug": "maga-inc",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $14,425,400 from Robert Bigelow to Make America Great Again Inc., MAGA Inc. in 2 cycles (2024–2026).",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00825851&two_year_transaction_period=2026", "title": "FEC receipts: BIGELOW, ROBERT to Make America Great Again Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: BIGELOW, ROBERT to MAGA Inc." }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 250000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&two_year_transaction_period=2026", "title": "FEC itemized receipts: BIGELOW, ROBERT, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00892471"],
+            "description": "Per FEC filings: MAGA Inc. $250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: BIGELOW, ROBERT to MAGA Inc., 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 35745100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&two_year_transaction_period=2024", "title": "FEC itemized receipts: BIGELOW, ROBERT, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Ron DeSantis",
+            "slug": "ron-desantis",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 20000500,
+            "fec_usd": 20000500,
+            "fec_ids": ["C00834077"],
+            "description": "Per FEC filings: Never Back Down Inc. $20,000,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00834077&two_year_transaction_period=2024", "title": "FEC receipts: BIGELOW, ROBERT to Never Back Down Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 14175400,
+            "fec_usd": 14175400,
+            "fec_ids": ["C00825851"],
+            "description": "Per FEC filings: Make America Great Again Inc. $14,175,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00825851&two_year_transaction_period=2024", "title": "FEC receipts: BIGELOW, ROBERT to Make America Great Again Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 836200,
+            "fec_usd": 836200,
+            "fec_ids": ["C00762591", "C00828541", "C00867937"],
+            "description": "Per FEC filings: Trump 47 Committee, Inc. $824,600; Never Surrender, Inc. $6,600; Save America $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: BIGELOW, ROBERT to Trump 47 Committee, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: BIGELOW, ROBERT to Never Surrender, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: BIGELOW, ROBERT to Save America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 413000,
+            "fec_usd": 413000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00003418&two_year_transaction_period=2024", "title": "FEC receipts: BIGELOW, ROBERT to Republican National Committee, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 10628700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&two_year_transaction_period=2022", "title": "FEC itemized receipts: BIGELOW, ROBERT, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Morning in America PAC",
+            "kind": "super-pac",
+            "amount_usd": 5000000,
+            "fec_usd": 5000000,
+            "fec_ids": ["C00562595"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00562595&two_year_transaction_period=2022", "title": "FEC receipts: BIGELOW, ROBERT to Morning in America PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "All for Our Country",
+            "kind": "super-pac",
+            "amount_usd": 3000000,
+            "fec_usd": 3000000,
+            "fec_ids": ["C00787432"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00787432&two_year_transaction_period=2022", "title": "FEC receipts: BIGELOW, ROBERT to All for Our Country, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Club for Growth Action",
+            "kind": "super-pac",
+            "amount_usd": 2000000,
+            "fec_usd": 2000000,
+            "fec_ids": ["C00487470"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00487470&two_year_transaction_period=2022", "title": "FEC receipts: BIGELOW, ROBERT to Club for Growth Action, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "34N22, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 510000,
+            "fec_usd": 510000,
+            "fec_ids": ["C00789339"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00789339&two_year_transaction_period=2022", "title": "FEC receipts: BIGELOW, ROBERT to 34N22, Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 92100,
+            "fec_usd": 92100,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00075820&two_year_transaction_period=2022", "title": "FEC receipts: BIGELOW, ROBERT to NRCC, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 1100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&two_year_transaction_period=2020", "title": "FEC itemized receipts: BIGELOW, ROBERT, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 272477,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&two_year_transaction_period=2018", "title": "FEC itemized receipts: BIGELOW, ROBERT, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Team Hardy Nevada Tough Victory Fund",
+            "kind": "pac",
+            "amount_usd": 240000,
+            "fec_usd": 240000,
+            "fec_ids": ["C00685891"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&committee_id=C00685891&two_year_transaction_period=2018", "title": "FEC receipts: BIGELOW, ROBERT to Team Hardy Nevada Tough Victory Fund, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 2700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BIGELOW%2C+ROBERT&two_year_transaction_period=2016", "title": "FEC itemized receipts: BIGELOW, ROBERT, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
+}

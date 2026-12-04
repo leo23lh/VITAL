@@ -1,0 +1,92 @@
+{
+  "name": "Joel Cutler",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "current_role": "Co-founder and managing director, General Catalyst",
+  "summary": "Joel Cutler co-founded the venture firm General Catalyst in Cambridge, Massachusetts, in 2000 with David Fialkow, after the two had built and sold four companies. He helped start the travel site KAYAK in 2004 and pushed Josh Kushner to start Thrive Capital, putting up its first $5 million. The Boston Globe ranked him 22nd among Boston's tech power players in 2022.",
+  "sources": [
+    { "url": "https://www.generalcatalyst.com/team/joel-cutler", "title": "Joel Cutler — General Catalyst" },
+    { "url": "https://en.wikipedia.org/wiki/General_Catalyst", "title": "General Catalyst — Wikipedia" },
+    { "url": "https://www.bostonglobe.com/tech-power-players/year/2022/person/joel-cutler-general-catalyst/", "title": "Joel Cutler, General Catalyst — Boston Globe Tech Power Players 50" },
+    { "url": "https://www.forbes.com/sites/mattdurot/2022/04/05/thrives-josh-kushner-the-other-brother-becomes-familys-first-billionaire/", "title": "Thrive's Josh Kushner, the other brother, becomes family's first billionaire — Forbes" }
+  ],
+  "timeline": [
+    {
+      "year": 2000,
+      "end_year": null,
+      "role": "Co-founder and managing director",
+      "org": "General Catalyst",
+      "sources": [
+        { "url": "https://www.generalcatalyst.com/team/joel-cutler", "title": "Joel Cutler — General Catalyst" },
+        { "url": "https://en.wikipedia.org/wiki/General_Catalyst", "title": "General Catalyst — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2004,
+      "end_year": null,
+      "role": "Co-founder",
+      "org": "KAYAK",
+      "sources": [
+        { "url": "https://www.bostonglobe.com/tech-power-players/year/2022/person/joel-cutler-general-catalyst/", "title": "Joel Cutler, General Catalyst — Boston Globe Tech Power Players 50" },
+        { "url": "https://yespress.io/joel-cutler", "title": "Joel Cutler — YesPress" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "General Catalyst",
+      "slug": "general-catalyst",
+      "relationship_type": "co-founder",
+      "description": "Co-founded it in 2000 with David Fialkow; managing director.",
+      "start_year": 2000,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.generalcatalyst.com/team/joel-cutler", "title": "Joel Cutler — General Catalyst" },
+        { "url": "https://en.wikipedia.org/wiki/General_Catalyst", "title": "General Catalyst — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Josh Kushner",
+      "slug": "josh-kushner",
+      "relationship_type": "protégé",
+      "description": "Convinced Kushner to start his own fund, vouched for him with investors and, with General Catalyst, put up Thrive Capital's first $5 million (2009 or 2010; sources differ).",
+      "start_year": 2009,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/mattdurot/2022/04/05/thrives-josh-kushner-the-other-brother-becomes-familys-first-billionaire/", "title": "Thrive's Josh Kushner, the other brother, becomes family's first billionaire — Forbes" },
+        { "url": "https://en.wikipedia.org/wiki/Thrive_Capital", "title": "Thrive Capital — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Hemant Taneja",
+      "slug": "hemant-taneja",
+      "relationship_type": "colleague",
+      "description": "Fellow General Catalyst partner; Taneja has run the firm since 2021.",
+      "start_year": 2001,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/General_Catalyst", "title": "General Catalyst — Wikipedia" },
+        { "url": "https://www.generalcatalyst.com/team/joel-cutler", "title": "Joel Cutler — General Catalyst" }
+      ]
+    }
+  ],
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2022,
+        "total_usd": 1000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CUTLER%2C+JOEL&two_year_transaction_period=2022", "title": "FEC itemized receipts: CUTLER, JOEL, 2022 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  },
+  "lean": [],
+  "notes": "Researched in a sandbox where news and company pages could not be opened directly; each fact was confirmed with web searches restricted to the cited page's site, which quoted the statement. Sources disagree on whether he seeded Thrive in 2009 or 2010. His only federal gift on record is $1,000 to Raphael Warnock in 2022 (FEC); too little to place him, so lean is left empty.",
+  "last_researched": "2026-12-04"
+}

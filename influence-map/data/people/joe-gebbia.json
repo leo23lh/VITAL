@@ -1,0 +1,198 @@
+{
+  "name": "Joe Gebbia",
+  "aliases": ["Joseph Gebbia Jr."],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["tech-right"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican; says he voted Republican, joined DOGE and was appointed by Trump as Chief Design Officer.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Gebbia", "title": "Joe Gebbia — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Chief Design Officer of the United States (National Design Studio)",
+    "unit": "white-house",
+    "rank": 4,
+    "reports_to": "donald-trump",
+    "since": "2025-08",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Joe_Gebbia", "title": "Joe Gebbia — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "joe-gebbia.png",
+    "credit": "Ryan Lowry",
+    "license": "CC BY 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Joe-gebbia-2024.png", "title": "File:Joe-gebbia-2024.png — Wikimedia Commons" }
+  },
+  "current_role": "Chief Design Officer of the United States, leading the National Design Studio (since August 2025); Airbnb co-founder",
+  "summary": "Joe Gebbia co-founded Airbnb and sits on its board and, since 2022, Tesla's. He joined Elon Musk's Department of Government Efficiency in 2025, and Trump made him the first Chief Design Officer, heading a new National Design Studio. He gave at least $2 million to efforts to stop Zohran Mamdani in the 2025 New York mayoral race.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Joe_Gebbia", "title": "Joe Gebbia — Wikipedia" },
+    { "url": "https://www.cnbc.com/2025/10/30/mamdani-cuomo-nyc-mayor-bid-billionaire-spending.html", "title": "Billionaires are spending big to stop Zohran Mamdani's NYC mayoral bid — CNBC" },
+    { "url": "https://time.com/7331119/zohran-mamdani-billionaires-ackman-bloomber", "title": "The Billionaires Who Tried—and Failed—to Stop Zohran Mamdani — TIME" }
+  ],
+  "timeline": [
+    {
+      "year": 2008,
+      "end_year": 2022,
+      "role": "Co-founder and chief product officer",
+      "org": "Airbnb",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Gebbia", "title": "Joe Gebbia — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2022,
+      "end_year": null,
+      "role": "Director",
+      "org": "Tesla",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Gebbia", "title": "Joe Gebbia — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Chief Design Officer",
+      "org": "National Design Studio (White House)",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Gebbia", "title": "Joe Gebbia — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump created the Chief Design Officer post for him by executive order in August 2025.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Gebbia", "title": "Joe Gebbia — Wikipedia" },
+        { "url": "https://www.reuters.com/world/us/trump-signs-executive-order-creating-role-chief-design-officer-2025-08-21/", "title": "Trump signs executive order creating role of chief design officer — Reuters" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "ally",
+      "description": "Joined Tesla's board in 2022 and Musk's DOGE in 2025.",
+      "start_year": 2022,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Gebbia", "title": "Joe Gebbia — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Zohran Mamdani",
+      "slug": "zohran-mamdani",
+      "relationship_type": "enemy",
+      "description": "Gave at least $2 million to efforts backing Andrew Cuomo against Mamdani in 2025.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.cnbc.com/2025/10/30/mamdani-cuomo-nyc-mayor-bid-billionaire-spending.html", "title": "Billionaires are spending big to stop Zohran Mamdani's NYC mayoral bid — CNBC" },
+        { "url": "https://time.com/7331119/zohran-mamdani-billionaires-ackman-bloomber", "title": "The Billionaires Who Tried—and Failed—to Stop Zohran Mamdani — TIME" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2022,
+        "total_usd": 56600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&two_year_transaction_period=2022", "title": "FEC itemized receipts: GEBBIA, JOE, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: GEBBIA, JOE to Friends of Schumer, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 132400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&two_year_transaction_period=2020", "title": "FEC itemized receipts: GEBBIA, JOE, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Unite the Country",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00701888"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&committee_id=C00701888&two_year_transaction_period=2020", "title": "FEC receipts: GEBBIA, JOE to Unite the Country, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 10900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&two_year_transaction_period=2018", "title": "FEC itemized receipts: GEBBIA, JOE, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 362068,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&two_year_transaction_period=2016", "title": "FEC itemized receipts: GEBBIA, JOE, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Hillary Victory Fund",
+            "kind": "pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00586537"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&committee_id=C00586537&two_year_transaction_period=2016", "title": "FEC receipts: GEBBIA, JOE to Hillary Victory Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GEBBIA%2C+JOE&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: GEBBIA, JOE to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

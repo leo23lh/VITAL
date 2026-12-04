@@ -1,0 +1,122 @@
+{
+  "name": "Dan Bongino",
+  "aliases": ["Daniel John Bongino"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Three-time Republican congressional candidate, conservative host and Trump's FBI deputy director.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dan_Bongino", "title": "Dan Bongino — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "dan-bongino.jpg",
+    "credit": "Federal Bureau of Investigation",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Dan_Bongino,_official_portrait_(2025)_(3x4_cropped).jpg", "title": "File:Dan Bongino, official portrait (2025) (3x4 cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Host of The Dan Bongino Show (Rumble); FBI deputy director March 2025 – January 2026",
+  "summary": "Dan Bongino, a former NYPD officer and Secret Service agent, became one of the biggest conservative podcasters and hosted a Fox News show until 2023. Trump made him FBI deputy director under Kash Patel in March 2025; he clashed with Pam Bondi over the Epstein files, left the post on January 3, 2026, and revived his podcast on Rumble.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Dan_Bongino", "title": "Dan Bongino — Wikipedia" },
+    { "url": "https://www.insideradio.com/free/westwood-one-launches-bongino-report-am-weekday-program/article_49ce521d-61d6-4cf9-89e5-00f6536087d1.html", "title": "Westwood One Launches ‘Bongino Report AM’ Weekday Program. — Insideradio.com" }
+  ],
+  "timeline": [
+    {
+      "year": 1999,
+      "end_year": 2011,
+      "role": "Special agent",
+      "org": "U.S. Secret Service",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dan_Bongino", "title": "Dan Bongino — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": 2023,
+      "role": "Host, Unfiltered with Dan Bongino",
+      "org": "Fox News",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dan_Bongino", "title": "Dan Bongino — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2026,
+      "role": "Deputy Director",
+      "org": "Federal Bureau of Investigation",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dan_Bongino", "title": "Dan Bongino — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": null,
+      "role": "Host, The Dan Bongino Show",
+      "org": "Rumble",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dan_Bongino", "title": "Dan Bongino — Wikipedia" },
+        { "url": "https://www.insideradio.com/free/westwood-one-launches-bongino-report-am-weekday-program/article_49ce521d-61d6-4cf9-89e5-00f6536087d1.html", "title": "Westwood One Launches ‘Bongino Report AM’ Weekday Program. — Insideradio.com" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Kash Patel",
+      "slug": "kash-patel",
+      "relationship_type": "employer",
+      "description": "His deputy at the FBI from March 2025 to January 2026.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dan_Bongino", "title": "Dan Bongino — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump named him FBI deputy director in February 2025; he left in January 2026.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dan_Bongino", "title": "Dan Bongino — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Pam Bondi",
+      "slug": "pam-bondi",
+      "relationship_type": "rival",
+      "description": "Weighed resigning in July 2025 after a heated clash with Bondi over the Justice Department's handling of the Epstein files.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.cnn.com/2025/07/11/politics/bongino-consider-resigning-epstein-files", "title": "Deputy FBI Director Bongino has told people he is considering resigning amid Epstein files fallout — CNN" }
+      ]
+    },
+    {
+      "name": "Fox News",
+      "slug": "fox-news",
+      "relationship_type": "employer",
+      "description": "Hosted \"Unfiltered with Dan Bongino\" until 2023.",
+      "start_year": 2021,
+      "end_year": 2023,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dan_Bongino", "title": "Dan Bongino — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

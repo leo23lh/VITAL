@@ -1,0 +1,247 @@
+{
+  "name": "Jared Polis",
+  "aliases": ["Jared Schutz Polis"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Libertarian-leaning Democrat; the only Democratic member of the House Liberty Caucus and an occasional backer of Robert F. Kennedy Jr.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jared_Polis", "title": "Jared Polis — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "jared-polis.jpg",
+    "credit": "U.S. Department of the Interior",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Jared_Polis_in_2026.jpg", "title": "File:Jared Polis in 2026.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Governor of Colorado (2019 – January 2027); chair of the National Governors Association 2024–2025",
+  "summary": "Jared Polis, an internet entrepreneur, served in Congress (2009–2019) as the only Democrat in the libertarian Liberty Caucus and has been Colorado's governor since 2019. He chaired the National Governors Association in 2024–25 and stood out among Democrats for praising Robert F. Kennedy Jr.'s fight against vaccine mandates.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jared_Polis", "title": "Jared Polis — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2009,
+      "end_year": 2019,
+      "role": "U.S. Representative (Colorado 2nd district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jared_Polis", "title": "Jared Polis — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": 2027,
+      "role": "Governor",
+      "org": "State of Colorado",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jared_Polis", "title": "Jared Polis — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2024,
+      "end_year": 2025,
+      "role": "Chair",
+      "org": "National Governors Association",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jared_Polis", "title": "Jared Polis — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Robert F. Kennedy Jr.",
+      "slug": "robert-f-kennedy-jr",
+      "relationship_type": "ally",
+      "description": "Praised Kennedy's role in helping \"defeat vaccine mandates in Colorado\" after his HHS nomination.",
+      "start_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nbcnews.com/politics/elections/democrats-potential-presidential-contenders-are-scoping-different-path-rcna200696", "title": "How Democrats' potential presidential contenders are scoping out different paths to 2028 — NBC News" }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $20,000 from Jared Polis to Harris Victory Fund in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: POLIS, JARED to Harris Victory Fund" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 101633,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&two_year_transaction_period=2026", "title": "FEC itemized receipts: POLIS, JARED, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 44300,
+            "fec_usd": 44300,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&committee_id=C00000935&two_year_transaction_period=2026", "title": "FEC receipts: POLIS, JARED to DCCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "James Talarico",
+            "slug": "james-talarico",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 9500,
+            "fec_usd": 9500,
+            "fec_ids": ["C00919084"],
+            "description": "Per FEC filings: Talarico for Texas $9,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&committee_id=C00919084&two_year_transaction_period=2026", "title": "FEC receipts: POLIS, JARED to Talarico for Texas, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 3500,
+            "fec_usd": 3500,
+            "fec_ids": ["C00503052"],
+            "description": "Per FEC filings: Jeffries for Congress $3,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&committee_id=C00503052&two_year_transaction_period=2026", "title": "FEC receipts: POLIS, JARED to Jeffries for Congress, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 115800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&two_year_transaction_period=2024", "title": "FEC itemized receipts: POLIS, JARED, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 20000,
+            "fec_usd": 20000,
+            "fec_ids": ["C00744946"],
+            "description": "Per FEC filings: Harris Victory Fund $20,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: POLIS, JARED to Harris Victory Fund, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 43200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&two_year_transaction_period=2022", "title": "FEC itemized receipts: POLIS, JARED, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 50100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&two_year_transaction_period=2020", "title": "FEC itemized receipts: POLIS, JARED, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Jon Ossoff",
+            "slug": "jon-ossoff",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2800,
+            "fec_usd": 2800,
+            "fec_ids": ["C00718866"],
+            "description": "Per FEC filings: Jon Ossoff for Senate $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&committee_id=C00718866&two_year_transaction_period=2020", "title": "FEC receipts: POLIS, JARED to Jon Ossoff for Senate, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 79700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&two_year_transaction_period=2018", "title": "FEC itemized receipts: POLIS, JARED, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 34000,
+            "fec_usd": 34000,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&committee_id=C00000935&two_year_transaction_period=2018", "title": "FEC receipts: POLIS, JARED to DCCC, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 200319,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&two_year_transaction_period=2016", "title": "FEC itemized receipts: POLIS, JARED, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&committee_id=C00000935&two_year_transaction_period=2016", "title": "FEC receipts: POLIS, JARED to DCCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2500,
+            "fec_usd": 2500,
+            "fec_ids": ["C00503052"],
+            "description": "Per FEC filings: Jeffries for Congress $2,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=POLIS%2C+JARED&committee_id=C00503052&two_year_transaction_period=2016", "title": "FEC receipts: POLIS, JARED to Jeffries for Congress, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

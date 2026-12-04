@@ -1,0 +1,172 @@
+{
+  "name": "Mike Lee",
+  "aliases": ["Michael Shumway Lee"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Libertarian-leaning Republican senator from Utah since 2011.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Lee", "title": "Mike Lee — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senator (R-UT); chair, Senate Energy Committee",
+    "unit": "senate",
+    "rank": 4,
+    "since": "2011-01",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Mike_Lee", "title": "Mike Lee — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "mike-lee.jpg",
+    "credit": "U.S. Senate",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Mike_Lee,_official_portrait.jpg", "title": "File:Mike Lee, official portrait.jpg — Wikimedia Commons" }
+  },
+  "current_role": "U.S. Senator from Utah (since 2011); chair of the Senate Energy and Natural Resources Committee",
+  "summary": "Mike Lee, son of Reagan solicitor general Rex Lee and a former clerk to Samuel Alito, has represented Utah since 2011. He was the first senator to endorse Ted Cruz in 2016 and refused to back Trump that year, but became a close ally, helping push alternative-elector strategies after the 2020 election. He is an outspoken Elon Musk supporter on X and has joined Democrats on war-powers fights such as Yemen.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Mike_Lee", "title": "Mike Lee — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2011,
+      "end_year": null,
+      "role": "U.S. Senator (Utah)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Lee", "title": "Mike Lee — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Chair, Senate Energy and Natural Resources Committee",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Lee", "title": "Mike Lee — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "ally",
+      "description": "The first senator to endorse Cruz for president in March 2016.",
+      "start_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Lee", "title": "Mike Lee — Wikipedia" },
+        { "url": "https://www.politico.com/story/2016/03/cruz-to-land-first-senate-endorsement-in-mike-lee-220574", "title": "Cruz to land first Senate endorsement in Mike Lee — Politico" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Refused to back Trump in 2016 but became an ally, promoting alternative-elector efforts after the 2020 election.",
+      "start_year": 2017,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Lee", "title": "Mike Lee — Wikipedia" },
+        { "url": "https://www.nytimes.com/2022/04/15/us/politics/mike-lee-chip-roy-jan-6-texts.html", "title": "'Call Everyone Off': Texts to Meadows Trace Republicans' Alarm Before Jan. 6 — The New York Times" },
+        { "url": "https://www.cnn.com/2022/04/15/politics/mike-lee-chip-roy-text-messages-jan-6-mark-meadows-overturn-election/index.html", "title": "CNN Exclusive: 'We need ammo. We need fraud examples. We need it this weekend.' What the Meadows texts reveal about how two Trump congressional allies lobbied the White House to overturn the election. — CNN" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "ally",
+      "description": "Frequently boosts Musk on X and championed his Department of Government Efficiency.",
+      "start_year": 2024,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.eenews.net/articles/whats-with-the-online-bromance-between-elon-musk-and-mike-lee/", "title": "What's with the online bromance between Elon Musk and Mike Lee? — E&E News" }
+      ]
+    },
+    {
+      "name": "Rand Paul",
+      "slug": "rand-paul",
+      "relationship_type": "ally",
+      "description": "Libertarian-leaning allies; jointly blocked a 2019 bill extending the 9/11 victims fund.",
+      "start_year": 2011,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/nation/2019/07/18/jon-stewart-rand-paul-mike-lee-victims-fund-delay/", "title": "Jon Stewart accuses Rand Paul of 'fiscal responsibility virtue signaling' in stalling 9/11 victims funding — The Washington Post" },
+        { "url": "https://www.newsweek.com/9-11-victim-fund-rand-paul-mike-lee-mitch-mcconnell-1449848", "title": "Two Republicans Blocked 9/11 Victims Funding Because They Say It Would Cost Too Much — Newsweek" }
+      ]
+    },
+    {
+      "name": "Bernie Sanders",
+      "slug": "bernie-sanders",
+      "relationship_type": "colleague",
+      "description": "Co-sponsored the resolution to end U.S. support for the Saudi-led war in Yemen with Sanders and Chris Murphy.",
+      "start_year": 2018,
+      "end_year": 2019,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://thehill.com/policy/defense/418765-senate-advances-yemen-resolution-in-rebuke-to-trump/", "title": "Senate advances Yemen resolution in rebuke to Trump — The Hill" }
+      ]
+    },
+    {
+      "name": "Chris Murphy",
+      "slug": "chris-murphy",
+      "relationship_type": "colleague",
+      "description": "Co-sponsored the Yemen war-powers resolution with Murphy and Sanders.",
+      "start_year": 2018,
+      "end_year": 2019,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://thehill.com/policy/defense/418765-senate-advances-yemen-resolution-in-rebuke-to-trump/", "title": "Senate advances Yemen resolution in rebuke to Trump — The Hill" }
+      ]
+    },
+    {
+      "name": "Amy Klobuchar",
+      "slug": "amy-klobuchar",
+      "relationship_type": "enemy",
+      "description": "Klobuchar condemned his posts about the June 2025 shootings of Minnesota lawmakers.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://thehill.com/homenews/senate/5352566-sen-amy-klobuchar-condemns-sen-mike-lee/", "title": "Klobuchar condemns Mike Lee's posts about Minnesota suspect: 'This isn't funny' — The Hill" },
+        { "url": "https://www.washingtonpost.com/politics/2025/06/16/mike-lee-tina-smith-minnesota-shooting/", "title": "Senator confronts colleague for 'terrible' post on shooting — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Tulsi Gabbard",
+      "slug": "tulsi-gabbard",
+      "relationship_type": "ally",
+      "description": "Among the libertarian-minded Republicans who backed her DNI confirmation.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2024-12-20/trump-s-spy-pick-gabbard-faces-a-tricky-climb-for-senate-backing?embedded-checkout=true", "title": "Trump's Spy Pick Gabbard Faces a Tricky Climb for Senate Backing — Bloomberg.com" },
+        { "url": "https://www.nationalreview.com/2024/12/tulsi-gabbard-is-right-for-director-of-national-intelligence/", "title": "Tulsi Gabbard Is Right for Director of National Intelligence — National Review" }
+      ]
+    },
+    {
+      "name": "Samuel Alito",
+      "slug": "samuel-alito",
+      "relationship_type": "employer",
+      "description": "Clerked for Samuel Alito on the Third Circuit.",
+      "start_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mike_Lee", "title": "Mike Lee — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

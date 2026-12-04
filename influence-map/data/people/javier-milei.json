@@ -1,0 +1,105 @@
+{
+  "name": "Javier Milei",
+  "aliases": ["Javier Gerardo Milei"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Libertarian right-wing president of Argentina and close Trump ally.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "President of Argentina (since December 2023)",
+  "summary": "Javier Milei, a libertarian economist and TV pundit, became Argentina's president in 2023 promising to take a chainsaw to the state. A close Trump ally and friend of Elon Musk, he got a $20 billion U.S. swap line from Scott Bessent's Treasury in 2025 that halted a market meltdown, and allies with Viktor Orbán and Giorgia Meloni.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2021,
+      "end_year": 2023,
+      "role": "National Deputy",
+      "org": "Argentine Chamber of Deputies",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": null,
+      "role": "President",
+      "org": "Argentina",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "A close ally of Trump, aligning Argentina with the U.S. and Israel.",
+      "start_year": 2023,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "ally",
+      "description": "Gave Musk a chainsaw, the symbol of his cuts, as Musk launched DOGE.",
+      "start_year": 2023,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" },
+        { "url": "https://apnews.com/article/milei-argentina-chainsaw-fed35a37c6137b951e4adada3d866436", "title": "Milei and the chainsaw — AP" }
+      ]
+    },
+    {
+      "name": "Scott Bessent",
+      "slug": "scott-bessent",
+      "relationship_type": "ally",
+      "description": "Bessent's announcement of a $20 billion swap line for Argentina halted a 2025 market meltdown.",
+      "start_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Giorgia Meloni",
+      "slug": "giorgia-meloni",
+      "relationship_type": "ally",
+      "description": "Meloni's government granted him Italian citizenship in 2024.",
+      "start_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.ilpost.it/2024/12/13/javier-milei-cittadinanza-italiana-meloni/", "title": "The government has granted Italian citizenship to Javier Milei — IL Post" },
+        { "url": "https://www.theguardian.com/world/2024/dec/13/javier-milei-argentina-italian-citizenship", "title": "Argentina's president Javier Milei given Italian citizenship, sparking outrage — The Guardian" }
+      ]
+    },
+    {
+      "name": "Viktor Orbán",
+      "slug": "viktor-orban",
+      "relationship_type": "ally",
+      "description": "Allied with Viktor Orbán, whom he hosted in Buenos Aires.",
+      "start_year": 2023,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

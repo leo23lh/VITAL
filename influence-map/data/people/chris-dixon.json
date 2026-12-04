@@ -1,0 +1,59 @@
+{
+  "name": "Chris Dixon",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["tech-right"],
+  "photo": {
+    "file": "chris-dixon.jpg",
+    "credit": "TechCrunch",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Chris_Dixon_TechCrunch_Disrupt_2022_(cropped).jpg", "title": "File:Chris Dixon TechCrunch Disrupt 2022 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "General partner at Andreessen Horowitz; head of a16z crypto",
+  "summary": "Chris Dixon co-founded Hunch, sold to eBay, and joined Andreessen Horowitz in 2012, where he built its crypto practice: the firm led Coinbase's 2013 round and its crypto funds have backed many blockchain start-ups. He is one of the industry's loudest advocates in Washington: his firm is a main funder of the crypto super PAC Fairshake, and he welcomed the Trump administration's turn away from the SEC's enforcement-led approach.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Chris_Dixon", "title": "Chris Dixon — Wikipedia" },
+    { "url": "https://thedefiant.io/news/regulation/a16z-predicts-bright-future-for-crypto-under-trump", "title": "A16z predicts bright future for crypto under Trump — The Defiant" }
+  ],
+  "timeline": [
+    {
+      "year": 2012,
+      "end_year": null,
+      "role": "General partner; leads a16z crypto",
+      "org": "Andreessen Horowitz",
+      "sources": [
+        { "url": "http://bits.blogs.nytimes.com/2012/11/19/andreessen-horowitz-hires-chris-dixon-away-from-ebay/", "title": "Andreessen Horowitz Hires Chris Dixon Away From EBay — The New York Times" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "employer",
+      "description": "General partner since 2012; runs its crypto funds.",
+      "start_year": 2012,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chris_Dixon", "title": "Chris Dixon — Wikipedia" },
+        { "url": "http://bits.blogs.nytimes.com/2012/11/19/andreessen-horowitz-hires-chris-dixon-away-from-ebay/", "title": "Andreessen Horowitz Hires Chris Dixon Away From EBay — The New York Times" }
+      ]
+    },
+    {
+      "name": "Marc Andreessen",
+      "slug": "marc-andreessen",
+      "relationship_type": "colleague",
+      "description": "Partner at Andreessen's firm since 2012; the two co-host its crypto-policy podcasts.",
+      "start_year": 2012,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://a16z.com/podcast/marc-andreessen-and-chris-dixon-whats-at-stake-in-crypto-regulation/", "title": "Marc Andreessen and Chris Dixon: what's at stake in crypto regulation — a16z" },
+        { "url": "http://bits.blogs.nytimes.com/2012/11/19/andreessen-horowitz-hires-chris-dixon-away-from-ebay/", "title": "Andreessen Horowitz Hires Chris Dixon Away From EBay — The New York Times" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

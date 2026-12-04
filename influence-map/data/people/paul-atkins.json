@@ -1,0 +1,76 @@
+{
+  "name": "Paul Atkins",
+  "aliases": ["Paul S. Atkins"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican; SEC commissioner under George W. Bush and Trump's SEC chair.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Paul_S._Atkins", "title": "Paul S. Atkins — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Chair, Securities and Exchange Commission",
+    "unit": "agencies",
+    "rank": 1,
+    "reports_to": "donald-trump",
+    "since": "2025-04",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Paul_S._Atkins", "title": "Paul S. Atkins — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "paul-atkins.jpg",
+    "credit": "United States Securities and Exchange Commission",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:SEC_Commissioner_Paul_Atkins.jpg", "title": "File:SEC Commissioner Paul Atkins.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Chair of the Securities and Exchange Commission (since April 2025)",
+  "summary": "Paul Atkins was an SEC commissioner under George W. Bush (2002–2008) and later advised the crypto industry. As Trump's SEC chair since April 2025 he has pushed lighter regulation, including for digital assets.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Paul_S._Atkins", "title": "Paul S. Atkins — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2002,
+      "end_year": 2008,
+      "role": "Commissioner",
+      "org": "Securities and Exchange Commission",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Paul_S._Atkins", "title": "Paul S. Atkins — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Chair",
+      "org": "Securities and Exchange Commission",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Paul_S._Atkins", "title": "Paul S. Atkins — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's SEC chair since April 2025.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Paul_S._Atkins", "title": "Paul S. Atkins — Wikipedia" },
+        { "url": "https://www.sec.gov/newsroom/press-releases/2025-68", "title": "Paul S. Atkins sworn in as SEC chairman — SEC" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,991 @@
+{
+  "name": "Harlan Crow",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Co-founder of the Club for Growth and a major donor to the Republican Party and conservative causes.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Harlan_Crow", "title": "Harlan Crow — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Real-estate developer; former chairman and CEO of Trammell Crow Company; conservative donor",
+  "summary": "Harlan Crow ran the Dallas real-estate firm Trammell Crow Company founded by his father, co-founded the Club for Growth and is a major Republican donor. His decades-long friendship with Justice Clarence Thomas, including gifts and trips Thomas did not disclose, has drawn scrutiny since 2023; Crow refused a Senate Judiciary inquiry led by Dick Durbin.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Harlan_Crow", "title": "Harlan Crow — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": null,
+      "end_year": null,
+      "role": "Chairman and CEO",
+      "org": "Trammell Crow Company",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Harlan_Crow", "title": "Harlan Crow — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Clarence Thomas",
+      "slug": "clarence-thomas",
+      "relationship_type": "friend",
+      "description": "A friend of more than 20 years whose gifts and trips Thomas did not report, per reporting since 2023.",
+      "start_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Harlan_Crow", "title": "Harlan Crow — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Dick Durbin",
+      "slug": "dick-durbin",
+      "relationship_type": "enemy",
+      "description": "Rejected the Judiciary Committee's authority, under chair Durbin, to investigate his friendship with Thomas.",
+      "start_year": 2023,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.cnn.com/2023/05/23/politics/harlan-crow-durbin-clarence-thomas/index.html", "title": "GOP megadonor Harlan Crow declines to answer Democrats' questions about financial ties to Clarence Thomas — CNN" }
+      ]
+    },
+    {
+      "name": "Marco Rubio",
+      "slug": "marco-rubio",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $22,000 from Harlan Crow to Marco Rubio for President, Marco Rubio for Senate, Rubio Victory Committee in 2 cycles (2016–2022).",
+      "start_year": 2015,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00458844&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Marco Rubio for President" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00620518&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Marco Rubio for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00494617&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Rubio Victory Committee" }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $35,100 from Harlan Crow to Cruz for President, Ted Cruz for Senate, Ted Cruz Victory Committee and others in 3 cycles (2016–2024).",
+      "start_year": 2016,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00574624&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Cruz for President" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Ted Cruz for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00542423&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Ted Cruz Victory Committee" }
+      ]
+    },
+    {
+      "name": "Congressional Leadership Fund",
+      "slug": "congressional-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $755,000 from Harlan Crow to Congressional Leadership Fund in 2 cycles (2018–2022).",
+      "start_year": 2018,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00504530&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Congressional Leadership Fund" }
+      ]
+    },
+    {
+      "name": "Senate Leadership Fund",
+      "slug": "senate-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $725,000 from Harlan Crow to Senate Leadership Fund in 2 cycles (2020–2022).",
+      "start_year": 2020,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00571703&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Senate Leadership Fund" }
+      ]
+    },
+    {
+      "name": "Mike Johnson",
+      "slug": "mike-johnson",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $10,100 from Harlan Crow to Mike Johnson for Louisiana in 2 cycles (2024–2026).",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00608695&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to Mike Johnson for Louisiana" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 1516300,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&two_year_transaction_period=2026", "title": "FEC itemized receipts: CROW, HARLAN, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 347800,
+            "fec_usd": 347800,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to NRSC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Lonestar Victory Fund",
+            "kind": "pac",
+            "amount_usd": 303500,
+            "fec_usd": 303500,
+            "fec_ids": ["C00866947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00866947&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to Cornyn Lonestar Victory Fund, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Americans for Prosperity Action, Inc. (AFP Action) Dba CVA Action and Dba Libre Action",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00687103"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00687103&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to Americans for Prosperity Action, Inc. (AFP Action) Dba CVA Action and Dba Libre Action, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Texans for a Conservative Majority",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00542217"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00542217&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to Texans for a Conservative Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Cotton Majority Committee",
+            "kind": "pac",
+            "amount_usd": 57000,
+            "fec_usd": 57000,
+            "fec_ids": ["C00774703"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00774703&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to Cotton Majority Committee, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00003418&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to Republican National Committee, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 44300,
+            "fec_usd": 44300,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Fight to Win America, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 35000,
+            "fec_usd": 35000,
+            "fec_ids": ["C00813089"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00813089&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to Fight to Win America, Inc., 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Grow the Majority",
+            "kind": "pac",
+            "amount_usd": 31500,
+            "fec_usd": 31500,
+            "fec_ids": ["C00858373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00858373&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to Grow the Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Defending America PAC, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00848739"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00848739&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to Defending America PAC, Inc., 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Mike Johnson",
+            "slug": "mike-johnson",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3500,
+            "fec_usd": 3500,
+            "fec_ids": ["C00608695"],
+            "description": "Per FEC filings: Mike Johnson for Louisiana $3,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00608695&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to Mike Johnson for Louisiana, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Markwayne Mullin",
+            "slug": "markwayne-mullin",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3500,
+            "fec_usd": 3500,
+            "fec_ids": ["C00498345"],
+            "description": "Per FEC filings: Mullin for America $3,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00498345&two_year_transaction_period=2026", "title": "FEC receipts: CROW, HARLAN to Mullin for America, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 1634218,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&two_year_transaction_period=2024", "title": "FEC itemized receipts: CROW, HARLAN, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Maryland's Future",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00870030"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00870030&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Maryland's Future, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Tell It Like It Is PAC",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00841593"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00841593&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Tell It Like It Is PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Hispanic Leadership Alliance",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00826263"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00826263&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Hispanic Leadership Alliance, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "America Fund",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00782664"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00782664&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to America Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Protect the House 2024",
+            "kind": "pac",
+            "amount_usd": 93800,
+            "fec_usd": 93800,
+            "fec_ids": ["C00831925"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00831925&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Protect the House 2024, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Truth and Courage PAC",
+            "kind": "super-pac",
+            "amount_usd": 75000,
+            "fec_usd": 75000,
+            "fec_ids": ["C00796045"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00796045&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Truth and Courage PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Grow the Majority",
+            "kind": "pac",
+            "amount_usd": 72000,
+            "fec_usd": 72000,
+            "fec_ids": ["C00858373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00858373&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Grow the Majority, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 50884,
+            "fec_usd": 50884,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00027466&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to NRSC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC Victory",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00837518"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00837518&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to NRSC Victory, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Sfa Fund, Inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00828061"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00828061&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Sfa Fund, Inc, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 11600,
+            "fec_usd": 11600,
+            "fec_ids": ["C00492785", "C00536540"],
+            "description": "Per FEC filings: Ted Cruz for Senate $6,600; Jobs, Freedom, and Security PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Ted Cruz for Senate, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00536540&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Jobs, Freedom, and Security PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Mike Johnson",
+            "slug": "mike-johnson",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 6600,
+            "fec_usd": 6600,
+            "fec_ids": ["C00608695"],
+            "description": "Per FEC filings: Mike Johnson for Louisiana $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00608695&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Mike Johnson for Louisiana, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ron DeSantis",
+            "slug": "ron-desantis",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 3300,
+            "fec_usd": 3300,
+            "fec_ids": ["C00841130"],
+            "description": "Per FEC filings: Restore Our Nation (Ron PAC) $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00841130&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Restore Our Nation (Ron PAC), 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 2681,
+            "fec_usd": 2681,
+            "fec_ids": ["C00867937"],
+            "description": "Per FEC filings: Trump 47 Committee, Inc. $2,681.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: CROW, HARLAN to Trump 47 Committee, Inc., 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 2281700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&two_year_transaction_period=2022", "title": "FEC itemized receipts: CROW, HARLAN, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 350000,
+            "fec_usd": 350000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $350,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00571703&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Senate Leadership Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 255000,
+            "fec_usd": 255000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $255,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00504530&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Congressional Leadership Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Honor Pennsylvania, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 225000,
+            "fec_usd": 225000,
+            "fec_ids": ["C00798116"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00798116&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Honor Pennsylvania, Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Republican Party of Texas",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 175000,
+            "fec_usd": 175000,
+            "fec_ids": ["C00143743"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00143743&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Republican Party of Texas, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 172600,
+            "fec_usd": 172600,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00027466&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to NRSC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 136800,
+            "fec_usd": 136800,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00075820&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to NRCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Black Bear PAC, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 107000,
+            "fec_usd": 107000,
+            "fec_ids": ["C00708644"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00708644&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Black Bear PAC, Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Take Back the House Texas 2022",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00774638"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00774638&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Take Back the House Texas 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Take Back the House 2022",
+            "kind": "pac",
+            "amount_usd": 75000,
+            "fec_usd": 75000,
+            "fec_ids": ["C00766782"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00766782&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Take Back the House 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Victory Committee",
+            "kind": "pac",
+            "amount_usd": 53100,
+            "fec_usd": 53100,
+            "fec_ids": ["C00770180"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00770180&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Cornyn Victory Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Show Me Values PAC",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00816991"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00816991&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Show Me Values PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Fight to Win America, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 40000,
+            "fec_usd": 40000,
+            "fec_ids": ["C00813089"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00813089&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Fight to Win America, Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 11600,
+            "fec_usd": 11600,
+            "fec_ids": ["C00494617", "C00620518"],
+            "description": "Per FEC filings: Marco Rubio for Senate $5,800; Rubio Victory Committee $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00620518&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Marco Rubio for Senate, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00494617&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Rubio Victory Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "JD Vance",
+            "slug": "jd-vance",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00783142", "C00783167"],
+            "description": "Per FEC filings: JD Vance for Senate Inc. $2,900; Working for Ohio $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00783142&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to JD Vance for Senate Inc., 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00783167&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Working for Ohio, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Mehmet Oz",
+            "slug": "mehmet-oz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2900,
+            "fec_usd": 2900,
+            "fec_ids": ["C00795930"],
+            "description": "Per FEC filings: Doctor Oz for Senate $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Doctor Oz for Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Rand Paul",
+            "slug": "rand-paul",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2500,
+            "fec_usd": 2500,
+            "fec_ids": ["C00496075"],
+            "description": "Per FEC filings: Rand Paul for US Senate $2,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00496075&two_year_transaction_period=2022", "title": "FEC receipts: CROW, HARLAN to Rand Paul for US Senate, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 2015700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&two_year_transaction_period=2020", "title": "FEC itemized receipts: CROW, HARLAN, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 375000,
+            "fec_usd": 375000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $375,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: CROW, HARLAN to Senate Leadership Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Take Back the House 2020",
+            "kind": "pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00695585"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00695585&two_year_transaction_period=2020", "title": "FEC receipts: CROW, HARLAN to Take Back the House 2020, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 239400,
+            "fec_usd": 239400,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00075820&two_year_transaction_period=2020", "title": "FEC receipts: CROW, HARLAN to NRCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 184000,
+            "fec_usd": 184000,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00027466&two_year_transaction_period=2020", "title": "FEC receipts: CROW, HARLAN to NRSC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Majority Committee",
+            "kind": "pac",
+            "amount_usd": 153700,
+            "fec_usd": 153700,
+            "fec_ids": ["C00460378"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00460378&two_year_transaction_period=2020", "title": "FEC receipts: CROW, HARLAN to Cornyn Majority Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Freedomworks for America",
+            "kind": "super-pac",
+            "amount_usd": 125000,
+            "fec_usd": 125000,
+            "fec_ids": ["C00499020"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00499020&two_year_transaction_period=2020", "title": "FEC receipts: CROW, HARLAN to Freedomworks for America, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC Targeted State Victory",
+            "kind": "pac",
+            "amount_usd": 40000,
+            "fec_usd": 40000,
+            "fec_ids": ["C00724344"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00724344&two_year_transaction_period=2020", "title": "FEC receipts: CROW, HARLAN to NRSC Targeted State Victory, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "1820 PAC",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00698126"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00698126&two_year_transaction_period=2020", "title": "FEC receipts: CROW, HARLAN to 1820 PAC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Americans for Prosperity Action, Inc.(afp Action)",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00687103"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00687103&two_year_transaction_period=2020", "title": "FEC receipts: CROW, HARLAN to Americans for Prosperity Action, Inc.(afp Action), 2020 cycle" }
+            ]
+          },
+          {
+            "name": "John Ratcliffe",
+            "slug": "john-ratcliffe",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2800,
+            "fec_usd": 2800,
+            "fec_ids": ["C00554113"],
+            "description": "Per FEC filings: Ratcliffe for Congress $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00554113&two_year_transaction_period=2020", "title": "FEC receipts: CROW, HARLAN to Ratcliffe for Congress, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 1641900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&two_year_transaction_period=2018", "title": "FEC itemized receipts: CROW, HARLAN, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00504530&two_year_transaction_period=2018", "title": "FEC receipts: CROW, HARLAN to Congressional Leadership Fund, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 486500,
+            "fec_usd": 486500,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00545947&two_year_transaction_period=2018", "title": "FEC receipts: CROW, HARLAN to Team Ryan, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 270700,
+            "fec_usd": 270700,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00075820&two_year_transaction_period=2018", "title": "FEC receipts: CROW, HARLAN to NRCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Texans Are",
+            "kind": "super-pac",
+            "amount_usd": 75000,
+            "fec_usd": 75000,
+            "fec_ids": ["C00654301"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00654301&two_year_transaction_period=2018", "title": "FEC receipts: CROW, HARLAN to Texans Are, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Majority Committee",
+            "kind": "pac",
+            "amount_usd": 58900,
+            "fec_usd": 58900,
+            "fec_ids": ["C00460378"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00460378&two_year_transaction_period=2018", "title": "FEC receipts: CROW, HARLAN to Cornyn Majority Committee, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 48500,
+            "fec_usd": 48500,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00027466&two_year_transaction_period=2018", "title": "FEC receipts: CROW, HARLAN to NRSC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 15400,
+            "fec_usd": 15400,
+            "fec_ids": ["C00492785", "C00536540", "C00542423"],
+            "description": "Per FEC filings: Ted Cruz Victory Committee $7,700; Jobs, Freedom, and Security PAC $5,000; Ted Cruz for Senate $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00542423&two_year_transaction_period=2018", "title": "FEC receipts: CROW, HARLAN to Ted Cruz Victory Committee, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00536540&two_year_transaction_period=2018", "title": "FEC receipts: CROW, HARLAN to Jobs, Freedom, and Security PAC, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00492785&two_year_transaction_period=2018", "title": "FEC receipts: CROW, HARLAN to Ted Cruz for Senate, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 1580300,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&two_year_transaction_period=2016", "title": "FEC itemized receipts: CROW, HARLAN, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Our Principles PAC",
+            "kind": "super-pac",
+            "amount_usd": 350000,
+            "fec_usd": 350000,
+            "fec_ids": ["C00603621"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00603621&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Our Principles PAC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 244200,
+            "fec_usd": 244200,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00545947&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Team Ryan, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 187500,
+            "fec_usd": 187500,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00003418&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Republican National Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC Targeted State Victory Committee",
+            "kind": "pac",
+            "amount_usd": 140000,
+            "fec_usd": 140000,
+            "fec_ids": ["C00617498"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00617498&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to NRSC Targeted State Victory Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Conservative Solutions PAC",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00541292"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00541292&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Conservative Solutions PAC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 66800,
+            "fec_usd": 66800,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to NRCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 66800,
+            "fec_usd": 66800,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00027466&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to NRSC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Let America Work",
+            "kind": "super-pac",
+            "amount_usd": 55000,
+            "fec_usd": 55000,
+            "fec_ids": ["C00582700"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00582700&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Let America Work, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Right to Rise USA",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00571372"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00571372&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Right to Rise USA, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 10400,
+            "fec_usd": 10400,
+            "fec_ids": ["C00458844", "C00620518"],
+            "description": "Per FEC filings: Marco Rubio for Senate 2016 $5,400; Marco Rubio for President $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00620518&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Marco Rubio for Senate 2016, 2016 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00458844&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Marco Rubio for President, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 8100,
+            "fec_usd": 8100,
+            "fec_ids": ["C00492785", "C00574624"],
+            "description": "Per FEC filings: Ted Cruz for Senate $5,400; Cruz for President $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00492785&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Ted Cruz for Senate, 2016 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00574624&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Cruz for President, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5400,
+            "fec_usd": 5400,
+            "fec_ids": ["C00409581"],
+            "description": "Per FEC filings: Friends of John Thune $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00409581&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Friends of John Thune, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "John Ratcliffe",
+            "slug": "john-ratcliffe",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2500,
+            "fec_usd": 2500,
+            "fec_ids": ["C00554113"],
+            "description": "Per FEC filings: Ratcliffe for Congress $2,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CROW%2C+HARLAN&committee_id=C00554113&two_year_transaction_period=2016", "title": "FEC receipts: CROW, HARLAN to Ratcliffe for Congress, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

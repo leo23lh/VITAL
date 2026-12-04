@@ -1,0 +1,126 @@
+{
+  "name": "Pierre Omidyar",
+  "aliases": ["Parviz Morad Omidyar"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": 2004,
+      "end_year": null,
+      "basis": "A long-term Democratic Party donor since founding Omidyar Network in 2004.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pierre_Omidyar", "title": "Pierre Omidyar — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Founder of eBay and Omidyar Network; publisher of First Look Media",
+  "summary": "Pierre Omidyar founded eBay, which bought PayPal in 2002, and chaired it until 2015. With his wife Pamela he founded Omidyar Network in 2004 and became a long-term Democratic donor, funding groups that fight disinformation and defend democracies. In 2014 he launched First Look Media and The Intercept with Glenn Greenwald and Laura Poitras.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Pierre_Omidyar", "title": "Pierre Omidyar — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1995,
+      "end_year": 2015,
+      "role": "Founder and chairman",
+      "org": "eBay",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pierre_Omidyar", "title": "Pierre Omidyar — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2004,
+      "end_year": null,
+      "role": "Co-founder",
+      "org": "Omidyar Network",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pierre_Omidyar", "title": "Pierre Omidyar — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2013,
+      "end_year": null,
+      "role": "Founder and publisher",
+      "org": "First Look Media",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pierre_Omidyar", "title": "Pierre Omidyar — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Glenn Greenwald",
+      "slug": "glenn-greenwald",
+      "relationship_type": "employee",
+      "description": "Hired Greenwald to co-found The Intercept, launched by First Look Media in 2014.",
+      "start_year": 2013,
+      "end_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.huffpost.com/entry/glenn-greenwald-pierre-omidyar_n_4103026", "title": "Here's Who's Backing Glenn Greenwald's New Website — Huffpost" },
+        { "url": "https://www.politico.com/blogs/media/2013/11/nyus-jay-rosen-to-omidyar-venture-177711", "title": "NYU's Jay Rosen to join Omidyar venture — Politico" },
+        { "url": "https://en.wikipedia.org/wiki/Glenn_Greenwald", "title": "Glenn Greenwald — Wikipedia" },
+        { "url": "https://www.bloomberg.com/news/articles/2020-10-29/glenn-greenwald-resigns-from-the-intercept-cites-censorship", "title": "Glenn Greenwald Resigns From The Intercept, Cites Censorship — Bloomberg" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2024,
+        "total_usd": 1000000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=OMIDYAR%2C+PIERRE&two_year_transaction_period=2024", "title": "FEC itemized receipts: OMIDYAR, PIERRE, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Aclu Voter Education Fund",
+            "kind": "super-pac",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00872655"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=OMIDYAR%2C+PIERRE&committee_id=C00872655&two_year_transaction_period=2024", "title": "FEC receipts: OMIDYAR, PIERRE to Aclu Voter Education Fund, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 450000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=OMIDYAR%2C+PIERRE&two_year_transaction_period=2016", "title": "FEC itemized receipts: OMIDYAR, PIERRE, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Never Means Never PAC",
+            "kind": "super-pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00610907"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=OMIDYAR%2C+PIERRE&committee_id=C00610907&two_year_transaction_period=2016", "title": "FEC receipts: OMIDYAR, PIERRE to Never Means Never PAC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Not Who We Are PAC",
+            "kind": "super-pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00623082"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=OMIDYAR%2C+PIERRE&committee_id=C00623082&two_year_transaction_period=2016", "title": "FEC receipts: OMIDYAR, PIERRE to Not Who We Are PAC, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": "Melania Trump",
+  "aliases": ["Melanija Knavs", "Melania Knauss"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["trump-circle"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Registered Republican; First Lady in both Trump terms.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melania_Trump", "title": "Melania Trump — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "melania-trump.jpg",
+    "credit": "The White House",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Melania_Trump_at_Fort_Bragg,_Friday,_February_13,_2026.jpg", "title": "File:Melania Trump at Fort Bragg, Friday, February 13, 2026.jpg — Wikimedia Commons" }
+  },
+  "current_role": "First Lady of the United States (2017–2021 and since 2025)",
+  "summary": "Melania Trump, a Slovenian-born former model, married Donald Trump in 2005 and is First Lady for the second time. Amazon paid for and released a documentary about her in 2026. In April 2026 she publicly denied any ties to Jeffrey Epstein or Ghislaine Maxwell.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Melania_Trump", "title": "Melania Trump — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2017,
+      "end_year": 2021,
+      "role": "First Lady",
+      "org": "United States",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melania_Trump", "title": "Melania Trump — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "First Lady",
+      "org": "United States",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melania_Trump", "title": "Melania Trump — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "family",
+      "description": "Husband since January 2005.",
+      "start_year": 2005,
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melania_Trump", "title": "Melania Trump — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump Jr.",
+      "slug": "donald-trump-jr",
+      "relationship_type": "family",
+      "description": "Stepchild since her 2005 marriage to Donald Trump.",
+      "start_year": 2005,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melania_Trump", "title": "Melania Trump — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Eric Trump",
+      "slug": "eric-trump",
+      "relationship_type": "family",
+      "description": "Stepchild since her 2005 marriage to Donald Trump.",
+      "start_year": 2005,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melania_Trump", "title": "Melania Trump — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Ivanka Trump",
+      "slug": "ivanka-trump",
+      "relationship_type": "family",
+      "description": "Stepchild since her 2005 marriage to Donald Trump.",
+      "start_year": 2005,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melania_Trump", "title": "Melania Trump — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Usha Vance",
+      "slug": "usha-vance",
+      "relationship_type": "colleague",
+      "description": "First and Second Lady; visited Camp Lejeune together in November 2025.",
+      "start_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.witn.com/2025/11/16/first-lady-melania-trump-second-lady-usha-vance-set-visit-camp-lejeune/", "title": "First Lady Melania Trump and Second Lady Usha Vance set to visit Camp Lejeune — WITN-TV" },
+        { "url": "https://apnews.com/article/melania-trump-usha-vance-military-north-carolina-e208c5836eb8687f0950ad7625ab3203", "title": "Melania Trump and Usha Vance are making an early holiday visit with North Carolina military families — Associated Press" }
+      ]
+    },
+    {
+      "name": "Jeff Bezos",
+      "slug": "jeff-bezos",
+      "relationship_type": "ally",
+      "description": "Amazon MGM, founded by Jeff Bezos, paid for and released her documentary; he defended the deal in 2026.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://variety.com/2026/film/news/jeff-bezos-defends-melania-documentary-influence-trump-1236754971/", "title": "Jeff Bezos Defends 'Melania' Documentary as a 'Very Wise Business Decision,' Denies It Was a 'Way of Buying Influence' With Trump Administration — Variety" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,218 @@
+{
+  "name": "Andreessen Horowitz",
+  "aliases": ["a16z", "AH Capital Management"],
+  "kind": "investment-firm",
+  "side": "R",
+  "founded": 2009,
+  "groups": ["tech-right", "ai-race", "defense-tech"],
+  "summary": "A Menlo Park venture firm founded in 2009 by Marc Andreessen and Ben Horowitz; with about $106.5 billion in regulatory assets on its latest SEC filing it is the largest U.S. venture firm, and it raised $15 billion more in January 2026. Its bets run from Coinbase, Databricks and Stripe to SpaceX, OpenAI and, through its American Dynamism practice, defense start-ups such as Anduril. It is the main funder of the crypto super PAC Fairshake and the AI super PAC Leading the Future and was reported in May 2026 to be the biggest spender in that year's elections; its first hire, Scott Kupor, runs Trump's Office of Personnel Management.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Andreessen_Horowitz", "title": "Andreessen Horowitz — Wikipedia" },
+    { "url": "https://dealroom.net/blog/top-venture-capital-firms", "title": "Top Venture Capital Firms 2026: 18 Largest by AUM, Exits — Dealroom" },
+    { "url": "https://www.axios.com/2026/01/09/andreessen-horowitz-15-billion-for-new-funds", "title": "Andreessen Horowitz raises $15 billion for new funds — Axios" },
+    { "url": "https://www.nytimes.com/2026/05/13/technology/andreessen-horowitz-politics.html", "title": "Andreessen Horowitz Is Spending on Politics Like No Other — The New York Times" }
+  ],
+  "connections": [
+    {
+      "name": "Marc Andreessen",
+      "slug": "marc-andreessen",
+      "relationship_type": "co-founder",
+      "description": "Co-founder and general partner.",
+      "start_year": 2009,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andreessen_Horowitz", "title": "Andreessen Horowitz — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Marc_Andreessen", "title": "Marc Andreessen — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Ben_Horowitz", "title": "Ben Horowitz — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Ben Horowitz",
+      "slug": "ben-horowitz",
+      "relationship_type": "co-founder",
+      "description": "Co-founder and general partner.",
+      "start_year": 2009,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andreessen_Horowitz", "title": "Andreessen Horowitz — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Ben_Horowitz", "title": "Ben Horowitz — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Scott Kupor",
+      "slug": "scott-kupor",
+      "relationship_type": "employee",
+      "description": "Its first employee and longtime managing partner, until Trump picked him to run the Office of Personnel Management.",
+      "start_year": 2009,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Scott_Kupor", "title": "Scott Kupor — Wikipedia" },
+        { "url": "https://www.axios.com/2025/09/03/musk-ai-doge-scott-kupor-opm", "title": "Trump's OPM director: \"Stability\" is a \"terrible way to attract\" federal workers — Axios" }
+      ]
+    },
+    {
+      "name": "Chris Dixon",
+      "slug": "chris-dixon",
+      "relationship_type": "employee",
+      "description": "General partner since 2012; runs its crypto funds.",
+      "start_year": 2012,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chris_Dixon", "title": "Chris Dixon — Wikipedia" },
+        { "url": "http://bits.blogs.nytimes.com/2012/11/19/andreessen-horowitz-hires-chris-dixon-away-from-ebay/", "title": "Andreessen Horowitz Hires Chris Dixon Away From EBay — The New York Times" }
+      ]
+    },
+    {
+      "name": "Sriram Krishnan",
+      "slug": "sriram-krishnan",
+      "relationship_type": "employee",
+      "description": "General partner (2021–2024) before becoming the White House's senior AI policy adviser.",
+      "start_year": 2021,
+      "end_year": 2024,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sriram_Krishnan", "title": "Sriram Krishnan — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Katherine Boyle",
+      "slug": "katherine-boyle",
+      "relationship_type": "employee",
+      "description": "General partner on its American Dynamism defense and national-interest fund; earlier at General Catalyst, where she helped fund Anduril.",
+      "start_year": null,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/10/19/business/katherine-boyle-andreesen-horowitz-american-dynamism.html", "title": "The Tech Right Gets Its Own Phyllis Schlafly" },
+        { "url": "https://en.wikipedia.org/wiki/Katherine_Boyle_(venture_capitalist)", "title": "Katherine Boyle (venture capitalist) — Wikipedia" },
+        { "url": "https://a16z.com/katherine-boyle/", "title": "Katherine Boyle — Andreessen Horowitz" },
+        { "url": "https://fortune.com/2025/03/20/jd-vance-has-a-message-for-silicon-valley-the-trump-administration-is-working-with-you", "title": "JD Vance has a message for Silicon Valley: The Trump administration is 'working with you' — Fortune" }
+      ]
+    },
+    {
+      "name": "Coinbase",
+      "slug": "coinbase",
+      "relationship_type": "funded_by",
+      "description": "Led Coinbase's $25 million round in 2013 and by 2021 held the biggest stake of any investor; Marc Andreessen joined its board in 2020.",
+      "start_year": 2013,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://techcrunch.com/2013/12/12/coinbase-raises-25m-from-andreessen-horowitz-to-build-its-bitcoin-wallet-and-merchant-services/", "title": "Coinbase Raises $25M Led By Andreessen Horowitz To Build Its Bitcoin Wallet And Merchant Services — TechCrunch" },
+        { "url": "https://techcrunch.com/2013/12/12/coinbase-raises-25m-from-andreessen-horowitz-to-build-its-bitcoin-wallet-and-merchant-services/", "title": "Coinbase Raises $25M Led By Andreessen Horowitz To Build Its Bitcoin Wallet And Merchant Services — TechCrunch" }
+      ]
+    },
+    {
+      "name": "Databricks",
+      "slug": "databricks",
+      "relationship_type": "funded_by",
+      "description": "Led Databricks' first round, $14 million, in 2013.",
+      "start_year": 2013,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Databricks", "title": "Databricks — Wikipedia" },
+        { "url": "https://gigaom.com/2013/09/25/databricks-raises-14m-from-andreessen-horowitz-wants-to-take-on-mapreduce-with-spark/", "title": "Databricks raises $14M from Andreessen Horowitz, wants to take on MapReduce with Spark" },
+        { "url": "https://www.reuters.com/article/business/mysterious-big-data-startup-databricks-gets-14m-from-andreessen-horowitz-idUS4185682366/", "title": "Mysterious ‘big data’ startup Databricks gets $14M from Andreessen Horowitz" }
+      ]
+    },
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "relationship_type": "funded_by",
+      "description": "Joined Stripe's $2 million seed round in 2011 with Sequoia, Peter Thiel and Elon Musk.",
+      "start_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://www.thetimes.com/business-money/technology/article/stripe-was-smart-spot-for-irish-tycoon-liam-casey-xc5tg6zmk", "title": "Stripe was smart spot for Irish tycoon Liam Casey — The Times" }
+      ]
+    },
+    {
+      "name": "SpaceX",
+      "slug": "spacex",
+      "relationship_type": "funded_by",
+      "description": "First backed SpaceX in 2023 and was among the biggest venture winners from its June 2026 IPO; it also backed xAI, which SpaceX absorbed in February 2026.",
+      "start_year": 2023,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://fortune.com/2026/06/12/founders-fund-andreessen-horowitz-valor-and-the-biggest-vc-winners-from-spacexs-ipo/", "title": "Founders Fund, Andreessen Horowitz, Valor, and the biggest VC winners from SpaceX’s IPO — Fortune" },
+        { "url": "https://www.ft.com/content/0b6f634e-dbf0-4238-a319-1dc1bbc0b62e", "title": "Elon Musk's xAI secures new backing from Andreessen, Lightspeed, Sequoia and Tribe — Financial Times" }
+      ]
+    },
+    {
+      "name": "Anduril Industries",
+      "slug": "anduril-industries",
+      "relationship_type": "funded_by",
+      "description": "Investor since its 2019 Series B; co-led Anduril's $5 billion round at a $61 billion valuation with Thrive in May 2026.",
+      "start_year": 2019,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/", "title": "Anduril raises $5B, doubles valuation to $61B — TechCrunch" },
+        { "url": "https://siliconangle.com/2026/05/13/anduril-doubles-valuation-61b-new-5b-funding-round/", "title": "Anduril doubles valuation to $61B with new $5B funding round — SiliconANGLE" }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "relationship_type": "funded_by",
+      "description": "An OpenAI investor through its growth funds.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://techfundingnews.com/a16z-expands-growth-fund-to-8-5b-after-backing-databricks-openai-spacex-and-others/", "title": "a16z expands growth fund to $8.5B after backing Databricks, OpenAI, SpaceX and others — Tech Funding News" },
+        { "url": "https://www.notboring.co/a16z-the-power-brokers", "title": "a16z: The Power Brokers — Not Boring" }
+      ]
+    },
+    {
+      "name": "Kalshi",
+      "slug": "kalshi",
+      "relationship_type": "funded_by",
+      "description": "Co-led Kalshi's $300 million round with Sequoia in October 2025 and joined its later rounds at $11 billion and $22 billion valuations.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.theblock.co/post/374155/kalshis-300m-raise-values-firm-at-5b-as-it-tops-polymarket-in-global-market-share", "title": "Kalshi's $300M raise values firm at $5B as it tops Polymarket in global market share — The Block" },
+        { "url": "https://techcrunch.com/2025/11/20/source-kalshis-valuation-jumps-to-11b-after-raising-massive-1b-round", "title": "Kalshi's valuation jumps to $11B after raising massive $1B round — TechCrunch" },
+        { "url": "https://www.bloomberg.com/news/articles/2026-05-07/kalshi-secures-22-billion-valuation-in-coatue-led-round", "title": "Kalshi secures $22 billion valuation in Coatue-led round — Bloomberg" }
+      ]
+    },
+    {
+      "name": "Fairshake",
+      "slug": "fairshake",
+      "relationship_type": "donor",
+      "description": "With Coinbase and Ripple, the main funder of the crypto super PAC.",
+      "start_year": 2023,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Fairshake", "title": "Fairshake — Wikipedia" },
+        { "url": "https://www.coindesk.com/policy/2026/11/01/crypto-pacs-made-big-republican-push-in-final-weeks-before-november-3-election", "title": "Crypto PACs spent $170 million, with most going to Republicans in final weeks — CoinDesk" }
+      ]
+    },
+    {
+      "name": "Leading the Future",
+      "slug": "leading-the-future",
+      "relationship_type": "donor",
+      "description": "Launched the pro-AI super PAC network in August 2025 with OpenAI president Greg Brockman and others; Andreessen and Horowitz each gave $12.5 million.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Leading_the_Future", "title": "Leading the Future — Wikipedia" },
+        { "url": "https://fortune.com/2025/08/26/openai-president-greg-brockman-andreessen-horowitz-super-pac-ai-pro-innovation/", "title": "OpenAI president Greg Brockman and Andreessen Horowitz back AI super PAC — Fortune" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "funded_by",
+      "description": "Co-invested in Musk's 2022 purchase of Twitter after Marc Andreessen offered to join the deal.",
+      "start_year": 2022,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.businessinsider.in/tech/news/elon-musks-private-signal-chats-with-famed-investor-marc-andreessen-show-how-short-and-sweet-deal-making-can-be-if-youre-a-big-fish/articleshow/94542099.cms", "title": "Elon Musk's private Signal chats with Marc Andreessen — Business Insider" },
+        { "url": "https://fortune.com/2024/12/05/marc-andreessen-department-of-government-efficiency-trump-musk-bezos-recruiter-staff/", "title": "Marc Andreessen is recruiting for DOGE — Fortune" },
+        { "url": "https://thenightly.com.au/politics/us-politics/the-washington-post-elon-musk-isnt-the-only-tech-leader-helping-shape-the-donald-trump-administration-c-17384346", "title": "Elon Musk isn't the only tech leader helping shape the Donald Trump administration — The Washington Post (via The Nightly)" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

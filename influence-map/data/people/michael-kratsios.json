@@ -1,0 +1,144 @@
+{
+  "name": "Michael Kratsios",
+  "aliases": ["Michael J. K. Kratsios"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["ai-race", "tech-right"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Former Peter Thiel aide who has served in both Trump administrations.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Kratsios", "title": "Michael Kratsios — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Director, Office of Science and Technology Policy; Science Advisor to the President",
+    "unit": "eop",
+    "rank": 1,
+    "reports_to": "donald-trump",
+    "since": "2025-03",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Michael_Kratsios", "title": "Michael Kratsios — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "michael-kratsios.jpg",
+    "credit": "William Pratt",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Michael_J._K._Kratsios_official_photo.jpg", "title": "File:Michael J. K. Kratsios official photo.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Director of the White House Office of Science and Technology Policy (since March 2025)",
+  "summary": "Michael Kratsios was CFO of Peter Thiel's Clarium Capital and Thiel's chief of staff before joining Trump's first administration, where he was U.S. chief technology officer and acting under secretary of defense for research. Since 2025 he has run the White House science office and, with David Sacks and Sriram Krishnan, wrote the July 2025 American AI Action Plan.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Michael_Kratsios", "title": "Michael Kratsios — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2012,
+      "end_year": 2017,
+      "role": "CFO of Clarium Capital, then principal at Thiel Capital and chief of staff to Peter Thiel",
+      "org": "Thiel Capital",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Kratsios", "title": "Michael Kratsios — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": 2021,
+      "role": "U.S. Chief Technology Officer",
+      "org": "White House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Kratsios", "title": "Michael Kratsios — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Director",
+      "org": "Office of Science and Technology Policy",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Kratsios", "title": "Michael Kratsios — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "employer",
+      "description": "CFO of Thiel's Clarium Capital, then a principal at Thiel Capital and Thiel's chief of staff.",
+      "start_year": 2012,
+      "end_year": 2017,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Kratsios", "title": "Michael Kratsios — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "U.S. chief technology officer in Trump's first term and his science adviser and OSTP director since 2025.",
+      "start_year": 2017,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Kratsios", "title": "Michael Kratsios — Wikipedia" }
+      ]
+    },
+    {
+      "name": "David Sacks",
+      "slug": "david-sacks",
+      "relationship_type": "colleague",
+      "description": "Co-authored the July 2025 American AI Action Plan with Sacks and Sriram Krishnan.",
+      "start_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2025-07-23/white-house-unveils-sweeping-ai-action-plan-to-boost-development", "title": "White House Unveils AI Policy Vision to Spur US Development" },
+        { "url": "https://www.ainvest.com/news/trump-unveils-ai-action-plan-executive-orders-bias-free-chatbot-mandate-2507/", "title": "Trump Unveils AI 'Action Plan' with Executive Orders and Bias-Free Chatbot Mandate — Ainvest" }
+      ]
+    },
+    {
+      "name": "Sriram Krishnan",
+      "slug": "sriram-krishnan",
+      "relationship_type": "colleague",
+      "description": "Co-wrote the 2025 AI Action Plan with Sriram Krishnan.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2025-07-23/white-house-unveils-sweeping-ai-action-plan-to-boost-development", "title": "White House Unveils AI Policy Vision to Spur US Development" },
+        { "url": "https://www.ainvest.com/news/trump-unveils-ai-action-plan-executive-orders-bias-free-chatbot-mandate-2507/", "title": "Trump Unveils AI 'Action Plan' with Executive Orders and Bias-Free Chatbot Mandate — Ainvest" }
+      ]
+    },
+    {
+      "name": "Marc Andreessen",
+      "slug": "marc-andreessen",
+      "relationship_type": "colleague",
+      "description": "Kratsios, director of the White House Office of Science and Technology Policy, co-chairs PCAST, to which Andreessen was appointed in March 2026.",
+      "start_year": 2026,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.whitehouse.gov/releases/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/", "title": "President Trump Announces Appointments to President's Council of Advisors on Science and Technology — The White House" }
+      ]
+    },
+    {
+      "name": "Lindsey Graham",
+      "slug": "lindsey-graham",
+      "relationship_type": "employer",
+      "description": "Interned for Senator Lindsey Graham while at Princeton.",
+      "start_year": null,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Kratsios", "title": "Michael Kratsios — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

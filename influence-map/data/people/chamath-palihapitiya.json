@@ -1,0 +1,335 @@
+{
+  "name": "Chamath Palihapitiya",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["tech-right", "media"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": 2019,
+      "basis": "Gave mostly to Democrats and in 2020 wanted Michael Bloomberg as the Democratic nominee.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" },
+        { "url": "https://www.nytimes.com/2020/03/02/technology/silicon-valley-bernie-sanders.html", "title": "Silicon Valley Leaders' Plea to Democrats: Anyone but Sanders — The New York Times" },
+        { "url": "https://www.businessinsider.com/chamath-palihapitiya-wants-mike-bloomberg-for-us-president-2016-3", "title": "Billionaire VC says he'll shut down his firm to help Mike Bloomberg win US presidency — Business Insider" }
+      ]
+    },
+    {
+      "value": 2,
+      "start_year": 2020,
+      "end_year": null,
+      "basis": "Shifted his giving to Republicans from 2020–21, including Vivek Ramaswamy, and co-hosted a $12 million Trump fundraiser in 2024.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" },
+        { "url": "https://www.nytimes.com/2024/05/23/technology/silicon-valley-conservative-trump.html", "title": "Some Silicon Valley VCs Are Becoming More Conservative — New York Times" }
+      ]
+    }
+  ],
+  "current_role": "Founder and CEO of Social Capital; co-host of the All-In podcast",
+  "summary": "Chamath Palihapitiya was a senior Facebook executive (2007–2011) before founding the venture firm Social Capital and becoming the face of the 2020 SPAC boom. He co-hosts the All-In podcast with David Sacks, Jason Calacanis and David Friedberg, and in 2024 co-hosted a $12 million fundraiser for Trump.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" },
+    { "url": "https://www.nytimes.com/2024/05/23/technology/silicon-valley-conservative-trump.html", "title": "Some Silicon Valley VCs Are Becoming More Conservative — New York Times" }
+  ],
+  "timeline": [
+    {
+      "year": 2007,
+      "end_year": 2011,
+      "role": "Senior executive (user growth)",
+      "org": "Facebook",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2011,
+      "end_year": null,
+      "role": "Founder and CEO",
+      "org": "Social Capital",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": null,
+      "role": "Co-host",
+      "org": "All-In podcast",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "David Sacks",
+      "slug": "david-sacks",
+      "relationship_type": "colleague",
+      "description": "Co-hosts the All-In podcast with Sacks and co-hosted a 2024 Trump fundraiser with him.",
+      "start_year": 2021,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "Co-hosted a $12 million fundraiser for Trump in 2024 and later attended his White House dinners. FEC filings show $311,600 from Chamath Palihapitiya to Trump 47 Committee, Inc., Save America, Never Surrender, Inc. in the 2024 cycle.",
+      "start_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.nytimes.com/2024/05/23/technology/silicon-valley-conservative-trump.html", "title": "Some Silicon Valley VCs Are Becoming More Conservative — New York Times" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Trump 47 Committee, Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Save America" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Never Surrender, Inc." }
+      ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "employer",
+      "description": "Senior executive at Facebook under Zuckerberg from 2007 to 2011.",
+      "start_year": 2007,
+      "end_year": 2011,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya", "title": "Chamath Palihapitiya — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "funded_by",
+      "description": "Gave $7,500 to Cruz's 2011–12 Senate campaign.",
+      "start_year": 2011,
+      "end_year": 2011,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.sfchronicle.com/politics/article/Silicon-Valley-billionaire-Chamath-Palihapitiya-15922431.php", "title": "Silicon Valley billionaire Chamath Palihapitiya: would-be governor just for a moment — San Francisco Chronicle" }
+      ]
+    },
+    {
+      "name": "Senate Majority PAC",
+      "slug": "senate-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,750,000 from Chamath Palihapitiya to SMP in 2 cycles (2020–2022).",
+      "start_year": 2020,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00484642&two_year_transaction_period=2022", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to SMP" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 508177,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&two_year_transaction_period=2026", "title": "FEC itemized receipts: PALIHAPITIYA, CHAMATH, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 425677,
+            "fec_usd": 425677,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00003418&two_year_transaction_period=2026", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Republican National Committee, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Team Hagerty Victory",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00788448"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00788448&two_year_transaction_period=2026", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Team Hagerty Victory, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 627978,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&two_year_transaction_period=2024", "title": "FEC itemized receipts: PALIHAPITIYA, CHAMATH, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 311600,
+            "fec_usd": 311600,
+            "fec_ids": ["C00762591", "C00828541", "C00867937"],
+            "description": "Per FEC filings: Trump 47 Committee, Inc. $300,000; Never Surrender, Inc. $6,600; Save America $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Trump 47 Committee, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Never Surrender, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Save America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 288400,
+            "fec_usd": 288400,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00003418&two_year_transaction_period=2024", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Republican National Committee, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 1039000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&two_year_transaction_period=2022", "title": "FEC itemized receipts: PALIHAPITIYA, CHAMATH, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00484642&two_year_transaction_period=2022", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to SMP, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Friends of Schumer, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 1235000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&two_year_transaction_period=2020", "title": "FEC itemized receipts: PALIHAPITIYA, CHAMATH, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 750000,
+            "fec_usd": 750000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $750,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00484642&two_year_transaction_period=2020", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to SMP, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Biden Victory Fund",
+            "kind": "pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00744946&two_year_transaction_period=2020", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Biden Victory Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 35500,
+            "fec_usd": 35500,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00010603&two_year_transaction_period=2020", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to DNC Services Corp / Democratic National Committee, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 5000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&two_year_transaction_period=2018", "title": "FEC itemized receipts: PALIHAPITIYA, CHAMATH, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 74900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&two_year_transaction_period=2016", "title": "FEC itemized receipts: PALIHAPITIYA, CHAMATH, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Hillary Victory Fund",
+            "kind": "pac",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00586537"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00586537&two_year_transaction_period=2016", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Hillary Victory Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 30700,
+            "fec_usd": 30700,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2700,
+            "fec_usd": 2700,
+            "fec_ids": ["C00571919"],
+            "description": "Per FEC filings: Kamala Harris for Senate $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PALIHAPITIYA%2C+CHAMATH&committee_id=C00571919&two_year_transaction_period=2016", "title": "FEC receipts: PALIHAPITIYA, CHAMATH to Kamala Harris for Senate, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

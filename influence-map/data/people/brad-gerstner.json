@@ -1,0 +1,200 @@
+{
+  "name": "Brad Gerstner",
+  "aliases": ["Brad Gerstner"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [],
+  "photo": {
+    "file": "brad-gerstner.jpg",
+    "credit": "The White House",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Brad_Gerstner_at_the_White_House_2025_(54581192563).jpg", "title": "File:Brad Gerstner at the White House 2025 (54581192563).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Founder, chairman and CEO of Altimeter Capital; founder of the Invest America Foundation",
+  "summary": "Brad Gerstner founded Altimeter Capital, an early backer of Snowflake and Grab, and co-hosts the BG2 podcast. In 2022 he wrote an open letter pushing Mark Zuckerberg to cut Meta's staff and metaverse spending. In 2025 he founded the Invest America Foundation, which pushed through federal law creating $1,000 investment accounts for every child born from 2025 to 2028.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Brad_Gerstner", "title": "Brad Gerstner — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2008,
+      "end_year": null,
+      "role": "Founder, chairman and CEO",
+      "org": "Altimeter Capital",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brad_Gerstner", "title": "Brad Gerstner — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Founder",
+      "org": "Invest America Foundation",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brad_Gerstner", "title": "Brad Gerstner — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "rival",
+      "description": "As a Meta shareholder, publicly pressed Zuckerberg in 2022 to cut staff and metaverse spending.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.4,
+      "sources": [
+        { "url": "https://www.cnbc.com/2022/10/24/altimeter-capitals-brad-gerstner-calls-on-meta-to-slash-headcount.html", "title": "Meta shareholder writes critical open letter saying company needs to slash headcount and stop spending so much money on 'metaverse' — CNBC" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 229664,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&two_year_transaction_period=2026", "title": "FEC itemized receipts: GERSTNER, BRAD, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Grow the Majority",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00858373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&committee_id=C00858373&two_year_transaction_period=2026", "title": "FEC receipts: GERSTNER, BRAD to Grow the Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 25180,
+            "fec_usd": 25180,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: GERSTNER, BRAD to NRSC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "One Team Senate Majority",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00897918"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&committee_id=C00897918&two_year_transaction_period=2026", "title": "FEC receipts: GERSTNER, BRAD to One Team Senate Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Mike Johnson",
+            "slug": "mike-johnson",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 7000,
+            "fec_usd": 7000,
+            "fec_ids": ["C00608695"],
+            "description": "Per FEC filings: Mike Johnson for Louisiana $7,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&committee_id=C00608695&two_year_transaction_period=2026", "title": "FEC receipts: GERSTNER, BRAD to Mike Johnson for Louisiana, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Markwayne Mullin",
+            "slug": "markwayne-mullin",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 1316,
+            "fec_usd": 1316,
+            "fec_ids": ["C00498345"],
+            "description": "Per FEC filings: Mullin for America $1,316.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&committee_id=C00498345&two_year_transaction_period=2026", "title": "FEC receipts: GERSTNER, BRAD to Mullin for America, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 116505,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&two_year_transaction_period=2024", "title": "FEC itemized receipts: GERSTNER, BRAD, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "We Deserve Better, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00858779"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&committee_id=C00858779&two_year_transaction_period=2024", "title": "FEC receipts: GERSTNER, BRAD to We Deserve Better, Inc., 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 103580,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&two_year_transaction_period=2020", "title": "FEC itemized receipts: GERSTNER, BRAD, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Biden Victory Fund",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&committee_id=C00744946&two_year_transaction_period=2020", "title": "FEC receipts: GERSTNER, BRAD to Biden Victory Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 35500,
+            "fec_usd": 35500,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&committee_id=C00010603&two_year_transaction_period=2020", "title": "FEC receipts: GERSTNER, BRAD to DNC Services Corp / Democratic National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Pete Buttigieg",
+            "slug": "pete-buttigieg",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 2800,
+            "fec_usd": 2800,
+            "fec_ids": ["C00697441"],
+            "description": "Per FEC filings: Win the Era PAC $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&committee_id=C00697441&two_year_transaction_period=2020", "title": "FEC receipts: GERSTNER, BRAD to Win the Era PAC, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 3700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GERSTNER%2C+BRAD&two_year_transaction_period=2016", "title": "FEC itemized receipts: GERSTNER, BRAD, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
+}

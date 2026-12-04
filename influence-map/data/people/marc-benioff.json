@@ -1,0 +1,329 @@
+{
+  "name": "Marc Benioff",
+  "aliases": ["Marc Russell Benioff"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["media", "tech-right"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": 2024,
+      "basis": "A former Republican turned independent who supported Democrats and hosted a 2016 Hillary Clinton fundraiser.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Marc_Benioff", "title": "Marc Benioff — Wikipedia" }
+      ]
+    },
+    {
+      "value": 1,
+      "start_year": 2025,
+      "end_year": null,
+      "basis": "Became a Trump supporter in 2025 and urged him to send the National Guard into San Francisco.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Marc_Benioff", "title": "Marc Benioff — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "marc-benioff.jpg",
+    "credit": "Salesforce.",
+    "license": "CC BY-SA 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Marc_Benioff.jpg", "title": "File:Marc Benioff.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-founder, chairman and CEO of Salesforce; owner of Time",
+  "summary": "Marc Benioff co-founded Salesforce and has owned Time magazine since 2018. Once a Republican, then an independent who backed Democrats and hosted a 2016 fundraiser for Hillary Clinton, he became a Trump supporter in 2025 and urged him to send the National Guard into San Francisco. Trump dropped the plan after Benioff and Nvidia's Jensen Huang asked him to; Ron Conway quit Salesforce's foundation board over the episode.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Marc_Benioff", "title": "Marc Benioff — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1999,
+      "end_year": null,
+      "role": "Co-founder, chairman and CEO",
+      "org": "Salesforce",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Marc_Benioff", "title": "Marc Benioff — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2018,
+      "end_year": null,
+      "role": "Owner",
+      "org": "Time",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Marc_Benioff", "title": "Marc Benioff — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Became a Trump supporter in 2025 and called for the National Guard in San Francisco, then asked him not to send federal agents.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/10/10/us/marc-benioff-san-francisco-guard.html?smid=nytcore-ios-share&referringSource=articleShare", "title": "Salesforce CEO Marc Benioff Says Trump Should Send National Guard to San Francisco — New York Times" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "ally",
+      "description": "Hosted a fundraiser for Clinton's 2016 campaign.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/10/10/us/marc-benioff-san-francisco-guard.html?smid=nytcore-ios-share&referringSource=articleShare", "title": "Salesforce CEO Marc Benioff Says Trump Should Send National Guard to San Francisco — New York Times" }
+      ]
+    },
+    {
+      "name": "Jensen Huang",
+      "slug": "jensen-huang",
+      "relationship_type": "ally",
+      "description": "Together with Huang, persuaded Trump not to send federal agents into San Francisco.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.cnbc.com/2025/10/23/trump-san-francisco-national-guard-huang-benioff.html", "title": "Trump backs off federal deployment in San Francisco after Huang, Benioff phone calls — CNBC" },
+        { "url": "https://www.wsj.com/politics/policy/san-francisco-troops-tech-ceos-45623a7f", "title": "Exclusive {{! — Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Ron Conway",
+      "slug": "ron-conway",
+      "relationship_type": "rival",
+      "description": "Quit the Salesforce Foundation board after Benioff urged Trump to send troops to San Francisco.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Conway", "title": "Ron Conway — Wikipedia" },
+        { "url": "https://www.sfexaminer.com/news/the-city/ron-conway-quits-salesforce-foundation-over-marc-benioff/article_ee3063a0-08b7-4f93-9e67-3aac87ffbe70.html", "title": "Ron Conway quits Salesforce Foundation — San Francisco Examiner" }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $18,100 from Marc Benioff to Kamala Harris Victory Fund, Kamala Harris for Senate, Kamala Harris for the People in 2 cycles (2016–2020).",
+      "start_year": 2015,
+      "end_year": 2019,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00586982&two_year_transaction_period=2020", "title": "FEC receipts: BENIOFF, MARC to Kamala Harris Victory Fund" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00571919&two_year_transaction_period=2020", "title": "FEC receipts: BENIOFF, MARC to Kamala Harris for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00694455&two_year_transaction_period=2020", "title": "FEC receipts: BENIOFF, MARC to Kamala Harris for the People" }
+      ]
+    },
+    {
+      "name": "Nancy Pelosi",
+      "slug": "nancy-pelosi",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $54,700 from Marc Benioff to Nancy Pelosi Victory Fund, PAC to the Future, Nancy Pelosi for Congress in the 2018 cycle.",
+      "start_year": 2018,
+      "end_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00492421&two_year_transaction_period=2018", "title": "FEC receipts: BENIOFF, MARC to Nancy Pelosi Victory Fund" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00344234&two_year_transaction_period=2018", "title": "FEC receipts: BENIOFF, MARC to PAC to the Future" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00213512&two_year_transaction_period=2018", "title": "FEC receipts: BENIOFF, MARC to Nancy Pelosi for Congress" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 3958,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&two_year_transaction_period=2026", "title": "FEC itemized receipts: BENIOFF, MARC, 2026 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 10000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&two_year_transaction_period=2024", "title": "FEC itemized receipts: BENIOFF, MARC, 2024 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 5208,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&two_year_transaction_period=2022", "title": "FEC itemized receipts: BENIOFF, MARC, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 51700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&two_year_transaction_period=2020", "title": "FEC itemized receipts: BENIOFF, MARC, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2700,
+            "fec_usd": 2700,
+            "fec_ids": ["C00694455"],
+            "description": "Per FEC filings: Kamala Harris for the People $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00694455&two_year_transaction_period=2020", "title": "FEC receipts: BENIOFF, MARC to Kamala Harris for the People, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 203900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&two_year_transaction_period=2018", "title": "FEC itemized receipts: BENIOFF, MARC, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Nancy Pelosi",
+            "slug": "nancy-pelosi",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 54700,
+            "fec_usd": 54700,
+            "fec_ids": ["C00213512", "C00344234", "C00492421"],
+            "description": "Per FEC filings: Nancy Pelosi Victory Fund $44,300; Nancy Pelosi for Congress $5,400; PAC to the Future $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00492421&two_year_transaction_period=2018", "title": "FEC receipts: BENIOFF, MARC to Nancy Pelosi Victory Fund, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00213512&two_year_transaction_period=2018", "title": "FEC receipts: BENIOFF, MARC to Nancy Pelosi for Congress, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00344234&two_year_transaction_period=2018", "title": "FEC receipts: BENIOFF, MARC to PAC to the Future, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Rhode Island Senate Victory 2018",
+            "kind": "pac",
+            "amount_usd": 39300,
+            "fec_usd": 39300,
+            "fec_ids": ["C00648667"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00648667&two_year_transaction_period=2018", "title": "FEC receipts: BENIOFF, MARC to Rhode Island Senate Victory 2018, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33900,
+            "fec_usd": 33900,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00000935&two_year_transaction_period=2018", "title": "FEC receipts: BENIOFF, MARC to DCCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33900,
+            "fec_usd": 33900,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00042366&two_year_transaction_period=2018", "title": "FEC receipts: BENIOFF, MARC to DSCC, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 273325,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&two_year_transaction_period=2016", "title": "FEC itemized receipts: BENIOFF, MARC, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 66800,
+            "fec_usd": 66800,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00000935&two_year_transaction_period=2016", "title": "FEC receipts: BENIOFF, MARC to DCCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Californians for Opportunity",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00621391"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00621391&two_year_transaction_period=2016", "title": "FEC receipts: BENIOFF, MARC to Californians for Opportunity, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Democratic Hope Fund",
+            "kind": "pac",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00586842"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00586842&two_year_transaction_period=2016", "title": "FEC receipts: BENIOFF, MARC to Democratic Hope Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: BENIOFF, MARC to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 15400,
+            "fec_usd": 15400,
+            "fec_ids": ["C00571919", "C00586982"],
+            "description": "Per FEC filings: Kamala Harris Victory Fund $10,000; Kamala Harris for Senate $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00586982&two_year_transaction_period=2016", "title": "FEC receipts: BENIOFF, MARC to Kamala Harris Victory Fund, 2016 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00571919&two_year_transaction_period=2016", "title": "FEC receipts: BENIOFF, MARC to Kamala Harris for Senate, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5400,
+            "fec_usd": 5400,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BENIOFF%2C+MARC&committee_id=C00346312&two_year_transaction_period=2016", "title": "FEC receipts: BENIOFF, MARC to Friends of Schumer, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

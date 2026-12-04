@@ -1,0 +1,117 @@
+{
+  "name": "Scott Kupor",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["tech-right"],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": 2025,
+      "end_year": null,
+      "basis": "Serves in the second Trump administration as director of the Office of Personnel Management.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Scott_Kupor", "title": "Scott Kupor — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "scott-kupor.jpg",
+    "credit": "United States Office of Personnel Management",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:OPM_Director_scott-kupor_(cropped).jpg", "title": "File:OPM Director scott-kupor (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Director of the U.S. Office of Personnel Management",
+  "summary": "Scott Kupor was Andreessen Horowitz's first employee and its managing partner for about 16 years. After Andreessen and Horowitz passed his name to the Trump transition, Trump nominated him in December 2024 to run the Office of Personnel Management, the federal government's HR agency; the Senate confirmed him 49–46 in July 2025. At OPM he carried on DOGE projects such as digitizing federal retirement records but ended Elon Musk's weekly \"five things\" emails.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Scott_Kupor", "title": "Scott Kupor — Wikipedia" },
+    { "url": "https://www.opm.gov/news/scott-kupor-sworn-in-as-opm-director", "title": "Scott Kupor sworn in as OPM director — OPM" },
+    { "url": "https://www.govexec.com/management/2025/07/senate-confirms-new-office-personnel-management-head-mostly-party-line-vote/406617/", "title": "Senate confirms new Office of Personnel Management head in mostly party-line vote — Government Executive" }
+  ],
+  "timeline": [
+    {
+      "year": 2009,
+      "end_year": 2024,
+      "role": "First employee, later managing partner",
+      "org": "Andreessen Horowitz",
+      "sources": [
+        { "url": "https://www.axios.com/2025/09/03/musk-ai-doge-scott-kupor-opm", "title": "Trump's OPM director: \"Stability\" is a \"terrible way to attract\" federal workers — Axios" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Director",
+      "org": "U.S. Office of Personnel Management",
+      "sources": [
+        { "url": "https://www.opm.gov/news/scott-kupor-sworn-in-as-opm-director", "title": "Scott Kupor sworn in as OPM director — OPM" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "employer",
+      "description": "Was its first employee and managing partner for about 16 years.",
+      "start_year": 2009,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Scott_Kupor", "title": "Scott Kupor — Wikipedia" },
+        { "url": "https://www.axios.com/2025/09/03/musk-ai-doge-scott-kupor-opm", "title": "Trump's OPM director: \"Stability\" is a \"terrible way to attract\" federal workers — Axios" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Nominated by Trump in December 2024 to direct the Office of Personnel Management; confirmed 49–46 in July 2025.",
+      "start_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Scott_Kupor", "title": "Scott Kupor — Wikipedia" },
+        { "url": "https://www.govexec.com/management/2025/07/senate-confirms-new-office-personnel-management-head-mostly-party-line-vote/406617/", "title": "Senate confirms new Office of Personnel Management head in mostly party-line vote — Government Executive" }
+      ]
+    },
+    {
+      "name": "Marc Andreessen",
+      "slug": "marc-andreessen",
+      "relationship_type": "employer",
+      "description": "Was Andreessen Horowitz's first hire and managing partner.",
+      "start_year": 2009,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.axios.com/2025/09/03/musk-ai-doge-scott-kupor-opm", "title": "Trump's OPM director: \"Stability\" is a \"terrible way to attract\" federal workers — Axios" }
+      ]
+    },
+    {
+      "name": "Ben Horowitz",
+      "slug": "ben-horowitz",
+      "relationship_type": "employer",
+      "description": "Was Andreessen Horowitz's first hire and managing partner.",
+      "start_year": 2009,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.axios.com/2025/09/03/musk-ai-doge-scott-kupor-opm", "title": "Trump's OPM director: \"Stability\" is a \"terrible way to attract\" federal workers — Axios" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "rival",
+      "description": "Ended the weekly \"five things\" emails Musk imposed on federal workers through DOGE.",
+      "start_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nytimes.com/live/2025/08/05/us/trump-news#musk-5-things-email-doge-trump", "title": "Federal workers are told they can dispense with memos listing their weekly accomplishments. — The New York Times" },
+        { "url": "https://www.yahoo.com/news/trump-hr-czar-immediately-turns-101119091.html", "title": "Trump's New HR Czar Immediately Turns Fire on Musk — Yahoo News" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

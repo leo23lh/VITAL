@@ -1,0 +1,157 @@
+{
+  "name": "Viktor Orbán",
+  "aliases": ["Viktor Orban"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["natcon"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Leader of Fidesz, variously described as Christian nationalist, illiberal and far-right; a model for the national-conservative right.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Viktor_Orbán", "title": "Viktor Orbán — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "viktor-orban.jpg",
+    "credit": "Vox España",
+    "license": "CC0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Viktor_Orb%C3%A1n_8_de_Febrero_(3x4_cropped).jpg", "title": "File:Viktor Orbán 8 de Febrero (3x4 cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "President of Fidesz; Prime Minister of Hungary 1998–2002 and 2010–May 2026",
+  "summary": "Viktor Orbán led Hungary for 20 years and made it the model of \"illiberal democracy\" for the national-conservative right, hosting Tucker Carlson, keynoting CPAC and speaking at NatCon. Close to Putin, Netanyahu and Trump, he was turned out of office in a landslide in April 2026, seen as a loss for Putin. The Trump administration has since backed him for UN secretary-general.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Viktor_Orbán", "title": "Viktor Orbán — Wikipedia" },
+    { "url": "https://meduza.io/en/feature/2026/04/13/hungary-s-opposition-wins-landslide-unseating-one-of-putin-s-closest-a", "title": "Hungary's opposition wins landslide, unseating one of Putin's closest allies — Meduza" }
+  ],
+  "timeline": [
+    {
+      "year": 1998,
+      "end_year": 2002,
+      "role": "Prime Minister",
+      "org": "Hungary",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Viktor_Orbán", "title": "Viktor Orbán — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2003,
+      "end_year": null,
+      "role": "President",
+      "org": "Fidesz",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Viktor_Orbán", "title": "Viktor Orbán — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2010,
+      "end_year": 2026,
+      "role": "Prime Minister",
+      "org": "Hungary",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Viktor_Orbán", "title": "Viktor Orbán — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Vladimir Putin",
+      "slug": "vladimir-putin",
+      "relationship_type": "ally",
+      "description": "One of Putin's closest allies in the EU; signed the Paks II nuclear deal with him in 2014.",
+      "start_year": 2010,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Viktor_Orbán", "title": "Viktor Orbán — Wikipedia" },
+        { "url": "https://meduza.io/en/feature/2026/04/13/hungary-s-opposition-wins-landslide-unseating-one-of-putin-s-closest-a", "title": "Hungary's opposition wins landslide, unseating one of Putin's closest allies — Meduza" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "A Trump ally; the Trump administration pushed him as a candidate for UN secretary-general in 2026.",
+      "start_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.ynetnews.com/article/zp4r0jaxx", "title": "Report: Trump wants to promote former Hungarian PM for UN secretary-general position — Ynet" }
+      ]
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "slug": "benjamin-netanyahu",
+      "relationship_type": "ally",
+      "description": "Known Netanyahu for decades; described as one of his closest allies in Europe.",
+      "start_year": 1998,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.economist.com/news/middle-east-and-africa/21726995-jewish-state-chooses-its-battles-carefully-binyamin-netanyahu-soft", "title": "Binyamin Netanyahu is soft on anti-Semitism when it suits him — The Economist" }
+      ]
+    },
+    {
+      "name": "Tucker Carlson",
+      "slug": "tucker-carlson",
+      "relationship_type": "ally",
+      "description": "Hosted Carlson in Hungary in 2021.",
+      "start_year": 2021,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Viktor_Orbán", "title": "Viktor Orbán — Wikipedia" },
+        { "url": "https://www.nytimes.com/2021/08/07/world/europe/tucker-carlson-hungary.html", "title": "Conservative fellow travelers: Tucker Carlson drops in on Viktor Orbán — The New York Times" }
+      ]
+    },
+    {
+      "name": "George Soros",
+      "slug": "george-soros",
+      "relationship_type": "enemy",
+      "description": "Soros once funded the student journal Orbán helped found; Orbán later made Soros the target of national campaigns.",
+      "start_year": 2015,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Viktor_Orbán", "title": "Viktor Orbán — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Edmund Burke Foundation",
+      "slug": "edmund-burke-foundation",
+      "relationship_type": "ally",
+      "description": "Was interviewed by Christopher DeMuth at the 2020 National Conservatism Conference in Rome.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Viktor_Orbán", "title": "Viktor Orbán — Wikipedia" },
+        { "url": "https://nationalconservatism.org/natcon-rome-2020/presenters/viktor-orban/", "title": "Viktor Orbán — NatCon Rome 2020" }
+      ]
+    },
+    {
+      "name": "Javier Milei",
+      "slug": "javier-milei",
+      "relationship_type": "ally",
+      "description": "Allied with Milei, who hosted him in Buenos Aires.",
+      "start_year": 2023,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Javier_Milei", "title": "Javier Milei — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Dick Carlson",
+      "slug": "dick-carlson",
+      "relationship_type": "ally",
+      "description": "His government was represented in Washington by Policy Impact, whose board included Dick Carlson.",
+      "start_year": 2021,
+      "confidence": 0.4,
+      "sources": [
+        { "url": "https://www.nytimes.com/2021/08/07/world/europe/tucker-carlson-hungary.html", "title": "Conservative Fellow Travelers: Tucker Carlson Drops In On Viktor Orban — The New York Times" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

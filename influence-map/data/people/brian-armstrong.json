@@ -1,0 +1,285 @@
+{
+  "name": "Brian Armstrong",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Known for keeping Coinbase free of political activism; his politics run through the bipartisan crypto super PAC Fairshake.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Co-founder and CEO of Coinbase",
+  "summary": "Brian Armstrong co-founded the crypto exchange Coinbase in 2012 and runs it as CEO; he drew attention in 2020 for barring political activism at work. Coinbase is a founding funder of Fairshake, the crypto industry's super PAC, which spent about $40 million in 2024 to defeat Senate Banking chair Sherrod Brown.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2012,
+      "end_year": null,
+      "role": "Co-founder and CEO",
+      "org": "Coinbase",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Fairshake",
+      "slug": "fairshake",
+      "relationship_type": "funded_by",
+      "description": "Coinbase, which he runs, is a founding funder of Fairshake, which spent some $40 million to beat Sherrod Brown in 2024. FEC filings show $1,000,000 from Brian Armstrong to Fairshake in the 2024 cycle.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" },
+        { "url": "https://www.wsj.com/finance/currencies/crypto-blew-its-big-momentand-the-blame-game-has-begun-dff66a10", "title": "Crypto blew its big moment, and the blame game has begun — The Wall Street Journal" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00835959&two_year_transaction_period=2024", "title": "FEC receipts: ARMSTRONG, BRIAN to Fairshake" }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $13,800 from Brian Armstrong to Ted Cruz for Senate in 2 cycles (2024–2026).",
+      "start_year": 2024,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00492785&two_year_transaction_period=2026", "title": "FEC receipts: ARMSTRONG, BRIAN to Ted Cruz for Senate" }
+      ]
+    },
+    {
+      "name": "Coinbase",
+      "slug": "coinbase",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Coinbase in 2012 and runs it.",
+      "start_year": 2012,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Coinbase", "title": "Coinbase — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 1203205,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&two_year_transaction_period=2026", "title": "FEC itemized receipts: ARMSTRONG, BRIAN, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 94600,
+            "fec_usd": 94600,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: ARMSTRONG, BRIAN to NRSC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 88600,
+            "fec_usd": 88600,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00000935&two_year_transaction_period=2026", "title": "FEC receipts: ARMSTRONG, BRIAN to DCCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 88600,
+            "fec_usd": 88600,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00042366&two_year_transaction_period=2026", "title": "FEC receipts: ARMSTRONG, BRIAN to DSCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 44399,
+            "fec_usd": 44399,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: ARMSTRONG, BRIAN to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 10500,
+            "fec_usd": 10500,
+            "fec_ids": ["C00492785"],
+            "description": "Per FEC filings: Ted Cruz for Senate $10,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00492785&two_year_transaction_period=2026", "title": "FEC receipts: ARMSTRONG, BRIAN to Ted Cruz for Senate, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 7000,
+            "fec_usd": 7000,
+            "fec_ids": ["C00503052"],
+            "description": "Per FEC filings: Jeffries for Congress $7,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00503052&two_year_transaction_period=2026", "title": "FEC receipts: ARMSTRONG, BRIAN to Jeffries for Congress, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Jon Ossoff",
+            "slug": "jon-ossoff",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 6000,
+            "fec_usd": 6000,
+            "fec_ids": ["C00718866"],
+            "description": "Per FEC filings: Jon Ossoff for Senate $6,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00718866&two_year_transaction_period=2026", "title": "FEC receipts: ARMSTRONG, BRIAN to Jon Ossoff for Senate, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 1443660,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&two_year_transaction_period=2024", "title": "FEC itemized receipts: ARMSTRONG, BRIAN, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Fairshake",
+            "org": "fairshake",
+            "kind": "super-pac",
+            "side": "both",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00835959"],
+            "description": "Per FEC filings: Fairshake $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00835959&two_year_transaction_period=2024", "title": "FEC receipts: ARMSTRONG, BRIAN to Fairshake, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "2024 Thune Republican Senate Victory",
+            "kind": "pac",
+            "amount_usd": 41300,
+            "fec_usd": 41300,
+            "fec_ids": ["C00837435"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00837435&two_year_transaction_period=2024", "title": "FEC receipts: ARMSTRONG, BRIAN to 2024 Thune Republican Senate Victory, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "JD Vance",
+            "slug": "jd-vance",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 9900,
+            "fec_usd": 9900,
+            "fec_ids": ["C00783142"],
+            "description": "Per FEC filings: JD Vance for Senate Inc. $9,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00783142&two_year_transaction_period=2024", "title": "FEC receipts: ARMSTRONG, BRIAN to JD Vance for Senate Inc., 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Mike Johnson",
+            "slug": "mike-johnson",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3300,
+            "fec_usd": 3300,
+            "fec_ids": ["C00608695"],
+            "description": "Per FEC filings: Mike Johnson for Louisiana $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00608695&two_year_transaction_period=2024", "title": "FEC receipts: ARMSTRONG, BRIAN to Mike Johnson for Louisiana, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3300,
+            "fec_usd": 3300,
+            "fec_ids": ["C00492785"],
+            "description": "Per FEC filings: Ted Cruz for Senate $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: ARMSTRONG, BRIAN to Ted Cruz for Senate, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2100,
+            "fec_usd": 2100,
+            "fec_ids": ["C00409581"],
+            "description": "Per FEC filings: Friends of John Thune $2,100.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&committee_id=C00409581&two_year_transaction_period=2024", "title": "FEC receipts: ARMSTRONG, BRIAN to Friends of John Thune, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 23784,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&two_year_transaction_period=2022", "title": "FEC itemized receipts: ARMSTRONG, BRIAN, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 2500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&two_year_transaction_period=2020", "title": "FEC itemized receipts: ARMSTRONG, BRIAN, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 2700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ARMSTRONG%2C+BRIAN&two_year_transaction_period=2016", "title": "FEC itemized receipts: ARMSTRONG, BRIAN, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
+}

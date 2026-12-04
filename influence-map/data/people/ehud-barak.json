@@ -1,0 +1,100 @@
+{
+  "name": "Ehud Barak",
+  "aliases": ["Ehud Brog"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["middle-east"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Former leader of Israel's Labor Party.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ehud_Barak", "title": "Ehud Barak — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "ehud-barak.jpg",
+    "credit": "Yaakov Saar",
+    "license": "CC BY-SA 3.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Ehud_Barak_1999.jpg", "title": "File:Ehud Barak 1999.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Former Prime Minister and Defense Minister of Israel",
+  "summary": "Ehud Barak, Israel's most decorated soldier, was Labor prime minister from 1999 to 2001 and Netanyahu's defense minister from 2009 to 2013. He was one of Jeffrey Epstein's closest associates after Epstein's 2008 conviction: they met dozens of times, Barak stayed at Epstein's New York apartment, and Epstein funded much of Barak's stake in the surveillance start-up Carbyne and brokered his security ventures in Ivory Coast and Mongolia and introductions to Peter Thiel and Putin-linked Russians. Barak said he ended the business relationship after Epstein's 2019 arrest.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Ehud_Barak", "title": "Ehud Barak — Wikipedia" },
+    { "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein", "title": "Jeffrey Epstein — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1991,
+      "end_year": 1995,
+      "role": "Chief of the General Staff",
+      "org": "Israel Defense Forces",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ehud_Barak", "title": "Ehud Barak — Wikipedia" }
+      ]
+    },
+    {
+      "year": 1999,
+      "end_year": 2001,
+      "role": "Prime Minister",
+      "org": "Israel",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ehud_Barak", "title": "Ehud Barak — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2007,
+      "end_year": 2013,
+      "role": "Minister of Defense",
+      "org": "Israel",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ehud_Barak", "title": "Ehud Barak — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "colleague",
+      "description": "Met Epstein dozens of times from 2013 to 2017, stayed at his New York apartment, and took Epstein money for his stake in the security start-up Carbyne; Epstein brokered his security deals abroad. Barak says he ended the business tie in 2019.",
+      "start_year": 2010,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.timesofisrael.com/jeffrey-epstein-was-ehud-baraks-business-partner-as-late-as-2015-report/", "title": "Jeffrey Epstein was Ehud Barak's business partner as late as 2015 — The Times of Israel" },
+        { "url": "https://www.haaretz.com/israel-news/2019-07-11/ty-article/.premium/revealed-jeffrey-epstein-entered-million-dollar-partnership-with-ehud-barak-in-2015/0000017f-e376-d75c-a7ff-ffff11630000", "title": "Revealed: Jeffrey Epstein Entered Partnership Worth Millions With Ehud Barak in 2015 — Haaretz" },
+        { "url": "https://www.timesofisrael.com/barak-says-he-visited-epstein-at-home-but-didnt-attend-sex-parties/", "title": "Barak says he visited Epstein at home, but didn't attend sex parties — The Times of Israel" }
+      ]
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "slug": "benjamin-netanyahu",
+      "relationship_type": "rival",
+      "description": "Unseated Netanyahu in 1999, later served as his defense minister (2009–2013), and has since become a leading critic.",
+      "start_year": 1999,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ehud_Barak", "title": "Ehud Barak — Wikipedia" }
+      ]
+    },
+    {
+      "name": "David Brog",
+      "slug": "david-brog",
+      "relationship_type": "family",
+      "description": "Cousin; Barak's family name was Brog until he Hebraized it in 1972.",
+      "start_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/David_Brog", "title": "David Brog — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

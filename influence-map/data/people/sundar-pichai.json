@@ -1,0 +1,100 @@
+{
+  "name": "Sundar Pichai",
+  "aliases": ["Pichai Sundararajan"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race"],
+  "lean": [],
+  "photo": {
+    "file": "sundar-pichai.jpg",
+    "credit": "Photographer: Lukasz Kobus (European Commission)",
+    "license": "CC BY 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Sundar_Pichai_-_2023_(cropped).jpg", "title": "File:Sundar Pichai - 2023 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "CEO of Google (since 2015) and Alphabet (since 2019)",
+  "summary": "Sundar Pichai joined Google in 2004, led Chrome and Android, and became CEO in 2015 when co-founder Larry Page made him chief of the newly formed holding company's main unit; he has also run Alphabet since 2019. He runs Google's AI push and its antitrust fights with the government.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Sundar_Pichai", "title": "Sundar Pichai — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2004,
+      "end_year": 2015,
+      "role": "Product executive (Chrome, Android)",
+      "org": "Google",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sundar_Pichai", "title": "Sundar Pichai — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2015,
+      "end_year": null,
+      "role": "CEO",
+      "org": "Google",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sundar_Pichai", "title": "Sundar Pichai — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": null,
+      "role": "CEO",
+      "org": "Alphabet",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sundar_Pichai", "title": "Sundar Pichai — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Larry Page",
+      "slug": "larry-page",
+      "relationship_type": "employer",
+      "description": "Google co-founder Page made him product chief and then CEO of Google in 2015, and handed him Alphabet in 2019.",
+      "start_year": 2004,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312515336577/d82837d8k12b.htm", "title": "SEC Filing (Form 8-K) by Alphabet Inc." },
+        { "url": "http://fortune.com/2014/10/27/google-rise-of-sundar-pichai", "title": "The Incredibly Fast Rise of Sundar Pichai" }
+      ]
+    },
+    {
+      "name": "Satya Nadella",
+      "slug": "satya-nadella",
+      "relationship_type": "rival",
+      "description": "Was a contender for Microsoft CEO in 2014, a job Nadella got; they now lead rival AI companies.",
+      "start_year": 2014,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "http://siliconangle.com/blog/2014/01/31/breaking-news-google-svp-of-chrome-apps-sundar-pichai-now-front-runner-for-microsoft-ceo-job/", "title": "Google SVP of Chrome & Apps Sundar Pichai now front runner for Microsoft CEO job — SiliconANGLE" },
+        { "url": "https://www.theguardian.com/technology/2014/apr/11/powerful-indians-silicon-valley", "title": "The most powerful Indian technologists in Silicon Valley — The Guardian" }
+      ]
+    },
+    {
+      "name": "Demis Hassabis",
+      "slug": "demis-hassabis",
+      "relationship_type": "employee",
+      "description": "Google DeepMind, led by Demis Hassabis, is part of his company.",
+      "start_year": 2014,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Eric Schmidt",
+      "slug": "eric-schmidt",
+      "relationship_type": "colleague",
+      "description": "Ran Google while Eric Schmidt was Alphabet's executive chairman.",
+      "start_year": 2015,
+      "end_year": 2017,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Eric_Schmidt", "title": "Eric Schmidt — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: no partisan record found as of 2026-12-02. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

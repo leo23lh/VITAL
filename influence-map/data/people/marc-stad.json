@@ -1,0 +1,313 @@
+{
+  "name": "Marc Stad",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "current_role": "Founder and managing partner, Dragoneer Investment Group; controlling owner, Minnesota Timberwolves and Lynx",
+  "summary": "Marc Stad founded Dragoneer Investment Group in San Francisco in 2012 after working at McKinsey and TPG, and built it into a large growth investor that backs OpenAI, Anthropic and Databricks. In August 2026 he agreed to buy control of the NBA's Minnesota Timberwolves and the WNBA's Minnesota Lynx from Marc Lore at a $4.5 billion valuation, through his family office rather than Dragoneer. He is one of the larger Democratic donors in tech: FEC filings show about $10.9 million in the 2024 cycle, half of it to the pro-Harris super PAC Future Forward.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Dragoneer_Investment_Group", "title": "Dragoneer Investment Group — Wikipedia" },
+    { "url": "https://fortune.com/40-under-40/2018/marc-stad/", "title": "Marc Stad — Fortune 40 Under 40 (2018)" },
+    { "url": "https://www.gsb.stanford.edu/insights/marc-stad-obtaining-unobtainable", "title": "Marc Stad: Obtaining the Unobtainable — Stanford GSB" },
+    { "url": "https://www.axios.com/2026/08/21/minnesota-timberwolves-lynx-stad-lore-arod", "title": "Minnesota Timberwolves being sold for $4.5 billion — Axios" },
+    { "url": "https://www.si.com/nba/timberwolves/what-to-know-about-marc-stad", "title": "What to Know About Marc Stad, the New Majority Owner of the Timberwolves — Sports Illustrated" }
+  ],
+  "timeline": [
+    {
+      "year": 2012,
+      "end_year": null,
+      "role": "Founder and managing partner",
+      "org": "Dragoneer Investment Group",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dragoneer_Investment_Group", "title": "Dragoneer Investment Group — Wikipedia" },
+        { "url": "https://fortune.com/40-under-40/2018/marc-stad/", "title": "Marc Stad — Fortune 40 Under 40 (2018)" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": null,
+      "role": "Controlling owner",
+      "org": "Minnesota Timberwolves and Minnesota Lynx",
+      "sources": [
+        { "url": "https://www.axios.com/2026/08/21/minnesota-timberwolves-lynx-stad-lore-arod", "title": "Minnesota Timberwolves being sold for $4.5 billion — Axios" },
+        { "url": "https://www.si.com/nba/timberwolves/what-to-know-about-marc-stad", "title": "What to Know About Marc Stad, the New Majority Owner of the Timberwolves — Sports Illustrated" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Dragoneer Investment Group",
+      "slug": "dragoneer-investment-group",
+      "relationship_type": "co-founder",
+      "description": "Founded it in 2012; managing partner.",
+      "start_year": 2012,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dragoneer_Investment_Group", "title": "Dragoneer Investment Group — Wikipedia" },
+        { "url": "https://fortune.com/40-under-40/2018/marc-stad/", "title": "Marc Stad — Fortune 40 Under 40 (2018)" },
+        { "url": "https://www.si.com/nba/timberwolves/what-to-know-about-marc-stad", "title": "What to Know About Marc Stad, the New Majority Owner of the Timberwolves — Sports Illustrated" }
+      ]
+    },
+    {
+      "name": "Future Forward PAC",
+      "slug": "future-forward",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $5,000,000 from Marc Stad to FF PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to FF PAC" }
+      ]
+    }
+  ],
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 14000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&two_year_transaction_period=2026", "title": "FEC itemized receipts: STAD, MARC, 2026 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 10928800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&two_year_transaction_period=2024", "title": "FEC itemized receipts: STAD, MARC, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Future Forward PAC",
+            "org": "future-forward",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 5000000,
+            "fec_usd": 5000000,
+            "fec_ids": ["C00669259"],
+            "description": "Per FEC filings: FF PAC $5,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to FF PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "America Votes Action Fund",
+            "kind": "super-pac",
+            "amount_usd": 5000000,
+            "fec_usd": 5000000,
+            "fec_ids": ["C00492520"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00492520&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to America Votes Action Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 329000,
+            "fec_usd": 329000,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00010603&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to DNC Services Corp / Democratic National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Votevets",
+            "kind": "super-pac",
+            "amount_usd": 305000,
+            "fec_usd": 305000,
+            "fec_ids": ["C00418897"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00418897&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to Votevets, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Harris Action Fund",
+            "kind": "pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00838912"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00838912&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to Harris Action Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00042366&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to DSCC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 17400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&two_year_transaction_period=2022", "title": "FEC itemized receipts: STAD, MARC, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: STAD, MARC to Friends of Schumer, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 384425,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&two_year_transaction_period=2020", "title": "FEC itemized receipts: STAD, MARC, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Biden Action Fund",
+            "kind": "pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00746651"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00746651&two_year_transaction_period=2020", "title": "FEC receipts: STAD, MARC to Biden Action Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 106500,
+            "fec_usd": 106500,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00010603&two_year_transaction_period=2020", "title": "FEC receipts: STAD, MARC to DNC Services Corp / Democratic National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Take Back 2020",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00754051"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00754051&two_year_transaction_period=2020", "title": "FEC receipts: STAD, MARC to Take Back 2020, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00042366&two_year_transaction_period=2020", "title": "FEC receipts: STAD, MARC to DSCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Harris Victory Fund",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00745976"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00745976&two_year_transaction_period=2020", "title": "FEC receipts: STAD, MARC to Harris Victory Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Pete Buttigieg",
+            "slug": "pete-buttigieg",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 2800,
+            "fec_usd": 2800,
+            "fec_ids": ["C00697441"],
+            "description": "Per FEC filings: Win the Era PAC $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00697441&two_year_transaction_period=2020", "title": "FEC receipts: STAD, MARC to Win the Era PAC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2700,
+            "fec_usd": 2700,
+            "fec_ids": ["C00694455"],
+            "description": "Per FEC filings: Kamala Harris for the People $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00694455&two_year_transaction_period=2020", "title": "FEC receipts: STAD, MARC to Kamala Harris for the People, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 8100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&two_year_transaction_period=2018", "title": "FEC itemized receipts: STAD, MARC, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 18000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&two_year_transaction_period=2016", "title": "FEC itemized receipts: STAD, MARC, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5400,
+            "fec_usd": 5400,
+            "fec_ids": ["C00571919"],
+            "description": "Per FEC filings: Kamala Harris for Senate $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00571919&two_year_transaction_period=2016", "title": "FEC receipts: STAD, MARC to Kamala Harris for Senate, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "lean": [
+    {
+      "value": -2,
+      "start_year": 2016,
+      "end_year": null,
+      "basis": "Gives almost entirely to Democrats: about $10.9 million in the 2024 cycle, including $5 million each to the pro-Harris super PAC Future Forward and America Votes Action Fund and $329,000 to the DNC, after six-figure gifts to Biden and the DNC in 2020 (FEC filings).",
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to FF PAC, 2024 cycle" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00492520&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to America Votes Action Fund, 2024 cycle" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00010603&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to DNC Services Corp / Democratic National Committee, 2024 cycle" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00418897&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to Votevets, 2024 cycle" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news and company pages could not be opened directly; each fact was confirmed with web searches restricted to the cited page's site, which quoted the statement. Reported assets for Dragoneer vary by date (about $25 billion in 2023, $35–45 billion in 2026). His giving comes from FEC filings (the import matched gifts above $50,000 under his name and Dragoneer).",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,396 @@
+{
+  "name": "Donald Sussman",
+  "aliases": ["S. Donald Sussman", "Selwyn Donald Sussman"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A major Democratic donor; gave $40 million to Democratic super PACs and groups in 2016.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/S._Donald_Sussman", "title": "S. Donald Sussman — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "donald-sussman.jpg",
+    "credit": "Stevens clarke",
+    "license": "CC BY-SA 3.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Donald_Sussman.jpg", "title": "File:Donald Sussman.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Founder and chief investment officer of the Paloma Funds",
+  "summary": "Donald Sussman founded the hedge fund Paloma Partners and is one of the Democratic Party's biggest donors. He has raised money for Bill and Hillary Clinton since the 1990s and in 2016 gave $40 million to Democratic super PACs and groups, including $21 million to Priorities USA Action. He was married to Maine congresswoman Chellie Pingree from 2011 to 2016.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/S._Donald_Sussman", "title": "S. Donald Sussman — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1981,
+      "end_year": null,
+      "role": "Founder and chief investment officer",
+      "org": "Paloma Partners",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/S._Donald_Sussman", "title": "S. Donald Sussman — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "funded_by",
+      "description": "Gave $21 million to Priorities USA Action, the main pro-Clinton super PAC, in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/10/20/hedge-fund-manager-s-donald-sussman-gave-21-million-to-pro-clinton-super-pac-priorities-usa/", "title": "Hedge-fund manager S. Donald Sussman gave $21 million to pro-Clinton super PAC Priorities USA — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "ally",
+      "description": "Raised money for Bill Clinton from the 1990s.",
+      "start_year": 1992,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/10/20/hedge-fund-manager-s-donald-sussman-gave-21-million-to-pro-clinton-super-pac-priorities-usa/", "title": "Hedge-fund manager S. Donald Sussman gave $21 million to pro-Clinton super PAC Priorities USA — Washington Post" }
+      ]
+    },
+    {
+      "name": "Chellie Pingree",
+      "slug": "chellie-pingree",
+      "relationship_type": "family",
+      "description": "His ex-wife, U.S. Representative Chellie Pingree of Maine (married 2011–2016).",
+      "start_year": 2011,
+      "end_year": 2016,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/S._Donald_Sussman", "title": "S. Donald Sussman — Wikipedia" }
+      ],
+      "public_figure_confirmed": true
+    },
+    {
+      "name": "Future Forward PAC",
+      "slug": "future-forward",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,000,000 from Donald Sussman to FF PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: SUSSMAN, DONALD to FF PAC" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 20750,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&two_year_transaction_period=2026", "title": "FEC itemized receipts: SUSSMAN, DONALD, 2026 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 1157150,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&two_year_transaction_period=2024", "title": "FEC itemized receipts: SUSSMAN, DONALD, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Future Forward PAC",
+            "org": "future-forward",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00669259"],
+            "description": "Per FEC filings: FF PAC $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: SUSSMAN, DONALD to FF PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Retire Career Politicians",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00876482"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00876482&two_year_transaction_period=2024", "title": "FEC receipts: SUSSMAN, DONALD to Retire Career Politicians, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 19300,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&two_year_transaction_period=2022", "title": "FEC itemized receipts: SUSSMAN, DONALD, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 16240800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&two_year_transaction_period=2020", "title": "FEC itemized receipts: SUSSMAN, DONALD, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Priorities USA Action",
+            "kind": "super-pac",
+            "amount_usd": 8000000,
+            "fec_usd": 8000000,
+            "fec_ids": ["C00495861"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00495861&two_year_transaction_period=2020", "title": "FEC receipts: SUSSMAN, DONALD to Priorities USA Action, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Women Vote!",
+            "kind": "super-pac",
+            "amount_usd": 4100000,
+            "fec_usd": 4100000,
+            "fec_ids": ["C00473918"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00473918&two_year_transaction_period=2020", "title": "FEC receipts: SUSSMAN, DONALD to Women Vote!, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Democratic Grassroots Victory Fund",
+            "kind": "pac",
+            "amount_usd": 1714000,
+            "fec_usd": 1714000,
+            "fec_ids": ["C00658476"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00658476&two_year_transaction_period=2020", "title": "FEC receipts: SUSSMAN, DONALD to Democratic Grassroots Victory Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Pacronym",
+            "kind": "super-pac",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00646877"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00646877&two_year_transaction_period=2020", "title": "FEC receipts: SUSSMAN, DONALD to Pacronym, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 390500,
+            "fec_usd": 390500,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00010603&two_year_transaction_period=2020", "title": "FEC receipts: SUSSMAN, DONALD to DNC Services Corp / Democratic National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "United We Win Super PAC",
+            "kind": "super-pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00726208"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00726208&two_year_transaction_period=2020", "title": "FEC receipts: SUSSMAN, DONALD to United We Win Super PAC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 248500,
+            "fec_usd": 248500,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00000935&two_year_transaction_period=2020", "title": "FEC receipts: SUSSMAN, DONALD to DCCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Aapi 2020",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00712638"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00712638&two_year_transaction_period=2020", "title": "FEC receipts: SUSSMAN, DONALD to Aapi 2020, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Jon Ossoff",
+            "slug": "jon-ossoff",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2800,
+            "fec_usd": 2800,
+            "fec_ids": ["C00718866"],
+            "description": "Per FEC filings: Jon Ossoff for Senate $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00718866&two_year_transaction_period=2020", "title": "FEC receipts: SUSSMAN, DONALD to Jon Ossoff for Senate, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 12373000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&two_year_transaction_period=2018", "title": "FEC itemized receipts: SUSSMAN, DONALD, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Priorities USA Action",
+            "kind": "super-pac",
+            "amount_usd": 8450000,
+            "fec_usd": 8450000,
+            "fec_ids": ["C00495861"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00495861&two_year_transaction_period=2018", "title": "FEC receipts: SUSSMAN, DONALD to Priorities USA Action, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Women Vote!",
+            "kind": "super-pac",
+            "amount_usd": 2770000,
+            "fec_usd": 2770000,
+            "fec_ids": ["C00473918"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00473918&two_year_transaction_period=2018", "title": "FEC receipts: SUSSMAN, DONALD to Women Vote!, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 474600,
+            "fec_usd": 474600,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00000935&two_year_transaction_period=2018", "title": "FEC receipts: SUSSMAN, DONALD to DCCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 271200,
+            "fec_usd": 271200,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00042366&two_year_transaction_period=2018", "title": "FEC receipts: SUSSMAN, DONALD to DSCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Main Voters",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00638817"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00638817&two_year_transaction_period=2018", "title": "FEC receipts: SUSSMAN, DONALD to Main Voters, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 25488400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&two_year_transaction_period=2016", "title": "FEC itemized receipts: SUSSMAN, DONALD, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Priorities USA Action",
+            "kind": "super-pac",
+            "amount_usd": 21000000,
+            "fec_usd": 21000000,
+            "fec_ids": ["C00495861"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00495861&two_year_transaction_period=2016", "title": "FEC receipts: SUSSMAN, DONALD to Priorities USA Action, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Women Vote!",
+            "kind": "super-pac",
+            "amount_usd": 3000000,
+            "fec_usd": 3000000,
+            "fec_ids": ["C00473918"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00473918&two_year_transaction_period=2016", "title": "FEC receipts: SUSSMAN, DONALD to Women Vote!, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Correct the Record",
+            "kind": "super-pac",
+            "amount_usd": 600000,
+            "fec_usd": 600000,
+            "fec_ids": ["C00578997"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00578997&two_year_transaction_period=2016", "title": "FEC receipts: SUSSMAN, DONALD to Correct the Record, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Patriot Majority PAC",
+            "kind": "super-pac",
+            "amount_usd": 425000,
+            "fec_usd": 425000,
+            "fec_ids": ["C00469890"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00469890&two_year_transaction_period=2016", "title": "FEC receipts: SUSSMAN, DONALD to Patriot Majority PAC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 233800,
+            "fec_usd": 233800,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00000935&two_year_transaction_period=2016", "title": "FEC receipts: SUSSMAN, DONALD to DCCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Floridians for a Strong Middle Class",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00577049"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00577049&two_year_transaction_period=2016", "title": "FEC receipts: SUSSMAN, DONALD to Floridians for a Strong Middle Class, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Votevets",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00418897"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00418897&two_year_transaction_period=2016", "title": "FEC receipts: SUSSMAN, DONALD to Votevets, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

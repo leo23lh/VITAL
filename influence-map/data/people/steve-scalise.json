@@ -1,0 +1,124 @@
+{
+  "name": "Steve Scalise",
+  "aliases": ["Stephen Joseph Scalise"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican congressman from Louisiana and House Republican leader.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Steve_Scalise", "title": "Steve Scalise — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "House Majority Leader until January 2027; lost the race for House Republican leader to Jim Jordan on November 10, 2026",
+    "unit": "house",
+    "rank": 2,
+    "since": "2023-01",
+    "verified": "2026-12-02",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Steve_Scalise", "title": "Steve Scalise — Wikipedia" },
+      { "url": "https://www.foxnews.com/politics/jim-jordan-becomes-new-house-gop-leader-after-closed-door-vote-defeating-steve-scalise", "title": "Jim Jordan becomes new House GOP leader after closed-door vote defeating Steve Scalise — Fox News" },
+      { "url": "https://www.ibtimes.co.uk/jim-jordan-defeats-steve-scalise-house-minority-leader-1831496", "title": "Trump ally Jim Jordan defeats Steve Scalise to become House Republicans' minority leader — IBTimes" }
+    ]
+  },
+  "photo": {
+    "file": "steve-scalise.jpg",
+    "credit": "US House Office of Photography",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Steve_Scalise_116th_Congress_official_photo.jpg", "title": "File:Steve Scalise 116th Congress official photo.jpg — Wikimedia Commons" }
+  },
+  "current_role": "House Majority Leader (2023 – January 2027); U.S. Representative from Louisiana since 2008",
+  "summary": "Steve Scalise has represented Louisiana in the House since 2008 and survived being shot at the 2017 congressional baseball practice. He was majority whip and has been majority leader since 2023. After Republicans lost the House in the 2026 midterms, Jim Jordan beat him 106–73 for leader of the new minority.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Steve_Scalise", "title": "Steve Scalise — Wikipedia" },
+    { "url": "https://www.foxnews.com/politics/jim-jordan-becomes-new-house-gop-leader-after-closed-door-vote-defeating-steve-scalise", "title": "Jim Jordan becomes new House GOP leader after closed-door vote defeating Steve Scalise — Fox News" },
+    { "url": "https://www.ibtimes.co.uk/jim-jordan-defeats-steve-scalise-house-minority-leader-1831496", "title": "Trump ally Jim Jordan defeats Steve Scalise to become House Republicans' minority leader — IBTimes" }
+  ],
+  "timeline": [
+    {
+      "year": 2008,
+      "end_year": null,
+      "role": "U.S. Representative (Louisiana 1st district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Steve_Scalise", "title": "Steve Scalise — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2014,
+      "end_year": 2019,
+      "role": "House Majority Whip",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Steve_Scalise", "title": "Steve Scalise — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": 2027,
+      "role": "House Majority Leader",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Steve_Scalise", "title": "Steve Scalise — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jim Jordan",
+      "slug": "jim-jordan",
+      "relationship_type": "rival",
+      "description": "Lost to Jordan 106–73 in the November 10, 2026 vote for House Republican leader.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.foxnews.com/politics/jim-jordan-becomes-new-house-gop-leader-after-closed-door-vote-defeating-steve-scalise", "title": "Jim Jordan becomes new House GOP leader after closed-door vote defeating Steve Scalise — Fox News" },
+        { "url": "https://www.ibtimes.co.uk/jim-jordan-defeats-steve-scalise-house-minority-leader-1831496", "title": "Trump ally Jim Jordan defeats Steve Scalise to become House Republicans' minority leader — IBTimes" }
+      ]
+    },
+    {
+      "name": "Mike Johnson",
+      "slug": "mike-johnson",
+      "relationship_type": "colleague",
+      "description": "Majority leader under Speaker Johnson.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Steve_Scalise", "title": "Steve Scalise — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "A Trump ally who refused in 2021 to say the 2020 election was not stolen.",
+      "start_year": 2017,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.politifact.com/article/2021/feb/24/scalise-wont-say-election-was-not-stolen-who-else-/", "title": "PolitiFact - Steve Scalise won't say election was not stolen. Who else won't? — PolitiFact" }
+      ]
+    },
+    {
+      "name": "Tom Emmer",
+      "slug": "tom-emmer",
+      "relationship_type": "colleague",
+      "description": "Majority leader alongside Whip Tom Emmer.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Emmer", "title": "Tom Emmer — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Steve_Scalise", "title": "Steve Scalise — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

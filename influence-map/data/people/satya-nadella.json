@@ -1,0 +1,89 @@
+{
+  "name": "Satya Nadella",
+  "aliases": ["Satya Narayana Nadella"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race"],
+  "lean": [],
+  "photo": {
+    "file": "satya-nadella.jpg",
+    "credit": "Brian Smale and Microsoft",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:MS-Exec-Nadella-Satya-2017-08-31-22_(cropped).jpg", "title": "File:MS-Exec-Nadella-Satya-2017-08-31-22 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Chairman and CEO of Microsoft (CEO since 2014, chairman since 2021)",
+  "summary": "Satya Nadella ran Microsoft's cloud business before succeeding Steve Ballmer as CEO in 2014 and became chairman in 2021. He has turned Microsoft into a leading AI company; Trump awarded him the National Medal of Technology and Innovation in 2026.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Satya_Nadella", "title": "Satya Nadella — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1992,
+      "end_year": 2014,
+      "role": "Engineer and executive (cloud and enterprise)",
+      "org": "Microsoft",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Satya_Nadella", "title": "Satya Nadella — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2014,
+      "end_year": null,
+      "role": "CEO; chairman since 2021",
+      "org": "Microsoft",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Satya_Nadella", "title": "Satya Nadella — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Trump awarded him the National Medal of Technology and Innovation in 2026.",
+      "start_year": 2026,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://apnews.com/article/trump-microsoft-nadella-musk-ai-5507d1625d3026185602287ffb43cf45", "title": "Trump honors Microsoft’s CEO after Vance drops an H-1B visa hammer on the company — Associated Press" }
+      ]
+    },
+    {
+      "name": "Sundar Pichai",
+      "slug": "sundar-pichai",
+      "relationship_type": "rival",
+      "description": "Was a contender for Microsoft CEO in 2014, a job Nadella got; they now lead rival AI companies.",
+      "start_year": 2014,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "http://siliconangle.com/blog/2014/01/31/breaking-news-google-svp-of-chrome-apps-sundar-pichai-now-front-runner-for-microsoft-ceo-job/", "title": "Google SVP of Chrome & Apps Sundar Pichai now front runner for Microsoft CEO job — SiliconANGLE" },
+        { "url": "https://www.theguardian.com/technology/2014/apr/11/powerful-indians-silicon-valley", "title": "The most powerful Indian technologists in Silicon Valley — The Guardian" }
+      ]
+    },
+    {
+      "name": "Mustafa Suleyman",
+      "slug": "mustafa-suleyman",
+      "relationship_type": "employee",
+      "description": "Hired Mustafa Suleyman to lead Microsoft AI in 2024.",
+      "start_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman", "title": "Mustafa Suleyman — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Bill Gates",
+      "slug": "bill-gates",
+      "relationship_type": "colleague",
+      "description": "Is advised on technology by Microsoft co-founder Bill Gates.",
+      "start_year": 2014,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: no partisan record found as of 2026-12-02. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

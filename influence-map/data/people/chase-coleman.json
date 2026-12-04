@@ -1,0 +1,62 @@
+{
+  "name": "Chase Coleman III",
+  "aliases": ["Charles Payson Coleman III", "Chase Coleman"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Has given to both parties: the National Republican Senatorial Committee and Mitt Romney in 2012, and Democrats Andrew Cuomo, Scott Stringer and Chuck Schumer.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chase_Coleman_III", "title": "Chase Coleman III — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Founder of Tiger Global Management",
+  "summary": "Chase Coleman III, a protégé of hedge-fund pioneer Julian Robertson, founded Tiger Global in 2001 with money Robertson entrusted to him. The firm became one of the biggest private technology investors, backing Facebook, LinkedIn, Stripe and Databricks, before steep losses in 2022. He has given to both parties, including the National Republican Senatorial Committee and Mitt Romney in 2012 and Democrats Andrew Cuomo and Chuck Schumer.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Chase_Coleman_III", "title": "Chase Coleman III — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2001,
+      "end_year": null,
+      "role": "Founder",
+      "org": "Tiger Global Management",
+      "sources": [
+        { "url": "https://www.institutionalinvestor.com/article/b1qx3m96ts35s3/How-Chase-Coleman-Became-a-Hedge-Fund-Legend", "title": "How Chase Coleman Became a Hedge Fund Legend — Institutional Investor" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Tiger Global Management",
+      "slug": "tiger-global-management",
+      "relationship_type": "co-founder",
+      "description": "Founded it in 2001.",
+      "start_year": 2001,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tiger_Global_Management", "title": "Tiger Global Management — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Chase_Coleman_III", "title": "Chase Coleman III — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Scott Shleifer",
+      "slug": "scott-shleifer",
+      "relationship_type": "colleague",
+      "description": "Shleifer built Tiger Global's private-investing arm under Coleman from 2003 to 2023.",
+      "start_year": 2003,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.forbes.com/profile/scott-shleifer/", "title": "Scott Shleifer — Forbes" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

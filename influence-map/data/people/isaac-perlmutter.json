@@ -1,0 +1,290 @@
+{
+  "name": "Isaac Perlmutter",
+  "aliases": ["Ike Perlmutter"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Trump friend and donor who gave $10 million to a pro-Trump super PAC in 2024.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Isaac_Perlmutter", "title": "Isaac Perlmutter — Wikipedia" },
+        { "url": "https://www.nytimes.com/2024/04/11/us/politics/trump-super-pac.html", "title": "New Trump Super PAC Says It Has $27 Million After Its First Major Event — The New York Times" }
+      ]
+    }
+  ],
+  "current_role": "Investor; former chairman and CEO of Marvel Entertainment",
+  "summary": "Ike Perlmutter built Toy Biz into Marvel and ran Marvel Entertainment until Disney bought it. A friend of Donald Trump, he informally steered the Department of Veterans Affairs in Trump's first term, and in 2024 he and his wife gave $10 million to Right for America, the pro-Trump super PAC led by Sergio Gor.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Isaac_Perlmutter", "title": "Isaac Perlmutter — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1993,
+      "end_year": 2023,
+      "role": "Chairman and CEO (later chairman of Marvel Entertainment under Disney)",
+      "org": "Marvel",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Isaac_Perlmutter", "title": "Isaac Perlmutter — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "friend",
+      "description": "A Mar-a-Lago friend who informally oversaw the Department of Veterans Affairs in Trump's first term.",
+      "start_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Isaac_Perlmutter", "title": "Isaac Perlmutter — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Sergio Gor",
+      "slug": "sergio-gor",
+      "relationship_type": "funded_by",
+      "description": "Gave $10 million to Right for America, the pro-Trump super PAC led by Gor.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.nytimes.com/2024/04/11/us/politics/trump-super-pac.html", "title": "New Trump Super PAC Says It Has $27 Million After Its First Major Event — The New York Times" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $13,488,400 from Isaac Perlmutter to Trump Victory, Donald J. Trump for President, Inc., Right for America in 2 cycles (2020–2024).",
+      "start_year": 2019,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00618389&two_year_transaction_period=2024", "title": "FEC receipts: PERLMUTTER, ISAAC to Trump Victory" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00580100&two_year_transaction_period=2024", "title": "FEC receipts: PERLMUTTER, ISAAC to Donald J. Trump for President, Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00867036&two_year_transaction_period=2024", "title": "FEC receipts: PERLMUTTER, ISAAC to Right for America" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 100000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&two_year_transaction_period=2026", "title": "FEC itemized receipts: PERLMUTTER, ISAAC, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Valor Project",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00735894"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00735894&two_year_transaction_period=2026", "title": "FEC receipts: PERLMUTTER, ISAAC to Valor Project, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 12646900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&two_year_transaction_period=2024", "title": "FEC itemized receipts: PERLMUTTER, ISAAC, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 12550000,
+            "fec_usd": 12550000,
+            "fec_ids": ["C00867036"],
+            "description": "Per FEC filings: Right for America $12,550,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00867036&two_year_transaction_period=2024", "title": "FEC receipts: PERLMUTTER, ISAAC to Right for America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 50300,
+            "fec_usd": 50300,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00075820&two_year_transaction_period=2024", "title": "FEC receipts: PERLMUTTER, ISAAC to NRCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Mast Victory Committee",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00583161"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00583161&two_year_transaction_period=2024", "title": "FEC receipts: PERLMUTTER, ISAAC to Mast Victory Committee, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 198100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&two_year_transaction_period=2022", "title": "FEC itemized receipts: PERLMUTTER, ISAAC, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "American Leadership Action",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00794891"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00794891&two_year_transaction_period=2022", "title": "FEC receipts: PERLMUTTER, ISAAC to American Leadership Action, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "34N22, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00789339"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00789339&two_year_transaction_period=2022", "title": "FEC receipts: PERLMUTTER, ISAAC to 34N22, Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Valor Project",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00735894"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00735894&two_year_transaction_period=2022", "title": "FEC receipts: PERLMUTTER, ISAAC to Valor Project, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Evergreen Principles PAC",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00819664"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00819664&two_year_transaction_period=2022", "title": "FEC receipts: PERLMUTTER, ISAAC to Evergreen Principles PAC, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 12389000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&two_year_transaction_period=2020", "title": "FEC itemized receipts: PERLMUTTER, ISAAC, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "America First Action, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 10500000,
+            "fec_usd": 10500000,
+            "fec_ids": ["C00637512"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00637512&two_year_transaction_period=2020", "title": "FEC receipts: PERLMUTTER, ISAAC to America First Action, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 938400,
+            "fec_usd": 938400,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $935,600; Donald J. Trump for President, Inc. $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: PERLMUTTER, ISAAC to Trump Victory, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00580100&two_year_transaction_period=2020", "title": "FEC receipts: PERLMUTTER, ISAAC to Donald J. Trump for President, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 603500,
+            "fec_usd": 603500,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: PERLMUTTER, ISAAC to Republican National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Miles of Greatness Fund, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00747725"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00747725&two_year_transaction_period=2020", "title": "FEC receipts: PERLMUTTER, ISAAC to Miles of Greatness Fund, Inc., 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 52700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&two_year_transaction_period=2018", "title": "FEC itemized receipts: PERLMUTTER, ISAAC, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Mast Victory Committee 2018",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00583161"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00583161&two_year_transaction_period=2018", "title": "FEC receipts: PERLMUTTER, ISAAC to Mast Victory Committee 2018, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 5000000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&two_year_transaction_period=2016", "title": "FEC itemized receipts: PERLMUTTER, ISAAC, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Great America PAC",
+            "kind": "super-pac",
+            "amount_usd": 5000000,
+            "fec_usd": 5000000,
+            "fec_ids": ["C00608489"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PERLMUTTER%2C+ISAAC&committee_id=C00608489&two_year_transaction_period=2016", "title": "FEC receipts: PERLMUTTER, ISAAC to Great America PAC, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

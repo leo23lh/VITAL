@@ -1,0 +1,137 @@
+{
+  "name": "Susan Collins",
+  "aliases": ["Susan Margaret Collins"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Moderate Republican senator from Maine (1997–2027) and frequent swing vote.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Susan_Collins", "title": "Susan Collins — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senator (R-ME) until January 2027; chair, Senate Appropriations Committee; lost re-election in 2026",
+    "unit": "senate",
+    "rank": 3,
+    "since": "1997-01",
+    "verified": "2026-12-02",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Susan_Collins", "title": "Susan Collins — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "susan-collins.jpg",
+    "credit": "U.S. Congress",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Senator_Susan_Collins_2014_official_portrait.jpg", "title": "File:Senator Susan Collins 2014 official portrait.jpg — Wikimedia Commons" }
+  },
+  "current_role": "U.S. Senator from Maine (1997 – January 2027) and chair of the Senate Appropriations Committee; lost re-election in 2026",
+  "summary": "Susan Collins, Maine's longest-serving member of Congress, is a moderate Republican swing vote: she cast the decisive vote for Brett Kavanaugh in 2018 and voted to convict Trump at his second impeachment trial. She has chaired the Appropriations Committee since 2025. She lost her 2026 re-election to Democrat Troy Jackson and leaves the Senate in January 2027.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Susan_Collins", "title": "Susan Collins — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1997,
+      "end_year": 2027,
+      "role": "U.S. Senator (Maine)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Susan_Collins", "title": "Susan Collins — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2027,
+      "role": "Chair, Senate Appropriations Committee",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Susan_Collins", "title": "Susan Collins — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Brett Kavanaugh",
+      "slug": "brett-kavanaugh",
+      "relationship_type": "ally",
+      "description": "Her vote was decisive in confirming Kavanaugh in 2018.",
+      "start_year": 2018,
+      "end_year": 2018,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Susan_Collins", "title": "Susan Collins — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "rival",
+      "description": "Voted to convict Trump at his second impeachment trial in 2021.",
+      "start_year": 2021,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Susan_Collins", "title": "Susan Collins — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Troy Jackson",
+      "slug": "troy-jackson",
+      "relationship_type": "rival",
+      "description": "Lost to Jackson, the Democratic nominee, in the 2026 Maine Senate race.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Susan_Collins", "title": "Susan Collins — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Lisa Murkowski",
+      "slug": "lisa-murkowski",
+      "relationship_type": "ally",
+      "description": "Fellow moderate Republican and frequent voting partner of Lisa Murkowski.",
+      "start_year": 2003,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" },
+        { "url": "https://www.govtrack.us/congress/members/lisa_murkowski/300075", "title": "Lisa Murkowski, Senator for Alaska - GovTrack.us — GovTrack.us" }
+      ]
+    },
+    {
+      "name": "Amy Coney Barrett",
+      "slug": "amy-coney-barrett",
+      "relationship_type": "rival",
+      "description": "The only Republican to vote against confirming Amy Coney Barrett in 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.senate.gov/legislative/LIS/roll_call_lists/roll_call_vote_cfm.cfm?congress=116&session=2&vote=00224", "title": "U.S. Senate: U.S. Senate Roll Call Votes 116th Congress - 2nd Session — www.senate.gov" },
+        { "url": "https://www.nytimes.com/2020/10/26/us/politics/senate-confirms-barrett.html", "title": "Senate Confirms Barrett, Delivering for Trump and Reshaping the Court — The New York Times" }
+      ]
+    },
+    {
+      "name": "Betsy DeVos",
+      "slug": "betsy-devos",
+      "relationship_type": "rival",
+      "description": "Voted against confirming Betsy DeVos in 2017.",
+      "start_year": 2017,
+      "end_year": 2017,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "http://www.detroitnews.com/story/news/politics/2017/01/31/republicans-press-vote-devos/97276136/", "title": "Senate panel OKs DeVos despite 2 GOP senators' concerns — The Detroit News" },
+        { "url": "https://thehill.com/homenews/senate/317379-gop-senator-to-vote-no-on-betsy-devos/", "title": "Two GOP senators to vote 'no' on Betsy DeVos — The Hill" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

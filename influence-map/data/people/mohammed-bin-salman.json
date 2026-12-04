@@ -1,0 +1,147 @@
+{
+  "name": "Mohammed bin Salman",
+  "aliases": ["MBS", "Mohammed bin Salman Al Saud"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["middle-east"],
+  "lean": [],
+  "photo": {
+    "file": "mohammed-bin-salman.jpg",
+    "credit": "وكالة الأنباء السعودية",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9_%D9%84%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%B3%D9%84%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF_(%D9%85%D9%82%D8%B5%D9%88%D8%B5%D8%A9).jpg", "title": "File:الصورة الرسمية للأمير محمد بن سلمان بن عبدالعزيز آل سعود (مقصوصة).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Crown Prince and Prime Minister of Saudi Arabia; the kingdom's de facto ruler",
+  "summary": "Mohammed bin Salman, son of King Salman, became defense minister in 2015 and crown prince in 2017 and is Saudi Arabia's de facto ruler. Trump made Riyadh his first foreign trip in 2017 and backed him through the 2018 killing of journalist Jamal Khashoggi, which led Lindsey Graham to call the relationship \"more of a burden than an asset\". A 2019 forensic review tied the hack of Jeff Bezos's phone to his WhatsApp account; the Epstein files show Epstein traveled to meet him in 2016.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2015,
+      "end_year": 2022,
+      "role": "Minister of Defence",
+      "org": "Kingdom of Saudi Arabia",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": null,
+      "role": "Crown Prince",
+      "org": "Kingdom of Saudi Arabia",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2022,
+      "end_year": null,
+      "role": "Prime Minister",
+      "org": "Kingdom of Saudi Arabia",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Trump congratulated him on becoming crown prince, pledged \"close cooperation\" and made Riyadh his first foreign trip; he stood by him after the Khashoggi killing.",
+      "start_year": 2017,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/trump-congratulates-newly-elevated-saudi-arabian-crown-prince/", "title": "Trump congratulates newly-elevated Saudi Arabian crown prince — CBS News" }
+      ]
+    },
+    {
+      "name": "Jared Kushner",
+      "slug": "jared-kushner",
+      "relationship_type": "ally",
+      "description": "Support for him was one of the few issues on which Kushner and Steve Bannon agreed in 2017; Kushner became his main White House channel.",
+      "start_year": 2017,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.newyorker.com/magazine/2018/04/09/a-saudi-princes-quest-to-remake-the-middle-east", "title": "A Saudi Prince's Quest to Remake the Middle East — The New Yorker" }
+      ]
+    },
+    {
+      "name": "Jeff Bezos",
+      "slug": "jeff-bezos",
+      "relationship_type": "enemy",
+      "description": "A 2019 forensic review commissioned by Bezos's security chief tied the hack of Bezos's phone to the crown prince's WhatsApp account; Saudi Arabia denied it.",
+      "start_year": 2018,
+      "end_year": 2019,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.ft.com/content/53a4861c-5359-11e9-91f9-b6515a54c5b1", "title": "Saudis hacked Amazon CEO's phone, says Bezos security chief — Financial Times" }
+      ]
+    },
+    {
+      "name": "Lindsey Graham",
+      "slug": "lindsey-graham",
+      "relationship_type": "enemy",
+      "description": "After the Khashoggi killing Graham called the U.S.–Saudi relationship \"more of a burden than an asset\".",
+      "start_year": 2018,
+      "end_year": 2019,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" },
+        { "url": "https://www.foxnews.com/politics/menendez-and-graham-announce-resolution-on-saudi-arabia-in-wake-of-khashoggi-killing", "title": "Menendez and Graham announce resolution on Saudi Arabia in wake of Khashoggi killing — Fox News" }
+      ]
+    },
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "colleague",
+      "description": "Epstein traveled to Saudi Arabia in 2016 to meet him and kept a framed photo of him; Epstein referred to their ties in emails.",
+      "start_year": 2016,
+      "end_year": 2017,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" },
+        { "url": "https://www.nytimes.com/2025/08/05/us/jeffrey-epstein-mansion-photos.html", "title": "Inside Jeffrey Epstein's mansion: photos — The New York Times" }
+      ]
+    },
+    {
+      "name": "Vladimir Putin",
+      "slug": "vladimir-putin",
+      "relationship_type": "ally",
+      "description": "Has coordinated oil output with Putin's Russia and kept close ties despite Western sanctions.",
+      "start_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Xi Jinping",
+      "slug": "xi-jinping",
+      "relationship_type": "ally",
+      "description": "Rolled out the red carpet for Xi in Riyadh in December 2022.",
+      "start_year": 2022,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" },
+        { "url": "https://www.bloomberg.com/news/articles/2022-12-06/xi-s-riyadh-trip-showcases-deeper-china-mideast-ties-and-signals-shift", "title": "Saudis roll out red carpet for Xi Jinping as Gulf looks past US — Bloomberg" }
+      ]
+    },
+    {
+      "name": "Steve Mnuchin",
+      "slug": "steve-mnuchin",
+      "relationship_type": "funded_by",
+      "description": "His sovereign wealth fund invested in Steve Mnuchin's Liberty Strategic Capital.",
+      "start_year": 2021,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nytimes.com/2021/11/26/us/politics/kushner-investment-middle-east.html", "title": "Seeking Backers for New Fund, Jared Kushner Turns to Middle East — The New York Times" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: an autocratic foreign leader whose politics do not map onto the U.S. left–right scale. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

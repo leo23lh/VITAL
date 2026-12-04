@@ -1,0 +1,395 @@
+{
+  "name": "Stanley Druckenmiller",
+  "aliases": ["Stan Druckenmiller", "Stanley Freeman Druckenmiller"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Backed Nikki Haley in 2023 and said he would vote for neither Trump nor Harris in 2024.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller", "title": "Stanley Druckenmiller — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Chairman of the Duquesne Family Office",
+  "summary": "Stanley Druckenmiller ran George Soros's Quantum Fund from 1988 to 2000, including the 1992 bet against the pound, and his own Duquesne Capital until 2010. He was Scott Bessent's mentor; in 2026 he published a critique of Bessent's record as Treasury secretary. He backed Nikki Haley in 2023 and voted for neither candidate in 2024.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller", "title": "Stanley Druckenmiller — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1981,
+      "end_year": 2010,
+      "role": "Founder and chairman",
+      "org": "Duquesne Capital",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller", "title": "Stanley Druckenmiller — Wikipedia" }
+      ]
+    },
+    {
+      "year": 1988,
+      "end_year": 2000,
+      "role": "Lead portfolio manager, Quantum Fund",
+      "org": "Soros Fund Management",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller", "title": "Stanley Druckenmiller — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "George Soros",
+      "slug": "george-soros",
+      "relationship_type": "employer",
+      "description": "Managed Soros's Quantum Fund as lead portfolio manager from 1988 to 2000.",
+      "start_year": 1988,
+      "end_year": 2000,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller", "title": "Stanley Druckenmiller — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Scott Bessent",
+      "slug": "scott-bessent",
+      "relationship_type": "protégé",
+      "description": "Mentored Bessent at Soros's fund; in 2026 wrote a critique of his former mentee's record at Treasury.",
+      "start_year": 1991,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.wsj.com/tech/ai/druckenmillers-surprising-critique-of-bessent-was-delivered-with-the-help-of-ai-9dd0a4fd", "title": "Druckenmiller’s Surprising Critique of Bessent Was Delivered With the Help of AI — Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Congressional Leadership Fund",
+      "slug": "congressional-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $350,000 from Stanley Druckenmiller to Congressional Leadership Fund in the 2016 cycle.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00504530&two_year_transaction_period=2016", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Congressional Leadership Fund" }
+      ]
+    },
+    {
+      "name": "Senate Leadership Fund",
+      "slug": "senate-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $750,000 from Stanley Druckenmiller to Senate Leadership Fund in 2 cycles (2020–2022).",
+      "start_year": 2020,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00571703&two_year_transaction_period=2022", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Senate Leadership Fund" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 181600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&two_year_transaction_period=2026", "title": "FEC itemized receipts: DRUCKENMILLER, STANLEY, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 108000,
+            "fec_usd": 108000,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: DRUCKENMILLER, STANLEY to NRSC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Collins Victory Committee",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00692897"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00692897&two_year_transaction_period=2026", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Collins Victory Committee, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 2878700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&two_year_transaction_period=2024", "title": "FEC itemized receipts: DRUCKENMILLER, STANLEY, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Americans for Prosperity Action, Inc. (AFP Action) Dba CVA Action and Dba Libre Action",
+            "kind": "super-pac",
+            "amount_usd": 1500000,
+            "fec_usd": 1500000,
+            "fec_ids": ["C00687103"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00687103&two_year_transaction_period=2024", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Americans for Prosperity Action, Inc. (AFP Action) Dba CVA Action and Dba Libre Action, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Sfa Fund, Inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 705100,
+            "fec_usd": 705100,
+            "fec_ids": ["C00828061"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00828061&two_year_transaction_period=2024", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Sfa Fund, Inc, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Tell It Like It Is PAC",
+            "kind": "super-pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00841593"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00841593&two_year_transaction_period=2024", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Tell It Like It Is PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Opportunity Matters Fund Action",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00825158"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00825158&two_year_transaction_period=2024", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Opportunity Matters Fund Action, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Trust in the Mission PAC",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00840546"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00840546&two_year_transaction_period=2024", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Trust in the Mission PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Keystone Renewal PAC",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00849489"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00849489&two_year_transaction_period=2024", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Keystone Renewal PAC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 323100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&two_year_transaction_period=2022", "title": "FEC itemized receipts: DRUCKENMILLER, STANLEY, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00571703&two_year_transaction_period=2022", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Senate Leadership Fund, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 572400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&two_year_transaction_period=2020", "title": "FEC itemized receipts: DRUCKENMILLER, STANLEY, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Senate Leadership Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Fight for Our Communities PAC, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00743385"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00743385&two_year_transaction_period=2020", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Fight for Our Communities PAC, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "New Day for America",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00581868"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00581868&two_year_transaction_period=2020", "title": "FEC receipts: DRUCKENMILLER, STANLEY to New Day for America, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 315000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&two_year_transaction_period=2018", "title": "FEC itemized receipts: DRUCKENMILLER, STANLEY, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00545947&two_year_transaction_period=2018", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Team Ryan, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 139600,
+            "fec_usd": 139600,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00075820&two_year_transaction_period=2018", "title": "FEC receipts: DRUCKENMILLER, STANLEY to NRCC, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 2566976,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&two_year_transaction_period=2016", "title": "FEC itemized receipts: DRUCKENMILLER, STANLEY, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "New Day for America",
+            "kind": "super-pac",
+            "amount_usd": 1350000,
+            "fec_usd": 1350000,
+            "fec_ids": ["C00581868"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00581868&two_year_transaction_period=2016", "title": "FEC receipts: DRUCKENMILLER, STANLEY to New Day for America, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 350000,
+            "fec_usd": 350000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $350,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00504530&two_year_transaction_period=2016", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Congressional Leadership Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 274200,
+            "fec_usd": 274200,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: DRUCKENMILLER, STANLEY to NRCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00545947&two_year_transaction_period=2016", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Team Ryan, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Right to Rise USA",
+            "kind": "super-pac",
+            "amount_usd": 103376,
+            "fec_usd": 103376,
+            "fec_ids": ["C00571372"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00571372&two_year_transaction_period=2016", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Right to Rise USA, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "America Leads",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00573055"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00573055&two_year_transaction_period=2016", "title": "FEC receipts: DRUCKENMILLER, STANLEY to America Leads, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Boehner for Speaker",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00478354"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00478354&two_year_transaction_period=2016", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Boehner for Speaker, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5400,
+            "fec_usd": 5400,
+            "fec_ids": ["C00620518"],
+            "description": "Per FEC filings: Marco Rubio for Senate 2016 $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DRUCKENMILLER%2C+STANLEY&committee_id=C00620518&two_year_transaction_period=2016", "title": "FEC receipts: DRUCKENMILLER, STANLEY to Marco Rubio for Senate 2016, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

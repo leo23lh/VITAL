@@ -1,0 +1,70 @@
+{
+  "name": "Jim Breyer",
+  "aliases": ["James Breyer"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "photo": {
+    "file": "jim-breyer.jpg",
+    "credit": "Bkahvedzic",
+    "license": "CC BY-SA 3.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Jim_Breyer_Venture_Capitalist.jpg", "title": "File:Jim Breyer Venture Capitalist.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Founder and CEO of Breyer Capital; former managing partner at Accel",
+  "summary": "Jim Breyer joined Accel in 1987 and became a managing partner; he led its $12.7 million investment in Facebook in 2005, which made Accel the company's largest outside shareholder. He scaled back at Accel in 2014 to run his own Breyer Capital. He was married to Foremost Group CEO Angela Chao, Elaine Chao's sister, until her death in 2024, which made him Mitch McConnell's brother-in-law.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jim_Breyer", "title": "Jim Breyer — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1987,
+      "end_year": 2014,
+      "role": "Partner, later managing partner",
+      "org": "Accel",
+      "sources": [
+        { "url": "https://fortune.com/2014/03/20/exclusive-jim-breyer-reducing-role-at-accel-partners/", "title": "Exclusive: Jim Breyer reducing role at Accel Partners — Fortune" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Accel",
+      "slug": "accel",
+      "relationship_type": "employer",
+      "description": "Partner, later managing partner, 1987–2014; led its Facebook investment.",
+      "start_year": 1987,
+      "end_year": 2014,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://fortune.com/2014/03/20/exclusive-jim-breyer-reducing-role-at-accel-partners/", "title": "Exclusive: Jim Breyer reducing role at Accel Partners — Fortune" },
+        { "url": "https://fortune.com/2014/03/20/exclusive-jim-breyer-reducing-role-at-accel-partners/", "title": "Exclusive: Jim Breyer reducing role at Accel Partners — Fortune" }
+      ]
+    },
+    {
+      "name": "Mitch McConnell",
+      "slug": "mitch-mcconnell",
+      "relationship_type": "family",
+      "description": "Brother-in-law: Breyer was married to Angela Chao, sister of McConnell's wife Elaine Chao, until her death in 2024.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/opinions/mcconnells-new-posture-toward-moscow/2019/08/02/a3b5a080-b53f-11e9-951e-de024209545d_story.html", "title": "McConnell's new posture toward Moscow — Washington Post" }
+      ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "funded_by",
+      "description": "Led Accel's $12.7 million investment in Facebook in 2005.",
+      "start_year": 2005,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.cnbc.com/id/47387334", "title": "Jim Breyer (via Accel Partners) — CNBC" },
+        { "url": "https://money.cnn.com/2012/02/01/technology/facebook_ipo_zuckerberg/", "title": "Zuckerberg's Facebook stake is worth at least $16 billion — CNNMoney" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

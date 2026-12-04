@@ -1,0 +1,186 @@
+{
+  "name": "Lachlan Murdoch",
+  "aliases": ["Lachlan Keith Murdoch"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Described as more conservative than his father; runs Fox News's parent.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "lachlan-murdoch.jpg",
+    "credit": "Eva Rinaldi",
+    "license": "CC BY-SA 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Lachlan_Murdoch_in_May_2013_(cropped).jpg", "title": "File:Lachlan Murdoch in May 2013 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Executive chairman and CEO of Fox Corporation; chairman of News Corp",
+  "summary": "Lachlan Murdoch, Rupert Murdoch's eldest son, runs Fox Corporation as executive chairman and CEO and chairs News Corp since his father stepped back in 2023. Fox News parted ways with Tucker Carlson on his watch in April 2023, days after settling Dominion's defamation suit.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": null,
+      "role": "Executive chairman and CEO",
+      "org": "Fox Corporation",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": null,
+      "role": "Chairman",
+      "org": "News Corp",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Fox News",
+      "slug": "fox-news",
+      "relationship_type": "employer",
+      "description": "Runs Fox News's parent, Fox Corporation, as executive chairman and CEO.",
+      "start_year": 2019,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Tucker Carlson",
+      "slug": "tucker-carlson",
+      "relationship_type": "employee",
+      "description": "Fox News dismissed Carlson on April 24, 2023, under his leadership.",
+      "start_year": 2019,
+      "end_year": 2023,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch", "title": "Lachlan Murdoch — Wikipedia" },
+        { "url": "https://www.nytimes.com/live/2023/04/24/business/tucker-carlson-fox-news", "title": "Fox News parts ways with Tucker Carlson — The New York Times" }
+      ]
+    },
+    {
+      "name": "Rupert Murdoch",
+      "slug": "rupert-murdoch",
+      "relationship_type": "family",
+      "description": "Son and successor as chairman of News Corp and Fox Corporation.",
+      "start_year": 1971,
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch", "title": "Rupert Murdoch — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Senate Leadership Fund",
+      "slug": "senate-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,000,000 from Lachlan Murdoch to Senate Leadership Fund in the 2020 cycle.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: MURDOCH, LACHLAN to Senate Leadership Fund" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 8461,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2026", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2026 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 9615,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2024", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2024 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 9423,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2022", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 1042315,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2020", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: MURDOCH, LACHLAN to Senate Leadership Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Pete Buttigieg",
+            "slug": "pete-buttigieg",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 1500,
+            "fec_usd": 1500,
+            "fec_ids": ["C00697441"],
+            "description": "Per FEC filings: Win the Era PAC $1,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&committee_id=C00697441&two_year_transaction_period=2020", "title": "FEC receipts: MURDOCH, LACHLAN to Win the Era PAC, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 9615,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2018", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 962,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MURDOCH%2C+LACHLAN&two_year_transaction_period=2016", "title": "FEC itemized receipts: MURDOCH, LACHLAN, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
+}

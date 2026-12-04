@@ -1,0 +1,529 @@
+{
+  "name": "Nelson Peltz",
+  "aliases": ["Nelson Peltz"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Described as a Republican donor; hosted a Trump fundraiser in 2020, backed DeSantis early in 2024 and said he would reluctantly vote for Trump.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Nelson_Peltz", "title": "Nelson Peltz — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Founding partner and CEO of Trian Partners",
+  "summary": "Nelson Peltz is an activist investor whose Trian Partners has fought for board seats at Procter & Gamble, Heinz, Mondelēz and Disney. A Republican donor, he hosted a 2020 fundraiser for Trump, broke with him after January 6, backed Ron DeSantis early in the 2024 primaries and then said he would reluctantly vote for Trump.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Nelson_Peltz", "title": "Nelson Peltz — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2005,
+      "end_year": null,
+      "role": "Founding partner and CEO",
+      "org": "Trian Partners",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Nelson_Peltz", "title": "Nelson Peltz — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Hosted a Trump fundraiser in 2020, broke with him after January 6, then said in 2024 he would reluctantly vote for him.",
+      "start_year": 2020,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2021-01-08/billionaires-who-championed-trump-have-now-gone-largely-quiet", "title": "Billionaires Who Championed Trump Have Now Gone Largely Quiet — Bloomberg News" }
+      ]
+    },
+    {
+      "name": "Ron DeSantis",
+      "slug": "ron-desantis",
+      "relationship_type": "ally",
+      "description": "An early backer of DeSantis's 2024 campaign who later voiced misgivings.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.sun-sentinel.com/2023/07/24/another-florida-billionaire-hedge-fund-chief-reportedly-rethinking-support-for-ron-desantis-presidential-bid/", "title": "Another Florida billionaire hedge-fund chief reportedly 'rethinking' support for Ron DeSantis presidential bid — Sun Sentinel" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $85,800 from Nelson Peltz to Trump Victory, Donald J. Trump for President, Inc. in 2 cycles (2016–2018).",
+      "start_year": 2016,
+      "end_year": 2017,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00618389&two_year_transaction_period=2018", "title": "FEC receipts: PELTZ, NELSON to Trump Victory" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00580100&two_year_transaction_period=2018", "title": "FEC receipts: PELTZ, NELSON to Donald J. Trump for President, Inc." }
+      ]
+    },
+    {
+      "name": "Senate Leadership Fund",
+      "slug": "senate-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $100,000 from Nelson Peltz to Senate Leadership Fund in the 2022 cycle.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00571703&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to Senate Leadership Fund" }
+      ]
+    },
+    {
+      "name": "America PAC",
+      "slug": "america-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,000,000 from Nelson Peltz to America PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00879510&two_year_transaction_period=2024", "title": "FEC receipts: PELTZ, NELSON to America PAC" }
+      ]
+    },
+    {
+      "name": "General Catalyst",
+      "slug": "general-catalyst",
+      "relationship_type": "ally",
+      "description": "His Trian Partners teamed up with General Catalyst in 2025 to buy Janus Henderson.",
+      "start_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.reuters.com/legal/transactional/trian-general-catalyst-buy-janus-henderson-74-billion-2025-12-22/", "title": "Trian, General Catalyst to buy Janus Henderson for $7.4 billion — Reuters" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 220400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&two_year_transaction_period=2026", "title": "FEC itemized receipts: PELTZ, NELSON, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Scalise Leadership Fund",
+            "kind": "pac",
+            "amount_usd": 56300,
+            "fec_usd": 56300,
+            "fec_ids": ["C00568162"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00568162&two_year_transaction_period=2026", "title": "FEC receipts: PELTZ, NELSON to Scalise Leadership Fund, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 44300,
+            "fec_usd": 44300,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: PELTZ, NELSON to NRSC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 44300,
+            "fec_usd": 44300,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: PELTZ, NELSON to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Security Is Strength PAC",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00573733"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00573733&two_year_transaction_period=2026", "title": "FEC receipts: PELTZ, NELSON to Security Is Strength PAC, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 1706596,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&two_year_transaction_period=2024", "title": "FEC itemized receipts: PELTZ, NELSON, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "America PAC",
+            "org": "america-pac",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00879510"],
+            "description": "Per FEC filings: America PAC $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00879510&two_year_transaction_period=2024", "title": "FEC receipts: PELTZ, NELSON to America PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 186500,
+            "fec_usd": 186500,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00003418&two_year_transaction_period=2024", "title": "FEC receipts: PELTZ, NELSON to Republican National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Wisconsin Victory Committee",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00889493"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00889493&two_year_transaction_period=2024", "title": "FEC receipts: PELTZ, NELSON to Wisconsin Victory Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00027466&two_year_transaction_period=2024", "title": "FEC receipts: PELTZ, NELSON to NRSC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Opportunity Matters Fund Action",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00825158"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00825158&two_year_transaction_period=2024", "title": "FEC receipts: PELTZ, NELSON to Opportunity Matters Fund Action, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Project Rescue America",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00837427"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00837427&two_year_transaction_period=2024", "title": "FEC receipts: PELTZ, NELSON to Project Rescue America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3300,
+            "fec_usd": 3300,
+            "fec_ids": ["C00492785"],
+            "description": "Per FEC filings: Ted Cruz for Senate $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: PELTZ, NELSON to Ted Cruz for Senate, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 1099160,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&two_year_transaction_period=2022", "title": "FEC itemized receipts: PELTZ, NELSON, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00003418&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to Republican National Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Take Back the House 2022",
+            "kind": "pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00766782"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00766782&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to Take Back the House 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 135000,
+            "fec_usd": 135000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00075820&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to NRCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "34N22, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 110000,
+            "fec_usd": 110000,
+            "fec_ids": ["C00789339"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00789339&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to 34N22, Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $100,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00571703&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to Senate Leadership Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "American Leadership Action",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00794891"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00794891&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to American Leadership Action, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 96000,
+            "fec_usd": 96000,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00027466&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to NRSC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Mehmet Oz",
+            "slug": "mehmet-oz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00795930"],
+            "description": "Per FEC filings: Doctor Oz for Senate $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to Doctor Oz for Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Byron Donalds",
+            "slug": "byron-donalds",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00733329"],
+            "description": "Per FEC filings: Byron Donalds for Congress $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00733329&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to Byron Donalds for Congress, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00620518"],
+            "description": "Per FEC filings: Marco Rubio for Senate $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00620518&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to Marco Rubio for Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00504530&two_year_transaction_period=2022", "title": "FEC receipts: PELTZ, NELSON to Congressional Leadership Fund, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 352100,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&two_year_transaction_period=2020", "title": "FEC itemized receipts: PELTZ, NELSON, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 269600,
+            "fec_usd": 269600,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: PELTZ, NELSON to Republican National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Byron Donalds",
+            "slug": "byron-donalds",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2800,
+            "fec_usd": 2800,
+            "fec_ids": ["C00733329"],
+            "description": "Per FEC filings: Byron Donalds for Congress $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00733329&two_year_transaction_period=2020", "title": "FEC receipts: PELTZ, NELSON to Byron Donalds for Congress, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 991500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&two_year_transaction_period=2018", "title": "FEC itemized receipts: PELTZ, NELSON, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Citizens for a Strong America Inc",
+            "kind": "super-pac",
+            "amount_usd": 650000,
+            "fec_usd": 650000,
+            "fec_ids": ["C00636977"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00636977&two_year_transaction_period=2018", "title": "FEC receipts: PELTZ, NELSON to Citizens for a Strong America Inc, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Forward Not Back",
+            "kind": "super-pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00636068"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00636068&two_year_transaction_period=2018", "title": "FEC receipts: PELTZ, NELSON to Forward Not Back, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 30400,
+            "fec_usd": 30400,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $25,000; Donald J. Trump for President, Inc. $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00618389&two_year_transaction_period=2018", "title": "FEC receipts: PELTZ, NELSON to Trump Victory, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00580100&two_year_transaction_period=2018", "title": "FEC receipts: PELTZ, NELSON to Donald J. Trump for President, Inc., 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 267500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&two_year_transaction_period=2016", "title": "FEC itemized receipts: PELTZ, NELSON, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 133400,
+            "fec_usd": 133400,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00003418&two_year_transaction_period=2016", "title": "FEC receipts: PELTZ, NELSON to Republican National Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 55400,
+            "fec_usd": 55400,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $50,000; Donald J. Trump for President, Inc. $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00618389&two_year_transaction_period=2016", "title": "FEC receipts: PELTZ, NELSON to Trump Victory, 2016 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00580100&two_year_transaction_period=2016", "title": "FEC receipts: PELTZ, NELSON to Donald J. Trump for President, Inc., 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: PELTZ, NELSON to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PELTZ%2C+NELSON&committee_id=C00346312&two_year_transaction_period=2016", "title": "FEC receipts: PELTZ, NELSON to Friends of Schumer, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

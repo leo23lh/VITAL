@@ -1,0 +1,111 @@
+{
+  "name": "Jamie Dimon",
+  "aliases": ["James Dimon"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Calls himself \"barely a Democrat\"; endorsed neither Trump nor Harris in 2024 and has worked with administrations of both parties.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamie_Dimon", "title": "Jamie Dimon — Wikipedia" },
+        { "url": "https://www.foxbusiness.com/politics/jpmorgans-jamie-dimon-what-next-us-president-must-do", "title": "JPMorgan's Jamie Dimon lays out what next US president 'must' do — FOXBusiness" }
+      ]
+    }
+  ],
+  "current_role": "Chairman and CEO of JPMorgan Chase (CEO since 2005)",
+  "summary": "Jamie Dimon, a protégé of Sandy Weill, has run JPMorgan Chase, the largest U.S. bank, since 2005. Wall Street's most prominent voice in Washington, he has had close ties to Obama White House figures such as Rahm Emanuel, endorsed neither candidate in 2024, and was urged by Bill Ackman to run for president in 2023.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jamie_Dimon", "title": "Jamie Dimon — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2005,
+      "end_year": null,
+      "role": "CEO; chairman since 2006",
+      "org": "JPMorgan Chase",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamie_Dimon", "title": "Jamie Dimon — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Bill Ackman",
+      "slug": "bill-ackman",
+      "relationship_type": "ally",
+      "description": "Ackman urged Dimon to run for president in 2023.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.cnn.com/2023/05/31/economy/jamie-dimon-politics/index.html", "title": "JPMorgan Chase CEO Jamie Dimon hints at future in politics {{! — CNN" },
+        { "url": "https://www.axios.com/2023/05/31/wall-street-boosts-jamie-dimon-presidential-run", "title": "Wall Street boosts Jamie Dimon presidential run — Axios" }
+      ]
+    },
+    {
+      "name": "Rahm Emanuel",
+      "slug": "rahm-emanuel",
+      "relationship_type": "ally",
+      "description": "Had close ties to Obama White House figures including chief of staff Emanuel.",
+      "start_year": 2009,
+      "end_year": 2010,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamie_Dimon", "title": "Jamie Dimon — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jes Staley",
+      "slug": "jes-staley",
+      "relationship_type": "employee",
+      "description": "Was Jes Staley's boss at J.P. Morgan; they fell out over Epstein around 2012.",
+      "start_year": 2005,
+      "end_year": 2013,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.nytimes.com/video/magazine/100000010376252/how-jpmorgan-financed-jeffrey-epstein.html", "title": "Video: How JPMorgan Financed Jeffrey Epstein — The New York Times" },
+        { "url": "https://www.nytimes.com/2025/09/08/magazine/jeffrey-epstein-jp-morgan.html", "title": "How JPMorgan Enabled the Crimes of Jeffrey Epstein" }
+      ]
+    },
+    {
+      "name": "JPMorgan Chase",
+      "slug": "jpmorgan-chase",
+      "relationship_type": "employer",
+      "description": "Chairman and CEO since 2005.",
+      "start_year": 2004,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase", "title": "JPMorgan Chase — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2024,
+        "total_usd": 13200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DIMON%2C+JAMIE&two_year_transaction_period=2024", "title": "FEC itemized receipts: DIMON, JAMIE, 2024 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 2800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=DIMON%2C+JAMIE&two_year_transaction_period=2020", "title": "FEC itemized receipts: DIMON, JAMIE, 2020 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
+}

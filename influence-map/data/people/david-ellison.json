@@ -1,0 +1,259 @@
+{
+  "name": "David Ellison",
+  "aliases": ["David Ferris Ellison"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": 2024,
+      "basis": "Had a \"good relationship\" with Joe Biden and gave $929,600 to his 2024 re-election campaign.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/David_Ellison", "title": "David Ellison — Wikipedia" },
+        { "url": "https://www.cnbc.com/2024/04/16/biden-fund-gets-money-from-son-of-gop-donor-larry-ellison.html", "title": "Biden fund gets big donation from son of Republican megadonor Larry Ellison — CNBC" },
+        { "url": "https://www.theguardian.com/media/2026/oct/06/skydance-david-ellison-trump", "title": "David Ellison denies he has 'politicized' Skydance despite close Trump links — The Guardian" }
+      ]
+    },
+    {
+      "value": 1,
+      "start_year": 2025,
+      "end_year": null,
+      "basis": "Described as an ally of Trump since buying Paramount; installed Bari Weiss at CBS News.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/David_Ellison", "title": "David Ellison — Wikipedia" },
+        { "url": "https://www.lemonde.fr/en/culture/article/2025/12/22/billionaire-ellison-offers-personal-guarantee-for-son-s-bid-for-warner-bros_6748759_30.html", "title": "Ellison offers personal guarantee for son's Warner Bros bid — Le Monde" }
+      ]
+    }
+  ],
+  "current_role": "Founder, chairman and CEO of Skydance (formerly Paramount Skydance), owner of CBS and Warner Bros.",
+  "summary": "David Ellison, son of Oracle's Larry Ellison, founded the production company Skydance in 2006, merged it with Paramount Global in 2025 and in 2026 bought all of Warner Bros. Discovery, with the combined company renamed Skydance. Described as a Trump ally, he made Bari Weiss editor-in-chief of CBS News after buying her outlet The Free Press, and lined up Gulf sovereign funds and Jared Kushner to finance the Warner bid; he had given nearly $930,000 to Joe Biden's 2024 campaign.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/David_Ellison", "title": "David Ellison — Wikipedia" },
+    { "url": "https://www.lemonde.fr/en/culture/article/2025/12/22/billionaire-ellison-offers-personal-guarantee-for-son-s-bid-for-warner-bros_6748759_30.html", "title": "Ellison offers personal guarantee for son's Warner Bros bid — Le Monde" }
+  ],
+  "timeline": [
+    {
+      "year": 2006,
+      "end_year": null,
+      "role": "Founder, chairman and CEO",
+      "org": "Skydance (Paramount Skydance from 2025)",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/David_Ellison", "title": "David Ellison — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Bari Weiss",
+      "slug": "bari-weiss",
+      "relationship_type": "employee",
+      "description": "Hand-picked Weiss as editor-in-chief of CBS News and bought her outlet, The Free Press.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.lemonde.fr/en/culture/article/2025/12/22/billionaire-ellison-offers-personal-guarantee-for-son-s-bid-for-warner-bros_6748759_30.html", "title": "Ellison offers personal guarantee for son's Warner Bros bid — Le Monde" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Described as an ally of Trump since taking over Paramount in 2025.",
+      "start_year": 2025,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.lemonde.fr/en/culture/article/2025/12/22/billionaire-ellison-offers-personal-guarantee-for-son-s-bid-for-warner-bros_6748759_30.html", "title": "Ellison offers personal guarantee for son's Warner Bros bid — Le Monde" }
+      ]
+    },
+    {
+      "name": "Jared Kushner",
+      "slug": "jared-kushner",
+      "relationship_type": "colleague",
+      "description": "Worked with Kushner and three Gulf sovereign funds to finance his bid for Warner Bros. Discovery.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.wsj.com/business/media/paramount-netflix-warner-bros-battle-ellisons-a86fe15c", "title": "Behind Paramount's Relentless Campaign to Woo Warner Discovery and President Trump — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "funded_by",
+      "description": "Gave $929,600 to Biden's 2024 re-election campaign.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.cnbc.com/2024/04/16/biden-fund-gets-money-from-son-of-gop-donor-larry-ellison.html", "title": "Biden fund gets big donation from son of Republican megadonor Larry Ellison — CNBC" },
+        { "url": "https://www.theguardian.com/media/2026/oct/06/skydance-david-ellison-trump", "title": "David Ellison denies he has 'politicized' Skydance despite close Trump links — The Guardian" }
+      ]
+    },
+    {
+      "name": "Lindsey Graham",
+      "slug": "lindsey-graham",
+      "relationship_type": "ally",
+      "description": "Attended Trump's 2026 State of the Union as Graham's guest.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/saradorn/2026/02/24/paramounts-david-ellison-tapped-as-state-of-the-union-guest-after-trump-wades-into-warner-bros-battle/", "title": "Paramount's David Ellison Tapped As State Of The Union Guest After Trump Wades Into Warner Bros. Battle — Forbes" }
+      ]
+    },
+    {
+      "name": "Larry Ellison",
+      "slug": "larry-ellison",
+      "relationship_type": "family",
+      "description": "Son. David Ellison is chairman and CEO of Skydance, the company formed when Paramount Skydance completed its acquisition of Warner Bros. Discovery on October 6, 2026.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/David_Ellison", "title": "David Ellison — Wikipedia" },
+        { "url": "https://deadline.com/2026/10/skydance-david-ellison-paramount-warner-bros-merger-1237148427/", "title": "Skydance Chief David Ellison On \"Rebuilding Trust\" After Merger Battle — Deadline" }
+      ]
+    },
+    {
+      "name": "Larry Ellison",
+      "slug": "larry-ellison",
+      "relationship_type": "donor",
+      "description": "Larry Ellison is the main financial backer of his son's media company: he personally guaranteed $40.4 billion of the equity Paramount Skydance put up for its Warner Bros. Discovery takeover, which closed in October 2026.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.npr.org/2025/12/21/nx-s1-5649856/the-ellisons-add-tiktoks-u-s-business-to-their-entertainment-empire", "title": "The Ellisons, TikTok and Paramount — NPR" },
+        { "url": "https://www.thewrap.com/industry-news/deals-ma/what-david-ellison-owns-paramount-warner-bros-cnn-tiktok/", "title": "David Ellison's Growing Media Empire — TheWrap" }
+      ]
+    },
+    {
+      "name": "Safra Catz",
+      "slug": "safra-catz",
+      "relationship_type": "colleague",
+      "description": "Has Safra Catz on Paramount Skydance's board.",
+      "start_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.latimes.com/entertainment-arts/business/story/2025-08-05/paramount-skydance-board-to-include-david-ellison-sherry-lansing-and-redbirds-gerry-cardinale", "title": "Paramount Skydance board to include David Ellison, Sherry Lansing, Oracle's Safra Catz — Los Angeles Times" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 350000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2026", "title": "FEC itemized receipts: ELLISON, DAVID, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Security Is Strength PAC",
+            "kind": "super-pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00573733"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&committee_id=C00573733&two_year_transaction_period=2026", "title": "FEC receipts: ELLISON, DAVID to Security Is Strength PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Smith Victory",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00573436"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&committee_id=C00573436&two_year_transaction_period=2026", "title": "FEC receipts: ELLISON, DAVID to Smith Victory, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 38000,
+            "fec_usd": 38000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: ELLISON, DAVID to NRCC, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 1853200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2024", "title": "FEC itemized receipts: ELLISON, DAVID, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Harris Victory Fund",
+            "kind": "pac",
+            "amount_usd": 929600,
+            "fec_usd": 929600,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: ELLISON, DAVID to Harris Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 413000,
+            "fec_usd": 413000,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&committee_id=C00010603&two_year_transaction_period=2024", "title": "FEC receipts: ELLISON, DAVID to DNC Services Corp / Democratic National Committee, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 2000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2022", "title": "FEC itemized receipts: ELLISON, DAVID, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 2300,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2020", "title": "FEC itemized receipts: ELLISON, DAVID, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2018", "title": "FEC itemized receipts: ELLISON, DAVID, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ELLISON%2C+DAVID&two_year_transaction_period=2016", "title": "FEC itemized receipts: ELLISON, DAVID, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
+}

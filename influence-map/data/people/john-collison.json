@@ -1,0 +1,121 @@
+{
+  "name": "John Collison",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "photo": {
+    "file": "john-collison.jpg",
+    "credit": "UK Prime Minister",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:The_Prime_Minister_meets_with_the_Founder_%26_President_of_Stripe_-_52922981984_(cropped).jpg", "title": "File:The Prime Minister meets with the Founder & President of Stripe - 52922981984 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-founder and president, Stripe",
+  "summary": "John Collison co-founded Stripe with his older brother Patrick in 2010 and is its president; in 2016 they became the world's youngest self-made billionaires. Stripe's seed investors included Elon Musk, Peter Thiel, Sequoia and Andreessen Horowitz. The brothers called Trump's 2017 travel ban \"morally wrong\" and raised money against it, and in 2025 he wrote a widely debated Irish Times essay on Ireland's housing and infrastructure failures.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" },
+    { "url": "https://www.irishtimes.com/tags/aclu/", "title": "Trump's travel ban 'morally wrong', Collison brothers say — The Irish Times" },
+    { "url": "https://www.limerickleader.ie/news/home/232978/limerick-billionaires-drive-220k-fundraising-blitz-to-fight-trump-s-travel-ban", "title": "Limerick billionaires drive $220k fundraising blitz to fight Trump's travel ban — Limerick Leader" }
+  ],
+  "timeline": [
+    {
+      "year": 2010,
+      "end_year": null,
+      "role": "Co-founder and president",
+      "org": "Stripe",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "relationship_type": "co-founder",
+      "description": "Co-founded it with his brother Patrick in 2010; president.",
+      "start_year": 2010,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Patrick Collison",
+      "slug": "patrick-collison",
+      "relationship_type": "family",
+      "description": "Brothers; they founded Shuppa (later Auctomatic) together as teenagers and Stripe in 2010.",
+      "start_year": 1990,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Patrick_Collison", "title": "Patrick Collison — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Patrick Collison",
+      "slug": "patrick-collison",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Shuppa (merged into Auctomatic, sold in 2008) and then Stripe in 2010.",
+      "start_year": 2007,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "http://www.rte.ie/news/2008/0327/collison.html?rss", "title": "Limerick brothers sell company for millions — RTÉ" },
+        { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" }
+      ]
+    }
+  ],
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2016,
+        "total_usd": 485600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+JOHN&two_year_transaction_period=2016", "title": "FEC itemized receipts: COLLISON, JOHN, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Hillary Victory Fund",
+            "kind": "pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00586537"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+JOHN&committee_id=C00586537&two_year_transaction_period=2016", "title": "FEC receipts: COLLISON, JOHN to Hillary Victory Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+JOHN&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: COLLISON, JOHN to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "lean": [
+    {
+      "value": -1,
+      "start_year": 2016,
+      "end_year": null,
+      "basis": "His only large federal gifts on record are $250,000 to the Hillary Victory Fund and $33,400 to the DNC in 2016 (FEC filings); criticized Trump's 2017 travel ban with his brother.",
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+JOHN&committee_id=C00586537&two_year_transaction_period=2016", "title": "FEC receipts: COLLISON, JOHN to Hillary Victory Fund, 2016 cycle" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+JOHN&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: COLLISON, JOHN to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" },
+        { "url": "https://www.irishtimes.com/tags/aclu/", "title": "Trump's travel ban 'morally wrong', Collison brothers say — The Irish Times" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

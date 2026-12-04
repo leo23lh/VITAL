@@ -1,0 +1,165 @@
+{
+  "name": "Joe Ricketts",
+  "aliases": ["John Joseph Ricketts"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A prominent donor to right-wing causes; opposed Trump in the 2016 primaries, then gave at least $1 million to back him.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Ricketts", "title": "Joe Ricketts — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "joe-ricketts.jpg",
+    "credit": "Cornstalker",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Joe_Ricketts.jpg", "title": "File:Joe Ricketts.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Founder of TD Ameritrade; Ricketts family owns the Chicago Cubs",
+  "summary": "Joe Ricketts founded the online broker TD Ameritrade; his family has owned the Chicago Cubs since 2009. A major donor to right-wing causes, he funded efforts against Trump in the 2016 primaries, then gave at least $1 million to support him in the general election. Leaked emails in 2019 showed him passing on conspiracy theories about Barack Obama. His son Pete Ricketts is a U.S. senator from Nebraska.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Joe_Ricketts", "title": "Joe Ricketts — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1975,
+      "end_year": 2006,
+      "role": "Founder, chairman and CEO",
+      "org": "TD Ameritrade (Ameritrade)",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Ricketts", "title": "Joe Ricketts — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Opposed Trump in the 2016 primaries, then gave at least $1 million to back him.",
+      "start_year": 2016,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/09/20/the-ricketts-family-was-a-big-backer-of-nevertrump-now-joe-ricketts-is-supporting-trump/", "title": "After opposing Trump in the primaries, Joe Ricketts will give at least $1 million to support him — Washington Post" }
+      ]
+    },
+    {
+      "name": "Pete Ricketts",
+      "slug": "pete-ricketts",
+      "relationship_type": "family",
+      "description": "His son, U.S. Senator Pete Ricketts of Nebraska.",
+      "start_year": null,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "http://www.windycitymediagroup.com/gay/lesbian/news/ARTICLE.php?AID=23357", "title": "Lesbian makes history as Cubs owner — Windy City Times" }
+      ],
+      "public_figure_confirmed": true
+    },
+    {
+      "name": "Senate Leadership Fund",
+      "slug": "senate-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,000,000 from Joe Ricketts to Senate Leadership Fund in the 2020 cycle.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RICKETTS%2C+JOE&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: RICKETTS, JOE to Senate Leadership Fund" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 105000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RICKETTS%2C+JOE&two_year_transaction_period=2026", "title": "FEC itemized receipts: RICKETTS, JOE, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Texans for a Conservative Majority",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00542217"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RICKETTS%2C+JOE&committee_id=C00542217&two_year_transaction_period=2026", "title": "FEC receipts: RICKETTS, JOE to Texans for a Conservative Majority, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 6600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RICKETTS%2C+JOE&two_year_transaction_period=2024", "title": "FEC itemized receipts: RICKETTS, JOE, 2024 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 1000000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RICKETTS%2C+JOE&two_year_transaction_period=2020", "title": "FEC itemized receipts: RICKETTS, JOE, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RICKETTS%2C+JOE&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: RICKETTS, JOE to Senate Leadership Fund, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 2700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RICKETTS%2C+JOE&two_year_transaction_period=2018", "title": "FEC itemized receipts: RICKETTS, JOE, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 100000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RICKETTS%2C+JOE&two_year_transaction_period=2016", "title": "FEC itemized receipts: RICKETTS, JOE, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Unintimidated PAC Inc",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00576108"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RICKETTS%2C+JOE&committee_id=C00576108&two_year_transaction_period=2016", "title": "FEC receipts: RICKETTS, JOE to Unintimidated PAC Inc, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

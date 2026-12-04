@@ -1,0 +1,101 @@
+{
+  "name": "Mohamed bin Zayed",
+  "aliases": ["MBZ", "Mohamed bin Zayed Al Nahyan"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["middle-east"],
+  "lean": [],
+  "photo": {
+    "file": "mohamed-bin-zayed.jpg",
+    "credit": "Press Service of the President of the Republic of Azerbaijan",
+    "license": "CC BY 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Mohamed_bin_Zayed_Al_Nahyan_-_2024_(cropped).jpg", "title": "File:Mohamed bin Zayed Al Nahyan - 2024 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "President of the United Arab Emirates and ruler of Abu Dhabi (since 2022)",
+  "summary": "Mohamed bin Zayed was the UAE's de facto leader from 2014 and became its president in 2022. Close to Trump, he joined the 2020 Abraham Accords normalizing ties with Israel, maintains strong ties with Vladimir Putin and has brokered Russia–U.S. contacts. His brother Tahnoun runs the family's AI and investment empire.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan", "title": "Mohamed bin Zayed Al Nahyan — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2004,
+      "end_year": 2022,
+      "role": "Crown Prince of Abu Dhabi (de facto UAE leader from 2014)",
+      "org": "Emirate of Abu Dhabi",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan", "title": "Mohamed bin Zayed Al Nahyan — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2022,
+      "end_year": null,
+      "role": "President",
+      "org": "United Arab Emirates",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan", "title": "Mohamed bin Zayed Al Nahyan — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Kept a close relationship with Trump, reportedly urging a tougher line on Iran and the Muslim Brotherhood.",
+      "start_year": 2017,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.npr.org/2019/06/06/730339596/uaes-prince-mohammed-bin-zayed-s-growing-influence-on-the-u-s", "title": "UAE's Prince Mohammed Bin Zayed's Growing Influence On The U.S. — NPR" }
+      ]
+    },
+    {
+      "name": "Tahnoun bin Zayed Al Nahyan",
+      "slug": "tahnoun-bin-zayed",
+      "relationship_type": "family",
+      "description": "Brother; Tahnoun is the UAE's national security adviser and deputy ruler of Abu Dhabi.",
+      "start_year": null,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan", "title": "Mohamed bin Zayed Al Nahyan — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "slug": "benjamin-netanyahu",
+      "relationship_type": "ally",
+      "description": "Announced the UAE–Israel normalization with Trump and Netanyahu in August 2020.",
+      "start_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.foxnews.com/politics/trump-israel-uae-peace-agreement", "title": "Trump announces 'Historic Peace Agreement' between Israel, UAE — Fox News" }
+      ]
+    },
+    {
+      "name": "Vladimir Putin",
+      "slug": "vladimir-putin",
+      "relationship_type": "ally",
+      "description": "Maintains a strong relationship with Putin and has brokered talks between Russia and the Trump administration.",
+      "start_year": 2016,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.politico.com/news/2020/02/05/erik-prince-doj-russia-110955", "title": "DOJ reviews allegation that Erik Prince misled Congress in Russia probe — Politico" }
+      ]
+    },
+    {
+      "name": "Tom Barrack",
+      "slug": "tom-barrack",
+      "relationship_type": "ally",
+      "description": "UAE royals were reported to have directed Barrack's influence campaign on Trump's team; Barrack was acquitted of acting as a UAE agent in 2022.",
+      "start_year": 2016,
+      "end_year": 2017,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan", "title": "Mohamed bin Zayed Al Nahyan — Wikipedia" },
+        { "url": "https://www.latimes.com/politics/story/2022-11-04/trump-ally-tom-barrack-acquitted-foreign-agent-charges", "title": "Trump ally Tom Barrack acquitted of foreign agent charges — Los Angeles Times" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: an autocratic foreign leader whose politics do not map onto the U.S. left–right scale. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

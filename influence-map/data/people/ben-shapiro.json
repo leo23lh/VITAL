@@ -1,0 +1,198 @@
+{
+  "name": "Ben Shapiro",
+  "aliases": ["Benjamin Aaron Shapiro"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Conservative commentator; describes himself as economically libertarian and socially conservative.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ben_Shapiro", "title": "Ben Shapiro — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "ben-shapiro.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Ben_Shapiro_December_2025_(cropped).jpg", "title": "File:Ben Shapiro December 2025 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Host of The Ben Shapiro Show; co-founder and editor emeritus of The Daily Wire",
+  "summary": "Ben Shapiro co-founded The Daily Wire in 2015 and hosts one of the most popular conservative podcasts. He left Breitbart in 2016 after Steve Bannon took over, backed Ted Cruz and opposed Trump that year, favored Ron DeSantis in 2024 and then backed Trump. His feud with Candace Owens led to her exit from The Daily Wire in 2024.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Ben_Shapiro", "title": "Ben Shapiro — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2012,
+      "end_year": 2016,
+      "role": "Editor-at-large",
+      "org": "Breitbart News",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ben_Shapiro", "title": "Ben Shapiro — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2015,
+      "end_year": null,
+      "role": "Co-founder; editor emeritus",
+      "org": "The Daily Wire",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ben_Shapiro", "title": "Ben Shapiro — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Steve Bannon",
+      "slug": "steve-bannon",
+      "relationship_type": "enemy",
+      "description": "Distanced himself from Bannon and quit Breitbart in 2016.",
+      "start_year": 2016,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.pbs.org/wgbh/frontline/interview/ben-shapiro/", "title": "Ben Shapiro — FRONTLINE" }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "ally",
+      "description": "Backed Cruz in 2016 and opposed Trump's candidacy.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.cjr.org/analysis/alt_right_media_clinton_trump.php", "title": "How the 'alt-right' checkmated the media — Columbia Journalism Review" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Opposed Trump in 2016; backed him in 2024 after DeSantis dropped out.",
+      "start_year": 2024,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.thewrap.com/ben-shapiro-trump-support-megyn-kelly-clip/", "title": "Ben Shapiro Reveals What Trump Told Him at Fundraiser — The Wrap" }
+      ]
+    },
+    {
+      "name": "Ron DeSantis",
+      "slug": "ron-desantis",
+      "relationship_type": "ally",
+      "description": "Favored DeSantis in the 2024 Republican primaries.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.thewrap.com/ben-shapiro-trump-support-megyn-kelly-clip/", "title": "Ben Shapiro Reveals What Trump Told Him at Fundraiser — The Wrap" }
+      ]
+    },
+    {
+      "name": "Claremont Institute",
+      "slug": "claremont-institute",
+      "relationship_type": "ally",
+      "description": "A Claremont Institute Publius Fellow in 2006.",
+      "start_year": 2006,
+      "end_year": 2006,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ben_Shapiro", "title": "Ben Shapiro — Wikipedia" },
+        { "url": "https://beta.claremont.org/alumni/ben-shapiro/", "title": "Ben Shapiro — Claremont Institute alumni" }
+      ]
+    },
+    {
+      "name": "David Horowitz",
+      "slug": "david-horowitz",
+      "relationship_type": "ally",
+      "description": "Became a fellow at the David Horowitz Freedom Center.",
+      "start_year": null,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.stanforddaily.com/2019/10/18/ben-shapiro-to-speak-on-campus-after-stanford-admin-criticized-his-collaborators-visit-in-may/", "title": "Ben Shapiro to speak on campus after Stanford admin criticized his collaborator's visit in May — The Stanford Daily" }
+      ]
+    },
+    {
+      "name": "Candace Owens",
+      "slug": "candace-owens",
+      "relationship_type": "enemy",
+      "description": "Clashed with Candace Owens, who left The Daily Wire in 2024.",
+      "start_year": 2023,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Candace_Owens", "title": "Candace Owens — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Farris Wilks",
+      "slug": "farris-wilks",
+      "relationship_type": "donor",
+      "description": "His Daily Wire was backed early by Farris and Dan Wilks.",
+      "start_year": 2015,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://slate.com/news-and-politics/2018/01/is-ben-shapiro-a-conservative-liberals-can-count-on.html", "title": "The Many Faces of Ben Shapiro — Slate" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $23,200 from Ben Shapiro to Trump Save America Joint Fundraising Committee, Save America, Never Surrender, Inc. in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00770941&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Trump Save America Joint Fundraising Committee" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Save America" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Never Surrender, Inc." }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2024,
+        "total_usd": 23200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&two_year_transaction_period=2024", "title": "FEC itemized receipts: SHAPIRO, BEN, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 23200,
+            "fec_usd": 23200,
+            "fec_ids": ["C00762591", "C00770941", "C00828541"],
+            "description": "Per FEC filings: Trump Save America Joint Fundraising Committee $11,600; Never Surrender, Inc. $6,600; Save America $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00770941&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Trump Save America Joint Fundraising Committee, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Never Surrender, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: SHAPIRO, BEN to Save America, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 50,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHAPIRO%2C+BEN&two_year_transaction_period=2016", "title": "FEC itemized receipts: SHAPIRO, BEN, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
+}

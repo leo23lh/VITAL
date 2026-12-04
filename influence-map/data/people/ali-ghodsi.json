@@ -1,0 +1,48 @@
+{
+  "name": "Ali Ghodsi",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "photo": {
+    "file": "ali-ghodsi.jpg",
+    "credit": "DKP415",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Databricks_Ali_Ghodsi_26.jpg", "title": "File:Databricks Ali Ghodsi 26.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-founder and chief executive, Databricks",
+  "summary": "Ali Ghodsi, a Swedish-Iranian computer scientist, helped build the Apache Spark and Mesos projects at UC Berkeley and in 2013 co-founded Databricks, the data and AI company that sells Spark; he has been chief executive since 2016. In August 2026 he raised $5 billion at a $190 billion valuation in a round led by Coatue. Andreessen Horowitz led Databricks' first round, and Insight, Tiger Global, Thrive and Dragoneer are also investors.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Ali_Ghodsi", "title": "Ali Ghodsi — Wikipedia" },
+    { "url": "https://en.wikipedia.org/wiki/Databricks", "title": "Databricks — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2013,
+      "end_year": null,
+      "role": "Co-founder; chief executive since 2016",
+      "org": "Databricks",
+      "sources": [
+        { "url": "https://www.sics.se/media/news/former-sics-researcher-ali-ghodsi-new-ceo-of-databricks", "title": "Former SICS-researcher Ali Ghodsi new CEO of Databricks — RISE web site" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Databricks",
+      "slug": "databricks",
+      "relationship_type": "co-founder",
+      "description": "Co-founded it in 2013; chief executive since 2016.",
+      "start_year": 2013,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ali_Ghodsi", "title": "Ali Ghodsi — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Databricks", "title": "Databricks — Wikipedia" }
+      ]
+    }
+  ],
+  "lean": [],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. No federal political gifts under his name were found in FEC filings or reporting (filings under the same name belong to someone at another company), so lean is left empty.",
+  "last_researched": "2026-12-04"
+}

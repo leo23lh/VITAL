@@ -1,0 +1,134 @@
+{
+  "name": "Lisa Murkowski",
+  "aliases": ["Lisa Ann Murkowski"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": 2020,
+      "basis": "Moderate Republican senator from Alaska; voted with Obama's position about 72% of the time in 2013.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" }
+      ]
+    },
+    {
+      "value": 0,
+      "start_year": 2021,
+      "end_year": null,
+      "basis": "Voted to convict Trump in 2021 and has mused about leaving the Republican conference; GovTrack ranks her left of all Republicans but Collins.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" },
+        { "url": "https://www.govtrack.us/congress/members/lisa_murkowski/300075", "title": "Lisa Murkowski, Senator for Alaska - GovTrack.us — GovTrack.us" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senator (R-AK); chair, Senate Indian Affairs Committee",
+    "unit": "senate",
+    "rank": 4,
+    "since": "2002-12",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "lisa-murkowski.jpg",
+    "credit": "United States Senate Photo Office",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Lisa_Murkowski_official_photo.jpg", "title": "File:Lisa Murkowski official photo.jpg — Wikimedia Commons" }
+  },
+  "current_role": "U.S. Senator from Alaska (since 2002); chair of the Senate Indian Affairs Committee",
+  "summary": "Lisa Murkowski was appointed to the Senate in 2002 by her father, Governor Frank Murkowski, and won a 2010 write-in campaign after losing the primary. A moderate swing vote, she opposed Brett Kavanaugh in 2018 and was one of seven Republicans who voted to convict Trump in 2021; Trump vowed to campaign against her and endorsed her 2022 challenger.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2002,
+      "end_year": null,
+      "role": "U.S. Senator (Alaska)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Chair, Senate Indian Affairs Committee",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Voted to convict Trump in 2021; Trump vowed in 2020 to campaign against her and endorsed her 2022 challenger Kelly Tshibaka.",
+      "start_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" },
+        { "url": "https://www.alaskasnewssource.com/2021/06/18/she-is-maga-all-way-trump-endorses-kelly-tshibaka-race-against-sen-lisa-murkowski/", "title": "'She is MAGA all the way': Trump endorses Kelly Tshibaka in race against Sen. Lisa Murkowski — South Florida Sun-Sentinel" }
+      ]
+    },
+    {
+      "name": "Susan Collins",
+      "slug": "susan-collins",
+      "relationship_type": "ally",
+      "description": "The Senate's two leading moderate Republicans, who often vote together.",
+      "start_year": 2003,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" },
+        { "url": "https://www.govtrack.us/congress/members/lisa_murkowski/300075", "title": "Lisa Murkowski, Senator for Alaska - GovTrack.us — GovTrack.us" }
+      ]
+    },
+    {
+      "name": "Brett Kavanaugh",
+      "slug": "brett-kavanaugh",
+      "relationship_type": "enemy",
+      "description": "Opposed his nomination to the Supreme Court in 2018.",
+      "start_year": 2018,
+      "end_year": 2018,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lisa_Murkowski", "title": "Lisa Murkowski — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jerome Powell",
+      "slug": "jerome-powell",
+      "relationship_type": "ally",
+      "description": "Backed blocking Fed nominees in January 2026 over the criminal probe of Jerome Powell.",
+      "start_year": 2026,
+      "end_year": 2026,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.cnbc.com/2026/01/12/powell-investigation-gop-opposition-congress.html", "title": "Powell investigation: Drumbeat of Republican opposition grows on Capitol Hill — CNBC" }
+      ]
+    },
+    {
+      "name": "Betsy DeVos",
+      "slug": "betsy-devos",
+      "relationship_type": "rival",
+      "description": "Voted against confirming Betsy DeVos in 2017.",
+      "start_year": 2017,
+      "end_year": 2017,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "http://www.detroitnews.com/story/news/politics/2017/01/31/republicans-press-vote-devos/97276136/", "title": "Senate panel OKs DeVos despite 2 GOP senators' concerns — The Detroit News" },
+        { "url": "https://thehill.com/homenews/senate/317379-gop-senator-to-vote-no-on-betsy-devos/", "title": "Two GOP senators to vote 'no' on Betsy DeVos — The Hill" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

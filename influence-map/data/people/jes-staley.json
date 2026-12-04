@@ -1,0 +1,106 @@
+{
+  "name": "Jes Staley",
+  "aliases": [
+    "James Edward Staley"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [],
+  "current_role": "Former CEO of Barclays; banned from senior UK finance roles",
+  "summary": "Jes Staley spent 34 years at J.P. Morgan, where The New York Times called him Epstein's \"chief defender\", keeping Epstein as a client despite internal objections until 2013. He became CEO of Barclays in 2015 and resigned in 2021 after a regulatory probe into how he described the relationship; the two exchanged about 1,200 emails. Britain's Financial Conduct Authority banned him from senior roles, a ban upheld in June 2025. Epstein named him a trustee of his estate.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jes_Staley",
+      "title": "Jes Staley — Wikipedia"
+    },
+    {
+      "url": "https://www.fca.org.uk/news/press-releases/upper-tribunal-upholds-jes-staley-ban",
+      "title": "Upper Tribunal upholds Jes Staley ban — Financial Conduct Authority"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1979,
+      "end_year": 2013,
+      "role": "Executive; head of asset management, then investment banking",
+      "org": "J.P. Morgan",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jes_Staley",
+          "title": "Jes Staley — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "end_year": 2021,
+      "role": "Group CEO",
+      "org": "Barclays",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jes_Staley",
+          "title": "Jes Staley — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "Epstein's main banker and \"chief defender\" at J.P. Morgan; they exchanged about 1,200 emails and Epstein named him an estate trustee. Britain's FCA banned him over misleading statements about the relationship.",
+      "start_year": 2000,
+      "end_year": 2019,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2021/11/01/business/barclays-ceo-jes-staley-epstein/index.html",
+          "title": "Barclays CEO Jes Staley quits after an investigation into links with Jeffrey Epstein — CNN"
+        },
+        {
+          "url": "https://www.fca.org.uk/news/press-releases/upper-tribunal-upholds-jes-staley-ban",
+          "title": "Upper Tribunal upholds Jes Staley ban — Financial Conduct Authority"
+        }
+      ]
+    },
+    {
+      "name": "Jamie Dimon",
+      "slug": "jamie-dimon",
+      "relationship_type": "employer",
+      "description": "Worked under Dimon at J.P. Morgan; the two fell out around 2012 over Staley's client Epstein.",
+      "start_year": 2005,
+      "end_year": 2013,
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/video/magazine/100000010376252/how-jpmorgan-financed-jeffrey-epstein.html",
+          "title": "Video: How JPMorgan Financed Jeffrey Epstein — The New York Times"
+        },
+        {
+          "url": "https://www.nytimes.com/2025/09/08/magazine/jeffrey-epstein-jp-morgan.html",
+          "title": "How JPMorgan Enabled the Crimes of Jeffrey Epstein"
+        }
+      ]
+    },
+    {
+      "name": "JPMorgan Chase",
+      "slug": "jpmorgan-chase",
+      "relationship_type": "employer",
+      "description": "Employed Jes Staley for 34 years; he was Epstein's main banker there.",
+      "start_year": 1979,
+      "end_year": 2013,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jes_Staley",
+          "title": "Jes Staley — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

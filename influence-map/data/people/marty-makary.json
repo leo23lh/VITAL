@@ -1,0 +1,77 @@
+{
+  "name": "Marty Makary",
+  "aliases": ["Martin Adel Makary"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Gave to Barack Obama's 2008 campaign; became a critic of COVID-era health policy and Trump's FDA commissioner.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Marty_Makary", "title": "Marty Makary — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "marty-makary.png",
+    "credit": "Food and Drug Administration",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Marty_Makary,_official_portrait_(2025)_(cropped).png", "title": "File:Marty Makary, official portrait (2025) (cropped).png — Wikimedia Commons" }
+  },
+  "current_role": "Johns Hopkins surgeon and author; FDA commissioner April 2025 – May 2026",
+  "summary": "Marty Makary, a Johns Hopkins surgeon and author known for criticizing COVID-era health policy, was confirmed as FDA commissioner in April 2025. He resigned in May 2026 after Trump decided to lift the agency's ban on fruit-flavored vapes.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Marty_Makary", "title": "Marty Makary — Wikipedia" },
+    { "url": "https://www.nytimes.com/2026/05/12/us/politics/trump-fires-fda-commissioner-makary.html", "title": "F.D.A. Commissioner Marty Makary Resigns After Weeks of Pressure — The New York Times" },
+    { "url": "https://www.nbcnews.com/health/health-news/fda-chief-resign-trump-fight-fruit-flavored-vape-rfk-jr-rcna345200", "title": "Fight over fruit-flavored vapes pushed FDA chief to resign — NBC News" }
+  ],
+  "timeline": [
+    {
+      "year": 2025,
+      "end_year": 2026,
+      "role": "Commissioner of Food and Drugs (resigned May 2026)",
+      "org": "U.S. Food and Drug Administration",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Marty_Makary", "title": "Marty Makary — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/05/12/us/politics/trump-fires-fda-commissioner-makary.html", "title": "F.D.A. Commissioner Marty Makary Resigns After Weeks of Pressure — The New York Times" },
+        { "url": "https://www.nbcnews.com/health/health-news/fda-chief-resign-trump-fight-fruit-flavored-vape-rfk-jr-rcna345200", "title": "Fight over fruit-flavored vapes pushed FDA chief to resign — NBC News" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's FDA commissioner from April 2025; resigned in May 2026 after Trump decided to lift the ban on fruit-flavored vapes.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Marty_Makary", "title": "Marty Makary — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/05/12/us/politics/trump-fires-fda-commissioner-makary.html", "title": "F.D.A. Commissioner Marty Makary Resigns After Weeks of Pressure — The New York Times" },
+        { "url": "https://www.nbcnews.com/health/health-news/fda-chief-resign-trump-fight-fruit-flavored-vape-rfk-jr-rcna345200", "title": "Fight over fruit-flavored vapes pushed FDA chief to resign — NBC News" }
+      ]
+    },
+    {
+      "name": "Robert F. Kennedy Jr.",
+      "slug": "robert-f-kennedy-jr",
+      "relationship_type": "employer",
+      "description": "Ran the FDA under Health Secretary Kennedy until his May 2026 resignation.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Marty_Makary", "title": "Marty Makary — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/05/12/us/politics/trump-fires-fda-commissioner-makary.html", "title": "F.D.A. Commissioner Marty Makary Resigns After Weeks of Pressure — The New York Times" },
+        { "url": "https://www.nbcnews.com/health/health-news/fda-chief-resign-trump-fight-fruit-flavored-vape-rfk-jr-rcna345200", "title": "Fight over fruit-flavored vapes pushed FDA chief to resign — NBC News" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,99 @@
+{
+  "name": "Gina Raimondo",
+  "aliases": ["Gina Marie Raimondo"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Moderate, business-friendly Democrat; co-chaired Michael Bloomberg's 2020 campaign.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gina_Raimondo", "title": "Gina Raimondo — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "gina-raimondo.jpg",
+    "credit": "United States Department of Commerce",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Gina_Raimondo.jpg", "title": "File:Gina Raimondo.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Former U.S. Secretary of Commerce (2021–2025) and governor of Rhode Island (2015–2021)",
+  "summary": "Gina Raimondo, a venture capitalist turned politician, was Rhode Island's treasurer and then governor (2015–2021) before serving as Joe Biden's commerce secretary, where she ran the CHIPS Act subsidies and export controls on China. She co-chaired Michael Bloomberg's 2020 campaign, advised Mikie Sherrill's transition in 2025 and is seen as a possible 2028 presidential contender.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Gina_Raimondo", "title": "Gina Raimondo — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2011,
+      "end_year": 2015,
+      "role": "General Treasurer",
+      "org": "State of Rhode Island",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gina_Raimondo", "title": "Gina Raimondo — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2015,
+      "end_year": 2021,
+      "role": "Governor",
+      "org": "State of Rhode Island",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gina_Raimondo", "title": "Gina Raimondo — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": 2025,
+      "role": "Secretary of Commerce",
+      "org": "U.S. Department of Commerce",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gina_Raimondo", "title": "Gina Raimondo — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "employer",
+      "description": "Biden's commerce secretary (2021–2025).",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gina_Raimondo", "title": "Gina Raimondo — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Michael Bloomberg",
+      "slug": "michael-bloomberg",
+      "relationship_type": "ally",
+      "description": "Co-chaired Bloomberg's 2020 presidential campaign.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gina_Raimondo", "title": "Gina Raimondo — Wikipedia" },
+        { "url": "https://www.providencejournal.com/news/20200205/raimondo-endorses-bloomberg-says-it-was-easy-call", "title": "Raimondo endorses Bloomberg, says it was easy call — The Providence Journal" }
+      ]
+    },
+    {
+      "name": "Mikie Sherrill",
+      "slug": "mikie-sherrill",
+      "relationship_type": "ally",
+      "description": "Raimondo co-chaired her transition's economic development committee in November 2025.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gina_Raimondo", "title": "Gina Raimondo — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

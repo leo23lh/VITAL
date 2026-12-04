@@ -1,0 +1,371 @@
+{
+  "name": "Melinda French Gates",
+  "aliases": ["Melinda Gates", "Melinda Ann French"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": 2020,
+      "end_year": null,
+      "basis": "Gave more than $10 million to Democratic causes before the 2024 election and endorsed Biden, then Harris.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melinda_French_Gates", "title": "Melinda French Gates — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Founder of Pivotal Ventures; former co-chair of the Gates Foundation",
+  "summary": "Melinda French Gates co-led the Gates Foundation until 2024 and now funds women's and family causes through Pivotal Ventures. She divorced Bill Gates in 2021, having raised concerns about his ties to Jeffrey Epstein. Once publicly nonpartisan, she gave more than $10 million to Democratic causes, with a focus on abortion rights, and made her first presidential endorsements in 2024: Joe Biden, then Kamala Harris.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Melinda_French_Gates", "title": "Melinda French Gates — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2000,
+      "end_year": 2024,
+      "role": "Co-chair",
+      "org": "Gates Foundation",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melinda_French_Gates", "title": "Melinda French Gates — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2015,
+      "end_year": null,
+      "role": "Founder",
+      "org": "Pivotal Ventures",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Melinda_French_Gates", "title": "Melinda French Gates — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Endorsed Harris in 2024, her first presidential endorsement after Biden.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.nytimes.com/2024/10/06/us/politics/melinda-french-gates-abortion-politics-kamala-harris.html", "title": "Melinda French Gates's New Life: Abortion Politics and Kamala Harris — The New York Times" }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "ally",
+      "description": "Endorsed Biden in 2024 before he withdrew.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nytimes.com/2024/10/06/us/politics/melinda-french-gates-abortion-politics-kamala-harris.html", "title": "Melinda French Gates's New Life: Abortion Politics and Kamala Harris — The New York Times" }
+      ]
+    },
+    {
+      "name": "Bill Gates",
+      "slug": "bill-gates",
+      "relationship_type": "family",
+      "description": "His ex-wife; they married in 1994 and divorced in 2021.",
+      "start_year": 1994,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" },
+        { "url": "https://www.cnbc.com/2021/08/02/bill-and-melinda-french-gates-are-officially-divorced.html", "title": "Bill and Melinda French Gates are officially divorced — CNBC" }
+      ]
+    },
+    {
+      "name": "Marco Rubio",
+      "slug": "marco-rubio",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $12,700 from Melinda French Gates to Reclaim America PAC, Marco Rubio for Senate  in 2 cycles (2018–2020).",
+      "start_year": 2018,
+      "end_year": 2020,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00500025&two_year_transaction_period=2020", "title": "FEC receipts: GATES, MELINDA to Reclaim America PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00620518&two_year_transaction_period=2020", "title": "FEC receipts: GATES, MELINDA to Marco Rubio for Senate " }
+      ]
+    },
+    {
+      "name": "Hakeem Jeffries",
+      "slug": "hakeem-jeffries",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $28,400 from Melinda French Gates to Jobs, Education, & Families First  Jeff PAC, Jeffries for Congress in 3 cycles (2018–2022).",
+      "start_year": 2018,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00617803&two_year_transaction_period=2022", "title": "FEC receipts: GATES, MELINDA to Jobs, Education, & Families First  Jeff PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00503052&two_year_transaction_period=2022", "title": "FEC receipts: GATES, MELINDA to Jeffries for Congress" }
+      ]
+    },
+    {
+      "name": "John Thune",
+      "slug": "john-thune",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $22,900 from Melinda French Gates to Heartland Values PAC, Friends of John Thune in 3 cycles (2022–2026).",
+      "start_year": 2022,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00409003&two_year_transaction_period=2026", "title": "FEC receipts: GATES, MELINDA to Heartland Values PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00409581&two_year_transaction_period=2026", "title": "FEC receipts: GATES, MELINDA to Friends of John Thune" }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $926,200 from Melinda French Gates to Harris Victory Fund, Harris for President in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: GATES, MELINDA to Harris Victory Fund" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00703975&two_year_transaction_period=2024", "title": "FEC receipts: GATES, MELINDA to Harris for President" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 410450,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&two_year_transaction_period=2026", "title": "FEC itemized receipts: GATES, MELINDA, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Maggie's List",
+            "kind": "pac",
+            "amount_usd": 31000,
+            "fec_usd": 31000,
+            "fec_ids": ["C00469023"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00469023&two_year_transaction_period=2026", "title": "FEC receipts: GATES, MELINDA to Maggie's List, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00409003"],
+            "description": "Per FEC filings: Heartland Values PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00409003&two_year_transaction_period=2026", "title": "FEC receipts: GATES, MELINDA to Heartland Values PAC, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 2286400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&two_year_transaction_period=2024", "title": "FEC itemized receipts: GATES, MELINDA, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 926200,
+            "fec_usd": 926200,
+            "fec_ids": ["C00703975", "C00744946"],
+            "description": "Per FEC filings: Harris Victory Fund $919,600; Harris for President $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: GATES, MELINDA to Harris Victory Fund, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00703975&two_year_transaction_period=2024", "title": "FEC receipts: GATES, MELINDA to Harris for President, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 403000,
+            "fec_usd": 403000,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00010603&two_year_transaction_period=2024", "title": "FEC receipts: GATES, MELINDA to DNC Services Corp / Democratic National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 10000,
+            "fec_usd": 10000,
+            "fec_ids": ["C00409003"],
+            "description": "Per FEC filings: Heartland Values PAC $10,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00409003&two_year_transaction_period=2024", "title": "FEC receipts: GATES, MELINDA to Heartland Values PAC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 694000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&two_year_transaction_period=2022", "title": "FEC itemized receipts: GATES, MELINDA, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 12900,
+            "fec_usd": 12900,
+            "fec_ids": ["C00503052", "C00617803"],
+            "description": "Per FEC filings: Jobs, Education, & Families First  Jeff PAC $10,000; Jeffries for Congress $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00617803&two_year_transaction_period=2022", "title": "FEC receipts: GATES, MELINDA to Jobs, Education, & Families First  Jeff PAC, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00503052&two_year_transaction_period=2022", "title": "FEC receipts: GATES, MELINDA to Jeffries for Congress, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 7900,
+            "fec_usd": 7900,
+            "fec_ids": ["C00409003", "C00409581"],
+            "description": "Per FEC filings: Heartland Values PAC $5,000; Friends of John Thune $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00409003&two_year_transaction_period=2022", "title": "FEC receipts: GATES, MELINDA to Heartland Values PAC, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00409581&two_year_transaction_period=2022", "title": "FEC receipts: GATES, MELINDA to Friends of John Thune, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Nancy Pelosi",
+            "slug": "nancy-pelosi",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 7900,
+            "fec_usd": 7900,
+            "fec_ids": ["C00213512", "C00344234"],
+            "description": "Per FEC filings: PAC to the Future $5,000; Nancy Pelosi for Congress $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00344234&two_year_transaction_period=2022", "title": "FEC receipts: GATES, MELINDA to PAC to the Future, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00213512&two_year_transaction_period=2022", "title": "FEC receipts: GATES, MELINDA to Nancy Pelosi for Congress, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2900,
+            "fec_usd": 2900,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: GATES, MELINDA to Friends of Schumer, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 480300,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&two_year_transaction_period=2020", "title": "FEC itemized receipts: GATES, MELINDA, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 7800,
+            "fec_usd": 7800,
+            "fec_ids": ["C00503052", "C00617803"],
+            "description": "Per FEC filings: Jobs, Education, & Families First - Jeff PAC $5,000; Jeffries for Congress $2,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00617803&two_year_transaction_period=2020", "title": "FEC receipts: GATES, MELINDA to Jobs, Education, & Families First - Jeff PAC, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00503052&two_year_transaction_period=2020", "title": "FEC receipts: GATES, MELINDA to Jeffries for Congress, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00500025"],
+            "description": "Per FEC filings: Reclaim America PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00500025&two_year_transaction_period=2020", "title": "FEC receipts: GATES, MELINDA to Reclaim America PAC, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 155200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&two_year_transaction_period=2018", "title": "FEC itemized receipts: GATES, MELINDA, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 7700,
+            "fec_usd": 7700,
+            "fec_ids": ["C00500025", "C00620518"],
+            "description": "Per FEC filings: Reclaim America PAC $5,000; Marco Rubio for Senate  $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00500025&two_year_transaction_period=2018", "title": "FEC receipts: GATES, MELINDA to Reclaim America PAC, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00620518&two_year_transaction_period=2018", "title": "FEC receipts: GATES, MELINDA to Marco Rubio for Senate , 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 7700,
+            "fec_usd": 7700,
+            "fec_ids": ["C00503052", "C00617803"],
+            "description": "Per FEC filings: Jobs, Education, & Families First - Jeff PAC $5,000; Jeffries for Congress $2,700.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00617803&two_year_transaction_period=2018", "title": "FEC receipts: GATES, MELINDA to Jobs, Education, & Families First - Jeff PAC, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&committee_id=C00503052&two_year_transaction_period=2018", "title": "FEC receipts: GATES, MELINDA to Jeffries for Congress, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 2300,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GATES%2C+MELINDA&two_year_transaction_period=2016", "title": "FEC itemized receipts: GATES, MELINDA, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
+}
