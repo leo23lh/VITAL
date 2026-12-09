@@ -110,6 +110,32 @@
         { "url": "https://www.npr.org/2017/08/21/544953024/julius-krein-i-voted-for-trump-and-i-sorely-regret-it", "title": "NPR: Julius Krein on regretting his Trump vote" },
         { "url": "https://time.com/4906054/julius-krein-donald-trump-vote-regret", "title": "Time: Julius Krein regrets Trump vote" }
       ]
+    },
+    {
+      "name": "Michael Anton",
+      "slug": "michael-anton",
+      "relationship_type": "colleague",
+      "description": "Wrote \"The Flight 93 Election\" as Publius Decius Mus on the Journal of American Greatness, the 2016 pro-Trump blog Krein co-founded, and contributed to the first issue of Krein's American Affairs in 2017.",
+      "start_year": 2016,
+      "end_year": 2017,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/American_Affairs", "title": "Wikipedia: American Affairs" },
+        { "url": "https://thenation.com/?p=245893", "title": "The Nation: Inside the birth of a Trump-inspired intellectual magazine" }
+      ]
+    },
+    {
+      "name": "Gladden Pappin",
+      "slug": "gladden-pappin",
+      "relationship_type": "co-founder",
+      "description": "Journal of American Greatness veteran who helped Krein found American Affairs in 2017 and served on its editorial staff.",
+      "start_year": 2017,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/American_Affairs", "title": "Wikipedia: American Affairs" },
+        { "url": "https://thenation.com/?p=245893", "title": "The Nation: Inside the birth of a Trump-inspired intellectual magazine" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

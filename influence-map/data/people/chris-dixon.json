@@ -78,6 +78,19 @@
         { "url": "https://en.wikipedia.org/wiki/Hunch_(website)", "title": "Wikipedia: Hunch (website)" },
         { "url": "https://techcrunch.com/?p=167079", "title": "TechCrunch: A conversation with Hunch co-founder Caterina Fake" }
       ]
+    },
+    {
+      "name": "Fairshake",
+      "slug": "fairshake",
+      "relationship_type": "ally",
+      "description": "Pro-crypto super PAC; Dixon announced a16z's $25 million gift in May 2024 (funded by Marc Andreessen and Ben Horowitz) and pledged more than $23 million more for the 2026 midterms.",
+      "start_year": 2024,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://fortune.com/crypto/2024/05/30/a16z-chris-dixon-25-million-fairshake-crypto-political-donations-biden-trump/", "title": "Fortune: a16z's Chris Dixon and $25 million to Fairshake" },
+        { "url": "https://www.theblock.co/post/324327/a16z-crypto-pledges-23-million-to-fairshake-pac-for-2026-us-midterm-pro-crypto-candidates", "title": "The Block: a16z crypto pledges $23 million to Fairshake" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
