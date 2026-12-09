@@ -140,6 +140,33 @@
       "sources": [
         { "url": "https://www.nytimes.com/2021/11/26/us/politics/kushner-investment-middle-east.html", "title": "Seeking Backers for New Fund, Jared Kushner Turns to Middle East — The New York Times" }
       ]
+    },
+    {
+      "name": "Masayoshi Son",
+      "slug": "masayoshi-son",
+      "relationship_type": "funded_by",
+      "description": "The Saudi Public Investment Fund under bin Salman committed up to $45 billion to Son's SoftBank Vision Fund.",
+      "start_year": 2016,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://pif.gov.sa/en/news-and-insights/press-releases/2016/softbank-group-corp", "title": "PIF and SoftBank Group — Public Investment Fund" },
+        { "url": "https://www.bloomberg.com/news/articles/2018-10-05/saudi-arabia-doubles-down-on-softbank-bet-with-extra-45-billion", "title": "Saudi Arabia doubles down on SoftBank bet with extra $45 billion — Bloomberg" },
+        { "url": "https://www.scmp.com/tech/venture-capital/article/2167347/saudi-arabia-invests-another-us45-billion-softbanks-masayoshi", "title": "Saudi Arabia invests another $45 billion with SoftBank — SCMP" }
+      ]
+    },
+    {
+      "name": "Tamim bin Hamad Al Thani",
+      "slug": "tamim-bin-hamad",
+      "relationship_type": "enemy",
+      "description": "Saudi Arabia under bin Salman led the 2017–2021 blockade of Tamim's Qatar, ended at the Al-Ula summit.",
+      "start_year": 2017,
+      "end_year": 2021,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.aljazeera.com/news/2021/1/5/saudi-says-full-ties-restored-between-qatar-and-embargo-nations", "title": "Saudi FM: full ties restored between Qatar and blockading nations — Al Jazeera" },
+        { "url": "https://www.chathamhouse.org/2021/01/qatar-crisis-beginning-end", "title": "Qatar crisis: a beginning to the end? — Chatham House" }
+      ]
     }
   ],
   "notes": "Lean left empty on purpose: an autocratic foreign leader whose politics do not map onto the U.S. left–right scale. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

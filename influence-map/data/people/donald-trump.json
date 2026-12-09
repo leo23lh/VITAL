@@ -4099,6 +4099,33 @@
         { "url": "https://forward.com/news/333246/donald-trump-blasts-daily-news-owner-mort-zuckerman-for-inferiority-complex/", "title": "Trump blasts Daily News owner Zuckerman — The Forward" },
         { "url": "https://therealdeal.com/2016/02/12/heres-why-donald-trump-is-furious-at-mort-zuckerman", "title": "Why Trump is furious at Mort Zuckerman — The Real Deal" }
       ]
+    },
+    {
+      "name": "Masayoshi Son",
+      "slug": "masayoshi-son",
+      "relationship_type": "ally",
+      "description": "SoftBank's Masayoshi Son pledged $50 billion of U.S. investment after Trump's 2016 win and $100 billion in December 2024.",
+      "start_year": 2016,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.pbs.org/newshour/politics/trump-to-announce-100b-investment-in-u-s-projects-from-japanese-technology-group-softbank", "title": "Trump to announce $100B investment from SoftBank — PBS NewsHour (AP)" },
+        { "url": "https://www.cbsnews.com/news/trump-says-japanese-softbank-to-invest-100-billion-in-us", "title": "Trump says SoftBank to invest $100 billion in US — CBS News" }
+      ]
+    },
+    {
+      "name": "Charles Koch",
+      "slug": "charles-koch",
+      "relationship_type": "enemy",
+      "description": "Trump called the Koch brothers \"a total joke\" in 2018 after their network refused to back him and attacked his tariffs.",
+      "start_year": 2016,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://time.com/5353740/trump-koch-brothers/", "title": "Trump and the Koch brothers — Time" },
+        { "url": "https://www.npr.org/2018/08/01/634689524/are-the-koch-brothers-newly-woke-or-a-total-joke", "title": "Are the Koch brothers newly woke, or a total joke? — NPR" },
+        { "url": "https://www.bloomberg.com/politics/articles/2018-07-31/trump-calls-kochs-a-total-joke-after-break-with-gop-candidate", "title": "Trump calls Kochs a \"total joke\" — Bloomberg" }
+      ]
     }
   ],
   "source_conflicts": [

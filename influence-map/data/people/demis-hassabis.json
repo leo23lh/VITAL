@@ -61,6 +61,32 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" }
       ]
+    },
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "donor",
+      "description": "Thiel's Founders Fund was DeepMind's first major investor, putting in about $2.3 million in 2010 after Hassabis pitched him on chess.",
+      "start_year": 2010,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.cnbc.com/2020/12/07/deepminds-demis-hassabis-used-chess-to-get-peter-thiels-attention.html", "title": "DeepMind's Demis Hassabis used chess to get Peter Thiel's attention — CNBC" },
+        { "url": "https://en.wikipedia.org/wiki/Google_DeepMind", "title": "Google DeepMind — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "donor",
+      "description": "Musk invested in DeepMind after Hassabis told him AI could threaten even a Mars colony; Musk later co-founded rival OpenAI.",
+      "start_year": 2012,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://ca.news.yahoo.com/elon-musk-invested-deep-mind-031751253.html", "title": "Elon Musk invested in DeepMind after its founder told him AI could destroy human colonies on Mars — Business Insider via Yahoo (NYT)" },
+        { "url": "https://en.wikipedia.org/wiki/Google_DeepMind", "title": "Google DeepMind — Wikipedia" }
+      ]
     }
   ],
   "notes": "Lean left empty on purpose: no U.S. partisan record found as of 2026-12-02. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

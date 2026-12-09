@@ -44,6 +44,45 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Tamim_bin_Hamad_Al_Thani", "title": "Tamim bin Hamad Al Thani — Wikipedia" }
       ]
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "slug": "benjamin-netanyahu",
+      "relationship_type": "enemy",
+      "description": "Tamim condemned Israel's September 2025 strike on Hamas leaders in Doha, ordered by Netanyahu, as a \"reckless criminal act\".",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.aljazeera.com/news/2025/9/9/qatar-condemns-cowardly-israeli-attack-in-doha", "title": "Qatar's emir condemns Israel's \"reckless criminal attack\" in Doha — Al Jazeera" },
+        { "url": "https://www.pbs.org/newshour/world/qatar-denounces-israel-ahead-of-summit-over-israeli-strike-on-doha-targeting-hamas-leaders", "title": "Qatar denounces Israel over strike on Doha — PBS NewsHour (AP)" }
+      ]
+    },
+    {
+      "name": "Mohammed bin Salman",
+      "slug": "mohammed-bin-salman",
+      "relationship_type": "enemy",
+      "description": "Saudi Arabia, the UAE, Bahrain and Egypt blockaded Qatar from 2017 until the January 2021 Al-Ula summit, where Tamim and bin Salman signed the reconciliation.",
+      "start_year": 2017,
+      "end_year": 2021,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.aljazeera.com/news/2021/1/5/saudi-says-full-ties-restored-between-qatar-and-embargo-nations", "title": "Saudi FM: full ties restored between Qatar and blockading nations — Al Jazeera" },
+        { "url": "https://www.chathamhouse.org/2021/01/qatar-crisis-beginning-end", "title": "Qatar crisis: a beginning to the end? — Chatham House" }
+      ]
+    },
+    {
+      "name": "Mohamed bin Zayed",
+      "slug": "mohamed-bin-zayed",
+      "relationship_type": "enemy",
+      "description": "The UAE, led in practice by bin Zayed, joined the 2017–2021 blockade of Qatar and dropped it after the Al-Ula summit.",
+      "start_year": 2017,
+      "end_year": 2021,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.cbsnews.com/amp/news/uae-joins-saudis-in-dropping-qatar-blockade-as-a-persian-gulf-crisis-ends/", "title": "UAE joins Saudis in dropping Qatar blockade — CBS News" },
+        { "url": "https://www.brookings.edu/articles/what-brookings-experts-are-saying-about-the-breakthrough-in-the-gulf-crisis", "title": "Brookings experts on the breakthrough in the Gulf crisis — Brookings" }
+      ]
     }
   ],
   "notes": "Lean left empty on purpose: an autocratic foreign leader whose politics do not map onto the U.S. left–right scale. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

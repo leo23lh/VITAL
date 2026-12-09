@@ -63,6 +63,19 @@
         { "url": "https://www.cnbc.com/id/47387334", "title": "Jim Breyer (via Accel Partners) — CNBC" },
         { "url": "https://money.cnn.com/2012/02/01/technology/facebook_ipo_zuckerberg/", "title": "Zuckerberg's Facebook stake is worth at least $16 billion — CNNMoney" }
       ]
+    },
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "colleague",
+      "description": "Breyer and Thiel both sat on Facebook's board from April 2005; Breyer introduced Zuckerberg to Thiel's fellow investors and left the board in 2013.",
+      "start_year": 2005,
+      "end_year": 2013,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000119312512034517/d287954ds1.htm", "title": "Facebook Form S-1 (2012) — SEC" },
+        { "url": "https://venturebeat.com/business/accels-jim-breyer-to-step-down-from-facebook-board", "title": "Accel's Jim Breyer to step down from Facebook board — VentureBeat" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

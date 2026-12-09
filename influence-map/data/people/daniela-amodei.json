@@ -94,6 +94,32 @@
         { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
         { "url": "https://www.businessinsider.com/anthropic-cofounder-daniela-amodei-trust-safety-generative-artificial-intelligence-2023-4", "title": "How Anthropic cofounder Daniela Amodei plans to turn trust and safety into a feature, not a bug — Business Insider" }
       ]
+    },
+    {
+      "name": "Patrick Collison",
+      "slug": "patrick-collison",
+      "relationship_type": "employer",
+      "description": "Amodei was an early Stripe employee (recruiting, then risk) from 2013 to 2018.",
+      "start_year": 2013,
+      "end_year": 2018,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://stripe.com/us/newsroom/stories/anthropic-interview", "title": "Daniela Amodei of Anthropic — Stripe newsroom" }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "slug": "sam-altman",
+      "relationship_type": "employer",
+      "description": "Amodei worked at Altman's OpenAI from 2018, rising to vice president of safety and policy, then left to co-found rival Anthropic.",
+      "start_year": 2018,
+      "end_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://fortune.com/ranking/most-powerful-women/2024/daniela-amodei", "title": "Daniela Amodei — Fortune Most Powerful Women" }
+      ]
     }
   ],
   "giving": {

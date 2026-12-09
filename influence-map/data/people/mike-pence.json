@@ -145,6 +145,19 @@
         { "url": "https://www.nytimes.com/2017/02/07/us/politics/betsy-devos-education-secretary-confirmed.html", "title": "Betsy DeVos Confirmed as Education Secretary; Pence Breaks Tie — The New York Times" },
         { "url": "https://www.nytimes.com/2017/02/07/us/politics/mike-pence-tie-break-betsy-devos.html", "title": "Mike Pence's Vote on a Cabinet Nominee Would Be Historic — The New York Times" }
       ]
+    },
+    {
+      "name": "Charles Koch",
+      "slug": "charles-koch",
+      "relationship_type": "ally",
+      "description": "Pence has decades-long ties to Koch's network, speaking at its events and meeting Charles Koch in 2017.",
+      "start_year": 1991,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.npr.org/2016/07/15/486253693/despite-ties-to-vp-pick-mike-pence-koch-network-still-refuses-to-support-trump", "title": "Despite ties to VP pick Mike Pence, Koch network still refuses to support Trump — NPR" },
+        { "url": "https://time.com/4962821/mike-pence-koch-brothers/", "title": "Mike Pence and the Koch brothers — Time" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API. December 2026 news check: updated from web searches restricted to established outlets (news pages could not be opened directly).",

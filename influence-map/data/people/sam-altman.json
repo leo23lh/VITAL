@@ -377,6 +377,45 @@
         { "url": "https://en.wikipedia.org/wiki/Vinod_Khosla", "title": "Vinod Khosla — Wikipedia" },
         { "url": "https://fortune.com/2023/12/04/khosla-ventures-openai-sam-altman/", "title": "Vinod Khosla details how much his venture firm had on the line before Sam Altman's reinstatement at OpenAI — Fortune" }
       ]
+    },
+    {
+      "name": "Daniela Amodei",
+      "slug": "daniela-amodei",
+      "relationship_type": "employee",
+      "description": "Daniela Amodei was OpenAI's vice president of safety and policy before leaving to co-found rival Anthropic.",
+      "start_year": 2018,
+      "end_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://fortune.com/ranking/most-powerful-women/2024/daniela-amodei", "title": "Daniela Amodei — Fortune Most Powerful Women" }
+      ]
+    },
+    {
+      "name": "Josh Kushner",
+      "slug": "josh-kushner",
+      "relationship_type": "ally",
+      "description": "Josh Kushner's Thrive Capital is a major OpenAI investor and fought for Altman's return after his November 2023 ouster.",
+      "start_year": 2023,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://fortune.com/2023/12/07/joshua-kushner-thrive-openai-stripe-skims-warby-parker-kkr/", "title": "Joshua Kushner, Thrive and OpenAI — Fortune" },
+        { "url": "https://fortune.com/2024/11/12/joshua-kushner-why-bet-on-open-ai/", "title": "Joshua Kushner on why he bet on OpenAI — Fortune" }
+      ]
+    },
+    {
+      "name": "Alexandr Wang",
+      "slug": "alexandr-wang",
+      "relationship_type": "friend",
+      "description": "Longtime friends; Altman lived with Scale AI founder Alexandr Wang for a period during the pandemic.",
+      "start_year": 2020,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2025-06-16/scale-ai-s-alexandr-wang-brings-meta-his-extensive-competitor-knowledge", "title": "Scale AI's Wang brings to Meta knowledge of what everyone else is doing — Bloomberg" },
+        { "url": "https://www.thestar.com.my/tech/tech-news/2025/06/17/scale-ais-wang-brings-to-meta-knowledge-of-what-everyone-elseis-doing", "title": "Scale AI's Wang brings to Meta knowledge — Bloomberg via The Star" }
+      ]
     }
   ],
   "source_conflicts": [

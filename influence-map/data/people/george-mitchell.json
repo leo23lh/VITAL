@@ -74,6 +74,20 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/George_J._Mitchell", "title": "George J. Mitchell — Wikipedia" }
       ]
+    },
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "employer",
+      "description": "Clinton made Mitchell his special envoy for Northern Ireland; Mitchell chaired the talks that produced the 1998 Good Friday Agreement.",
+      "start_year": 1995,
+      "end_year": 2001,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/George_J._Mitchell", "title": "George J. Mitchell — Wikipedia" },
+        { "url": "https://clintonwhitehouse6.archives.gov/1995/11/1995-11-28-press-briefing-by-sen-mitchell-on-af.html", "title": "Press briefing by Senator Mitchell — Clinton White House archives" },
+        { "url": "https://www.britannica.com/biography/George-Mitchell", "title": "George Mitchell — Britannica" }
+      ]
     }
   ],
   "source_conflicts": [

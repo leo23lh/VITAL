@@ -313,6 +313,19 @@
         { "url": "https://en.wikipedia.org/wiki/Andreessen_Horowitz", "title": "Andreessen Horowitz — Wikipedia" },
         { "url": "https://en.wikipedia.org/wiki/Ben_Horowitz", "title": "Ben Horowitz — Wikipedia" }
       ]
+    },
+    {
+      "name": "Ali Ghodsi",
+      "slug": "ali-ghodsi",
+      "relationship_type": "funded_by",
+      "description": "Horowitz led Databricks' Series A, sits on its board and backed Ali Ghodsi as CEO.",
+      "start_year": 2013,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://fortune.com/2023/03/02/databricks-ben-horowitz-data-cloud-startup/", "title": "Databricks and Ben Horowitz — Fortune" },
+        { "url": "https://a16z.com/podcast/ben-horowitz-and-ali-ghodsi-how-to-run-a-billion-dollar-business/", "title": "Ben Horowitz and Ali Ghodsi: how to run a billion-dollar business — a16z" }
+      ]
     }
   ],
   "source_conflicts": [

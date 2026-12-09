@@ -63,6 +63,33 @@
         { "url": "https://www.opensecrets.org/news/2019/02/dark-money-group-led-by-trump-judicial-adviser-scotus-picks/", "title": "New 'dark money' group led by Trump judicial adviser tied to network promoting his court picks — OpenSecrets" },
         { "url": "https://www.washingtonpost.com/graphics/2019/investigations/leonard-leo-federalists-society-courts/", "title": "A conservative activist's behind-the-scenes campaign to remake the nation's courts — The Washington Post" }
       ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Koch's network refused to back Trump in 2016 and attacked his tariffs; in 2018 Trump called the Kochs \"a total joke\".",
+      "start_year": 2016,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://time.com/5353740/trump-koch-brothers/", "title": "Trump and the Koch brothers — Time" },
+        { "url": "https://www.npr.org/2018/08/01/634689524/are-the-koch-brothers-newly-woke-or-a-total-joke", "title": "Are the Koch brothers newly woke, or a total joke? — NPR" },
+        { "url": "https://www.bloomberg.com/politics/articles/2018-07-31/trump-calls-kochs-a-total-joke-after-break-with-gop-candidate", "title": "Trump calls Kochs a \"total joke\" — Bloomberg" }
+      ]
+    },
+    {
+      "name": "Mike Pence",
+      "slug": "mike-pence",
+      "relationship_type": "ally",
+      "description": "Pence has decades-long ties to the Koch network, speaking at Americans for Prosperity events and meeting Koch in 2017 as vice president.",
+      "start_year": 1991,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.npr.org/2016/07/15/486253693/despite-ties-to-vp-pick-mike-pence-koch-network-still-refuses-to-support-trump", "title": "Despite ties to VP pick Mike Pence, Koch network still refuses to support Trump — NPR" },
+        { "url": "https://time.com/4962821/mike-pence-koch-brothers/", "title": "Mike Pence and the Koch brothers — Time" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

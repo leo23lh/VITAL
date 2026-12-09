@@ -724,6 +724,32 @@
         { "url": "https://techcrunch.com/2012/07/09/sexy-payments-startup-stripe-swipes-20m-from-general-catalyst-sequoia-thiel-and-more", "title": "Stripe raises $20M from General Catalyst, Sequoia, Thiel — TechCrunch" },
         { "url": "https://fortune.com/2013/11/21/the-new-power-player-in-online-payments/", "title": "The new power player in online payments — Fortune" }
       ]
+    },
+    {
+      "name": "Demis Hassabis",
+      "slug": "demis-hassabis",
+      "relationship_type": "funded_by",
+      "description": "Thiel's Founders Fund was the first major investor in Hassabis's DeepMind, putting in about $2.3 million in 2010.",
+      "start_year": 2010,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.cnbc.com/2020/12/07/deepminds-demis-hassabis-used-chess-to-get-peter-thiels-attention.html", "title": "DeepMind's Demis Hassabis used chess to get Peter Thiel's attention — CNBC" },
+        { "url": "https://en.wikipedia.org/wiki/Google_DeepMind", "title": "Google DeepMind — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jim Breyer",
+      "slug": "jim-breyer",
+      "relationship_type": "colleague",
+      "description": "Thiel and Jim Breyer both sat on Facebook's board from April 2005 until Breyer left in 2013.",
+      "start_year": 2005,
+      "end_year": 2013,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000119312512034517/d287954ds1.htm", "title": "Facebook Form S-1 (2012) — SEC" },
+        { "url": "https://venturebeat.com/business/accels-jim-breyer-to-step-down-from-facebook-board", "title": "Accel's Jim Breyer to step down from Facebook board — VentureBeat" }
+      ]
     }
   ],
   "source_conflicts": [
