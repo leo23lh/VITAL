@@ -112,6 +112,32 @@
         { "url": "https://uk.finance.yahoo.com/news/barclays-boss-jes-staley-fined-065251025.html", "title": "Yahoo Finance UK: Barclays boss Jes Staley fined over whistleblowing" },
         { "url": "https://www.bloomberg.com/news/articles/2018-05-11/barclays-ceo-staley-fined-about-870-000-by-british-regulators", "title": "Bloomberg: Barclays CEO fined over whistleblower incident" }
       ]
+    },
+    {
+      "name": "John McFarlane",
+      "slug": "john-mcfarlane",
+      "relationship_type": "employer",
+      "description": "McFarlane was Barclays chairman when the board hired Staley as group CEO in 2015, and stayed until he retired in May 2019.",
+      "start_year": 2015,
+      "end_year": 2019,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.inkl.com/news/john-mcfarlane-barclays-chairman-vows-to-let-new-chief-get-on-with-the-job", "title": "Inkl: Barclays chairman McFarlane vows to let new chief get on with the job" },
+        { "url": "https://www.lse.co.uk/news/BARC/barclays-confirms-appointment-of-new-ceo-jes-staley-kz9wzsh16vgul72.html", "title": "LSE: Barclays confirms appointment of new CEO Jes Staley" }
+      ]
+    },
+    {
+      "name": "Nigel Higgins",
+      "slug": "nigel-higgins",
+      "relationship_type": "employer",
+      "description": "Higgins succeeded McFarlane as Barclays chairman in 2019 and was reported to back Staley; in 2021 the board and Staley agreed he would step down after UK regulators' preliminary findings on his Epstein ties.",
+      "start_year": 2019,
+      "end_year": 2021,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.bloombergquint.com/business/barclays-ceo-may-have-found-backing-in-cerebral-banker-higgins", "title": "Bloomberg: Barclays CEO may have found backing in veteran Rothschild banker" },
+        { "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495421011543/a8709q.htm", "title": "Barclays 6-K: Directorate change (Staley steps down)" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

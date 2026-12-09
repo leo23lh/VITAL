@@ -110,6 +110,32 @@
         { "url": "https://projects.propublica.org/trump-town/staffers/andrew-surabian", "title": "ProPublica Trump Town: Andrew Surabian" },
         { "url": "https://www.axios.com/2017/12/15/bannons-political-adviser-leaving-white-house-to-join-pro-trump-group-1513305315", "title": "Axios: Bannon's political adviser leaving White House" }
       ]
+    },
+    {
+      "name": "James Blair",
+      "slug": "james-blair",
+      "relationship_type": "colleague",
+      "description": "Surabian and Blair together ran American Leadership PAC, a political action committee set up to advance Rep. Jim Banks's policies.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.yahoo.com/news/articles/brilliant-james-james-blair-took-210000960.html", "title": "Yahoo News: \"Brilliant James\": How James Blair took Washington by storm" },
+        { "url": "https://wiki.sizzltek.com/content/wikipedia_en_all_maxi_2025-08/James_Blair_(political_advisor)", "title": "Wikipedia (archived copy): James Blair (political advisor)" }
+      ]
+    },
+    {
+      "name": "Jim Banks",
+      "slug": "jim-banks",
+      "relationship_type": "employer",
+      "description": "Surabian, with James Blair, ran American Leadership PAC to advance Banks's policies, and worked on Banks's PAC.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.yahoo.com/news/articles/brilliant-james-james-blair-took-210000960.html", "title": "Yahoo News: \"Brilliant James\": How James Blair took Washington by storm" },
+        { "url": "https://wiki.sizzltek.com/content/wikipedia_en_all_maxi_2025-08/James_Blair_(political_advisor)", "title": "Wikipedia (archived copy): James Blair (political advisor)" }
+      ]
     }
   ],
   "aliases": [],
