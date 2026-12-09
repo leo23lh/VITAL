@@ -416,6 +416,19 @@
         { "url": "https://www.bloomberg.com/news/articles/2025-06-16/scale-ai-s-alexandr-wang-brings-meta-his-extensive-competitor-knowledge", "title": "Scale AI's Wang brings to Meta knowledge of what everyone else is doing — Bloomberg" },
         { "url": "https://www.thestar.com.my/tech/tech-news/2025/06/17/scale-ais-wang-brings-to-meta-knowledge-of-what-everyone-elseis-doing", "title": "Scale AI's Wang brings to Meta knowledge — Bloomberg via The Star" }
       ]
+    },
+    {
+      "name": "Larry Summers",
+      "slug": "larry-summers",
+      "relationship_type": "colleague",
+      "description": "Joined OpenAI's board in the November 2023 deal that restored Altman as CEO; resigned in November 2025 over his Epstein emails.",
+      "start_year": 2023,
+      "end_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://techcrunch.com/2025/11/19/openai-board-member-larry-summers-steps-down-amid-epstein-file-revelations/", "title": "TechCrunch: OpenAI board member Larry Summers steps down" },
+        { "url": "https://www.cbsnews.com/news/larry-summers-resigns-openai-board-jeffrey-epstein-emails/", "title": "CBS News: Summers resigns from OpenAI board" }
+      ]
     }
   ],
   "source_conflicts": [

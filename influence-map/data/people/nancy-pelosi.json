@@ -423,6 +423,32 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+PATRICK&committee_id=C00344234&two_year_transaction_period=2022", "title": "FEC receipts: COLLISON, PATRICK to PAC to the Future" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+PATRICK&committee_id=C00213512&two_year_transaction_period=2022", "title": "FEC receipts: COLLISON, PATRICK to Nancy Pelosi for Congress" }
       ]
+    },
+    {
+      "name": "Alexander Acosta",
+      "slug": "alex-acosta",
+      "relationship_type": "enemy",
+      "description": "Called for Acosta's resignation in 2019 over the Epstein plea deal.",
+      "start_year": 2019,
+      "end_year": 2019,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.npr.org/2019/07/12/739881163/alexander-acosta-steps-down-as-labor-secretary-amid-epstein-controversy", "title": "NPR: Acosta steps down amid Epstein controversy" },
+        { "url": "https://rollcall.com/2019/07/12/acosta-out-as-labor-secretary-as-epstein-child-sex-scandal-engulfs-white-house/", "title": "Roll Call: Acosta out as labor secretary" }
+      ]
+    },
+    {
+      "name": "Faiz Shakir",
+      "slug": "faiz-shakir",
+      "relationship_type": "employee",
+      "description": "Shakir served as a senior adviser to Pelosi.",
+      "start_year": 2012,
+      "end_year": 2015,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Faiz_Shakir", "title": "Wikipedia: Faiz Shakir" },
+        { "url": "https://ballotpedia.org/Faiz_Shakir", "title": "Ballotpedia: Faiz Shakir" }
+      ]
     }
   ],
   "affiliations": [],

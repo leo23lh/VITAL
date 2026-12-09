@@ -82,6 +82,32 @@
         { "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-pwg-073005", "title": "Atkins statement on the PWG report — SEC" },
         { "url": "https://www.paulhastings.com/thought-leadership/white-house-issues-digital-asset-report-sec-chair-declares-most-crypto-assets-are-not-securities", "title": "White House issues digital asset report — Paul Hastings" }
       ]
+    },
+    {
+      "name": "Elizabeth Warren",
+      "slug": "elizabeth-warren",
+      "relationship_type": "enemy",
+      "description": "Banking Committee ranking member who led Democratic opposition to Atkins's 2025 confirmation as SEC chair.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.axios.com/2025/04/10/paul-atkins-sec-trump-senate-vote", "title": "Axios: Senate votes to appoint Paul Atkins" },
+        { "url": "https://finance.yahoo.com/news/paul-atkins-confirmed-lead-sec-134622843.html", "title": "Paul Atkins confirmed despite Democrats' opposition" }
+      ]
+    },
+    {
+      "name": "Tim Scott",
+      "slug": "tim-scott",
+      "relationship_type": "ally",
+      "description": "Banking Committee chair who moved Atkins's nomination and praised his April 2025 confirmation.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.banking.senate.gov/newsroom/majority/scott-applauds-paul-atkins-confirmation-as-sec-chairman", "title": "Senate Banking: Scott applauds Atkins confirmation" },
+        { "url": "https://www.foxbusiness.com/politics/senate-confirms-trumps-sec-chair-pick-paul-atkins", "title": "Fox Business: Senate confirms Paul Atkins" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

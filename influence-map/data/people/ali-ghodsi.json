@@ -53,6 +53,32 @@
         { "url": "https://fortune.com/2023/03/02/databricks-ben-horowitz-data-cloud-startup/", "title": "Databricks and Ben Horowitz — Fortune" },
         { "url": "https://a16z.com/podcast/ben-horowitz-and-ali-ghodsi-how-to-run-a-billion-dollar-business/", "title": "Ben Horowitz and Ali Ghodsi: how to run a billion-dollar business — a16z" }
       ]
+    },
+    {
+      "name": "Ion Stoica",
+      "slug": "ion-stoica",
+      "relationship_type": "co-founder",
+      "description": "Berkeley professor and fellow Databricks co-founder; first CEO and later executive chairman.",
+      "start_year": 2013,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ali_Ghodsi", "title": "Wikipedia: Ali Ghodsi" },
+        { "url": "https://www.pressreader.com/usa/forbes/20210615/281517934043379", "title": "Forbes: The Accidental Billionaire" }
+      ]
+    },
+    {
+      "name": "Matei Zaharia",
+      "slug": "matei-zaharia",
+      "relationship_type": "co-founder",
+      "description": "Creator of Apache Spark and fellow Databricks co-founder (chief technologist).",
+      "start_year": 2013,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ali_Ghodsi", "title": "Wikipedia: Ali Ghodsi" },
+        { "url": "https://www.pressreader.com/usa/forbes/20210615/281517934043379", "title": "Forbes: The Accidental Billionaire" }
+      ]
     }
   ],
   "lean": [],

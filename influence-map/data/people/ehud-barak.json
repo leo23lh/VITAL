@@ -93,6 +93,19 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/David_Brog", "title": "David Brog — Wikipedia" }
       ]
+    },
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "ally",
+      "description": "Hosted Barak and Arafat at the July 2000 Camp David summit; afterwards Clinton publicly blamed Arafat, not Barak, for its failure.",
+      "start_year": 1999,
+      "end_year": 2001,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/2000_Camp_David_Summit", "title": "Wikipedia: 2000 Camp David Summit" },
+        { "url": "https://www.pbs.org/wgbh/globalconnections/mideast/timeline/text/links/event_154.html", "title": "PBS Global Connections: Camp David 2000" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

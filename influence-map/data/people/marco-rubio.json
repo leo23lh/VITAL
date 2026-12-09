@@ -843,6 +843,19 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STEPHENS%2C+WARREN&committee_id=C00620518&two_year_transaction_period=2022", "title": "FEC receipts: STEPHENS, WARREN to Marco Rubio for Senate" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STEPHENS%2C+WARREN&committee_id=C00458844&two_year_transaction_period=2022", "title": "FEC receipts: STEPHENS, WARREN to Marco Rubio for President" }
       ]
+    },
+    {
+      "name": "Xi Jinping",
+      "slug": "xi-jinping",
+      "relationship_type": "enemy",
+      "description": "Sanctioned by Xi's government in 2020 over Xinjiang and Hong Kong; still a leading China hawk as Secretary of State.",
+      "start_year": 2020,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.aljazeera.com/news/2020/8/10/hong-kong-china-imposes-tit-for-tat-sanctions-on-us-legislators", "title": "Al Jazeera: China imposes tit-for-tat sanctions on US legislators" },
+        { "url": "https://fortune.com/2020/07/13/china-sanctions-ted-cruz-marco-rubio/", "title": "Fortune: China sanctions Ted Cruz and Marco Rubio" }
+      ]
     }
   ],
   "source_conflicts": [],

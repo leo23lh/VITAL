@@ -79,6 +79,32 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Richard_Grenell", "title": "Richard Grenell — Wikipedia" }
       ]
+    },
+    {
+      "name": "Kash Patel",
+      "slug": "kash-patel",
+      "relationship_type": "ally",
+      "description": "Ratcliffe sent a criminal referral on John Brennan to FBI Director Patel in 2025 after his review of the 2017 Russia assessment; the FBI then opened an investigation.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.foxnews.com/politics/john-brennan-james-comey-under-criminal-investigation-doj-sources", "title": "Fox News: Brennan, Comey under criminal investigation" },
+        { "url": "https://www.yahoo.com/news/years-later-key-figures-russia-211102506.html", "title": "AP via Yahoo: Key figures in Russia investigation face new scrutiny" }
+      ]
+    },
+    {
+      "name": "Tulsi Gabbard",
+      "slug": "tulsi-gabbard",
+      "relationship_type": "colleague",
+      "description": "Director of national intelligence while Ratcliffe runs the CIA; both briefed Congress and spoke publicly on the 2025 Iran strikes.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/cia-irans-nuclear-program-severely-damaged-trump-iran-strikes-fbi-probes-leak/", "title": "CBS News: CIA says Iran's nuclear program severely damaged" },
+        { "url": "https://www.aol.com/news/us-intelligence-chief-says-irans-221824515.html", "title": "BBC via AOL: Intelligence chief says Iran's regime intact but degraded" }
+      ]
     }
   ],
   "office": {

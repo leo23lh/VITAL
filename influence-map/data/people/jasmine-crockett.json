@@ -105,6 +105,19 @@
       "sources": [
         { "url": "https://www.nytimes.com/2026/02/04/us/politics/john-cornyn-ken-paxton-texas-senate-race.html", "title": "Republicans Make a Costly Push to Try to Save Cornyn in Texas — The New York Times" }
       ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Trump has repeatedly attacked Crockett as \"very low IQ\" and challenged her to an intelligence test; she has hit back publicly.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.foxnews.com/media/president-trump-hits-back-jasmine-crockett-calls-her-a-very-low-iq-person", "title": "Fox News: Trump calls Crockett \"a very low IQ person\"" },
+        { "url": "https://www.foxnews.com/politics/trump-challenges-aoc-jasmine-crockett-intelligence-test-after-calling-them-very-low-iq", "title": "Fox News: Trump challenges AOC and Crockett to intelligence test" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

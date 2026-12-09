@@ -48,6 +48,32 @@
         { "url": "https://www.britannica.com/biography/Kamala-Harris", "title": "Britannica: Kamala Harris" },
         { "url": "https://www.npr.org/sections/live-updates-2020-election-results/2020/11/08/932821182/meet-doug-emhoff-americas-first-second-gentleman", "title": "Who Is Kamala Harris' Husband? Meet Doug Emhoff — NPR" }
       ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Removed Emhoff and other Biden appointees from the U.S. Holocaust Memorial Council in April 2025; Emhoff said Holocaust remembrance \"should never be politicized.\"",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nbcnews.com/politics/trump-administration/trump-doug-emhoff-holocaust-museum-rcna203607", "title": "NBC News: Trump fires Doug Emhoff from Holocaust museum board" },
+        { "url": "https://www.foxnews.com/politics/doug-emhoff-lashes-out-after-trump-removes-him-from-holocaust-memorial-council", "title": "Fox News: Emhoff lashes out after removal" }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "ally",
+      "description": "Appointed Emhoff to the U.S. Holocaust Memorial Council in January 2025.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/trump-fires-biden-appointed-holocaust-museum-board-members/", "title": "CBS News: Trump ousts Biden-appointed Holocaust Museum board members" },
+        { "url": "https://www.jta.org/2025/04/29/politics/trump-fires-doug-emhoff-from-holocaust-memorial-council", "title": "JTA: Trump fires Doug Emhoff from Holocaust Memorial Council" }
+      ]
     }
   ],
   "affiliations": [],

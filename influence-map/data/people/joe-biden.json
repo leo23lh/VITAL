@@ -519,6 +519,32 @@
         { "url": "https://www.cnbc.com/2020/11/01/joe-biden-turned-to-over-30-executives-with-ties-to-wall-street-for-he.html", "title": "Joe Biden's fundraiser list includes more than 30 executives with Wall Street ties — CNBC" },
         { "url": "https://time.com/5841292/biden-campaign-wall-street-fundraiser/", "title": "Biden Campaign Limits Press Access During Wall Street Fundraiser — Time" }
       ]
+    },
+    {
+      "name": "Xi Jinping",
+      "slug": "xi-jinping",
+      "relationship_type": "rival",
+      "description": "Met Xi as president, including the November 2023 Woodside summit on fentanyl, Taiwan and military communications.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/11/15/readout-of-president-joe-bidens-meeting-with-president-xi-jinping-of-the-peoples-republic-of-china/", "title": "White House: Readout of Biden–Xi meeting" },
+        { "url": "https://abc7.com/biden-and-xi-talk-fentanyl-taiwan-military-communication-and-more/14066630/", "title": "ABC7: Biden and Xi talk in 4-hour meeting" }
+      ]
+    },
+    {
+      "name": "Doug Emhoff",
+      "slug": "doug-emhoff",
+      "relationship_type": "ally",
+      "description": "Appointed Emhoff to the Holocaust Memorial Council in January 2025.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/trump-fires-biden-appointed-holocaust-museum-board-members/", "title": "CBS News: Trump ousts Biden-appointed Holocaust Museum board members" },
+        { "url": "https://www.jta.org/2025/04/29/politics/trump-fires-doug-emhoff-from-holocaust-memorial-council", "title": "JTA: Trump fires Doug Emhoff from Holocaust Memorial Council" }
+      ]
     }
   ],
   "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. Health matters are left out under the research rules. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

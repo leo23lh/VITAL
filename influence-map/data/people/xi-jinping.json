@@ -75,6 +75,32 @@
         { "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman", "title": "Mohammed bin Salman — Wikipedia" },
         { "url": "https://www.bloomberg.com/news/articles/2022-12-06/xi-s-riyadh-trip-showcases-deeper-china-mideast-ties-and-signals-shift", "title": "Saudis roll out red carpet for Xi Jinping as Gulf looks past US — Bloomberg" }
       ]
+    },
+    {
+      "name": "Marco Rubio",
+      "slug": "marco-rubio",
+      "relationship_type": "enemy",
+      "description": "Xi's government banned and then sanctioned Senator Rubio in 2020 in retaliation for U.S. measures over Xinjiang and Hong Kong; as Secretary of State Rubio has imposed new sanctions on Chinese officials.",
+      "start_year": 2020,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.aljazeera.com/news/2020/8/10/hong-kong-china-imposes-tit-for-tat-sanctions-on-us-legislators", "title": "Al Jazeera: China imposes tit-for-tat sanctions on US legislators" },
+        { "url": "https://fortune.com/2020/07/13/china-sanctions-ted-cruz-marco-rubio/", "title": "Fortune: China sanctions Ted Cruz and Marco Rubio" }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "rival",
+      "description": "Biden's chief geopolitical rival; they met for four hours at Woodside, California, in November 2023 and agreed to restore military communications.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/11/15/readout-of-president-joe-bidens-meeting-with-president-xi-jinping-of-the-peoples-republic-of-china/", "title": "White House: Readout of Biden–Xi meeting" },
+        { "url": "https://abc7.com/biden-and-xi-talk-fentanyl-taiwan-military-communication-and-more/14066630/", "title": "ABC7: Biden and Xi talk in 4-hour meeting" }
+      ]
     }
   ],
   "notes": "Lean left empty on purpose: an autocratic foreign leader whose politics do not map onto the U.S. left–right scale. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: updated from web searches restricted to established outlets (news pages could not be opened directly).",

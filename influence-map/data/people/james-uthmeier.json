@@ -92,6 +92,32 @@
         { "url": "https://www.cbsnews.com/miami/news/trump-endorses-uthmeier-for-florida-attorney-general-signals-strong-support-for-2026-election", "title": "Trump endorses Uthmeier for Florida attorney general — CBS Miami" },
         { "url": "https://www.fox13news.com/news/trump-calls-uthmeier-american-frist-warrior-he-throws-support-behind-floridas-attorney-general", "title": "Trump calls Uthmeier an 'America First Warrior' — FOX 13" }
       ]
+    },
+    {
+      "name": "Casey DeSantis",
+      "slug": "casey-desantis",
+      "relationship_type": "ally",
+      "description": "A leaked 2026 grand jury report found that $10 million from a Medicaid settlement went to the Hope Florida Foundation, Casey DeSantis's initiative, and then mostly to a committee Uthmeier chaired. It brought no charges, and an appeals court later expunged it; Uthmeier and the DeSantises call it a hoax.",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/grand-jury-report-hope-florida/", "title": "CBS News: Grand jury report on Hope Florida" },
+        { "url": "https://wusf.org/politics-issues/2026-10-08/appeals-court-expunges-hope-florida-grand-jury-report", "title": "WUSF: Appeals court expunges Hope Florida grand jury report" }
+      ]
+    },
+    {
+      "name": "Kristi Noem",
+      "slug": "kristi-noem",
+      "relationship_type": "ally",
+      "description": "Uthmeier came up with the \"Alligator Alcatraz\" Everglades detention site; Noem's DHS backed it and joined the July 2025 tour and roundtable with Trump and DeSantis.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.npr.org/2025/07/01/nx-s1-5453078/trump-alligator-alcatraz-visit-migrant-detention-center", "title": "NPR: Trump tours Alligator Alcatraz" },
+        { "url": "https://www.nbcnews.com/politics/donald-trump/alligator-alcatraz-set-open-trump-desantis-rcna215943", "title": "NBC News: Alligator Alcatraz set to open" }
+      ]
     }
   ],
   "aliases": [],

@@ -63,6 +63,33 @@
         { "url": "https://en.wikipedia.org/wiki/Steve_Wynn", "title": "Steve Wynn — Wikipedia" },
         { "url": "https://www.chicagotribune.com/news/ct-xpm-1993-07-25-9307250077-story.html", "title": "Circus With An Attitude — Chicago Tribune" }
       ]
+    },
+    {
+      "name": "Rudy Giuliani",
+      "slug": "rudy-giuliani",
+      "relationship_type": "enemy",
+      "description": "As U.S. attorney in Manhattan, Giuliani indicted Milken on racketeering and securities fraud charges in 1989; Milken pleaded guilty in 1990. Giuliani later supported his 2020 pardon.",
+      "start_year": 1989,
+      "end_year": 1990,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Wikipedia: Michael Milken" },
+        { "url": "https://www.ebsco.com/research-starters/law/financier-michael-milken-indicted-racketeering-and-fraud", "title": "EBSCO: Milken indicted for racketeering and fraud" }
+      ]
+    },
+    {
+      "name": "Lowell Milken",
+      "slug": "lowell-milken",
+      "relationship_type": "family",
+      "description": "Brother; indicted alongside Michael in 1989 (charges dropped in Michael's plea deal) and co-founder with him of Knowledge Universe.",
+      "start_year": 1946,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Wikipedia: Michael Milken" },
+        { "url": "https://csmonitor.com/1989/0410/amilk.html", "title": "Christian Science Monitor: Milken brothers plead innocent" }
+      ],
+      "public_figure_confirmed": true
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

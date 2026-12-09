@@ -82,6 +82,45 @@
       "sources": [
         { "url": "https://www.theguardian.com/us-news/2025/oct/17/alexander-acosta-epstein-trial", "title": "Epstein trial would have been ‘crapshoot’, plea-deal prosecutor tells Congress — The Guardian" }
       ]
+    },
+    {
+      "name": "George W. Bush",
+      "slug": "george-w-bush",
+      "relationship_type": "employer",
+      "description": "Appointed Acosta to the NLRB and then as U.S. attorney for the Southern District of Florida, where he struck the 2008 Epstein plea deal.",
+      "start_year": 2002,
+      "end_year": 2009,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Alexander_Acosta", "title": "Wikipedia: Alexander Acosta" },
+        { "url": "https://www.npr.org/2019/07/12/739881163/alexander-acosta-steps-down-as-labor-secretary-amid-epstein-controversy", "title": "NPR: Acosta steps down amid Epstein controversy" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "enemy",
+      "description": "Called for Acosta's resignation as labor secretary in July 2019 over the Epstein plea deal.",
+      "start_year": 2019,
+      "end_year": 2019,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.npr.org/2019/07/12/739881163/alexander-acosta-steps-down-as-labor-secretary-amid-epstein-controversy", "title": "NPR: Acosta steps down amid Epstein controversy" },
+        { "url": "https://fortune.com/2019/07/12/labor-secretary-alex-acosta-resigns/", "title": "Fortune: Labor Secretary Alex Acosta resigns" }
+      ]
+    },
+    {
+      "name": "Nancy Pelosi",
+      "slug": "nancy-pelosi",
+      "relationship_type": "enemy",
+      "description": "Called the Epstein deal \"unconscionable\" and said Acosta \"must step down\" in July 2019.",
+      "start_year": 2019,
+      "end_year": 2019,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.npr.org/2019/07/12/739881163/alexander-acosta-steps-down-as-labor-secretary-amid-epstein-controversy", "title": "NPR: Acosta steps down amid Epstein controversy" },
+        { "url": "https://rollcall.com/2019/07/12/acosta-out-as-labor-secretary-as-epstein-child-sex-scandal-engulfs-white-house/", "title": "Roll Call: Acosta out as labor secretary" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
