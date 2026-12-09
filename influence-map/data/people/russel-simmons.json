@@ -79,6 +79,32 @@
         { "url": "https://en.wikipedia.org/wiki/Russel_Simmons", "title": "Russel Simmons — Wikipedia" },
         { "url": "https://en.wikipedia.org/wiki/PayPal_Mafia", "title": "PayPal Mafia — Wikipedia" }
       ]
+    },
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "employer",
+      "description": "Worked at PayPal, co-founded and run by Thiel, as an early engineer before co-founding Yelp; counted among the \"PayPal Mafia\".",
+      "start_year": 1999,
+      "end_year": 2003,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/PayPal_Mafia", "title": "Wikipedia: PayPal Mafia" },
+        { "url": "https://www.businessinsider.in/slideshows/miscellaneous/the-paypal-mafia-formed-in-the-early-2000s-and-includes-everyone-from-elon-musk-to-the-yelp-founders-heres-where-the-original-members-have-ended-up-/andrew-mccormack-joined-paypal-in-2001-/slideshow/72210921.cms", "title": "Business Insider: the PayPal Mafia — where they ended up" }
+      ]
+    },
+    {
+      "name": "Jawed Karim",
+      "slug": "jawed-karim",
+      "relationship_type": "colleague",
+      "description": "Fellow University of Illinois alumnus and early PayPal engineer; both are counted among the \"PayPal Mafia\".",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://ece.illinois.edu/news/2453", "title": "Illinois ECE: Like YouTube, PayPal, Yelp has Illinois root" },
+        { "url": "https://en.wikipedia.org/wiki/PayPal_Mafia", "title": "Wikipedia: PayPal Mafia" }
+      ]
     }
   ],
   "source_conflicts": [
