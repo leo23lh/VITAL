@@ -97,6 +97,19 @@
         { "url": "https://www.axios.com/bannons-political-adviser-leaving-white-house-to-join-pro-trump-group-1513305315-dab5eb87-701b-4f01-a34a-4f93ad4d5dbe.html", "title": "Axios" },
         { "url": "https://projects.propublica.org/trump-town/staffers/andrew-surabian", "title": "Andrew Surabian — ProPublica Trump Town" }
       ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Surabian worked on Trump's 2016 campaign and then served as a special assistant to the president and Steve Bannon's political adviser in the White House (January–September 2017), before joining the pro-Trump Great America Alliance.",
+      "start_year": 2016,
+      "end_year": 2017,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://projects.propublica.org/trump-town/staffers/andrew-surabian", "title": "ProPublica Trump Town: Andrew Surabian" },
+        { "url": "https://www.axios.com/2017/12/15/bannons-political-adviser-leaving-white-house-to-join-pro-trump-group-1513305315", "title": "Axios: Bannon's political adviser leaving White House" }
+      ]
     }
   ],
   "aliases": [],

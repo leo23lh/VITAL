@@ -75,6 +75,43 @@
       "sources": [
         { "url": "https://capitolweekly.net/capitol-weeklys-top-100-bearstar-strategies/", "title": "Capitol Weekly's Top 100: Bearstar Strategies" }
       ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "employer",
+      "description": "Smith was California state director of Clinton's 2008 presidential primary campaign, which won the state by about nine points; she also named him North Carolina state director.",
+      "start_year": 2008,
+      "end_year": 2008,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.presidency.ucsb.edu/documents/hillary-clinton-campaign-press-release-clinton-announces-california-senior-staff", "title": "American Presidency Project: Clinton announces California senior staff" },
+        { "url": "https://www.presidency.ucsb.edu/documents/hillary-clinton-campaign-press-release-clinton-campaign-names-ace-smith-north-carolina", "title": "American Presidency Project: Clinton names Ace Smith North Carolina state director" }
+      ]
+    },
+    {
+      "name": "Jerry Brown",
+      "slug": "jerry-brown",
+      "relationship_type": "employer",
+      "description": "Smith directed Brown's winning 2006 campaign for California attorney general.",
+      "start_year": 2006,
+      "end_year": 2006,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Averell_Smith", "title": "Wikipedia: Averell \"Ace\" Smith" }
+      ]
+    },
+    {
+      "name": "Antonio Villaraigosa",
+      "slug": "antonio-villaraigosa",
+      "relationship_type": "employer",
+      "description": "Smith directed Villaraigosa's winning underdog 2005 campaign for mayor of Los Angeles.",
+      "start_year": 2005,
+      "end_year": 2005,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Averell_Smith", "title": "Wikipedia: Averell \"Ace\" Smith" }
+      ]
     }
   ],
   "affiliations": [],
