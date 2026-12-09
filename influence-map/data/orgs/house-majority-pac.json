@@ -225,6 +225,19 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HORING%2C+JEFF&committee_id=C00495028&two_year_transaction_period=2018", "title": "FEC receipts: HORING, JEFF to House Majority PAC" }
       ]
+    },
+    {
+      "name": "Donald Sussman",
+      "slug": "donald-sussman",
+      "relationship_type": "donor",
+      "description": "Hedge-fund founder (Paloma Partners) and top Democratic megadonor who gave the PAC $2.15 million, per Roll Call.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://rollcall.com/tag/donald-sussman/", "title": "Roll Call: Donald Sussman" },
+        { "url": "https://www.institutionalinvestor.com/article/2bswhbctl1x8kxep7n474/premium/palomas-sussman-tops-2020-election-hedge-fund-donor-list", "title": "Institutional Investor: Paloma's Sussman tops 2020 hedge-fund donor list" }
+      ]
     }
   ],
   "notes": "Built from sources already cited in the people files plus campaign-finance reporting (Public Citizen, Issue One, FEC-based news coverage). Most news pages could not be opened in the research sandbox, so figures were confirmed with web searches tied to each cited URL.",

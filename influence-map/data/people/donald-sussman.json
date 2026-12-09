@@ -86,6 +86,31 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SUSSMAN%2C+DONALD&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: SUSSMAN, DONALD to FF PAC" }
       ]
+    },
+    {
+      "name": "House Majority PAC",
+      "slug": "house-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "Democratic House super PAC to which Sussman gave $2.15 million, per Roll Call's reporting on his giving.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://rollcall.com/tag/donald-sussman/", "title": "Roll Call: Donald Sussman" },
+        { "url": "https://www.institutionalinvestor.com/article/2bswhbctl1x8kxep7n474/premium/palomas-sussman-tops-2020-election-hedge-fund-donor-list", "title": "Institutional Investor: Paloma's Sussman tops 2020 hedge-fund donor list" }
+      ]
+    },
+    {
+      "name": "Donna Edwards",
+      "slug": "donna-edwards",
+      "relationship_type": "funded_by",
+      "description": "Former Maryland congresswoman whose 2016 Senate bid Sussman backed; Roll Call reported he came forward as the \"mystery donor\" behind that support and explained why.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.rollcall.com/2016/04/22/major-mystery-donor-reveals-why-he-backed-donna-edwards/", "title": "Roll Call: Major mystery donor reveals why he backed Donna Edwards" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
