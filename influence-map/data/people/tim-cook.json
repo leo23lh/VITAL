@@ -104,6 +104,19 @@
       "sources": [
         { "url": "https://www.nytimes.com/interactive/2025/01/20/us/politics/trump-inauguration-attendees.html", "title": "A Closer Look At Who Attended Trump's Second Inauguration — The New York Times" }
       ]
+    },
+    {
+      "name": "Steve Jobs",
+      "slug": "steve-jobs",
+      "relationship_type": "mentor",
+      "description": "Recruited Cook from Compaq in 1998, made him COO and interim CEO during his medical leaves, and named him successor in August 2011, weeks before he died.",
+      "start_year": 1998,
+      "end_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Cook", "title": "Wikipedia: Tim Cook" },
+        { "url": "https://appleinsider.com/articles/20/08/24/tim-cook-took-charge-of-apple-on-this-day-in-2011", "title": "AppleInsider: Tim Cook took charge of Apple in 2011" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

@@ -76,6 +76,19 @@
       "sources": [
         { "url": "https://www.businessinsider.com/elon-musk-twitter-deal-binance-ceo-investment-business-plan-crypto-2022-5", "title": "Crypto CEO says Elon Musk has no plan for Twitter, and reveals why he wrote him a $500 million 'blank check' — Business Insider" }
       ]
+    },
+    {
+      "name": "Gary Gensler",
+      "slug": "gary-gensler",
+      "relationship_type": "enemy",
+      "description": "Gensler's SEC sued Binance and Zhao in June 2023 for evading securities laws; the SEC dropped the case with prejudice in May 2025.",
+      "start_year": 2023,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26316", "title": "SEC: Litigation release on Binance and Changpeng Zhao" },
+        { "url": "https://decrypt.co/322848/sec-agrees-drop-lawsuit-binance-cz", "title": "Decrypt: SEC agrees to drop lawsuit against Binance and CZ" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

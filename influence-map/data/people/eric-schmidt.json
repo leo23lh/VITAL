@@ -175,6 +175,32 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00617803&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to Jobs, Education, & Families First  Jeff PAC" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SCHMIDT%2C+ERIC&committee_id=C00503052&two_year_transaction_period=2024", "title": "FEC receipts: SCHMIDT, ERIC to Jeffries for Congress" }
       ]
+    },
+    {
+      "name": "Chad Hurley",
+      "slug": "chad-hurley",
+      "relationship_type": "employee",
+      "description": "Kept Hurley as YouTube CEO after Google bought it in 2006.",
+      "start_year": 2006,
+      "end_year": 2010,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/google-snaps-up-youtube/", "title": "CBS News: Google snaps up YouTube" },
+        { "url": "https://www.nbcnews.com/news/amp/wbna15196982", "title": "NBC News: Google buys YouTube for $1.65 billion" }
+      ]
+    },
+    {
+      "name": "Steve Chen",
+      "slug": "steve-chen",
+      "relationship_type": "employee",
+      "description": "Kept Chen at YouTube and Google after the 2006 acquisition.",
+      "start_year": 2006,
+      "end_year": 2011,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/google-snaps-up-youtube/", "title": "CBS News: Google snaps up YouTube" },
+        { "url": "https://venturebeat.com/business/google-acquired-youtube-10-years-ago", "title": "VentureBeat: Google acquired YouTube 10 years ago" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

@@ -82,6 +82,19 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Bill_Gates", "title": "Bill Gates — Wikipedia" }
       ]
+    },
+    {
+      "name": "Sam Altman",
+      "slug": "sam-altman",
+      "relationship_type": "ally",
+      "description": "Microsoft is OpenAI's largest investor; when OpenAI's board ousted Altman in November 2023, Nadella offered to hire him to lead a new Microsoft AI team and backed his return.",
+      "start_year": 2019,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.npr.org/2023/11/20/1214110423/openai-sam-altman-joins-microsoft", "title": "NPR: Sam Altman joins Microsoft" },
+        { "url": "https://fortune.com/2023/11/20/microsoft-hires-sam-altman-openai-ceo-satya-nadella/", "title": "Fortune: Microsoft hires Sam Altman" }
+      ]
     }
   ],
   "notes": "Lean left empty on purpose: no partisan record found as of 2026-12-02. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

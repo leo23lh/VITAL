@@ -96,6 +96,19 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROSS%2C+STEPHEN&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: ROSS, STEPHEN to HMP" }
       ]
+    },
+    {
+      "name": "Brian Flores",
+      "slug": "brian-flores",
+      "relationship_type": "enemy",
+      "description": "Former Dolphins head coach whose 2022 lawsuit says Ross offered him $100,000 per loss in 2019; Ross calls it \"false, malicious and defamatory.\" The NFL did not substantiate the offer but fined and suspended Ross for tampering.",
+      "start_year": 2022,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.cbsnews.com/miami/news/false-malicious-and-defamatory-dolphins-owner-stephen-ross-on-allegations-made-in-brian-flores-lawsuit/", "title": "CBS Miami: Ross calls Flores allegations false and defamatory" },
+        { "url": "https://www.pbs.org/newshour/nation/nfl-suspends-miami-dolphins-owner-for-unprecedented-tampering-with-tom-brady-sean-payton", "title": "AP via PBS: NFL suspends Dolphins owner" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

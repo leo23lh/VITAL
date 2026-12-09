@@ -148,6 +148,19 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00569921&two_year_transaction_period=2018", "title": "FEC receipts: ROWAN, MARC to Peach PAC" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=ROWAN%2C+MARC&committee_id=C00502039&two_year_transaction_period=2018", "title": "FEC receipts: ROWAN, MARC to Collins for Congress" }
       ]
+    },
+    {
+      "name": "Raphael Warnock",
+      "slug": "raphael-warnock",
+      "relationship_type": "rival",
+      "description": null,
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://ballotpedia.org/United_States_Senate_special_election_in_Georgia,_2020", "title": "Ballotpedia: Georgia Senate special election, 2020" },
+        { "url": "https://www.pbs.org/newshour/politics/republican-kelly-loeffler-democrat-raphael-warnock-advance-to-runoff-election-for-georgia-senate-seat", "title": "PBS: Loeffler and Warnock advance to runoff" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

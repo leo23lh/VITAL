@@ -94,6 +94,19 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Candace_Owens", "title": "Candace Owens — Wikipedia" }
       ]
+    },
+    {
+      "name": "Emmanuel Macron",
+      "slug": "emmanuel-macron",
+      "relationship_type": "enemy",
+      "description": "Macron and his wife Brigitte sued Owens for defamation in July 2025 over her claim that Brigitte Macron was born male; the case was refiled in Tennessee in 2026. Owens calls it a PR stunt and stands by her claims.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.axios.com/2025/07/23/macrons-candace-owens-defamation-lawsuit", "title": "Axios: Macrons sue Candace Owens for defamation" },
+        { "url": "https://www.nbcnews.com/world/europe/france-president-macron-sues-candace-owens-first-lady-male-rcna220550", "title": "NBC News: Macron sues Candace Owens" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

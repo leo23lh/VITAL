@@ -116,6 +116,19 @@
       "sources": [
         { "url": "https://fortune.com/article/paypal-mafia/", "title": "The PayPal Mafia — Fortune" }
       ]
+    },
+    {
+      "name": "Eric Schmidt",
+      "slug": "eric-schmidt",
+      "relationship_type": "employer",
+      "description": "As Google CEO, Schmidt bought YouTube for $1.65 billion in 2006 and kept Hurley on as YouTube CEO until 2010.",
+      "start_year": 2006,
+      "end_year": 2010,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/google-snaps-up-youtube/", "title": "CBS News: Google snaps up YouTube" },
+        { "url": "https://www.nbcnews.com/news/amp/wbna15196982", "title": "NBC News: Google buys YouTube for $1.65 billion" }
+      ]
     }
   ],
   "source_conflicts": [],

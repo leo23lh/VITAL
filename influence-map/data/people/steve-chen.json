@@ -117,6 +117,19 @@
       "sources": [
         { "url": "https://fortune.com/article/paypal-mafia/", "title": "The PayPal Mafia — Fortune" }
       ]
+    },
+    {
+      "name": "Eric Schmidt",
+      "slug": "eric-schmidt",
+      "relationship_type": "employer",
+      "description": "As Google CEO, Schmidt bought YouTube in 2006; Chen stayed as YouTube CTO until 2008 and remained at Google afterward.",
+      "start_year": 2006,
+      "end_year": 2011,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/google-snaps-up-youtube/", "title": "CBS News: Google snaps up YouTube" },
+        { "url": "https://venturebeat.com/business/google-acquired-youtube-10-years-ago", "title": "VentureBeat: Google acquired YouTube 10 years ago" }
+      ]
     }
   ],
   "source_conflicts": [],

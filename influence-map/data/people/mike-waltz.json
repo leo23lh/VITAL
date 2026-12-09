@@ -186,6 +186,19 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STEPHENS%2C+WARREN&committee_id=C00666396&two_year_transaction_period=2024", "title": "FEC receipts: STEPHENS, WARREN to Michael Waltz for Congress" }
       ]
+    },
+    {
+      "name": "Laura Loomer",
+      "slug": "laura-loomer",
+      "relationship_type": "enemy",
+      "description": "Loomer lobbied Trump to purge Waltz's NSC staff in 2025 and celebrated his removal.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.axios.com/2025/04/03/trump-laura-loomer-fire-national-security-council", "title": "Axios: NSC firings after Loomer visit" },
+        { "url": "https://thedailybeast.com/laura-loomer-takes-victory-lap-after-waltzs-ouster-and-calls-for-more-blood", "title": "Daily Beast: Loomer takes victory lap after Waltz's ouster" }
+      ]
     }
   ],
   "office": {
