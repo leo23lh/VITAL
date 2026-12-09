@@ -96,6 +96,32 @@
         { "url": "https://ballotpedia.org/North_Carolina's_13th_Congressional_District_election,_2022", "title": "Ballotpedia: NC-13 election, 2022" },
         { "url": "https://www.axios.com/2022/11/09/nickel-hines-north-carolina-election-results", "title": "Axios: Nickel beats Hines" }
       ]
+    },
+    {
+      "name": "Roy Cooper",
+      "slug": "roy-cooper",
+      "relationship_type": "ally",
+      "description": "Nickel ended his 2026 U.S. Senate bid on July 29, 2025, the day after Cooper entered the race, and endorsed him.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://abc11.com/post/former-congressman-wiley-nickel-drops-2026-senate-race-endorses-north-carolina-governor-roy-cooper/17348739/", "title": "ABC11: Nickel drops out of 2026 Senate race, endorses Roy Cooper" },
+        { "url": "https://rollcall.com/2025/07/29/north-carolina-senate-election-wiley-nickel-2/", "title": "Roll Call: Nickel ends Senate bid after Cooper's entry" }
+      ]
+    },
+    {
+      "name": "Thom Tillis",
+      "slug": "thom-tillis",
+      "relationship_type": "enemy",
+      "description": "Nickel launched his 2026 Senate bid to unseat Tillis; when Tillis announced he would not seek re-election, Nickel called it \"mission accomplished\" and left the race.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.wunc.org/politics/2025-07-29/wiley-nickel-exits-north-carolina-senate-race-day-after-roy-cooper-announces-candidacy", "title": "WUNC: Nickel exits Senate race" },
+        { "url": "https://abc11.com/post/former-congressman-wiley-nickel-drops-2026-senate-race-endorses-north-carolina-governor-roy-cooper/17348739/", "title": "ABC11: Nickel drops out of 2026 Senate race" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
