@@ -331,6 +331,19 @@
         { "url": "https://www.axios.com/local/columbus/2026/02/18/les-wexner-jeffrey-epstein-ties-testimony", "title": "Axios Columbus: Les Wexner’s ties to Jeffrey Epstein, explained" }
       ],
       "replace": true
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Wexner, long a Republican megadonor in Ohio, quit the Republican Party in 2018, saying he was embarrassed by its direction under Trump.",
+      "start_year": 2018,
+      "end_year": null,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.fortune.com/2018/09/16/les-wexner-l-brands-quits-republican-party", "title": "L Brands' Les Wexner quits Republican Party — Fortune" },
+        { "url": "https://en.wikipedia.org/wiki/Les_Wexner", "title": "Les Wexner — Wikipedia" }
+      ]
     }
   ],
   "source_conflicts": [
