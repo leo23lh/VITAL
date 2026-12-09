@@ -101,6 +101,19 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STOPPELMAN%2C+JEREMY&committee_id=C00571919&two_year_transaction_period=2024", "title": "FEC receipts: STOPPELMAN, JEREMY to Kamala Harris for Senate" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STOPPELMAN%2C+JEREMY&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: STOPPELMAN, JEREMY to Harris Victory Fund" }
       ]
+    },
+    {
+      "name": "Eric Schmidt",
+      "slug": "eric-schmidt",
+      "relationship_type": "enemy",
+      "description": "Google chairman who testified at the same September 2011 Senate antitrust hearing at which Stoppelman accused Google of using Yelp's content without permission and threatening to drop Yelp from search if it objected; Schmidt dismissed rivals' complaints.",
+      "start_year": 2011,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.judiciary.senate.gov/meetings/the-power-of-google-serving-consumers-or-threatening-competition", "title": "Senate Judiciary: The Power of Google hearing" },
+        { "url": "https://fortune.com/2011/09/22/google-gave-the-ultimatum-only-a-monopolist-can-give/", "title": "Fortune: Google gave the ultimatum only a monopolist can give" }
+      ]
     }
   ],
   "source_conflicts": [],

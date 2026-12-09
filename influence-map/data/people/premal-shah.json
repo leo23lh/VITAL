@@ -72,6 +72,32 @@
         { "url": "https://carnegie.org/great-immigrants/premal-shah/", "title": "Premal Shah — Carnegie Corporation Great Immigrants" },
         { "url": "https://fortune.com/article/paypal-mafia/", "title": "The PayPal Mafia — Fortune" }
       ]
+    },
+    {
+      "name": "Matt Flannery",
+      "slug": "matt-flannery",
+      "relationship_type": "co-founder",
+      "description": "Kiva co-founder and longtime CEO; Shah joined him and Jessica Jackley in launching Kiva and served as its president until 2019. Sources disagree on whether Shah joined in 2005 or 2006.",
+      "start_year": 2005,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kiva_(organization)", "title": "Wikipedia: Kiva (organization)" },
+        { "url": "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/kiva-improving-peoples-lives-one-small-loan-at-a-time/", "title": "Knowledge at Wharton: Kiva" }
+      ]
+    },
+    {
+      "name": "Jessica Jackley",
+      "slug": "jessica-jackley",
+      "relationship_type": "co-founder",
+      "description": "Kiva co-founder; Kiva lists Shah, Jackley and Matt Flannery as founders of the microlending nonprofit launched in October 2005.",
+      "start_year": 2005,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kiva_(organization)", "title": "Wikipedia: Kiva (organization)" },
+        { "url": "https://skoll.org/?p=145840", "title": "Skoll Foundation: Premal Shah" }
+      ]
     }
   ],
   "source_conflicts": [
