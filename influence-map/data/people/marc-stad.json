@@ -61,6 +61,32 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=STAD%2C+MARC&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: STAD, MARC to FF PAC" }
       ]
+    },
+    {
+      "name": "Brian Chesky",
+      "slug": "brian-chesky",
+      "relationship_type": "funded_by",
+      "description": "Investment: Stad's Dragoneer Investment Group lists Airbnb, co-founded and run by Chesky, among its notable investments.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dragoneer_Investment_Group", "title": "Wikipedia: Dragoneer Investment Group" },
+        { "url": "https://fortune.com/40-under-40/2018/marc-stad/", "title": "Fortune 40 Under 40: Marc Stad" }
+      ]
+    },
+    {
+      "name": "Daniel Ek",
+      "slug": "daniel-ek",
+      "relationship_type": "funded_by",
+      "description": "Investment: Stad's Dragoneer provided pre-IPO debt funding to Spotify, co-founded and run by Ek, one of the firm's biggest wins.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://fortune.com/40-under-40/2018/marc-stad/", "title": "Fortune 40 Under 40: Marc Stad" },
+        { "url": "https://en.wikipedia.org/wiki/Dragoneer_Investment_Group", "title": "Wikipedia: Dragoneer Investment Group" }
+      ]
     }
   ],
   "giving": {

@@ -97,6 +97,19 @@
         { "url": "https://www.buzzsprout.com/1080440/episodes/17751286-an-american-sovereign-wealth-fund-with-julius-krein", "title": "An American Sovereign Wealth Fund with Julius Krein — The American Compass Podcast" },
         { "url": "https://www.rebuilding.tech/pdf/The-Techno-Industrial-Policy-Playbook-2025.pdf", "title": "The Techno-Industrial Policy Playbook 2025" }
       ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Krein ran the pro-Trump Journal of American Greatness in 2016, then wrote in an August 2017 New York Times op-ed, \"I Voted for Trump. And I Sorely Regret It,\" urging others to stop defending him.",
+      "start_year": 2017,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.npr.org/2017/08/21/544953024/julius-krein-i-voted-for-trump-and-i-sorely-regret-it", "title": "NPR: Julius Krein on regretting his Trump vote" },
+        { "url": "https://time.com/4906054/julius-krein-donald-trump-vote-regret", "title": "Time: Julius Krein regrets Trump vote" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

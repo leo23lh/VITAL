@@ -96,6 +96,44 @@
         { "url": "https://www.cbsnews.com/news/kathryn-ruemmler-resigning-from-goldman-sachs-epstein-files/", "title": "CBS News: Ruemmler resigning from Goldman Sachs" },
         { "url": "https://www.npr.org/2026/02/13/nx-s1-5713309/goldman-sachs-epstein-ties-resignation", "title": "NPR: Goldman lawyer resigns over Epstein ties" }
       ]
+    },
+    {
+      "name": "Jeffrey Skilling",
+      "slug": "jeffrey-skilling",
+      "relationship_type": "enemy",
+      "description": "Former Enron CEO whom Ruemmler, as deputy director of the Enron Task Force, prosecuted with Ken Lay; she gave the government's 2006 closing argument, and both were convicted.",
+      "start_year": 2003,
+      "end_year": 2006,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.justice.gov/archive/opa/pr/2005/July/05_crm_379.htm", "title": "DOJ: Enron Task Force leadership (2005)" },
+        { "url": "https://www.justice.gov/archive/enron/pdf/layskillingverdictstatementvydagmcnulty.pdf", "title": "DOJ: Statement on Lay and Skilling verdict" }
+      ]
+    },
+    {
+      "name": "Kenneth Lay",
+      "slug": "kenneth-lay",
+      "relationship_type": "enemy",
+      "description": "Enron founder and chairman whom Ruemmler co-prosecuted with Jeffrey Skilling in 2006; convicted, he died before sentencing.",
+      "start_year": 2003,
+      "end_year": 2006,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.justice.gov/archive/opa/pr/2005/July/05_crm_379.htm", "title": "DOJ: Enron Task Force leadership (2005)" },
+        { "url": "https://www.wusf.org/2006-05-16/prosecution-lambastes-enron-defendants-in-closing-arguments", "title": "NPR via WUSF: Prosecution lambastes Enron defendants" }
+      ]
+    },
+    {
+      "name": "Andrew Weissmann",
+      "slug": "andrew-weissmann",
+      "relationship_type": "colleague",
+      "description": "Directed the Enron Task Force until 2005, when Sean Berkowitz succeeded him and Ruemmler became deputy director.",
+      "start_year": 2003,
+      "end_year": 2005,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.justice.gov/archive/opa/pr/2005/July/05_crm_379.htm", "title": "DOJ: Enron Task Force leadership (2005)" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

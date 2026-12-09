@@ -67,6 +67,32 @@
         { "url": "https://en.wikipedia.org/wiki/SFA_Fund", "title": "SFA Fund — Wikipedia" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=TEPPER%2C+DAVID&committee_id=C00828061&two_year_transaction_period=2024", "title": "FEC receipts: TEPPER, DAVID to Sfa Fund, Inc, 2024 cycle" }
       ]
+    },
+    {
+      "name": "Chris Christie",
+      "slug": "chris-christie",
+      "relationship_type": "funded_by",
+      "description": "Tepper gave to Tell It Like It Is PAC, the super PAC backing Christie's 2024 presidential bid. Sources disagree on the amount: Bloomberg reported $250,000 in the second half of 2023; an FEC-based tally lists $500,000 for the cycle.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.bnnbloomberg.ca/steve-schwarzman-among-wall-street-donors-to-christie-s-failed-white-house-bid-1.2029056", "title": "Bloomberg via BNN: Wall Street donors to Christie's bid" },
+        { "url": "https://powerbase.info/index.php/David_Tepper", "title": "Powerbase: David Tepper (FEC Schedule A summary)" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "ally",
+      "description": "Tepper said on CNBC in 2016 that he was voting for Clinton, after earlier giving to PACs backing Republicans in that cycle.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.businessinsider.in/hedge-fund-manager-david-tepper-comes-out-in-support-of-hillary-clinton/articleshow/55294894.cms", "title": "Business Insider: Tepper comes out in support of Hillary Clinton" },
+        { "url": "https://www.foxbusiness.com/media/most-influential-names-wall-street-stand-2024-presidential-election", "title": "Fox Business: Wall Street names and the 2024 race" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
