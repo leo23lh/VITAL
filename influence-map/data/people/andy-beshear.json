@@ -116,6 +116,45 @@
         { "url": "https://abcnews.go.com/Politics/wireStory/soda-pop-wars-kentucky-gov-andy-beshear-apologizes-112302155", "title": "Kentucky Gov. Andy Beshear and Vance — AP via ABC News" },
         { "url": "https://news.yahoo.com/news/phony-fake-beshear-doubles-down-091309823.html", "title": "\"Phony, fake\": Beshear doubles down on Vance — Yahoo News" }
       ]
+    },
+    {
+      "name": "Matt Bevin",
+      "slug": "matt-bevin",
+      "relationship_type": "rival",
+      "description": "Beshear, then attorney general, unseated Republican Governor Matt Bevin in 2019.",
+      "start_year": 2019,
+      "end_year": 2019,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/2019_Kentucky_gubernatorial_election", "title": "2019 Kentucky gubernatorial election — Wikipedia" },
+        { "url": "https://ballotpedia.org/Andy_Beshear", "title": "Andy Beshear — Ballotpedia" }
+      ]
+    },
+    {
+      "name": "Daniel Cameron",
+      "slug": "daniel-cameron",
+      "relationship_type": "rival",
+      "description": "Beshear won re-election in 2023 over Republican Attorney General Daniel Cameron.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/2023_Kentucky_gubernatorial_election", "title": "2023 Kentucky gubernatorial election — Wikipedia" },
+        { "url": "https://ballotpedia.org/Andy_Beshear", "title": "Andy Beshear — Ballotpedia" }
+      ]
+    },
+    {
+      "name": "Tim Walz",
+      "slug": "tim-walz",
+      "relationship_type": "rival",
+      "description": "Both were among the six finalists Harris interviewed for running mate in 2024; she chose Walz.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.nbcnews.com/politics/2024-election/harris-campaign-met-6-potential-vp-picks-selection-process-nears-end-rcna164706", "title": "Harris campaign met 6 potential VP picks — NBC News" },
+        { "url": "https://www.stripes.com/theaters/us/2024-08-02/harris-narrows-vp-search-to-six-finalists,-plans-to-interview-them-this-weekend-14709978.html", "title": "Harris narrows VP search to six finalists — AP via Stars and Stripes" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL. December 2026 2028-race update: news pages could not be opened from the research sandbox, so facts were confirmed with web searches restricted to each source's own domain.",

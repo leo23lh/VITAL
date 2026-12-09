@@ -76,6 +76,19 @@
       "sources": [
         { "url": "https://www.nbcnews.com/politics/2028-election/maryland-governor-wes-moore-ruling-out-presidential-run-redistricting-rcna229615", "title": "Maryland Gov. Wes Moore rules out presidential run — NBC News" }
       ]
+    },
+    {
+      "name": "Dan Cox",
+      "slug": "dan-cox",
+      "relationship_type": "rival",
+      "description": "Moore defeated Trump-backed Republican Dan Cox for Maryland governor in 2022.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/2022_Maryland_gubernatorial_election", "title": "2022 Maryland gubernatorial election — Wikipedia" },
+        { "url": "https://ballotpedia.org/Wes_Moore", "title": "Wes Moore — Ballotpedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL. December 2026 news check: updated from web searches restricted to established outlets (news pages could not be opened directly).",

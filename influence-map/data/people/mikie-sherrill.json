@@ -82,6 +82,33 @@
       "sources": [
         { "url": "https://www.rollcall.com/news/politics/15-democrats-didnt-vote-pelosi-speaker", "title": "Here are the 15 Democrats who didn't vote for Pelosi as speaker — Roll Call" }
       ]
+    },
+    {
+      "name": "Jack Ciattarelli",
+      "slug": "jack-ciattarelli",
+      "relationship_type": "rival",
+      "description": "Sherrill defeated Republican Jack Ciattarelli for New Jersey governor in November 2025.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/2025_New_Jersey_gubernatorial_election", "title": "2025 New Jersey gubernatorial election — Wikipedia" },
+        { "url": "https://ballotpedia.org/Mikie_Sherrill", "title": "Mikie Sherrill — Ballotpedia" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "ally",
+      "description": "Obama rallied for Sherrill in Newark on November 1, 2025, days before she won the governorship.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://virginiamercury.com/2025/11/01/she-will-do-the-right-thing-obama-boosts-spanberger-at-norfolk-rally/", "title": "'She will do the right thing': Obama boosts Spanberger at Norfolk rally — Virginia Mercury" },
+        { "url": "https://www.washingtontimes.com/news/2025/nov/2/barack-obama-rallies-democrats-virginia-new-jersey-ahead/", "title": "Barack Obama rallies Democrats in Virginia, New Jersey — Washington Times" },
+        { "url": "https://www.pbs.org/newshour/politics/watch-live-obama-rallies-with-democratic-candidates-in-virginia-and-new-jersey", "title": "Obama rallies with Democratic candidates in Virginia and New Jersey — PBS NewsHour" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
