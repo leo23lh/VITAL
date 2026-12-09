@@ -358,6 +358,32 @@
         { "url": "https://www.kipp.org/board-of-director/abigail-s-wexner/", "title": "KIPP: Abigail S. Wexner" }
       ],
       "public_figure_confirmed": true
+    },
+    {
+      "name": "John Kasich",
+      "slug": "john-kasich",
+      "relationship_type": "funded_by",
+      "description": "The Wexners gave over $2 million to super PACs backing Republicans including Kasich's 2016 presidential run, before Wexner left the GOP in 2018.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.fortune.com/2018/09/16/les-wexner-l-brands-quits-republican-party", "title": "Fortune: Les Wexner quits the Republican Party" },
+        { "url": "https://www.jta.org/2018/09/16/politics/jewish-billionaires-seth-klarman-leslie-wexner-withdraw-support-gop-candidates", "title": "JTA: Klarman, Wexner withdraw support from GOP candidates" }
+      ]
+    },
+    {
+      "name": "Jeb Bush",
+      "slug": "jeb-bush",
+      "relationship_type": "funded_by",
+      "description": "The Wexners gave over $2 million to super PACs backing Republicans including Jeb Bush's 2016 presidential run.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.fortune.com/2018/09/16/les-wexner-l-brands-quits-republican-party", "title": "Fortune: Les Wexner quits the Republican Party" },
+        { "url": "https://www.jta.org/2018/09/16/politics/jewish-billionaires-seth-klarman-leslie-wexner-withdraw-support-gop-candidates", "title": "JTA: Klarman, Wexner withdraw support from GOP candidates" }
+      ]
     }
   ],
   "source_conflicts": [

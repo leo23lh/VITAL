@@ -84,6 +84,32 @@
         { "url": "https://www.americanbanker.com/news/jpmorgan-co-coo-bisignano-departs-to-run-first-data", "title": "JPMorgan co-COO Bisignano departs to run First Data — American Banker" },
         { "url": "https://www.jpmorganchase.com/ir/news/2013/id-759916", "title": "JPMorgan Chase press release on Bisignano departure — JPMorgan Chase" }
       ]
+    },
+    {
+      "name": "Elizabeth Warren",
+      "slug": "elizabeth-warren",
+      "relationship_type": "enemy",
+      "description": "Warren opposed his nomination as Social Security commissioner and later, with other Senate Democrats, accused him of lying about his contacts with DOGE staff.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.warren.senate.gov/?p=31960", "title": "Sen. Warren: statement on Bisignano and DOGE" },
+        { "url": "https://fortune.com/2025/03/26/trump-ssa-nominee-doge-senate-hearing-democrat-dismantle-social-security", "title": "Fortune: Trump SSA nominee at Senate hearing" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "ally",
+      "description": "At his March 2025 confirmation hearing Bisignano called himself \"a DOGE person\" while denying a role in DOGE's Social Security actions; he later kept former DOGE staff in permanent SSA roles.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://fortune.com/2025/03/26/trump-ssa-nominee-doge-senate-hearing-democrat-dismantle-social-security", "title": "Fortune: Trump SSA nominee at Senate hearing" },
+        { "url": "https://propublica.org/article/inside-doge-social-security-takeover-leland-dudek", "title": "ProPublica: Inside DOGE's Social Security takeover" }
+      ]
     }
   ],
   "office": {

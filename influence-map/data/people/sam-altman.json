@@ -442,6 +442,19 @@
         { "url": "https://www.npr.org/2023/11/20/1214110423/openai-sam-altman-joins-microsoft", "title": "NPR: Sam Altman joins Microsoft" },
         { "url": "https://fortune.com/2023/11/20/microsoft-hires-sam-altman-openai-ceo-satya-nadella/", "title": "Fortune: Microsoft hires Sam Altman" }
       ]
+    },
+    {
+      "name": "Pat Grady",
+      "slug": "pat-grady",
+      "relationship_type": "donor",
+      "description": "Investment: Grady is one of the Sequoia partners on its 2021 investment in OpenAI.",
+      "start_year": 2021,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://sequoiacap.com/companies/openai", "title": "Sequoia: OpenAI" },
+        { "url": "https://www.bloomberg.com/news/articles/2024-09-11/sequoia-sees-bigger-money-in-ai-linked-software-than-models", "title": "Bloomberg: Sequoia sees bigger money in AI-linked software" }
+      ]
     }
   ],
   "source_conflicts": [

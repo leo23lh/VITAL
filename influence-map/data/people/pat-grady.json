@@ -74,6 +74,45 @@
         { "url": "https://fortune.com/2025/11/04/roelof-botha-steps-aside-as-sequoias-steward-passing-the-role-to-alfred-lin-and-pat-grady/", "title": "Roelof Botha steps aside as Sequoia's steward — Fortune" },
         { "url": "https://techcrunch.com/2025/11/04/sequoia-names-alfred-lin-and-pat-grady-as-new-co-stewards-as-roelof-botha-steps-down", "title": "Sequoia names Alfred Lin and Pat Grady as new co-stewards — TechCrunch" }
       ]
+    },
+    {
+      "name": "Sam Altman",
+      "slug": "sam-altman",
+      "relationship_type": "funded_by",
+      "description": "Investment: Sequoia invested in Altman's OpenAI in 2021; Sequoia lists Grady among its partners on the company, and Grady has described the firm's foundation-model bets including OpenAI.",
+      "start_year": 2021,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://sequoiacap.com/companies/openai", "title": "Sequoia: OpenAI" },
+        { "url": "https://www.bloomberg.com/news/articles/2024-09-11/sequoia-sees-bigger-money-in-ai-linked-software-than-models", "title": "Bloomberg: Sequoia sees bigger money in AI-linked software" }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "relationship_type": "funded_by",
+      "description": "Investment: Sequoia invested in OpenAI in 2021, with Grady listed among the partners on the company; Bloomberg names him and Alfred Lin as key investors behind the bet.",
+      "start_year": 2021,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://sequoiacap.com/companies/openai", "title": "Sequoia: OpenAI" },
+        { "url": "https://www.bloomberg.com/news/articles/2025-11-06/sequoia-plans-for-more-ai-less-partisanship-under-grady-and-lin", "title": "Bloomberg: Sequoia plans for more AI under Grady and Lin" }
+      ]
+    },
+    {
+      "name": "Frank Slootman",
+      "slug": "frank-slootman",
+      "relationship_type": "colleague",
+      "description": "Grady and Sequoia's Carl Eschenbach wrote that working with Slootman on the boards of ServiceNow and Medallia gave them confidence to back him as Snowflake CEO.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://medium.com/sequoia-capital/snowflake-ipo-the-team-that-dreams-big-85f6b8eb475b", "title": "Sequoia: Snowflake IPO, the team that dreams big" },
+        { "url": "https://sequoiacap.com/article/frank-slootman-spotlight", "title": "Sequoia: Frank Slootman spotlight" }
+      ]
     }
   ],
   "giving": {
