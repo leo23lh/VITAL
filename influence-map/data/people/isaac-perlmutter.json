@@ -96,6 +96,19 @@
         { "url": "https://fortune.com/2024/05/30/disney-bob-iger-nelson-peltz-activist-investor-trian-partners-proxy-battle-ike-perlmutter/", "title": "Fortune: Peltz sells Disney stake after proxy battle" },
         { "url": "https://ca.news.yahoo.com/disney-proxy-fight-heats-nelson-175829972.html", "title": "Disney says Perlmutter has personal agenda against Iger" }
       ]
+    },
+    {
+      "name": "Carl Icahn",
+      "slug": "carl-icahn",
+      "relationship_type": "enemy",
+      "description": "Icahn fought Perlmutter's Toy Biz for control of bankrupt Marvel in 1997; Perlmutter and Avi Arad won and merged Toy Biz with Marvel in 1998.",
+      "start_year": 1997,
+      "end_year": 1998,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Isaac_Perlmutter", "title": "Wikipedia: Isaac Perlmutter" },
+        { "url": "https://money.cnn.com/1997/04/29/companies/marvel/", "title": "CNN Money: Icahn counters Marvel bid" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

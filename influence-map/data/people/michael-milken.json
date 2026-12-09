@@ -90,6 +90,19 @@
         { "url": "https://csmonitor.com/1989/0410/amilk.html", "title": "Christian Science Monitor: Milken brothers plead innocent" }
       ],
       "public_figure_confirmed": true
+    },
+    {
+      "name": "Ivan Boesky",
+      "slug": "ivan-boesky",
+      "relationship_type": "enemy",
+      "description": "Arbitrageur whose 1986 plea deal and cooperation with prosecutors led to Milken's indictment.",
+      "start_year": 1986,
+      "end_year": 1990,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Wikipedia: Michael Milken" },
+        { "url": "https://en.wikipedia.org/wiki/Ivan_Boesky", "title": "Wikipedia: Ivan Boesky" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

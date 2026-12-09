@@ -110,6 +110,19 @@
         { "url": "https://foxnews.com/politics/trump-names-stephen-miller-dan-scavino-senior-white-house-staff", "title": "Fox News: Trump names Miller, Scavino to senior White House staff" },
         { "url": "https://www.bloomberg.com/news/articles/2025-08-26/trump-to-name-loyalist-scavino-as-white-house-personnel-chief", "title": "Bloomberg: Scavino to be White House personnel chief" }
       ]
+    },
+    {
+      "name": "Bennie Thompson",
+      "slug": "bennie-thompson",
+      "relationship_type": "enemy",
+      "description": "As January 6 committee chair, Thompson led the 2022 House vote holding Scavino in contempt for defying a subpoena.",
+      "start_year": 2021,
+      "end_year": 2022,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.npr.org/2022/04/06/1091241404/house-criminal-contempt-referrals-trump-aides-navarro-scavino", "title": "NPR: House votes criminal contempt referrals for Navarro and Scavino" },
+        { "url": "https://www.pbs.org/newshour/politics/house-votes-to-hold-scavino-and-navarro-in-contempt-of-congress-in-jan-6-probe", "title": "PBS: House votes to hold Scavino and Navarro in contempt" }
+      ]
     }
   ],
   "office": {

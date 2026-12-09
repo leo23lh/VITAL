@@ -257,6 +257,19 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PAULSON%2C+JOHN&committee_id=C00826362&two_year_transaction_period=2026", "title": "FEC receipts: PAULSON, JOHN to Winning for America PAC" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=PAULSON%2C+JOHN&committee_id=C00775015&two_year_transaction_period=2026", "title": "FEC receipts: PAULSON, JOHN to Schmitt for Senate" }
       ]
+    },
+    {
+      "name": "D. John Sauer",
+      "slug": "john-sauer",
+      "relationship_type": "employee",
+      "description": "Sauer served as Schmitt's solicitor general while Schmitt was Missouri attorney general.",
+      "start_year": 2019,
+      "end_year": 2023,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/D._John_Sauer", "title": "Wikipedia: D. John Sauer" },
+        { "url": "https://www.judiciary.senate.gov/download/sauer-letter-of-support_-missouri-ag-office-former-personnel-and-lawyers?download=1", "title": "Senate Judiciary: Letter of support from Missouri AG office alumni" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

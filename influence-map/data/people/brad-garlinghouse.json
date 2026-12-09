@@ -76,6 +76,19 @@
         { "url": "https://www.sec.gov/news/press-release/2020-338", "title": "SEC: SEC charges Ripple and two executives" },
         { "url": "https://fortune.com/2020/12/21/ripple-to-be-sued-by-sec-cryptocurrency-xrp/", "title": "Fortune: Ripple to be sued by SEC" }
       ]
+    },
+    {
+      "name": "Gary Gensler",
+      "slug": "gary-gensler",
+      "relationship_type": "enemy",
+      "description": "Kept the SEC's XRP case against Ripple and Garlinghouse going as chair from 2021; Garlinghouse was one of his sharpest crypto critics. The case ended in 2025.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ripple_Labs", "title": "Wikipedia: Ripple Labs" },
+        { "url": "https://www.goodwinlaw.com/publications/2020/12/sec-sues-ripple-and-executives-in-connection-with", "title": "Goodwin: SEC sues Ripple and executives" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
