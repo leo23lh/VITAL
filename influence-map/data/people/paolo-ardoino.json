@@ -56,6 +56,33 @@
           "title": "Trump signs landmark crypto bill into law — POLITICO"
         }
       ]
+    },
+    {
+      "name": "Howard Lutnick",
+      "slug": "howard-lutnick",
+      "relationship_type": "ally",
+      "description": "Lutnick's Cantor Fitzgerald has held Tether's reserves since late 2021 and took about a 5% stake in 2024; in 2026 Tether lent to a Lutnick family trust.",
+      "start_year": 2021,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.theblock.co/news/markets/2024-01-16-cantor-fitzgerald-ceo-tether-reserves-272893", "title": "Cantor Fitzgerald CEO on Tether reserves — The Block" },
+        { "url": "https://www.theblock.co/post/327961/lutnick-cantor-fitzgerald-negotiated-a-5-ownership-stake-in-tether-wsj", "title": "Cantor negotiated a 5% stake in Tether — The Block (WSJ)" },
+        { "url": "https://www.bloomberg.com/news/articles/2024-01-16/tether-s-custodian-says-the-crypto-giant-has-the-money-it-claims", "title": "Tether's custodian says it has the money it claims — Bloomberg" },
+        { "url": "https://fortune.com/2026/11/16/cantor-converge-crypto-tether-ambitions-cyberattacks/", "title": "Cantor, Tether and crypto ambitions — Fortune" }
+      ]
+    },
+    {
+      "name": "Elizabeth Warren",
+      "slug": "elizabeth-warren",
+      "relationship_type": "enemy",
+      "description": "Warren and Wyden wrote to Tether in April 2026 demanding answers about its loan tied to Cantor Fitzgerald and the Lutnick family.",
+      "start_year": 2026,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.banking.senate.gov/download/20260429-warren-wyden-letter-to-tether-re-cantor-fitzgerald-loan&download=1", "title": "Warren-Wyden letter to Tether re Cantor Fitzgerald loan — Senate Banking Committee" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

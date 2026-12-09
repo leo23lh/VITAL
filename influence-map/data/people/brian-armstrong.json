@@ -69,6 +69,32 @@
         { "url": "https://en.wikipedia.org/wiki/Coinbase", "title": "Coinbase — Wikipedia" },
         { "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)", "title": "Brian Armstrong (businessman) — Wikipedia" }
       ]
+    },
+    {
+      "name": "Elizabeth Warren",
+      "slug": "elizabeth-warren",
+      "relationship_type": "enemy",
+      "description": "Armstrong and Coinbase's Stand With Crypto fought Warren's push for tighter crypto rules and backed her 2024 challenger John Deaton.",
+      "start_year": 2023,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.theblock.co/post/268728/crypto-heavyweights-slam-sen-elizabeth-warrens-crusade-for-more-oversight-of-sector", "title": "Crypto heavyweights slam Warren's crusade — The Block" },
+        { "url": "https://fortune.com/crypto/2024/02/28/coinbase-stand-with-crypto-elizabeth-warren-massachusetts-john-deaton-election", "title": "Coinbase, Stand With Crypto and Warren — Fortune" }
+      ]
+    },
+    {
+      "name": "Chris Dixon",
+      "slug": "chris-dixon",
+      "relationship_type": "colleague",
+      "description": "Chris Dixon, an early Coinbase investor through Andreessen Horowitz, was a Coinbase board observer for seven years until 2020.",
+      "start_year": 2013,
+      "end_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://medium.com/@coinbaseblog/2caf390ab3bc", "title": "Welcoming Marc Andreessen and Gokul Rajaram to the Coinbase boardroom — Coinbase" },
+        { "url": "https://www.theblock.co/news/markets/2020-08-31-andreessen-coinbase-board-observer-76446", "title": "Marc Andreessen added as observer to Coinbase's board — The Block" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

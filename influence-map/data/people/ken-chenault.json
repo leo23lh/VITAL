@@ -71,6 +71,32 @@
         { "url": "https://chicago.suntimes.com/2024-democratic-national-convention/2024/08/20/dnc-2024-tuesday-second-day-full-speaker-list", "title": "Here's who's scheduled to speak at the DNC on Tuesday — Chicago Sun-Times" },
         { "url": "https://www.semafor.com/article/10/01/2024/ex-amex-ceo-ken-chenault-is-a-top-candidate-for-jobs-in-a-harris-administration", "title": "Ex-Amex CEO Ken Chenault is a top candidate for jobs in a Harris administration — Semafor" }
       ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "colleague",
+      "description": "Chenault sat on Facebook's board under Zuckerberg from 2018 to 2020.",
+      "start_year": 2018,
+      "end_year": 2020,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://fortune.com/2018/01/26/kenneth-chenault-named-to-airbnb-all-male-board/", "title": "Kenneth Chenault named to Airbnb board — Fortune" },
+        { "url": "https://en.wikipedia.org/wiki/Ken_Chenault", "title": "Ken Chenault — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Joe Gebbia",
+      "slug": "joe-gebbia",
+      "relationship_type": "colleague",
+      "description": "Chenault joined Airbnb's board in 2018, Gebbia's company, and became its lead independent director.",
+      "start_year": 2018,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://techcrunch.com/2018/01/25/airbnb-american-express-ceo-to-board-of-directors/", "title": "Airbnb adds former American Express CEO to board — TechCrunch" },
+        { "url": "https://fortune.com/2018/01/26/kenneth-chenault-named-to-airbnb-all-male-board/", "title": "Kenneth Chenault named to Airbnb board — Fortune" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",

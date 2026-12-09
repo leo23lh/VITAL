@@ -51,6 +51,33 @@
       "sources": [
         { "url": "https://thedonorclass.substack.com/p/exclusive-the-team-kamala-harris", "title": "The Donor Class: The team Kamala Harris is building" }
       ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "employer",
+      "description": "Fallon was Schumer's chief spokesman before moving to the Justice Department.",
+      "start_year": null,
+      "end_year": 2013,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brian_Fallon_(press_secretary)", "title": "Brian Fallon — Wikipedia" },
+        { "url": "https://rollcall.com/2015/03/17/former-schumer-aide-expected-to-join-clinton-camp/", "title": "Former Schumer aide expected to join Clinton camp — Roll Call" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "employer",
+      "description": "Fallon was lead press secretary for Clinton's 2016 presidential campaign.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://talkingpointsmemo.com/livewire/hillary-clinton-brian-fallon-press-secretary", "title": "Clinton taps Brian Fallon as press secretary — Talking Points Memo" },
+        { "url": "https://en.wikipedia.org/wiki/Brian_Fallon_(press_secretary)", "title": "Brian Fallon — Wikipedia" },
+        { "url": "https://m.washingtontimes.com/news/2016/jul/25/clinton-spokesman-i-dont-think-there-will-be-proof/", "title": "Clinton spokesman Brian Fallon — Washington Times" }
+      ]
     }
   ],
   "aliases": [],

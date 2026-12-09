@@ -306,6 +306,31 @@
       "sources": [
         { "url": "https://www.reuters.com/legal/government/justin-sun-settles-sec-fraud-case-10-million-2026-03-05/", "title": "Crypto entrepreneur Justin Sun settles SEC fraud case for $10 million — Reuters" }
       ]
+    },
+    {
+      "name": "Paolo Ardoino",
+      "slug": "paolo-ardoino",
+      "relationship_type": "enemy",
+      "description": "Warren and Wyden wrote to Ardoino's Tether in April 2026 demanding answers about its loan tied to Cantor Fitzgerald.",
+      "start_year": 2026,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.banking.senate.gov/download/20260429-warren-wyden-letter-to-tether-re-cantor-fitzgerald-loan&download=1", "title": "Warren-Wyden letter to Tether re Cantor Fitzgerald loan — Senate Banking Committee" }
+      ]
+    },
+    {
+      "name": "Brian Armstrong",
+      "slug": "brian-armstrong",
+      "relationship_type": "enemy",
+      "description": "Armstrong and Coinbase's Stand With Crypto fought Warren's crypto crackdown and backed her 2024 challenger John Deaton.",
+      "start_year": 2023,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.theblock.co/post/268728/crypto-heavyweights-slam-sen-elizabeth-warrens-crusade-for-more-oversight-of-sector", "title": "Crypto heavyweights slam Warren's crusade — The Block" },
+        { "url": "https://fortune.com/crypto/2024/02/28/coinbase-stand-with-crypto-elizabeth-warren-massachusetts-john-deaton-election", "title": "Coinbase, Stand With Crypto and Warren — Fortune" }
+      ]
     }
   ],
   "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news and Senate pages could not be opened in this environment, so those facts were confirmed through search results tied to each cited URL. The Banking Committee pages are her own minority office's releases. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

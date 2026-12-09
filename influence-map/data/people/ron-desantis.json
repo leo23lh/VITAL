@@ -407,6 +407,20 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=WARREN%2C+KELCY&committee_id=C00841130&two_year_transaction_period=2024", "title": "FEC receipts: WARREN, KELCY to Restore Our Nation (Ron PAC)" }
       ]
+    },
+    {
+      "name": "Larry Fink",
+      "slug": "larry-fink",
+      "relationship_type": "enemy",
+      "description": "Florida under DeSantis pulled about $2 billion from Fink's BlackRock in 2022 over its ESG investing.",
+      "start_year": 2022,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2022-12-02/blackrock-faces-2-billion-hit-as-desantis-escalates-esg-fight", "title": "BlackRock faces $2 billion hit as DeSantis escalates ESG fight — Bloomberg" },
+        { "url": "https://fortune.com/2022/12/02/florida-divests-from-blackrock-over-esg-stakeholder-capitalism/", "title": "Florida divests from BlackRock over ESG — Fortune" },
+        { "url": "https://www.foxbusiness.com/politics/florida-divesting-two-billion-blackrock-over-firms-esg-push", "title": "Florida divesting $2 billion from BlackRock — Fox Business" }
+      ]
     }
   ],
   "affiliations": [],

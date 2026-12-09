@@ -249,6 +249,19 @@
         { "url": "https://www.independent.ie/irish-news/meta-adds-stripe-ceo-patrick-collison-to-board-of-directors/a1025719872.html", "title": "Meta adds Stripe CEO Patrick Collison to board of directors — Irish Independent" },
         { "url": "https://fortune.com/2025/04/12/mark-zuckerberg-meta-platforms-board-trump-dana-white-dina-powell-mccormick-antitrust-ftc/", "title": "Meta adds Trump allies and Patrick Collison to its board — Fortune" }
       ]
+    },
+    {
+      "name": "Ken Chenault",
+      "slug": "ken-chenault",
+      "relationship_type": "colleague",
+      "description": "Former American Express CEO Ken Chenault sat on Facebook's board from 2018 to 2020.",
+      "start_year": 2018,
+      "end_year": 2020,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://fortune.com/2018/01/26/kenneth-chenault-named-to-airbnb-all-male-board/", "title": "Kenneth Chenault named to Airbnb board — Fortune" },
+        { "url": "https://en.wikipedia.org/wiki/Ken_Chenault", "title": "Ken Chenault — Wikipedia" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and with Wikipedia via its API. Lean sources were confirmed through web search results rather than opened pages (2026-11-20). December 2026 news check: web searches found no change to the public role or links since the previous research date.",

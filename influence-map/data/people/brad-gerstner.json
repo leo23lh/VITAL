@@ -49,6 +49,44 @@
       "sources": [
         { "url": "https://www.cnbc.com/2022/10/24/altimeter-capitals-brad-gerstner-calls-on-meta-to-slash-headcount.html", "title": "Meta shareholder writes critical open letter saying company needs to slash headcount and stop spending so much money on 'metaverse' — CNBC" }
       ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "ally",
+      "description": "Cruz carried the \"Trump Accounts\" for newborns in the 2025 tax law, an idea Gerstner and Altimeter championed and helped draft.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.texastribune.org/2025/06/19/trump-accounts-ted-cruz-investment-1000-dollars/", "title": "Ted Cruz pushes \"Trump Accounts\" — Texas Tribune" },
+        { "url": "https://www.foxbusiness.com/media/corporate-america-backs-trump-accounts-investor-brad-gerstner-predicts-100b-new-commitments", "title": "Corporate America backs Trump Accounts, Gerstner predicts $100B — Fox Business" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Gerstner pitched and promoted the \"Trump Accounts\" savings plan for newborns that Trump signed into law in 2025 and celebrated at the White House.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.whitehouse.gov/articles/2025/06/trump-accounts/", "title": "Trump Accounts — The White House" },
+        { "url": "https://www.foxbusiness.com/media/corporate-america-backs-trump-accounts-investor-brad-gerstner-predicts-100b-new-commitments", "title": "Corporate America backs Trump Accounts, Gerstner predicts $100B — Fox Business" }
+      ]
+    },
+    {
+      "name": "Scott Bessent",
+      "slug": "scott-bessent",
+      "relationship_type": "ally",
+      "description": "The Treasury under Bessent credited Gerstner for the Trump Accounts idea and worked with him on rolling it out.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://home.treasury.gov/news/press-releases/sb0372", "title": "Treasury press release on Trump Accounts — U.S. Treasury" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

@@ -135,6 +135,20 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=UIHLEIN%2C+RICHARD&committee_id=C00733329&two_year_transaction_period=2024", "title": "FEC receipts: UIHLEIN, RICHARD to Byron Donalds for Congress" }
       ]
+    },
+    {
+      "name": "Casey DeSantis",
+      "slug": "casey-desantis",
+      "relationship_type": "rival",
+      "description": "Casey DeSantis was polled as a likely rival for Florida governor in 2026 but never entered the race.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.yahoo.com/news/articles/unf-poll-casey-desantis-now-090604231.html", "title": "UNF poll: Casey DeSantis vs Byron Donalds — Yahoo News" },
+        { "url": "https://www.yahoo.com/news/desantis-slams-trump-choice-next-211100125.html", "title": "DeSantis slams Trump choice for next governor — Yahoo News" },
+        { "url": "https://www.wlrn.org/light/government-politics/2026-08-06/gop-gubernatorial-primary-election-seems-a-foregone-conclusion", "title": "GOP gubernatorial primary seems a foregone conclusion — WLRN" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

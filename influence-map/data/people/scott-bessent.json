@@ -230,6 +230,18 @@
       "sources": [
         { "url": "https://www.wsj.com/tech/ai/druckenmillers-surprising-critique-of-bessent-was-delivered-with-the-help-of-ai-9dd0a4fd", "title": "Druckenmiller’s Surprising Critique of Bessent Was Delivered With the Help of AI — Wall Street Journal" }
       ]
+    },
+    {
+      "name": "Brad Gerstner",
+      "slug": "brad-gerstner",
+      "relationship_type": "ally",
+      "description": "Bessent's Treasury credited investor Brad Gerstner for the Trump Accounts idea and worked with him on rolling it out.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://home.treasury.gov/news/press-releases/sb0372", "title": "Treasury press release on Trump Accounts — U.S. Treasury" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL. December 2026 news check: updated from web searches restricted to established outlets (news pages could not be opened directly).",

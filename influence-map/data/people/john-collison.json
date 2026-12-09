@@ -66,6 +66,33 @@
         { "url": "http://www.rte.ie/news/2008/0327/collison.html?rss", "title": "Limerick brothers sell company for millions — RTÉ" },
         { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" }
       ]
+    },
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "donor",
+      "description": "Thiel was an early Stripe investor, in its roughly $2 million 2011 round and again in 2012.",
+      "start_year": 2011,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://techcrunch.com/2012/07/09/sexy-payments-startup-stripe-swipes-20m-from-general-catalyst-sequoia-thiel-and-more", "title": "Stripe raises $20M from General Catalyst, Sequoia, Thiel — TechCrunch" },
+        { "url": "https://fortune.com/2013/11/21/the-new-power-player-in-online-payments/", "title": "The new power player in online payments — Fortune" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "donor",
+      "description": "Musk was among the early investors in Stripe's roughly $2 million 2011 round.",
+      "start_year": 2011,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://www.startupgrind.com/blog/the-collison-brothers-and-story-behind-the-founding-of-stripe", "title": "The Collison brothers and the story behind Stripe — Startup Grind" }
+      ]
     }
   ],
   "giving": {

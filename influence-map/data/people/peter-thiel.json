@@ -696,6 +696,34 @@
         { "url": "https://www.foxbusiness.com/business-leaders/peter-thiel-exclusive-tucker-carlson-tonight", "title": "Fox Business: Peter Thiel on 'Tucker Carlson Tonight' (2019)" },
         { "url": "https://www.cnbc.com/2023/08/08/tucker-carlson-may-see-rebekah-mercer-peter-thiel-invest-in-company.html", "title": "CNBC: Tucker Carlson could see Rebekah Mercer, Peter Thiel invest in his media company" }
       ]
+    },
+    {
+      "name": "Patrick Collison",
+      "slug": "patrick-collison",
+      "relationship_type": "funded_by",
+      "description": "Thiel invested in Stripe, the Patrick Collison-co-founded company, in its roughly $2 million 2011 round and again in 2012.",
+      "start_year": 2011,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://techcrunch.com/2012/07/09/sexy-payments-startup-stripe-swipes-20m-from-general-catalyst-sequoia-thiel-and-more", "title": "Stripe raises $20M from General Catalyst, Sequoia, Thiel — TechCrunch" },
+        { "url": "https://fortune.com/2013/11/21/the-new-power-player-in-online-payments/", "title": "The new power player in online payments — Fortune" }
+      ]
+    },
+    {
+      "name": "John Collison",
+      "slug": "john-collison",
+      "relationship_type": "funded_by",
+      "description": "Thiel invested in Stripe, the John Collison-co-founded company, in its roughly $2 million 2011 round and again in 2012.",
+      "start_year": 2011,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://techcrunch.com/2012/07/09/sexy-payments-startup-stripe-swipes-20m-from-general-catalyst-sequoia-thiel-and-more", "title": "Stripe raises $20M from General Catalyst, Sequoia, Thiel — TechCrunch" },
+        { "url": "https://fortune.com/2013/11/21/the-new-power-player-in-online-payments/", "title": "The new power player in online payments — Fortune" }
+      ]
     }
   ],
   "source_conflicts": [

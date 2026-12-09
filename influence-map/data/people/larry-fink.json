@@ -54,6 +54,33 @@
       "sources": [
         { "url": "https://www.foxbusiness.com/features/blackrocks-fink-hoping-hillary-is-ticket-to-treasury-post", "title": "BlackRock's Fink Hoping Hillary is Ticket to Treasury Post — FOXBusiness" }
       ]
+    },
+    {
+      "name": "Ron DeSantis",
+      "slug": "ron-desantis",
+      "relationship_type": "enemy",
+      "description": "DeSantis's Florida pulled about $2 billion from BlackRock in 2022 over its ESG investing, part of his campaign against \"woke\" finance.",
+      "start_year": 2022,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2022-12-02/blackrock-faces-2-billion-hit-as-desantis-escalates-esg-fight", "title": "BlackRock faces $2 billion hit as DeSantis escalates ESG fight — Bloomberg" },
+        { "url": "https://fortune.com/2022/12/02/florida-divests-from-blackrock-over-esg-stakeholder-capitalism/", "title": "Florida divests from BlackRock over ESG — Fortune" },
+        { "url": "https://www.foxbusiness.com/politics/florida-divesting-two-billion-blackrock-over-firms-esg-push", "title": "Florida divesting $2 billion from BlackRock — Fox Business" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Fink phoned Trump directly to pitch BlackRock's 2025 purchase of the Panama Canal ports, which Trump praised as a step to reclaim the canal.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://fortune.com/2025/03/05/larry-fink-phoned-trump-directly-to-pitch-blackrocks-panama-deal/", "title": "Larry Fink phoned Trump directly to pitch BlackRock's Panama deal — Fortune (Bloomberg)" },
+        { "url": "https://www.cbsnews.com/news/blackrock-panama-canal-deal-ck-hutchison-trump", "title": "BlackRock strikes $23 billion deal for Panama Canal ports — CBS News" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

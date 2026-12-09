@@ -224,6 +224,21 @@
         { "url": "https://www.nbcnews.com/politics/congress/howard-lutnick-jeffrey-epstein-island-rcna258333", "title": "Under fire for Epstein ties, Commerce Secretary Howard Lutnick defends visiting his private island — NBC News" },
         { "url": "https://www.ctvnews.ca/world/article/lutnicks-epstein-ties-raise-concerns-on-wall-street-but-not-in-the-white-house", "title": "Lutnick's Epstein ties raise concerns on Wall Street — but not in the White House — CTV News" }
       ]
+    },
+    {
+      "name": "Paolo Ardoino",
+      "slug": "paolo-ardoino",
+      "relationship_type": "ally",
+      "description": "Lutnick's Cantor Fitzgerald has held Tether's reserves since late 2021 and took about a 5% stake in Ardoino's company in 2024.",
+      "start_year": 2021,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.theblock.co/news/markets/2024-01-16-cantor-fitzgerald-ceo-tether-reserves-272893", "title": "Cantor Fitzgerald CEO on Tether reserves — The Block" },
+        { "url": "https://www.theblock.co/post/327961/lutnick-cantor-fitzgerald-negotiated-a-5-ownership-stake-in-tether-wsj", "title": "Cantor negotiated a 5% stake in Tether — The Block (WSJ)" },
+        { "url": "https://www.bloomberg.com/news/articles/2024-01-16/tether-s-custodian-says-the-crypto-giant-has-the-money-it-claims", "title": "Tether's custodian says it has the money it claims — Bloomberg" },
+        { "url": "https://fortune.com/2026/11/16/cantor-converge-crypto-tether-ambitions-cyberattacks/", "title": "Cantor, Tether and crypto ambitions — Fortune" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox that could run web searches but not open most pages; Wikipedia was read directly where its API allowed, and other facts were checked against search results tied to each cited URL. December 2026 news check: updated from web searches restricted to established outlets (news pages could not be opened directly).",
