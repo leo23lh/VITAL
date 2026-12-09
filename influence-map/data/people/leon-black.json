@@ -96,6 +96,45 @@
         { "url": "https://www.finance.senate.gov/chairmans-news/wyden-unveils-ongoing-investigation-into-private-equity-billionaire-leon-blacks-tax-planning-and-financial-ties-with-jeffrey-epstein", "title": "Senate Finance: Wyden unveils investigation into Leon Black" },
         { "url": "https://www.cbsnews.com/news/sen-ron-wyden-leon-black-paid-epstein-170-million-tax-planning/", "title": "CBS News: Wyden wants to know why Black paid Epstein $170 million" }
       ]
+    },
+    {
+      "name": "Josh Harris",
+      "slug": "josh-harris",
+      "relationship_type": "co-founder",
+      "description": "Apollo co-founder per the firm's securities filings; Black's 2022 court filing disputed this, saying Harris joined soon after as a junior employee.",
+      "start_year": 1990,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.inquirer.com/business/josh-harris-76ers-apollo-leon-black-rowan-ceo-20210206.html", "title": "Philadelphia Inquirer: Josh Harris, Apollo, Black and Rowan" },
+        { "url": "https://www.axios.com/2022/01/24/wall-streets-billionaire-soap-opera-gets-messier", "title": "Axios: Wall Street's billionaire soap opera gets messier" }
+      ]
+    },
+    {
+      "name": "Josh Harris",
+      "slug": "josh-harris",
+      "relationship_type": "enemy",
+      "description": "Pressed Black to give up Apollo's top roles over his Epstein payments in 2021; in a 2022 court filing Black accused Harris of a \"coup\" and \"malicious campaign,\" which Harris's side denied.",
+      "start_year": 2021,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2021-04-30/apollo-apo-billionaire-founders-brawl-shunting-aside-josh-harris", "title": "Bloomberg: Apollo founders' brawl" },
+        { "url": "https://www.foxbusiness.com/business-leaders/dispute-between-apollo-co-founders-black-harris-boils-over", "title": "Fox Business: Dispute between Apollo co-founders boils over" }
+      ]
+    },
+    {
+      "name": "Michael Milken",
+      "slug": "michael-milken",
+      "relationship_type": "employer",
+      "description": "Drexel Burnham Lambert's junk-bond chief; Black, who headed Drexel's M&A group, worked closely with him and was described as his right-hand man until the firm collapsed in 1990.",
+      "start_year": 1977,
+      "end_year": 1990,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/1996-07-28/leon-black-wall-streets-dr-dot-no", "title": "Bloomberg: Leon Black, Wall Street's Dr. No" },
+        { "url": "https://en.wikipedia.org/wiki/Leon_Black", "title": "Wikipedia: Leon Black" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

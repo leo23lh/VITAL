@@ -89,6 +89,20 @@
         { "url": "https://en.wikipedia.org/wiki/2022_Maryland_gubernatorial_election", "title": "2022 Maryland gubernatorial election — Wikipedia" },
         { "url": "https://ballotpedia.org/Wes_Moore", "title": "Wes Moore — Ballotpedia" }
       ]
+    },
+    {
+      "name": "Paul Tudor Jones",
+      "slug": "paul-tudor-jones",
+      "relationship_type": "colleague",
+      "description": "Founder and board member of the Robin Hood Foundation, which Moore ran as CEO from 2017 to 2021; Jones credited Moore's \"transformational leadership.\"",
+      "start_year": 2017,
+      "end_year": 2021,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2017-04-25/robin-hood-turns-to-former-paratrooper-citigroup-veteran-as-ceo", "title": "Bloomberg: Robin Hood names Wes Moore CEO" },
+        { "url": "https://robinhood.org/?p=1149", "title": "Robin Hood: February 2021 press release" },
+        { "url": "https://en.wikipedia.org/wiki/Robin_Hood_Foundation", "title": "Wikipedia: Robin Hood Foundation" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where Wikipedia was rate-limiting and most news pages could not be opened; Wikipedia facts were confirmed with web searches restricted to en.wikipedia.org, and news facts with searches tied to each cited URL. December 2026 news check: updated from web searches restricted to established outlets (news pages could not be opened directly).",

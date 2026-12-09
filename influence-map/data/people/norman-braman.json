@@ -84,6 +84,19 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRAMAN%2C+NORMAN&committee_id=C00841130&two_year_transaction_period=2024", "title": "FEC receipts: BRAMAN, NORMAN to Restore Our Nation (Ron PAC)" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRAMAN%2C+NORMAN&committee_id=C00841155&two_year_transaction_period=2024", "title": "FEC receipts: BRAMAN, NORMAN to Team Desantis 2024" }
       ]
+    },
+    {
+      "name": "Carlos Alvarez",
+      "slug": "carlos-alvarez",
+      "relationship_type": "enemy",
+      "description": "Miami-Dade mayor whom Braman ousted in a March 2011 recall he bankrolled with more than $1 million, over tax increases and pay raises; 88% voted to recall.",
+      "start_year": 2010,
+      "end_year": 2011,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Carlos_Alvarez_(mayor)", "title": "Wikipedia: Carlos Álvarez (American politician)" },
+        { "url": "https://www.cbsnews.com/miami/news/miami-dade-recall-election-braman", "title": "CBS Miami: Miami-Dade recall election and Braman" }
+      ]
     }
   ],
   "aliases": [],

@@ -85,6 +85,31 @@
         { "url": "https://www.pbs.org/newshour/economy/trump-names-kevin-warsh-former-federal-reserve-official-as-next-fed-chair-to-replace-powell", "title": "PBS: Trump names Kevin Warsh as next Fed chair" },
         { "url": "https://www.aol.com/articles/trump-addresses-not-nominating-hassett-132806509.html", "title": "Trump addresses not nominating Hassett" }
       ]
+    },
+    {
+      "name": "John McCain",
+      "slug": "john-mccain",
+      "relationship_type": "employer",
+      "description": "Hassett was McCain's chief economic adviser in the 2000 Republican primaries and advised him again in 2008.",
+      "start_year": 2000,
+      "end_year": 2008,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kevin_Hassett", "title": "Wikipedia: Kevin Hassett" },
+        { "url": "https://www.institutionalinvestor.com/article/b150y2pynqzbbm/kevin-hassett-right-thinking-economist", "title": "Institutional Investor: Kevin Hassett" }
+      ]
+    },
+    {
+      "name": "George W. Bush",
+      "slug": "george-w-bush",
+      "relationship_type": "employer",
+      "description": "Hassett was an economic adviser to Bush's 2004 reelection campaign.",
+      "start_year": 2004,
+      "end_year": 2004,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kevin_Hassett", "title": "Wikipedia: Kevin Hassett" }
+      ]
     }
   ],
   "office": {
