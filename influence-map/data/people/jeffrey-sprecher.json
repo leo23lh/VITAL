@@ -80,6 +80,32 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00580100&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Donald J. Trump for President, Inc." },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SPRECHER%2C+JEFFREY&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: SPRECHER, JEFFREY to Trump 47 Committee, Inc." }
       ]
+    },
+    {
+      "name": "Polymarket",
+      "slug": "polymarket",
+      "relationship_type": "funded_by",
+      "description": "Investment: Sprecher's Intercontinental Exchange agreed in October 2025 to invest up to $2 billion in Polymarket at an $8 billion pre-money valuation.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://ir.theice.com/press/news-details/2025/ICE-Announces-Strategic-Investment-in-Polymarket/default.aspx", "title": "ICE: Strategic investment in Polymarket" },
+        { "url": "https://fortune.com/crypto/2025/10/07/polymarket-2-billion-intercontinental-exchange-new-york-stock-exchange-9-billion/", "title": "Fortune: Polymarket gets $2 billion from ICE" }
+      ]
+    },
+    {
+      "name": "Shayne Coplan",
+      "slug": "shayne-coplan",
+      "relationship_type": "ally",
+      "description": "Polymarket founder who struck the October 2025 deal for up to $2 billion from Sprecher's ICE, which will also distribute Polymarket data.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://ir.theice.com/press/news-details/2025/ICE-Announces-Strategic-Investment-in-Polymarket/default.aspx", "title": "ICE: Strategic investment in Polymarket" },
+        { "url": "https://www.ajc.com/business/2025/10/atlanta-based-parent-of-nyse-investing-up-to-2b-in-prediction-market", "title": "AJC: NYSE parent investing up to $2B in Polymarket" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

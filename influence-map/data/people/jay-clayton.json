@@ -81,6 +81,32 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Bill_Pulte", "title": "Bill Pulte — Wikipedia" }
       ]
+    },
+    {
+      "name": "Brad Garlinghouse",
+      "slug": "brad-garlinghouse",
+      "relationship_type": "enemy",
+      "description": "Ripple CEO sued personally by Clayton's SEC in December 2020; he publicly attacked Clayton over it.",
+      "start_year": 2020,
+      "end_year": 2021,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.sec.gov/news/press-release/2020-338", "title": "SEC: SEC charges Ripple and two executives" },
+        { "url": "https://fortune.com/2020/12/21/ripple-to-be-sued-by-sec-cryptocurrency-xrp/", "title": "Fortune: Ripple to be sued by SEC" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "enemy",
+      "description": "Used the blue slip in April 2025 to block Clayton's confirmation as U.S. attorney for the Southern District of New York; Clayton serves by interim appointment instead.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://abcnews.com/Politics/schumer-moves-block-trump-nominees-2-key-new/story?id=120862470", "title": "ABC News: Schumer moves to block Trump nominees for New York prosecutor posts" },
+        { "url": "https://news.bloomberglaw.com/esg/schumer-to-block-jay-clayton-as-top-us-prosecutor-in-manhattan", "title": "Bloomberg Law: Schumer to block Clayton" }
+      ]
     }
   ],
   "office": {

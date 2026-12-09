@@ -71,6 +71,46 @@
         { "url": "https://m.washingtontimes.com/news/2023/dec/9/billionaire-gop-donor-backs-haley-says-trump-shoul/", "title": "Billionaire GOP donor backs Haley — Washington Times" },
         { "url": "https://en.wikipedia.org/wiki/Ken_Langone", "title": "Ken Langone — Wikipedia" }
       ]
+    },
+    {
+      "name": "Bernie Marcus",
+      "slug": "bernie-marcus",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Home Depot in 1978; Langone arranged the financing. Marcus died in 2024.",
+      "start_year": 1978,
+      "end_year": 2024,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ken_Langone", "title": "Wikipedia: Ken Langone" },
+        { "url": "https://en.wikipedia.org/wiki/The_Home_Depot", "title": "Wikipedia: The Home Depot" }
+      ]
+    },
+    {
+      "name": "Arthur Blank",
+      "slug": "arthur-blank",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Home Depot in 1978 with Langone and Bernie Marcus.",
+      "start_year": 1978,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ken_Langone", "title": "Wikipedia: Ken Langone" },
+        { "url": "https://en.wikipedia.org/wiki/The_Home_Depot", "title": "Wikipedia: The Home Depot" }
+      ]
+    },
+    {
+      "name": "Eliot Spitzer",
+      "slug": "eliot-spitzer",
+      "relationship_type": "enemy",
+      "description": "As New York attorney general, Spitzer sued Langone in 2004 over Richard Grasso's NYSE pay; Langone fought the case, raised money for Spitzer's opponents, and the claims against him were dismissed.",
+      "start_year": 2004,
+      "end_year": 2008,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://money.cnn.com/2004/05/24/markets/spitzer_grasso/", "title": "CNN Money: Spitzer sues Grasso" },
+        { "url": "https://www.nysun.com/article/new-york-langone-target-of-spitzer-suit-raises-funds", "title": "New York Sun: Langone, target of Spitzer suit, raises funds for rival" },
+        { "url": "https://www.nycourts.gov/reporter/3dseries/2008/2008_05967.htm", "title": "N.Y. Appellate Division: People v Grasso (2008)" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

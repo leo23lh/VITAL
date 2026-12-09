@@ -83,6 +83,32 @@
         { "url": "https://unherd.com/2022/12/what-i-discovered-at-twitter-hq/", "title": "What I discovered at Twitter HQ — UnHerd" },
         { "url": "https://salon.com/2022/12/16/why-elon-musk-and-right-wing-pundits-are-cheering-a-doctor-with-questionable-vaccine-views", "title": "Why Elon Musk is cheering a doctor — Salon" }
       ]
+    },
+    {
+      "name": "Francis Collins",
+      "slug": "francis-collins",
+      "relationship_type": "enemy",
+      "description": "As NIH director, Collins called the Great Barrington Declaration's authors \"three fringe epidemiologists\" in an October 2020 email and asked for a \"devastating\" takedown; he later stood by it.",
+      "start_year": 2020,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.statnews.com/2021/12/23/at-a-time-when-the-u-s-needed-covid-19-dialogue-between-scientists-francis-collins-moved-to-shut-it-down/", "title": "STAT: Collins moved to shut down COVID dialogue" },
+        { "url": "https://www.theblaze.com/news/fauci-email-francis-collins-great-barrington-declaration", "title": "The Blaze: Fauci email on Great Barrington Declaration" }
+      ]
+    },
+    {
+      "name": "Anthony Fauci",
+      "slug": "anthony-fauci",
+      "relationship_type": "enemy",
+      "description": "Fauci said he had \"come out very strongly publicly against\" the Great Barrington Declaration Bhattacharya co-wrote; Bhattacharya has been a leading critic of Fauci's pandemic policy.",
+      "start_year": 2020,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.theblaze.com/news/fauci-email-francis-collins-great-barrington-declaration", "title": "The Blaze: Fauci email on Great Barrington Declaration" },
+        { "url": "https://www.beckershospitalreview.com/hospital-management-administration/viewpoint-dr-fauci-and-dr-collins-shut-down-covid-19-debate.html", "title": "Becker's (WSJ editorial): Fauci and Collins shut down COVID-19 debate" }
+      ]
     }
   ],
   "office": {

@@ -83,6 +83,19 @@
         { "url": "https://www.cnbc.com/2024/04/03/disney-annual-meeting-shareholders-vote-on-nelson-peltz-and-bob-iger.html", "title": "Disney shareholders vote on Nelson Peltz and Bob Iger — CNBC" },
         { "url": "https://www.hollywoodreporter.com/business/business-news/nelson-peltz-disney-proxy-fight-begins-1235790984/", "title": "Nelson Peltz Disney proxy fight begins — Hollywood Reporter" }
       ]
+    },
+    {
+      "name": "Bob Iger",
+      "slug": "bob-iger",
+      "relationship_type": "enemy",
+      "description": "Disney CEO who fired Perlmutter in 2023; Perlmutter then pooled his Disney shares behind Nelson Peltz's 2024 proxy fight, which Disney called a \"personal agenda\" against Iger. Iger won.",
+      "start_year": 2023,
+      "end_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://fortune.com/2024/05/30/disney-bob-iger-nelson-peltz-activist-investor-trian-partners-proxy-battle-ike-perlmutter/", "title": "Fortune: Peltz sells Disney stake after proxy battle" },
+        { "url": "https://ca.news.yahoo.com/disney-proxy-fight-heats-nelson-175829972.html", "title": "Disney says Perlmutter has personal agenda against Iger" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

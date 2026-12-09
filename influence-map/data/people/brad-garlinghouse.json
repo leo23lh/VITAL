@@ -63,6 +63,19 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=GARLINGHOUSE%2C+BRAD&committee_id=C00346312&two_year_transaction_period=2026", "title": "FEC receipts: GARLINGHOUSE, BRAD to Friends of Schumer" }
       ]
+    },
+    {
+      "name": "Jay Clayton",
+      "slug": "jay-clayton",
+      "relationship_type": "enemy",
+      "description": "As SEC chair, Clayton sued Ripple, Garlinghouse and Chris Larsen over XRP sales in December 2020, one of his last acts; Garlinghouse said Clayton acted \"with one foot out the door.\"",
+      "start_year": 2020,
+      "end_year": 2021,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.sec.gov/news/press-release/2020-338", "title": "SEC: SEC charges Ripple and two executives" },
+        { "url": "https://fortune.com/2020/12/21/ripple-to-be-sued-by-sec-cryptocurrency-xrp/", "title": "Fortune: Ripple to be sued by SEC" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
