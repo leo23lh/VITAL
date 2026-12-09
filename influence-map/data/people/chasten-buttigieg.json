@@ -47,6 +47,32 @@
         { "url": "https://en.wikipedia.org/wiki/Chasten_Buttigieg", "title": "Wikipedia: Chasten Buttigieg" },
         { "url": "https://www.npr.org/2019/05/20/725132053/love-that-motivates-pete-buttigieg-on-marriage-and-faith", "title": "'Love that motivates': Pete Buttigieg on marriage and faith — NPR" }
       ]
+    },
+    {
+      "name": "Rush Limbaugh",
+      "slug": "rush-limbaugh",
+      "relationship_type": "enemy",
+      "description": "Radio host who said in 2020 voters would not elect a gay president who kissed his husband on stage; Chasten replied he had been \"dealing with the likes of Rush Limbaugh my entire life.\" Limbaugh died in 2021.",
+      "start_year": 2020,
+      "end_year": 2021,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.pbs.org/newshour/politics/limbaugh-draws-criticism-for-remarks-about-buttigieg-kissing-his-husband", "title": "PBS NewsHour: Limbaugh remarks about Buttigieg" },
+        { "url": "https://news.yahoo.com/chasten-buttigieg-ive-dealing-likes-225051005.html", "title": "The Hill via Yahoo: Chasten Buttigieg on Limbaugh" }
+      ]
+    },
+    {
+      "name": "Mike Pence",
+      "slug": "mike-pence",
+      "relationship_type": "enemy",
+      "description": "Former vice president whose 2023 Gridiron Dinner joke about Pete Buttigieg's paternity leave Chasten publicly rebuked, noting their premature newborn had been on a ventilator.",
+      "start_year": 2023,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://salon.com/2023/03/14/chasten-buttigieg-back-at-mike-pence-for-homophobic-joke-about-their-children", "title": "Salon: Chasten Buttigieg fires back at Pence" },
+        { "url": "https://www.aol.com/chasten-buttigieg-responds-pence-paternity-193536693.html", "title": "AOL: Chasten Buttigieg responds to Pence joke" }
+      ]
     }
   ],
   "affiliations": [],

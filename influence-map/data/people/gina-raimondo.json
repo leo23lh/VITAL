@@ -92,6 +92,32 @@
       "sources": [
         { "url": "https://en.wikipedia.org/wiki/Gina_Raimondo", "title": "Gina Raimondo — Wikipedia" }
       ]
+    },
+    {
+      "name": "Allan Fung",
+      "slug": "allan-fung",
+      "relationship_type": "rival",
+      "description": "Cranston mayor and Republican nominee Raimondo beat in both the 2014 (40.7% to 36.2%) and 2018 (52.6% to 37.2%) Rhode Island governor races.",
+      "start_year": 2014,
+      "end_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.ri.gov/election/results/2018/general_election/races/304.html", "title": "RI.gov: 2018 general election results" },
+        { "url": "https://en.wikipedia.org/wiki/2014_Rhode_Island_gubernatorial_election", "title": "Wikipedia: 2014 Rhode Island gubernatorial election" }
+      ]
+    },
+    {
+      "name": "Dan McKee",
+      "slug": "dan-mckee",
+      "relationship_type": "colleague",
+      "description": "Lieutenant governor elected alongside Raimondo in 2014 and 2018; succeeded her as governor when she became Commerce Secretary in 2021.",
+      "start_year": 2015,
+      "end_year": 2021,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/2018_Rhode_Island_elections", "title": "Wikipedia: 2018 Rhode Island elections" },
+        { "url": "https://en.wikipedia.org/wiki/2014_Rhode_Island_elections", "title": "Wikipedia: 2014 Rhode Island elections" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

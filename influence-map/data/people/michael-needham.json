@@ -108,6 +108,32 @@
         { "url": "https://en.wikipedia.org/wiki/Daniel_Holler", "title": "Daniel Holler — Wikipedia" },
         { "url": "https://udn.com/news/story/6813/9528217", "title": "State Department staff changes after Needham’s move to the NSC — United Daily News (Taiwan)" }
       ]
+    },
+    {
+      "name": "Heritage Foundation",
+      "slug": "heritage-foundation",
+      "relationship_type": "employer",
+      "description": "Founding CEO of Heritage Action for America, the Heritage Foundation's 501(c)(4) advocacy arm launched in 2010, until he left for Marco Rubio's staff.",
+      "start_year": 2010,
+      "end_year": 2017,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://ballotpedia.org/Heritage_Action", "title": "Ballotpedia: Heritage Action for America" },
+        { "url": "https://www.dailysignal.com/2014/11/06/what-we-need-to-be-talking-about-heritages-demint-needham-on-the-2014-election-results/", "title": "Daily Signal: Heritage's DeMint, Needham on 2014 results" }
+      ]
+    },
+    {
+      "name": "Jim DeMint",
+      "slug": "jim-demint",
+      "relationship_type": "rival",
+      "description": "Heritage Foundation president while Needham ran Heritage Action; reporting described tension between them, and some outlets called DeMint's 2017 ouster a coup led largely by Needham, which others dispute (the board said it acted unanimously).",
+      "start_year": 2013,
+      "end_year": 2017,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://nonprofitquarterly.org/rumored-coup-heritage-foundation/", "title": "Nonprofit Quarterly: Rumored coup at Heritage Foundation" },
+        { "url": "https://www.wfae.org/2012-12-10/demint-and-heritage-playing-off-each-others-strengths", "title": "WFAE: DeMint and Heritage" }
+      ]
     }
   ],
   "affiliations": [],

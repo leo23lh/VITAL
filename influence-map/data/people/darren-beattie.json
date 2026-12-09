@@ -70,6 +70,32 @@
         { "url": "https://www.semafor.com/article/02/02/2025/maga-intellectual-darren-beattie-will-fill-key-state-department-role", "title": "MAGA intellectual Darren Beattie will fill key State Department role — Semafor" },
         { "url": "https://eca.state.gov/about-bureau/senior-leadership", "title": "Senior leadership — Bureau of Educational and Cultural Affairs, U.S. Department of State" }
       ]
+    },
+    {
+      "name": "Tucker Carlson",
+      "slug": "tucker-carlson",
+      "relationship_type": "ally",
+      "description": "Fox host who amplified Revolver News's Jan. 6 claims and featured Beattie as a source in his \"Patriot Purge\" series.",
+      "start_year": 2021,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://politifact.com/article/2021/nov/17/story-doesnt-confirm-trump-supporter-jan-6-riot-fb/", "title": "PolitiFact: No evidence FBI incited Jan. 6" },
+        { "url": "https://www.thebulwark.com/p/even-as-his-big-conspiracy-theory-crumbles-darren-beatties-star-continues-to-rise-in-trump-world", "title": "The Bulwark: Beattie's star rises" }
+      ]
+    },
+    {
+      "name": "Ray Epps",
+      "slug": "ray-epps",
+      "relationship_type": "enemy",
+      "description": "Jan. 6 participant whom Beattie's Revolver News called a \"Fed-protected provocateur\" in 2021; PolitiFact and FactCheck.org found no evidence he was an informant, and Epps later sued Fox News over the claim.",
+      "start_year": 2021,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.factcheck.org/2022/01/jan-6-conspiracy-theory-centers-on-baseless-claim-about-ray-epps", "title": "FactCheck.org: Baseless claim about Ray Epps" },
+        { "url": "https://politifact.com/article/2021/nov/17/story-doesnt-confirm-trump-supporter-jan-6-riot-fb/", "title": "PolitiFact: Story doesn't confirm Epps informant" }
+      ]
     }
   ],
   "source_conflicts": [
