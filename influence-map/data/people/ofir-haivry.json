@@ -115,6 +115,34 @@
         { "url": "https://powerbase.info/index.php/Shalem_Centre", "title": "Powerbase: Shalem Centre" },
         { "url": "https://en.wikipedia.org/wiki/Ofir_Haivry", "title": "Wikipedia: Ofir Haivry" }
       ]
+    },
+    {
+      "name": "Ronald Lauder",
+      "slug": "ronald-lauder",
+      "relationship_type": "funded_by",
+      "description": "Lauder provided early funding for the Shalem Center, the Jerusalem research institute Haivry co-founded in 1994.",
+      "start_year": 1994,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://forward.com/news/160010/circle-of-pro-israel-writers-rises/", "title": "Forward: Circle of pro-Israel writers rises" },
+        { "url": "https://paw.princeton.edu/article/nations-service-0", "title": "Princeton Alumni Weekly: In a nation's service" },
+        { "url": "https://en.wikipedia.org/wiki/Shalem_Center", "title": "Wikipedia: Shalem Center" }
+      ]
+    },
+    {
+      "name": "David Hazony",
+      "slug": "david-hazony",
+      "relationship_type": "colleague",
+      "description": "Haivry was founding editor of Azure, the Shalem Center's journal; David Hazony, a Shalem fellow, later edited it (2004–2007).",
+      "start_year": 1996,
+      "end_year": 2012,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Azure_(magazine)", "title": "Wikipedia: Azure (magazine)" },
+        { "url": "https://en.wikipedia.org/wiki/David_Hazony", "title": "Wikipedia: David Hazony" },
+        { "url": "https://en.wikipedia.org/wiki/Ofir_Haivry", "title": "Wikipedia: Ofir Haivry" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where most news pages could not be opened; facts were confirmed with web searches tied to each cited URL and, where available, with Wikipedia via its API. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

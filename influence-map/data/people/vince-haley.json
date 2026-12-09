@@ -94,6 +94,19 @@
         { "url": "https://en.wikipedia.org/wiki/Vince_Haley", "title": "Wikipedia: Vince Haley" },
         { "url": "https://www.axios.com/2024/05/26/trump-campaign-policy-stephen-miller-newt-gingrich", "title": "Axios: Trump's new policy wonks are protégés of Miller and Gingrich" }
       ]
+    },
+    {
+      "name": "Kellyanne Conway",
+      "slug": "kellyanne-conway",
+      "relationship_type": "colleague",
+      "description": "Both served on Newt Gingrich's 2012 presidential campaign — Haley as policy director, Conway as pollster.",
+      "start_year": 2011,
+      "end_year": 2012,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://newrepublic.com/article/100139/newt-gingrich-campaign-staff-team", "title": "The New Republic: Team Newt — meet the men who actually run the Gingrich campaign" },
+        { "url": "https://en.wikipedia.org/wiki/Vince_Haley", "title": "Wikipedia: Vince Haley" }
+      ]
     }
   ],
   "office": {
