@@ -1,0 +1,116 @@
+{
+  "name": "Mikie Sherrill",
+  "aliases": ["Rebecca Michelle Sherrill"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Moderate Democrat (part of the House \"mod squad\"); voted against Nancy Pelosi for speaker in 2019.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mikie_Sherrill", "title": "Mikie Sherrill — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "mikie-sherrill.jpg",
+    "credit": "State of New Jersey",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Governor_of_New_Jersey_Rebecca_Michelle_%22Mikie%22_Sherrill.jpg", "title": "File:Governor of New Jersey Rebecca Michelle \"Mikie\" Sherrill.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Governor of New Jersey (since January 2026)",
+  "summary": "Mikie Sherrill, a former Navy helicopter pilot and federal prosecutor, flipped a Republican House seat in 2018 and, with Abigail Spanberger and Elissa Slotkin, formed the moderate \"mod squad\". She won the 2025 New Jersey governor's race and took office in January 2026, the state's first female Democratic governor.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Mikie_Sherrill", "title": "Mikie Sherrill — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": 2025,
+      "role": "U.S. Representative (New Jersey 11th district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mikie_Sherrill", "title": "Mikie Sherrill — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": null,
+      "role": "Governor",
+      "org": "State of New Jersey",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mikie_Sherrill", "title": "Mikie Sherrill — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Abigail Spanberger",
+      "slug": "abigail-spanberger",
+      "relationship_type": "ally",
+      "description": "Fellow member of the moderate House \"mod squad\" with Spanberger and Elissa Slotkin; both won governorships in 2025.",
+      "start_year": 2019,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.semafor.com/article/05/12/2024/democrats-are-about-to-lose-their-mod-squad", "title": "Democrats are about to lose their mod squad — Semafor" },
+        { "url": "https://www.politico.com/interactives/2019/photos-new-women-of-congress/", "title": "'We Call Ourselves the Badasses': Meet the New Women of Congress — POLITICO" }
+      ]
+    },
+    {
+      "name": "Gina Raimondo",
+      "slug": "gina-raimondo",
+      "relationship_type": "ally",
+      "description": "Raimondo co-chaired her transition's economic development committee in November 2025.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gina_Raimondo", "title": "Gina Raimondo — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Nancy Pelosi",
+      "slug": "nancy-pelosi",
+      "relationship_type": "rival",
+      "description": "Kept a campaign promise not to vote for Pelosi as speaker in 2019.",
+      "start_year": 2019,
+      "end_year": 2019,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.rollcall.com/news/politics/15-democrats-didnt-vote-pelosi-speaker", "title": "Here are the 15 Democrats who didn't vote for Pelosi as speaker — Roll Call" }
+      ]
+    },
+    {
+      "name": "Jack Ciattarelli",
+      "slug": "jack-ciattarelli",
+      "relationship_type": "rival",
+      "description": "Sherrill defeated Republican Jack Ciattarelli for New Jersey governor in November 2025.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/2025_New_Jersey_gubernatorial_election", "title": "2025 New Jersey gubernatorial election — Wikipedia" },
+        { "url": "https://ballotpedia.org/Mikie_Sherrill", "title": "Mikie Sherrill — Ballotpedia" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "ally",
+      "description": "Obama rallied for Sherrill in Newark on November 1, 2025, days before she won the governorship.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://virginiamercury.com/2025/11/01/she-will-do-the-right-thing-obama-boosts-spanberger-at-norfolk-rally/", "title": "'She will do the right thing': Obama boosts Spanberger at Norfolk rally — Virginia Mercury" },
+        { "url": "https://www.washingtontimes.com/news/2025/nov/2/barack-obama-rallies-democrats-virginia-new-jersey-ahead/", "title": "Barack Obama rallies Democrats in Virginia, New Jersey — Washington Times" },
+        { "url": "https://www.pbs.org/newshour/politics/watch-live-obama-rallies-with-democratic-candidates-in-virginia-and-new-jersey", "title": "Obama rallies with Democratic candidates in Virginia and New Jersey — PBS NewsHour" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

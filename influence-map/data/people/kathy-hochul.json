@@ -1,0 +1,181 @@
+{
+  "name": "Kathy Hochul",
+  "aliases": ["Kathleen Courtney Hochul"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democratic governor of New York.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kathy_Hochul", "title": "Kathy Hochul — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "kathy-hochul.jpg",
+    "credit": "Metropolitan Transportation Authority",
+    "license": "CC BY 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:World_Cup_Transportation_and_Safety_(cropped).jpg", "title": "File:World Cup Transportation and Safety (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Governor of New York (since August 2021)",
+  "summary": "Kathy Hochul, a former congresswoman and lieutenant governor, became New York's first female governor when Andrew Cuomo resigned in 2021 and beat Lee Zeldin in 2022 in the state's closest governor's race since 1994. She endorsed Zohran Mamdani for New York mayor in 2025, opposes Trump's tariffs and was sued by Pam Bondi's Justice Department over immigration.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Kathy_Hochul", "title": "Kathy Hochul — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2011,
+      "end_year": 2013,
+      "role": "U.S. Representative (New York 26th district)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kathy_Hochul", "title": "Kathy Hochul — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2015,
+      "end_year": 2021,
+      "role": "Lieutenant Governor",
+      "org": "State of New York",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kathy_Hochul", "title": "Kathy Hochul — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": null,
+      "role": "Governor",
+      "org": "State of New York",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kathy_Hochul", "title": "Kathy Hochul — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Lee Zeldin",
+      "slug": "lee-zeldin",
+      "relationship_type": "rival",
+      "description": "Beat Zeldin in the 2022 governor's race, the closest in New York since 1994.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kathy_Hochul", "title": "Kathy Hochul — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Zohran Mamdani",
+      "slug": "zohran-mamdani",
+      "relationship_type": "ally",
+      "description": "Endorsed Mamdani for mayor in September 2025 and has worked with him since.",
+      "start_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/09/14/opinion/hochul-endorsement-mamdani.html", "title": "Kathy Hochul: Why I Am Endorsing Zohran Mamdani — New York Times" }
+      ]
+    },
+    {
+      "name": "Pam Bondi",
+      "slug": "pam-bondi",
+      "relationship_type": "enemy",
+      "description": "Bondi's Justice Department sued Hochul and other New York officials over immigration in February 2025.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.newsweek.com/bondi-ny-immigration-lawsuit-letitia-james-hochul-2030311", "title": "Pam Bondi Announces Lawsuit Against New York Over Immigration—'You're Next' — Newsweek" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Opposes Trump's second-term tariffs, especially on Canada.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://spectrumlocalnews.com/nys/central-ny/politics/2025/03/05/hochul-warns-of-ripple-effect-trump-s-tariffs--spending-cuts-could-have-on-n-y-", "title": "Hochul warns Trump's tariffs, spending cuts could have ripple effect on N.Y. — Spectrum News. spectrumlocalnews.com" }
+      ]
+    },
+    {
+      "name": "John Paulson",
+      "slug": "john-paulson",
+      "relationship_type": "donor",
+      "description": "Received $50,000 from John Paulson in 2021.",
+      "start_year": 2021,
+      "end_year": 2021,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://jacobin.com/2026/03/nyc-hochul-epstein-tax-rich", "title": "The Kathy Hochul Donors in the Jeffrey Epstein Files — Jacobin" }
+      ]
+    },
+    {
+      "name": "Paul Tudor Jones",
+      "slug": "paul-tudor-jones",
+      "relationship_type": "donor",
+      "description": "Received $50,000 from Paul Tudor Jones in 2023.",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://jacobin.com/2026/03/nyc-hochul-epstein-tax-rich", "title": "The Kathy Hochul Donors in the Jeffrey Epstein Files — Jacobin" }
+      ]
+    },
+    {
+      "name": "Elise Stefanik",
+      "slug": "elise-stefanik",
+      "relationship_type": "rival",
+      "description": "Stefanik briefly ran against Hochul for governor in 2025 and dropped out in December; Hochul's camp said anyone running against her would lose.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/stefanik-exits-new-york-governors-trump-neutral-bitter-gop-primary", "title": "Stefanik exits New York governor's race — CBS News" },
+        { "url": "https://www.pbs.org/newshour/politics/rep-stefanik-ends-her-campaign-for-new-york-governor-wont-seek-reelection-to-house", "title": "Rep. Stefanik ends her campaign for New York governor — PBS NewsHour" }
+      ]
+    },
+    {
+      "name": "Steve Cohen",
+      "slug": "steve-cohen",
+      "relationship_type": "donor",
+      "description": "Mets owner reported as one of her major donors; her administration backed a land-use change that helped his Metropolitan Park casino bid, approved in December 2025.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.casino.org/news/hochul-could-rescue-donor-cohens-queens-casino-bid/", "title": "Casino.org: Hochul could rescue donor Cohen's Queens casino bid" },
+        { "url": "https://www.cbsnews.com/newyork/news/nyc-casino-licenses-metropolitan-park-ballys-resorts-world", "title": "CBS New York: NYC casino licenses approved" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2020,
+        "total_usd": 13900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HOCHUL%2C+KATHY&two_year_transaction_period=2020", "title": "FEC itemized receipts: HOCHUL, KATHY, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 0,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=HOCHUL%2C+KATHY&two_year_transaction_period=2016", "title": "FEC itemized receipts: HOCHUL, KATHY, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  }
+}

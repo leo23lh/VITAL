@@ -1,0 +1,166 @@
+{
+  "name": "Dan Scavino",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["trump-circle"],
+  "photo": {
+    "file": "dan-scavino.jpg",
+    "credit": "Gage Skidmore from Surprise, AZ, United States of America",
+    "license": "CC BY-SA 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Dan_Scavino_(54359567492)_(cropped).jpg", "title": "File:Dan Scavino (54359567492) (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "White House Deputy Chief of Staff (since January 2025) and Director of the Presidential Personnel Office (since October 2025)",
+  "summary": "Dan Scavino has worked for Donald Trump since he caddied for him as a teenager in 1990, later managing a Trump golf club and running Trump’s social media in the first administration. A deputy chief of staff since January 2025, he also took over the Presidential Personnel Office in October 2025, when Sergio Gor left to become ambassador to India, giving him charge of selecting nearly all political appointees.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Dan_Scavino", "title": "Dan Scavino — Wikipedia" },
+    { "url": "https://www.notus.org/trump-white-house/trump-dan-scavino-white-house-personnel-office", "title": "Trump taps longtime loyalist to lead White House personnel office — NOTUS" },
+    { "url": "https://wlos.com/news/nation-world/trump-announces-dan-scavino-will-lead-the-white-house-presidential-personnel-office-sergio-gor-government-shutdown-democrats-republicans", "title": "Trump announces Dan Scavino will lead the White House Presidential Personnel Office — WLOS" },
+    { "url": "https://www.foxnews.com/politics/trump-names-stephen-miller-dan-scavino-senior-white-house-staff", "title": "Trump names Stephen Miller, Dan Scavino to senior White House staff — Fox News" }
+  ],
+  "timeline": [
+    {
+      "year": 1990,
+      "role": "Caddie, later general manager of Trump National Golf Club Westchester",
+      "org": "Trump golf clubs",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dan_Scavino", "title": "Dan Scavino — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": 2021,
+      "role": "Director of Social Media, later Deputy Chief of Staff for Communications",
+      "org": "The White House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dan_Scavino", "title": "Dan Scavino — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Deputy Chief of Staff",
+      "org": "The White House",
+      "sources": [
+        { "url": "https://www.foxnews.com/politics/trump-names-stephen-miller-dan-scavino-senior-white-house-staff", "title": "Trump names Stephen Miller, Dan Scavino to senior White House staff — Fox News" },
+        { "url": "https://en.wikipedia.org/wiki/Dan_Scavino", "title": "Dan Scavino — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Director, Presidential Personnel Office",
+      "org": "The White House",
+      "sources": [
+        { "url": "https://www.notus.org/trump-white-house/trump-dan-scavino-white-house-personnel-office", "title": "Trump taps longtime loyalist to lead White House personnel office — NOTUS" },
+        { "url": "https://wlos.com/news/nation-world/trump-announces-dan-scavino-will-lead-the-white-house-presidential-personnel-office-sergio-gor-government-shutdown-democrats-republicans", "title": "Trump announces Dan Scavino will lead the White House Presidential Personnel Office — WLOS" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Has worked for Trump since caddying for him in 1990: golf-club manager, social media director in the first term, and deputy chief of staff and personnel chief in the second.",
+      "start_year": 1990,
+      "end_year": null,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dan_Scavino", "title": "Dan Scavino — Wikipedia" },
+        { "url": "https://www.notus.org/trump-white-house/trump-dan-scavino-white-house-personnel-office", "title": "Trump taps longtime loyalist to lead White House personnel office — NOTUS" }
+      ]
+    },
+    {
+      "name": "Stephen Miller",
+      "slug": "stephen-miller",
+      "relationship_type": "colleague",
+      "description": "Named deputy chiefs of staff together in November 2024; Miller becomes his boss as chief of staff in November 2026.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.foxnews.com/politics/trump-names-stephen-miller-dan-scavino-senior-white-house-staff", "title": "Trump names Stephen Miller, Dan Scavino to senior White House staff — Fox News" },
+        { "url": "https://www.npr.org/2026/11/06/nx-s1-6032795/stephen-miller-replace-susie-wiles-trumps-chief-of-staff", "title": "Stephen Miller replaces Susie Wiles as Trump’s chief of staff — NPR" },
+        { "url": "https://www.pbs.org/newshour/politics/trump-appoints-4-campaign-advisers-to-new-white-house-positions", "title": "Trump appoints 4 campaign advisers to new White House positions — PBS NewsHour (AP)" }
+      ]
+    },
+    {
+      "name": "Sergio Gor",
+      "slug": "sergio-gor",
+      "relationship_type": "colleague",
+      "description": "Scavino took over the Presidential Personnel Office from Gor in October 2025 when Gor became ambassador to India.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://wlos.com/news/nation-world/trump-announces-dan-scavino-will-lead-the-white-house-presidential-personnel-office-sergio-gor-government-shutdown-democrats-republicans", "title": "Trump announces Dan Scavino will lead the White House Presidential Personnel Office — WLOS" }
+      ]
+    },
+    {
+      "name": "Susie Wiles",
+      "slug": "susie-wiles",
+      "relationship_type": "colleague",
+      "description": "Chief of staff in the second Trump White House, where Scavino is a deputy chief of staff and, from 2025, head of the Presidential Personnel Office.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://foxnews.com/politics/trump-names-stephen-miller-dan-scavino-senior-white-house-staff", "title": "Fox News: Trump names Miller, Scavino to senior White House staff" },
+        { "url": "https://www.bloomberg.com/news/articles/2025-08-26/trump-to-name-loyalist-scavino-as-white-house-personnel-chief", "title": "Bloomberg: Scavino to be White House personnel chief" }
+      ]
+    },
+    {
+      "name": "Bennie Thompson",
+      "slug": "bennie-thompson",
+      "relationship_type": "enemy",
+      "description": "As January 6 committee chair, Thompson led the 2022 House vote holding Scavino in contempt for defying a subpoena.",
+      "start_year": 2021,
+      "end_year": 2022,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.npr.org/2022/04/06/1091241404/house-criminal-contempt-referrals-trump-aides-navarro-scavino", "title": "NPR: House votes criminal contempt referrals for Navarro and Scavino" },
+        { "url": "https://www.pbs.org/newshour/politics/house-votes-to-hold-scavino-and-navarro-in-contempt-of-congress-in-jan-6-probe", "title": "PBS: House votes to hold Scavino and Navarro in contempt" }
+      ]
+    },
+    {
+      "name": "James Blair",
+      "slug": "james-blair",
+      "relationship_type": "colleague",
+      "description": "Fellow White House deputy chief of staff (legislative, political and public affairs), named alongside him in November 2024.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.pbs.org/newshour/politics/trump-appoints-4-campaign-advisers-to-new-white-house-positions", "title": "PBS NewsHour: Trump appoints 4 campaign advisers to White House" },
+        { "url": "https://floridapolitics.com/archives/707563-james-blair-taylor-budowich-continue-florida-influx-into-donald-trumps-senior-staff", "title": "Florida Politics: Blair, Budowich join Trump senior staff" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Deputy Chief of Staff; Director, Presidential Personnel Office",
+    "unit": "white-house",
+    "rank": 3,
+    "reports_to": "stephen-miller",
+    "since": "2025-01",
+    "sources": [
+      { "url": "https://wlos.com/news/nation-world/trump-announces-dan-scavino-will-lead-the-white-house-presidential-personnel-office-sergio-gor-government-shutdown-democrats-republicans", "title": "Trump announces Dan Scavino will lead the White House Presidential Personnel Office — WLOS" },
+      { "url": "https://www.npr.org/2026/11/06/nx-s1-6032795/stephen-miller-replace-susie-wiles-trumps-chief-of-staff", "title": "Stephen Miller replaces Susie Wiles as Trump’s chief of staff — NPR" }
+    ]
+  },
+  "last_researched": "2026-12-04",
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Trump campaign and White House aide since 2016, running his social media; deputy chief of staff since 2025.",
+      "sources": [
+        { "url": "https://www.pbs.org/newshour/politics/trump-appoints-4-campaign-advisers-to-new-white-house-positions", "title": "Trump appoints 4 campaign advisers to new White House positions — PBS NewsHour (AP)" },
+        { "url": "https://en.wikipedia.org/wiki/Dan_Scavino", "title": "Dan Scavino — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "December 2026 news check: web searches found no change to the public role or links since the previous research date."
+}

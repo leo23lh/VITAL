@@ -1,0 +1,166 @@
+{
+  "name": "Sequoia Capital",
+  "aliases": ["Sequoia"],
+  "kind": "investment-firm",
+  "founded": 1972,
+  "groups": ["ai-race"],
+  "summary": "A Menlo Park venture firm founded by Don Valentine in 1972, an early backer of Apple, Google, YouTube, WhatsApp, Stripe and SpaceX and now of OpenAI, Anthropic, xAI and Kalshi; Dealroom puts its regulatory assets at about $82 billion. Doug Leone and Michael Moritz ran it from 1996, Roelof Botha from 2022 until partners replaced him with Alfred Lin and Pat Grady in November 2025. Its partners split politically: Leone and Shaun Maguire back Trump, while Moritz is an outspoken critic; Maguire's 2025 posts about Zohran Mamdani led its COO to resign.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Sequoia_Capital", "title": "Sequoia Capital — Wikipedia" },
+    { "url": "https://dealroom.net/blog/top-venture-capital-firms", "title": "Top Venture Capital Firms 2026: 18 Largest by AUM, Exits — Dealroom" },
+    { "url": "https://www.ft.com/content/d3c9c946-1ba8-4611-a45a-a22db4db3de1", "title": "Sequoia chief Roelof Botha steps down from Silicon Valley venture firm — Financial Times" },
+    { "url": "https://techcrunch.com/2025/10/27/roelof-botha-explains-why-sequoia-supports-shaun-maguire-after-coo-quit/", "title": "Roelof Botha explains why Sequoia supports Shaun Maguire after COO quit — TechCrunch" }
+  ],
+  "connections": [
+    {
+      "name": "Doug Leone",
+      "slug": "doug-leone",
+      "relationship_type": "employee",
+      "description": "Partner from 1988; co-led the firm with Michael Moritz from 1996 and was global managing partner 2012–2022.",
+      "start_year": 1988,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.nytimes.com/2019/10/25/obituaries/don-valentine-sequoia-capital.html", "title": "Don Valentine, Founder of Sequoia Capital, Is Dead at 87 — The New York Times" },
+        { "url": "https://en.wikipedia.org/wiki/Doug_Leone", "title": "Doug Leone — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Michael Moritz",
+      "slug": "michael-moritz",
+      "relationship_type": "employee",
+      "description": "Partner from 1986; co-led the firm with Doug Leone from 1996 until stepping back in 2012.",
+      "start_year": 1986,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.nytimes.com/2019/10/25/obituaries/don-valentine-sequoia-capital.html", "title": "Don Valentine, Founder of Sequoia Capital, Is Dead at 87 — The New York Times" },
+        { "url": "https://en.wikipedia.org/wiki/Michael_Moritz", "title": "Michael Moritz — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Roelof Botha",
+      "slug": "roelof-botha",
+      "relationship_type": "employee",
+      "description": "Partner from 2003 and the firm's leader from 2022 until partners replaced him in November 2025.",
+      "start_year": 2003,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.ft.com/content/d3c9c946-1ba8-4611-a45a-a22db4db3de1", "title": "Sequoia chief Roelof Botha steps down from Silicon Valley venture firm — Financial Times" },
+        { "url": "https://en.wikipedia.org/wiki/Roelof_Botha", "title": "Roelof Botha — Wikipedia" },
+        { "url": "https://fortune.com/2025/11/04/roelof-botha-steps-aside-as-sequoias-steward-passing-the-role-to-alfred-lin-and-pat-grady/", "title": "Roelof Botha steps aside as Sequoia's steward — Fortune" }
+      ]
+    },
+    {
+      "name": "Alfred Lin",
+      "slug": "alfred-lin",
+      "relationship_type": "employee",
+      "description": "Partner since 2010; co-steward with Pat Grady since November 2025.",
+      "start_year": 2010,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.ft.com/content/d3c9c946-1ba8-4611-a45a-a22db4db3de1", "title": "Sequoia chief Roelof Botha steps down from Silicon Valley venture firm — Financial Times" },
+        { "url": "https://venturebeat.com/business/alfred-lin-zappos-sequoia-capital", "title": "Alfred Lin leaves Zappos for Sequoia Capital — VentureBeat" }
+      ]
+    },
+    {
+      "name": "Pat Grady",
+      "slug": "pat-grady",
+      "relationship_type": "employee",
+      "description": "Growth partner; co-steward with Alfred Lin since November 2025.",
+      "start_year": null,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.ft.com/content/d3c9c946-1ba8-4611-a45a-a22db4db3de1", "title": "Sequoia chief Roelof Botha steps down from Silicon Valley venture firm — Financial Times" },
+        { "url": "https://www.wsj.com/finance/investing/sequoia-capital-leader-steps-down-from-vc-giant-e599103b", "title": "Sequoia Capital Leader Exits in VC Shake-Up — The Wall Street Journal" },
+        { "url": "https://fortune.com/2025/11/05/meet-sequoia-capitals-new-stewards/", "title": "Meet Sequoia Capital's new stewards — Fortune" },
+        { "url": "https://techcrunch.com/2025/11/04/sequoia-names-alfred-lin-and-pat-grady-as-new-co-stewards-as-roelof-botha-steps-down", "title": "Sequoia names Alfred Lin and Pat Grady as new co-stewards as Roelof Botha steps down — TechCrunch" },
+        { "url": "https://www.sequoiacap.com/people/pat-grady/", "title": "Pat Grady — Sequoia Capital" }
+      ]
+    },
+    {
+      "name": "Shaun Maguire",
+      "slug": "shaun-maguire",
+      "relationship_type": "employee",
+      "description": "Partner since 2019; his 2025 posts about Zohran Mamdani led its COO to resign, but the firm kept him.",
+      "start_year": 2019,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.cnbc.com/2025/07/07/founders-sign-letter-to-sequoia-on-shaun-maguires-mamdani-remarks.html", "title": "Tech founders call on Sequoia Capital to denounce VC Shaun Maguire's Mamdani comments — CNBC" },
+        { "url": "https://en.wikipedia.org/wiki/Shaun_Maguire", "title": "Shaun Maguire — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "relationship_type": "funded_by",
+      "description": "Seed investor in 2011 and still one of Stripe's biggest holders; offered its partners up to $861 million of Stripe shares in 2024.",
+      "start_year": 2011,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.thetimes.com/business-money/technology/article/stripe-was-smart-spot-for-irish-tycoon-liam-casey-xc5tg6zmk", "title": "Stripe was smart spot for Irish tycoon Liam Casey — The Times" },
+        { "url": "https://techcrunch.com/2024/07/15/major-stripe-investor-sequoia-confirms-70b-valuation-offers-its-investors-a-payday/", "title": "Major Stripe investor Sequoia confirms $70B valuation, offers its investors a payday — TechCrunch" }
+      ]
+    },
+    {
+      "name": "SpaceX",
+      "slug": "spacex",
+      "relationship_type": "funded_by",
+      "description": "A SpaceX investor and a backer of xAI's 2023 and 2024 rounds before SpaceX absorbed it.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sequoia_Capital", "title": "Sequoia Capital — Wikipedia" },
+        { "url": "https://www.nytimes.com/2024/12/24/technology/elon-musk-xai-funding.html", "title": "Elon Musk's xAI Raises $6 Billion in New Funding — The New York Times" }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "relationship_type": "funded_by",
+      "description": "Lists OpenAI among its 2020s investments.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sequoia_Capital", "title": "Sequoia Capital — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "relationship_type": "funded_by",
+      "description": "Joined Anthropic's $30 billion round in February 2026 and was one of four leads of its $65 billion round that May.",
+      "start_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation", "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation — Anthropic" },
+        { "url": "https://news.crunchbase.com/ai/anthropic-raises-30b-second-largest-deal-all-time/", "title": "Anthropic raises $30B in second-largest deal of all time — Crunchbase News" }
+      ]
+    },
+    {
+      "name": "Kalshi",
+      "slug": "kalshi",
+      "relationship_type": "funded_by",
+      "description": "Kalshi's lead backer: co-led its October 2025 round with Andreessen Horowitz and its $1 billion round that November with CapitalG, and joined its 2026 round.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.theblock.co/post/374155/kalshis-300m-raise-values-firm-at-5b-as-it-tops-polymarket-in-global-market-share", "title": "Kalshi's $300M raise values firm at $5B as it tops Polymarket in global market share — The Block" },
+        { "url": "https://techcrunch.com/2025/11/20/source-kalshis-valuation-jumps-to-11b-after-raising-massive-1b-round", "title": "Kalshi's valuation jumps to $11B after raising massive $1B round — TechCrunch" },
+        { "url": "https://www.bloomberg.com/news/articles/2026-05-07/kalshi-secures-22-billion-valuation-in-coatue-led-round", "title": "Kalshi secures $22 billion valuation in Coatue-led round — Bloomberg" }
+      ]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "topic": "Assets under management",
+      "details": "Estimates run from about $56 billion (Affinity) to $82.2 billion (Dealroom, SEC filing) and $93.2 billion (PrivateEquityList), depending on whether the spun-off China and India arms and uncalled commitments are counted.",
+      "sources": [
+        { "url": "https://dealroom.net/blog/top-venture-capital-firms", "title": "Top Venture Capital Firms 2026: 18 Largest by AUM, Exits — Dealroom" },
+        { "url": "https://privateequitylist.com/resources/top-venture-capital-firms", "title": "Top 50 Venture Capital Firms (2026): Biggest VC Firms by AUM — PrivateEquityList" },
+        { "url": "https://www.affinity.co/blog/top-venture-capital-firms", "title": "Top venture capital firms in 2026, ranked by AUM — Affinity" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,200 @@
+{
+  "name": "Sergey Brin",
+  "aliases": ["Sergey Mikhailovich Brin"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race", "tech-right"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": 2024,
+      "basis": "Gave mainly to Democrats, including Obama's 2012 campaign and the DNC.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sergey_Brin", "title": "Sergey Brin — Wikipedia" }
+      ]
+    },
+    {
+      "value": 1,
+      "start_year": 2025,
+      "end_year": null,
+      "basis": "Has praised Trump, given to Republicans and spent $57 million against a California billionaire tax; appointed to Trump's PCAST in 2026.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sergey_Brin", "title": "Sergey Brin — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "sergey-brin.jpg",
+    "credit": "The White House",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Sergey_Brin_DC_Summit_2026_(cropped).jpg", "title": "File:Sergey Brin DC Summit 2026 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-founder of Google; member of the President's Council of Advisors on Science and Technology",
+  "summary": "Sergey Brin co-founded Google with Larry Page and was president of Alphabet until 2019; he returned to work on Gemini AI. Once a Democratic donor, he has since praised Trump, given to Republicans and spent $57 million to fight a proposed California billionaire tax, and in March 2026 Trump named him to his science council (PCAST).",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Sergey_Brin", "title": "Sergey Brin — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1998,
+      "end_year": 2019,
+      "role": "Co-founder; president of Alphabet from 2015",
+      "org": "Google / Alphabet",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sergey_Brin", "title": "Sergey Brin — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": null,
+      "role": "Member",
+      "org": "President's Council of Advisors on Science and Technology",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sergey_Brin", "title": "Sergey Brin — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Has praised Trump and was named to his science council (PCAST) in March 2026.",
+      "start_year": 2025,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/", "title": "President Trump Announces Appointments to President's Council of Advisors on Science and Technology — The White House" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "funded_by",
+      "description": "Gave $5,000 to Obama's 2012 re-election campaign.",
+      "start_year": 2012,
+      "end_year": 2012,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.opensecrets.org/search?q=sergey+brin&type=donors", "title": "OpenSecrets — Open Secrets" }
+      ]
+    },
+    {
+      "name": "Eric Schmidt",
+      "slug": "eric-schmidt",
+      "relationship_type": "colleague",
+      "description": "Was brought in by Brin and Page to run Google in 2001.",
+      "start_year": 2001,
+      "end_year": 2017,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Eric_Schmidt", "title": "Eric Schmidt — Wikipedia" }
+      ]
+    },
+    {
+      "name": "John Doerr",
+      "slug": "john-doerr",
+      "relationship_type": "colleague",
+      "description": "Backed Google in 1999 and sat on its board.",
+      "start_year": 1999,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Doerr", "title": "John Doerr — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Sundar Pichai",
+      "slug": "sundar-pichai",
+      "relationship_type": "employee",
+      "description": "Page and Brin made Pichai Google CEO in the 2015 Alphabet restructuring, with Brin as Alphabet president, and handed him Alphabet too in 2019.",
+      "start_year": 2015,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.computerworld.com/article/2969414/meet-sundar-pichai-googles-new-ceo.html", "title": "Computerworld: Meet Sundar Pichai, Google's new CEO" },
+        { "url": "https://techcrunch.com/2019/12/03/sundar-pichai-alphabet-ceo", "title": "TechCrunch: Pichai taking over as CEO of Alphabet" }
+      ]
+    },
+    {
+      "name": "Michael Moritz",
+      "slug": "michael-moritz",
+      "relationship_type": "donor",
+      "description": "Investment: Moritz's Sequoia co-led Google's $25 million 1999 round with Kleiner Perkins; Moritz sat on Google's board from 1999 to 2007.",
+      "start_year": 1999,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.internetnews.com/it-management/google-gets-backing-from-heavy-hitters", "title": "InternetNews: Google gets backing from heavy hitters" },
+        { "url": "https://searchengineland.com/google-board-of-directors-member-michael-moritz-stepping-down-10795", "title": "Search Engine Land: Moritz stepping down from Google board" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 443000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRIN%2C+SERGEY&two_year_transaction_period=2026", "title": "FEC itemized receipts: BRIN, SERGEY, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 443000,
+            "fec_usd": 443000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRIN%2C+SERGEY&committee_id=C00003418&two_year_transaction_period=2026", "title": "FEC receipts: BRIN, SERGEY to Republican National Committee, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 800000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRIN%2C+SERGEY&two_year_transaction_period=2016", "title": "FEC itemized receipts: BRIN, SERGEY, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "My Ride to Vote",
+            "kind": "super-pac",
+            "amount_usd": 800000,
+            "fec_usd": 800000,
+            "fec_ids": ["C00626721"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=BRIN%2C+SERGEY&committee_id=C00626721&two_year_transaction_period=2016", "title": "FEC receipts: BRIN, SERGEY to My Ride to Vote, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "cycle": 2028,
+      "summary": "Has courted Vance through his RNC fundraising.",
+      "sources": [
+        { "url": "https://www.forbes.com/sites/alisondurkee/2026/04/16/here-are-the-billionaires-cozying-up-to-jd-vance/", "title": "Forbes: J.D. Vance is raking in money from these billionaires" }
+      ],
+      "likely": [
+        {
+          "kind": "candidate",
+          "name": "JD Vance",
+          "slug": "jd-vance",
+          "side": "R",
+          "basis": "Attended an RNC fundraiser supporting Vance and gave the RNC $443,000 in May 2025, per the New York Times and FEC filings as reported by Forbes.",
+          "confidence": 0.4,
+          "sources": [
+            { "url": "https://www.forbes.com/sites/alisondurkee/2026/04/16/here-are-the-billionaires-cozying-up-to-jd-vance/", "title": "Forbes: J.D. Vance is raking in money from these billionaires" }
+          ]
+        }
+      ]
+    }
+  }
+}

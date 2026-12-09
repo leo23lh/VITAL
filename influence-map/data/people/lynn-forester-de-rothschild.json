@@ -1,0 +1,137 @@
+{
+  "name": "Lynn Forester de Rothschild",
+  "aliases": [
+    "Lady de Rothschild",
+    "Lynn Forester"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": 2007,
+      "basis": "Gave to every Clinton federal race from 1992 and raised money for Hillary Clinton in 2008.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lynn_Forester_de_Rothschild",
+          "title": "Lynn Forester de Rothschild — Wikipedia"
+        }
+      ]
+    },
+    {
+      "value": 1,
+      "start_year": 2008,
+      "end_year": 2015,
+      "basis": "Backed Republican John McCain in 2008 after Obama won the nomination.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lynn_Forester_de_Rothschild",
+          "title": "Lynn Forester de Rothschild — Wikipedia"
+        }
+      ]
+    },
+    {
+      "value": -1,
+      "start_year": 2016,
+      "end_year": null,
+      "basis": "Returned to backing Hillary Clinton in 2016.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lynn_Forester_de_Rothschild",
+          "title": "Lynn Forester de Rothschild — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "current_role": "Chair of E.L. Rothschild",
+  "summary": "Lynn Forester de Rothschild chairs E.L. Rothschild, which held a large stake in The Economist, and has given to every Clinton federal race since 1992; she backed John McCain over Obama in 2008. A friend of Jeffrey Epstein, she is said to have introduced him to Alan Dershowitz, to Prince Andrew (per Ghislaine Maxwell) and to Peter Mandelson, who first met Epstein at her Martha's Vineyard house. She denies Epstein's claim that he helped her financially in her 1990s divorce.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lynn_Forester_de_Rothschild",
+      "title": "Lynn Forester de Rothschild — Wikipedia"
+    }
+  ],
+  "timeline": [],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "A friend who introduced Epstein to Dershowitz, Prince Andrew and Peter Mandelson, according to them and Maxwell; denies he helped her financially.",
+      "start_year": 1990,
+      "end_year": 2008,
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.vanityfair.com/news/2019/08/curious-sociopathy-of-jeffrey-epstein-ex-girlfriends",
+          "title": "\"I collect people, I own people, I can damage people\": The Curious Sociopathy of Jeffrey Epstein — Vanity Fair"
+        }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "ally",
+      "description": "Gave to all of the Clintons' federal races and raised money for Hillary Clinton in 2008.",
+      "start_year": 1992,
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lynn_Forester_de_Rothschild",
+          "title": "Lynn Forester de Rothschild — Wikipedia"
+        },
+        {
+          "url": "https://www.washingtonpost.com/news/post-politics/wp/2015/11/19/here-are-the-146-donors-who-have-supported-all-six-of-the-clintons-federal-races",
+          "title": "Here are the 146 donors who have supported all six of the Clintons' federal races — The Washington Post"
+        }
+      ]
+    },
+    {
+      "name": "Peter Mandelson",
+      "slug": "peter-mandelson",
+      "relationship_type": "friend",
+      "description": "Mandelson met Epstein at her Martha's Vineyard house.",
+      "start_year": 2002,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/politics/2026/feb/02/how-vivid-new-epstein-emails-sealed-mandelson-fate",
+          "title": "'Where r u? I miss you': how vivid new Epstein emails sealed Mandelson's fate — The Guardian"
+        }
+      ]
+    },
+    {
+      "name": "Alan Dershowitz",
+      "slug": "alan-dershowitz",
+      "relationship_type": "friend",
+      "description": "Introduced Alan Dershowitz to Epstein, according to Dershowitz.",
+      "start_year": 1990,
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.newyorker.com/magazine/2019/08/05/alan-dershowitz-devils-advocate",
+          "title": "Alan Dershowitz, Devil's Advocate — The New Yorker"
+        }
+      ]
+    },
+    {
+      "name": "Evelyn de Rothschild",
+      "slug": "evelyn-de-rothschild",
+      "relationship_type": "family",
+      "description": "Husband from 2000 until his death in 2022; chairman of N M Rothschild & Sons.",
+      "start_year": 2000,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lynn_Forester_de_Rothschild", "title": "Wikipedia: Lynn Forester de Rothschild" },
+        { "url": "https://en.wikipedia.org/wiki/Evelyn_de_Rothschild", "title": "Wikipedia: Evelyn de Rothschild" }
+      ],
+      "public_figure_confirmed": true
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

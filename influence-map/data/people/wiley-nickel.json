@@ -1,0 +1,129 @@
+{
+  "name": "Wiley Nickel",
+  "aliases": ["George Wilmarth Nickel III"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democratic congressman and state senator; former Gore and Obama advance staffer.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Wiley_Nickel", "title": "Wiley Nickel — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "wiley-nickel.jpg",
+    "credit": "U.S. House of Representatives",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Rep._Wiley_Nickel,_118th_Congress_(1).jpg", "title": "File:Rep. Wiley Nickel, 118th Congress (1).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Wake County District Attorney-elect (takes office January 2027); U.S. Representative 2023–2025",
+  "summary": "Wiley Nickel, a Democrat, worked advance for Al Gore and in Barack Obama's White House, served in the North Carolina Senate and represented North Carolina's 13th district in Congress from 2023 to 2025. He started a 2026 U.S. Senate bid, dropped it when Roy Cooper entered, and won the Wake County district attorney race unopposed in November 2026. He is Tucker Carlson's second cousin: Carlson's mother and Nickel's father were first cousins, descendants of California cattle baron Henry Miller.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Wiley_Nickel", "title": "Wiley Nickel — Wikipedia" },
+    { "url": "https://www.carolinajournal.com/uncovered-wiley-nickel-is-tucker-carlsons-cousin/", "title": "Uncovered: Wiley Nickel is Tucker Carlson's cousin — Carolina Journal" },
+    { "url": "https://abc11.com/post/wiley-nickel-poised-become-wake-county-district-attorney-primary-win/18675667/", "title": "Wiley Nickel poised to become Wake County district attorney after primary win — ABC11" }
+  ],
+  "timeline": [
+    {
+      "year": 2009,
+      "end_year": 2012,
+      "role": "National advance staff",
+      "org": "Obama White House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Wiley_Nickel", "title": "Wiley Nickel — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": 2023,
+      "role": "State Senator",
+      "org": "North Carolina Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Wiley_Nickel", "title": "Wiley Nickel — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": 2025,
+      "role": "U.S. Representative (NC-13)",
+      "org": "U.S. House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Wiley_Nickel", "title": "Wiley Nickel — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Tucker Carlson",
+      "slug": "tucker-carlson",
+      "relationship_type": "family",
+      "description": "Second cousins: Carlson's mother and Nickel's father were first cousins, per the Carolina Journal's genealogy research.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.carolinajournal.com/uncovered-wiley-nickel-is-tucker-carlsons-cousin/", "title": "Uncovered: Wiley Nickel is Tucker Carlson's cousin — Carolina Journal" },
+        { "url": "https://www.carolinajournal.com/uncovered-wiley-nickel-is-tucker-carlsons-cousin/", "title": "Uncovered: Wiley Nickel is Tucker Carlson's cousin — Carolina Journal -" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "employer",
+      "description": "Worked on Obama's 2008 campaign and on the White House advance staff until 2012; endorsed by Obama in 2018.",
+      "start_year": 2008,
+      "end_year": 2012,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://spectrumlocalnews.com/nc/triangle-sandhills/news/2018/08/01/obama-endorses-81-candidates--6-in-nc-for-november-vote", "title": "Obama endorses 81 candidates, 6 in NC for November vote — spectrumlocalnews.com" },
+        { "url": "https://www.newsobserver.com/news/politics-government/article215908400.html", "title": "Obama endorses 6 candidates for the North Carolina legislature — The News & Observer" }
+      ]
+    },
+    {
+      "name": "Bo Hines",
+      "slug": "bo-hines",
+      "relationship_type": "rival",
+      "description": "Trump-endorsed Republican Nickel beat 51.6%–48.4% for North Carolina's open 13th district seat in 2022.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://ballotpedia.org/North_Carolina's_13th_Congressional_District_election,_2022", "title": "Ballotpedia: NC-13 election, 2022" },
+        { "url": "https://www.axios.com/2022/11/09/nickel-hines-north-carolina-election-results", "title": "Axios: Nickel beats Hines" }
+      ]
+    },
+    {
+      "name": "Roy Cooper",
+      "slug": "roy-cooper",
+      "relationship_type": "ally",
+      "description": "Nickel ended his 2026 U.S. Senate bid on July 29, 2025, the day after Cooper entered the race, and endorsed him.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://abc11.com/post/former-congressman-wiley-nickel-drops-2026-senate-race-endorses-north-carolina-governor-roy-cooper/17348739/", "title": "ABC11: Nickel drops out of 2026 Senate race, endorses Roy Cooper" },
+        { "url": "https://rollcall.com/2025/07/29/north-carolina-senate-election-wiley-nickel-2/", "title": "Roll Call: Nickel ends Senate bid after Cooper's entry" }
+      ]
+    },
+    {
+      "name": "Thom Tillis",
+      "slug": "thom-tillis",
+      "relationship_type": "enemy",
+      "description": "Nickel launched his 2026 Senate bid to unseat Tillis; when Tillis announced he would not seek re-election, Nickel called it \"mission accomplished\" and left the race.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.wunc.org/politics/2025-07-29/wiley-nickel-exits-north-carolina-senate-race-day-after-roy-cooper-announces-candidacy", "title": "WUNC: Nickel exits Senate race" },
+        { "url": "https://abc11.com/post/former-congressman-wiley-nickel-drops-2026-senate-race-endorses-north-carolina-governor-roy-cooper/17348739/", "title": "ABC11: Nickel drops out of 2026 Senate race" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,139 @@
+{
+  "name": "Andrew Ferguson",
+  "aliases": ["Andrew N. Ferguson"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican; former chief counsel to Senate Majority Leader Mitch McConnell; named FTC chair by Trump.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Chair, Federal Trade Commission",
+    "unit": "agencies",
+    "rank": 1,
+    "reports_to": "donald-trump",
+    "since": "2025-01",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "andrew-ferguson.jpg",
+    "credit": "Federal Trade Commission",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Andrew_N._Ferguson,_FTC_Commissioner_(cropped).jpg", "title": "File:Andrew N. Ferguson, FTC Commissioner (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Chair of the Federal Trade Commission (since January 2025)",
+  "summary": "Andrew Ferguson clerked for Justice Clarence Thomas, worked on Brett Kavanaugh's and Amy Coney Barrett's confirmations as a Senate Judiciary Committee lawyer, and was Mitch McConnell's chief counsel before serving as Virginia's solicitor general. An FTC commissioner since 2024 and chair since January 2025, he runs the government's antitrust and consumer-protection cases against Big Tech and opened a probe of Media Matters over its campaign against advertisers on Musk's X.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2016,
+      "end_year": 2017,
+      "role": "Law clerk to Justice Clarence Thomas",
+      "org": "U.S. Supreme Court",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2019,
+      "end_year": 2021,
+      "role": "Chief counsel to Senate Majority Leader Mitch McConnell",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2022,
+      "end_year": 2024,
+      "role": "Solicitor General",
+      "org": "Commonwealth of Virginia",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Chair",
+      "org": "Federal Trade Commission",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump named him FTC chair in January 2025.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Lindsey Graham",
+      "slug": "lindsey-graham",
+      "relationship_type": "employer",
+      "description": "Was Judiciary Committee chair Lindsey Graham's chief counsel for nominations from 2019.",
+      "start_year": 2019,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Mitch McConnell",
+      "slug": "mitch-mcconnell",
+      "relationship_type": "employer",
+      "description": "Was Senate Majority Leader Mitch McConnell's chief counsel.",
+      "start_year": 2019,
+      "end_year": 2021,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Clarence Thomas",
+      "slug": "clarence-thomas",
+      "relationship_type": "employer",
+      "description": "Clerked for Justice Clarence Thomas (2016–2017).",
+      "start_year": 2016,
+      "end_year": 2017,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Andrew_N._Ferguson", "title": "Andrew N. Ferguson — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Mike Davis",
+      "slug": "mike-davis",
+      "relationship_type": "ally",
+      "description": "Mike Davis says he helped place him as FTC chair.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.wsj.com/us-news/law/lobbyists-antitrust-trump-davis-f6a02e04", "title": "The Threats and Bare-Knuckle Tactics of MAGA's Top Antitrust Fixer — The Wall Street Journal" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

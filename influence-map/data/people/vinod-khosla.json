@@ -1,0 +1,547 @@
+{
+  "name": "Vinod Khosla",
+  "aliases": ["Vinod Khosla"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Hosted Biden in 2024, backed Kamala Harris and joined \"VCs for Kamala\"; a vocal critic of Trump.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vinod_Khosla", "title": "Vinod Khosla — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "vinod-khosla.jpg",
+    "credit": "Jay Dixit",
+    "license": "CC BY 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:2024-03-14_SXSW_Vinod-Khosla_08741.jpg", "title": "File:2024-03-14 SXSW Vinod-Khosla 08741.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Founder of Khosla Ventures; owner of the Seattle Seahawks",
+  "summary": "Vinod Khosla co-founded Sun Microsystems and founded Khosla Ventures, the first venture investor in OpenAI; he backed Sam Altman during his 2023 ouster. He hosted Joe Biden at his home in 2024, backed Kamala Harris and traded insults with Elon Musk over Trump. He bought the Seattle Seahawks in 2026.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Vinod_Khosla", "title": "Vinod Khosla — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1982,
+      "end_year": 1984,
+      "role": "Co-founder and CEO",
+      "org": "Sun Microsystems",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vinod_Khosla", "title": "Vinod Khosla — Wikipedia" }
+      ]
+    },
+    {
+      "year": 1986,
+      "end_year": 2004,
+      "role": "General partner",
+      "org": "Kleiner Perkins",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vinod_Khosla", "title": "Vinod Khosla — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2004,
+      "end_year": null,
+      "role": "Founder",
+      "org": "Khosla Ventures",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vinod_Khosla", "title": "Vinod Khosla — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "relationship_type": "funded_by",
+      "description": "Khosla Ventures was OpenAI's first venture investor, committing $50 million in 2018.",
+      "start_year": 2018,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://mastersofscale.com/investing-in-the-age-of-ai-part-1/", "title": "Investing in the age of AI, part 1, with Vinod Khosla — Masters of Scale" }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "slug": "sam-altman",
+      "relationship_type": "ally",
+      "description": "Backed Altman's return during the 2023 OpenAI board crisis.",
+      "start_year": 2018,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vinod_Khosla", "title": "Vinod Khosla — Wikipedia" },
+        { "url": "https://fortune.com/2023/12/04/khosla-ventures-openai-sam-altman/", "title": "Vinod Khosla details how much his venture firm had on the line before Sam Altman's reinstatement at OpenAI — Fortune" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "rival",
+      "description": "Traded insults with Musk over Trump in 2024.",
+      "start_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vinod_Khosla", "title": "Vinod Khosla — Wikipedia" },
+        { "url": "https://fortune.com/2024/07/22/elon-musk-spars-with-venture-capitalist-vinod-khosla-about-trump-after-biden-drops-out/", "title": "Elon Musk and Vinod Khosla spar about Trump after Biden drops out — Fortune" }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Backed Harris in July 2024 and signed \"VCs for Kamala\".",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.cnbc.com/2024/07/31/more-than-100-techies-sign-vcs-for-kamala-pledge-backing-vp-harris.html", "title": "Kamala Harris gets support of more than 100 VCs and tech execs in online pledge — CNBC" }
+      ]
+    },
+    {
+      "name": "John Doerr",
+      "slug": "john-doerr",
+      "relationship_type": "colleague",
+      "description": "Partners at Kleiner Perkins.",
+      "start_year": 1986,
+      "end_year": 2004,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "http://www.computerhistory.org/events/bio/Vinod,Khosla", "title": "Vinod Khosla — Computer History Museum" }
+      ]
+    },
+    {
+      "name": "Keith Rabois",
+      "slug": "keith-rabois",
+      "relationship_type": "employee",
+      "description": "Rabois has twice worked at Khosla's firm, Khosla Ventures: 2013–2019 and again since January 2024, now as one of five managing directors.",
+      "start_year": 2013,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://fortune.com/2013/02/26/ex-square-executive-keith-rabois-joining-khosla-ventures/", "title": "Ex-Square executive Keith Rabois joining Khosla Ventures — Fortune" },
+        { "url": "https://en.wikipedia.org/wiki/Keith_Rabois", "title": "Keith Rabois — Wikipedia" }
+      ]
+    },
+    {
+      "name": "House Majority PAC",
+      "slug": "house-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $675,000 from Vinod Khosla to HMP in 4 cycles (2018–2026).",
+      "start_year": 2018,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00495028&two_year_transaction_period=2026", "title": "FEC receipts: KHOSLA, VINOD to HMP" }
+      ]
+    },
+    {
+      "name": "Senate Majority PAC",
+      "slug": "senate-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $6,000,000 from Vinod Khosla to SMP in 4 cycles (2020–2026).",
+      "start_year": 2020,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00484642&two_year_transaction_period=2026", "title": "FEC receipts: KHOSLA, VINOD to SMP" }
+      ]
+    },
+    {
+      "name": "Nancy Pelosi",
+      "slug": "nancy-pelosi",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $276,400 from Vinod Khosla to Nancy Pelosi Victory Fund, PAC to the Future, Nancy Pelosi for Congress in 2 cycles (2020–2022).",
+      "start_year": 2019,
+      "end_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00492421&two_year_transaction_period=2022", "title": "FEC receipts: KHOSLA, VINOD to Nancy Pelosi Victory Fund" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00344234&two_year_transaction_period=2022", "title": "FEC receipts: KHOSLA, VINOD to PAC to the Future" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00213512&two_year_transaction_period=2022", "title": "FEC receipts: KHOSLA, VINOD to Nancy Pelosi for Congress" }
+      ]
+    },
+    {
+      "name": "Future Forward PAC",
+      "slug": "future-forward",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,000,000 from Vinod Khosla to FF PAC in the 2024 cycle.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: KHOSLA, VINOD to FF PAC" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 2120000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&two_year_transaction_period=2026", "title": "FEC itemized receipts: KHOSLA, VINOD, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 2000000,
+            "fec_usd": 2000000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $2,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00484642&two_year_transaction_period=2026", "title": "FEC receipts: KHOSLA, VINOD to SMP, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: HMP $50,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00495028&two_year_transaction_period=2026", "title": "FEC receipts: KHOSLA, VINOD to HMP, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 4491775,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&two_year_transaction_period=2024", "title": "FEC itemized receipts: KHOSLA, VINOD, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 2000000,
+            "fec_usd": 2000000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $2,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00484642&two_year_transaction_period=2024", "title": "FEC receipts: KHOSLA, VINOD to SMP, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Future Forward PAC",
+            "org": "future-forward",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00669259"],
+            "description": "Per FEC filings: FF PAC $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00669259&two_year_transaction_period=2024", "title": "FEC receipts: KHOSLA, VINOD to FF PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Harris Action Fund",
+            "kind": "pac",
+            "amount_usd": 513000,
+            "fec_usd": 513000,
+            "fec_ids": ["C00838912"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00838912&two_year_transaction_period=2024", "title": "FEC receipts: KHOSLA, VINOD to Harris Action Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 506400,
+            "fec_usd": 506400,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00010603&two_year_transaction_period=2024", "title": "FEC receipts: KHOSLA, VINOD to DNC Services Corp / Democratic National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00000935&two_year_transaction_period=2024", "title": "FEC receipts: KHOSLA, VINOD to DCCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00042366&two_year_transaction_period=2024", "title": "FEC receipts: KHOSLA, VINOD to DSCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: HMP $100,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: KHOSLA, VINOD to HMP, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 2079900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&two_year_transaction_period=2022", "title": "FEC itemized receipts: KHOSLA, VINOD, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00484642&two_year_transaction_period=2022", "title": "FEC receipts: KHOSLA, VINOD to SMP, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: House Majority PAC $500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00495028&two_year_transaction_period=2022", "title": "FEC receipts: KHOSLA, VINOD to House Majority PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Nancy Pelosi",
+            "slug": "nancy-pelosi",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 215800,
+            "fec_usd": 215800,
+            "fec_ids": ["C00213512", "C00344234", "C00492421"],
+            "description": "Per FEC filings: Nancy Pelosi Victory Fund $200,000; PAC to the Future $10,000; Nancy Pelosi for Congress $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00492421&two_year_transaction_period=2022", "title": "FEC receipts: KHOSLA, VINOD to Nancy Pelosi Victory Fund, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00344234&two_year_transaction_period=2022", "title": "FEC receipts: KHOSLA, VINOD to PAC to the Future, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00213512&two_year_transaction_period=2022", "title": "FEC receipts: KHOSLA, VINOD to Nancy Pelosi for Congress, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 184200,
+            "fec_usd": 184200,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00000935&two_year_transaction_period=2022", "title": "FEC receipts: KHOSLA, VINOD to DCCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 128000,
+            "fec_usd": 128000,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00042366&two_year_transaction_period=2022", "title": "FEC receipts: KHOSLA, VINOD to DSCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: KHOSLA, VINOD to Friends of Schumer, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 3104600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&two_year_transaction_period=2020", "title": "FEC itemized receipts: KHOSLA, VINOD, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Ab PAC",
+            "kind": "super-pac",
+            "amount_usd": 1500000,
+            "fec_usd": 1500000,
+            "fec_ids": ["C00492140"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00492140&two_year_transaction_period=2020", "title": "FEC receipts: KHOSLA, VINOD to Ab PAC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00484642&two_year_transaction_period=2020", "title": "FEC receipts: KHOSLA, VINOD to SMP, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Biden Action Fund",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00746651"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00746651&two_year_transaction_period=2020", "title": "FEC receipts: KHOSLA, VINOD to Biden Action Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Hold the House Victory Fund",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00746453"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00746453&two_year_transaction_period=2020", "title": "FEC receipts: KHOSLA, VINOD to Hold the House Victory Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Tech for Campaigns",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00636027"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00636027&two_year_transaction_period=2020", "title": "FEC receipts: KHOSLA, VINOD to Tech for Campaigns, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 94400,
+            "fec_usd": 94400,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00010603&two_year_transaction_period=2020", "title": "FEC receipts: KHOSLA, VINOD to DNC Services Corp / Democratic National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Nancy Pelosi",
+            "slug": "nancy-pelosi",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 60600,
+            "fec_usd": 60600,
+            "fec_ids": ["C00213512", "C00344234", "C00492421"],
+            "description": "Per FEC filings: Nancy Pelosi Victory Fund $50,000; Nancy Pelosi for Congress $5,600; PAC to the Future $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00492421&two_year_transaction_period=2020", "title": "FEC receipts: KHOSLA, VINOD to Nancy Pelosi Victory Fund, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00213512&two_year_transaction_period=2020", "title": "FEC receipts: KHOSLA, VINOD to Nancy Pelosi for Congress, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00344234&two_year_transaction_period=2020", "title": "FEC receipts: KHOSLA, VINOD to PAC to the Future, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 35500,
+            "fec_usd": 35500,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00000935&two_year_transaction_period=2020", "title": "FEC receipts: KHOSLA, VINOD to DCCC, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 29050,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&two_year_transaction_period=2018", "title": "FEC itemized receipts: KHOSLA, VINOD, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: House Majority PAC $25,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00495028&two_year_transaction_period=2018", "title": "FEC receipts: KHOSLA, VINOD to House Majority PAC, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 70800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&two_year_transaction_period=2016", "title": "FEC itemized receipts: KHOSLA, VINOD, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 52000,
+            "fec_usd": 52000,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=KHOSLA%2C+VINOD&committee_id=C00000935&two_year_transaction_period=2016", "title": "FEC receipts: KHOSLA, VINOD to DCCC, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

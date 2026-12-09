@@ -1,0 +1,99 @@
+{
+  "name": "Jensen Huang",
+  "aliases": ["Jen-Hsun Huang"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race"],
+  "lean": [],
+  "photo": {
+    "file": "jensen-huang.jpg",
+    "credit": "Anderseidesvik",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg", "title": "File:Jensen Huang Stanford 2026-04-30 010 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-founder, president and CEO of Nvidia (reinstated November 2026)",
+  "summary": "Jensen Huang co-founded Nvidia in 1993 and built it into one of the world's most valuable companies on the back of AI chips. Trump named him to his science and technology council (PCAST). In November 2026 he resigned as CEO after reports that U.S. officials believed a Chinese tech executive close to him had passed information to China's Ministry of State Security; the board reinstated him on November 23, saying input from senior U.S. officials gave it confidence there was no national security risk. The board's independent committee is continuing its investigation into reports that he was the target of a foreign intelligence effort.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jensen_Huang", "title": "Jensen Huang — Wikipedia" },
+    { "url": "https://www.nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-investigation-rcna608148", "title": "Nvidia opens investigation after reports CEO Jensen Huang was targeted by Chinese intelligence — NBC News" },
+    { "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm", "title": "Nvidia Form 8-K exhibit (November 23, 2026): Board reinstates Jensen Huang as President and CEO" },
+    { "url": "https://www.npr.org/2026/11/13/nx-s1-6038889/colette-kress-becomes-nvidias-interim-ceo-after-jensen-huang-resigns", "title": "NPR: Colette Kress becomes Nvidia's interim CEO after Jensen Huang resigns" }
+  ],
+  "timeline": [
+    {
+      "year": 1993,
+      "end_year": null,
+      "role": "Co-founder, president and CEO (resigned and reinstated in November 2026)",
+      "org": "Nvidia",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jensen_Huang", "title": "Jensen Huang — Wikipedia" },
+        { "url": "https://www.nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-investigation-rcna608148", "title": "Nvidia opens investigation after reports CEO Jensen Huang was targeted by Chinese intelligence — NBC News" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Trump appointed him to the President's Council of Advisors on Science and Technology; he attended Trump's September 2026 White House AI luncheon.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/", "title": "President Trump Announces Appointments to President's Council of Advisors on Science and Technology — The White House" }
+      ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "friend",
+      "description": "Swapped signature jackets with Zuckerberg in 2024; Zuckerberg called him the \"Taylor Swift\" of tech.",
+      "start_year": 2024,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.businessinsider.com/mark-zuckerberg-says-nvidias-jensen-huang-tech-taylor-swift-2024-3", "title": "Mark Zuckerberg says Nvidia CEO Jensen Huang is basically the Taylor Swift of tech — Business Insider" }
+      ]
+    },
+    {
+      "name": "Marc Andreessen",
+      "slug": "marc-andreessen",
+      "relationship_type": "colleague",
+      "description": "Fellow member of Trump's PCAST.",
+      "start_year": 2026,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/", "title": "President Trump Announces Appointments to President's Council of Advisors on Science and Technology — The White House" }
+      ]
+    },
+    {
+      "name": "Marc Benioff",
+      "slug": "marc-benioff",
+      "relationship_type": "ally",
+      "description": "Joined Marc Benioff in asking Trump not to send agents to San Francisco.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.cnbc.com/2025/10/23/trump-san-francisco-national-guard-huang-benioff.html", "title": "Trump backs off federal deployment in San Francisco after Huang, Benioff phone calls — CNBC" },
+        { "url": "https://www.wsj.com/politics/policy/san-francisco-troops-tech-ceos-45623a7f", "title": "Exclusive {{! — Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Lisa Su",
+      "slug": "lisa-su",
+      "relationship_type": "family",
+      "description": "AMD CEO and distant cousin (first cousin once removed, through Huang's mother's family); they did not grow up together.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.tomshardware.com/news/jensen-huang-and-lisa-su-family-tree-shows-how-closely-they-are-related", "title": "Tom's Hardware: Huang and Su family tree" },
+        { "url": "https://keyt.com/news/money-and-business/cnn-business-consumer/2023/11/04/two-of-the-worlds-most-powerful-tech-execs-come-from-the-same-taiwanese-family/", "title": "CNN: Two tech execs come from the same Taiwanese family" }
+      ],
+      "public_figure_confirmed": true
+    }
+  ],
+  "notes": "Lean left empty on purpose: no partisan record found as of 2026-12-02. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: updated from web searches restricted to established outlets (news pages could not be opened directly).",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,243 @@
+{
+  "name": "Tarek Mansour",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "photo": {
+    "file": "tarek-mansour.jpg",
+    "credit": "Web Summit, Diarmuid Greene",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Tarek_Mansour,_Web_Summit_2021_-_4_(cropped).jpg", "title": "File:Tarek Mansour, Web Summit 2021 - 4 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-founder and chief executive, Kalshi",
+  "summary": "Tarek Mansour, a Lebanese-American former Goldman Sachs intern and Citadel trader, founded the CFTC-regulated prediction market Kalshi with Luana Lopes Lara in 2018 after they met at MIT. He hired Donald Trump Jr. as a strategic adviser in January 2025, saying Kalshi was \"not a political company\"; Trump Jr. left in 2026. In October 2026 Utah charged Kalshi, Mansour and Lopes Lara with felony illegal gambling, a day after the Trump administration sued the state over its civil case; the company called it \"crazy overreach\" and the charges are unproven. In the 2026 cycle he gave more than $500,000 to Senate Republicans' committees and $44,300 to their Democratic counterpart.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Tarek_Mansour", "title": "Tarek Mansour — Wikipedia" },
+    { "url": "https://en.wikipedia.org/wiki/Kalshi", "title": "Kalshi — Wikipedia" },
+    { "url": "https://www.bloomberg.com/news/articles/2025-01-13/donald-trump-jr-joins-kalshi-and-hypes-market-for-election-bets", "title": "Donald Trump Jr. Joins Kalshi and Hypes Market for Election Bets — Bloomberg" },
+    { "url": "https://aljazeera.com/economy/2026/10/29/kalshi-co-founders-hit-with-criminal-charges-in-us-state-of-utah", "title": "Kalshi, cofounders hit with criminal charges in US state of Utah — Al Jazeera" },
+    { "url": "https://www.foxla.com/news/utah-files-criminal-charges-against-kalshi-over-illegal-gambling", "title": "Utah files criminal charges against Kalshi over illegal gambling — Fox 11 Los Angeles" }
+  ],
+  "timeline": [
+    {
+      "year": 2018,
+      "end_year": null,
+      "role": "Co-founder and chief executive",
+      "org": "Kalshi",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tarek_Mansour", "title": "Tarek Mansour — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Kalshi", "title": "Kalshi — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Kalshi",
+      "slug": "kalshi",
+      "relationship_type": "co-founder",
+      "description": "Co-founded it with Luana Lopes Lara in 2018; chief executive.",
+      "start_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tarek_Mansour", "title": "Tarek Mansour — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Kalshi", "title": "Kalshi — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump Jr.",
+      "slug": "donald-trump-jr",
+      "relationship_type": "employee",
+      "description": "Hired Trump Jr. as Kalshi's strategic adviser in January 2025, saying he would advise on expansion; Trump Jr. left the role in 2026 after his fund invested in rival Polymarket.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2025-01-13/donald-trump-jr-joins-kalshi-and-hypes-market-for-election-bets", "title": "Donald Trump Jr. Joins Kalshi and Hypes Market for Election Bets — Bloomberg" },
+        { "url": "https://fortune.com/2025/01/13/donald-trump-jr-kalshi-prediction-market-strategic-adviser/", "title": "Donald Trump Jr. is joining prediction-market startup Kalshi as a strategic adviser — Fortune" },
+        { "url": "https://wjla.com/news/nation-world/kalshi-ends-trump-jrs-advisory-role-after-polymarket-investment", "title": "Kalshi ends Trump Jr.'s advisory role after Polymarket investment — WJLA" }
+      ]
+    },
+    {
+      "name": "Shayne Coplan",
+      "slug": "shayne-coplan",
+      "relationship_type": "rival",
+      "description": "Kalshi and Polymarket lead the prediction-market business, and their CEOs carry on a public feud.",
+      "start_year": 2024,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.npr.org/2026/03/06/nx-s1-5735893/iran-war-kalshi-polymarket-feud", "title": "Kalshi-Polymarket feud — NPR" },
+        { "url": "https://www.entrepreneur.com/news-and-trends/kalshi-and-polymarket-ceos-are-in-a-bitter-feud/503240", "title": "Kalshi and Polymarket CEOs are in a bitter feud — Entrepreneur" },
+        { "url": "https://gizmodo.com/polymarket-and-kalshis-ceos-hate-each-other-2000730786", "title": "Polymarket and Kalshi's CEOs hate each other — Gizmodo" }
+      ]
+    },
+    {
+      "name": "Brian Quintenz",
+      "slug": "brian-quintenz",
+      "relationship_type": "colleague",
+      "description": "Former CFTC commissioner on Kalshi's board from 2021; his 2025 nomination as CFTC chair was withdrawn amid questions about his Kalshi ties.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.theblock.co/news/regulation/2025-09-30-white-house-drops-brian-quintenz-from-cftc-chair-consideration-372990", "title": "The Block: White House drops Quintenz from CFTC chair consideration" },
+        { "url": "https://www.covers.com/industry/white-house-pulls-quintenz-nomination-for-cftc-oct-1-2025", "title": "Covers: White House pulls Quintenz nomination" }
+      ]
+    },
+    {
+      "name": "Luana Lopes Lara",
+      "slug": "luana-lopes-lara",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Kalshi with Mansour in 2018 after they met at MIT.",
+      "start_year": 2018,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kalshi", "title": "Wikipedia: Kalshi" },
+        { "url": "https://www.forbes.com.au/news/billionaires/kalshi-billionaire-cofounders-double-their-net-worths-with-another-funding-round/", "title": "Forbes: Kalshi billionaire cofounders double their net worths" }
+      ]
+    }
+  ],
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 1036191,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&two_year_transaction_period=2026", "title": "FEC itemized receipts: MANSOUR, TAREK, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 266500,
+            "fec_usd": 266500,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: MANSOUR, TAREK to NRSC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC Victory",
+            "kind": "pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00837518"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&committee_id=C00837518&two_year_transaction_period=2026", "title": "FEC receipts: MANSOUR, TAREK to NRSC Victory, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 44300,
+            "fec_usd": 44300,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&committee_id=C00042366&two_year_transaction_period=2026", "title": "FEC receipts: MANSOUR, TAREK to DSCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Blue Dog Victory Fund",
+            "kind": "pac",
+            "amount_usd": 26000,
+            "fec_usd": 26000,
+            "fec_ids": ["C00908640"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&committee_id=C00908640&two_year_transaction_period=2026", "title": "FEC receipts: MANSOUR, TAREK to Blue Dog Victory Fund, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Hyde-Smith Victory Committee",
+            "kind": "pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00898783"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&committee_id=C00898783&two_year_transaction_period=2026", "title": "FEC receipts: MANSOUR, TAREK to Hyde-Smith Victory Committee, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Ken Paxton",
+            "slug": "ken-paxton",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 7000,
+            "fec_usd": 7000,
+            "fec_ids": ["C00901918"],
+            "description": "Per FEC filings: Ken Paxton for Senate $7,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&committee_id=C00901918&two_year_transaction_period=2026", "title": "FEC receipts: MANSOUR, TAREK to Ken Paxton for Senate, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 3800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&two_year_transaction_period=2024", "title": "FEC itemized receipts: MANSOUR, TAREK, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Robert F. Kennedy Jr.",
+            "slug": "robert-f-kennedy-jr",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3300,
+            "fec_usd": 3300,
+            "fec_ids": ["C00836916"],
+            "description": "Per FEC filings: Team Kennedy $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&committee_id=C00836916&two_year_transaction_period=2024", "title": "FEC receipts: MANSOUR, TAREK to Team Kennedy, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 31900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&two_year_transaction_period=2022", "title": "FEC itemized receipts: MANSOUR, TAREK, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2900,
+            "fec_usd": 2900,
+            "fec_ids": ["C00409581"],
+            "description": "Per FEC filings: Friends of John Thune $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&committee_id=C00409581&two_year_transaction_period=2022", "title": "FEC receipts: MANSOUR, TAREK to Friends of John Thune, 2022 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "lean": [
+    {
+      "value": 1,
+      "start_year": 2022,
+      "end_year": null,
+      "basis": "Gives mostly to Republicans: John Thune (2022), Robert F. Kennedy Jr. (2024) and, in 2026, $266,500 to the NRSC and $250,000 to NRSC Victory, against $44,300 to the DSCC (FEC filings).",
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&committee_id=C00027466&two_year_transaction_period=2026", "title": "FEC receipts: MANSOUR, TAREK to NRSC, 2026 cycle" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&committee_id=C00837518&two_year_transaction_period=2026", "title": "FEC receipts: MANSOUR, TAREK to NRSC Victory, 2026 cycle" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MANSOUR%2C+TAREK&committee_id=C00042366&two_year_transaction_period=2026", "title": "FEC receipts: MANSOUR, TAREK to DSCC, 2026 cycle" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. The Utah charges are allegations; no court has ruled on them. His giving comes from FEC filings.",
+  "last_researched": "2026-12-04"
+}

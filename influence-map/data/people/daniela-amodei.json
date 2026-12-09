@@ -1,0 +1,195 @@
+{
+  "name": "Daniela Amodei",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "ai-defense",
+  "groups": ["ai-race"],
+  "current_role": "President and co-founder, Anthropic",
+  "summary": "Daniela Amodei co-founded Anthropic with her brother Dario Amodei in 2021 and is its president, running day-to-day operations and the executive team. She worked on a Pennsylvania congressional campaign and for Rep. Matt Cartwright before joining Stripe as an early employee in 2013, then OpenAI in 2018, where she became vice president of safety and policy. Time named both siblings among the 100 most influential people in AI in 2023. Anthropic went public on Nasdaq (ticker ANT) on November 19, 2026, raising about $81 billion in a record IPO priced at $83 a share and valuing the company at roughly $1.8–2 trillion on its first day.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+    { "url": "https://www.wsj.com/tech/ai/anthropic-dario-daniela-amodei-siblings-ipo-be84ad11", "title": "The Brother-Sister Duo Who Want to Keep Anthropic Weird — Wall Street Journal" },
+    { "url": "https://www.businessinsider.com/anthropic-cofounder-daniela-amodei-trust-safety-generative-artificial-intelligence-2023-4", "title": "How Anthropic cofounder Daniela Amodei plans to turn trust and safety into a feature, not a bug — Business Insider" },
+    { "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html", "title": "CNBC: Anthropic IPO live updates, ANT stock price and Nasdaq debut" },
+    { "url": "https://www.foxbusiness.com/markets/anthropic-makes-stock-market-debut-who-could-gain-from-blockbuster-ipo", "title": "Fox Business: Anthropic debuts on Nasdaq under ANT ticker" }
+  ],
+  "timeline": [
+    {
+      "year": 2013,
+      "end_year": 2018,
+      "role": "Early employee",
+      "org": "Stripe",
+      "sources": [
+        { "url": "https://www.businessinsider.com/anthropic-cofounder-daniela-amodei-trust-safety-generative-artificial-intelligence-2023-4", "title": "How Anthropic cofounder Daniela Amodei plans to turn trust and safety into a feature, not a bug — Business Insider" }
+      ]
+    },
+    {
+      "year": 2018,
+      "end_year": 2020,
+      "role": "Vice president of safety and policy",
+      "org": "OpenAI",
+      "sources": [
+        { "url": "https://www.wired.com/story/anthropic-benevolent-artificial-intelligence/", "title": "If Anthropic Succeeds, a Nation of Benevolent AI Geniuses Could Be Born — [[Wired (magazine)" }
+      ]
+    },
+    {
+      "year": 2021,
+      "end_year": null,
+      "role": "President and co-founder",
+      "org": "Anthropic",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Anthropic", "title": "Anthropic — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "relationship_type": "co-founder",
+      "description": "Co-founded it with her brother Dario in 2021; president.",
+      "start_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Anthropic", "title": "Anthropic — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Dario Amodei",
+      "slug": "dario-amodei",
+      "relationship_type": "family",
+      "description": "Brother; they co-founded Anthropic together in 2021, he as chief executive and she as president.",
+      "start_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Anthropic", "title": "Anthropic — Wikipedia" }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "relationship_type": "employer",
+      "description": "Vice president of safety and policy before leaving to co-found Anthropic.",
+      "start_year": 2018,
+      "end_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://www.wired.com/story/anthropic-benevolent-artificial-intelligence/", "title": "If Anthropic Succeeds, a Nation of Benevolent AI Geniuses Could Be Born — [[Wired (magazine)" }
+      ]
+    },
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "relationship_type": "employer",
+      "description": "Early employee, 2013–2018.",
+      "start_year": 2013,
+      "end_year": 2018,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://www.businessinsider.com/anthropic-cofounder-daniela-amodei-trust-safety-generative-artificial-intelligence-2023-4", "title": "How Anthropic cofounder Daniela Amodei plans to turn trust and safety into a feature, not a bug — Business Insider" }
+      ]
+    },
+    {
+      "name": "Patrick Collison",
+      "slug": "patrick-collison",
+      "relationship_type": "employer",
+      "description": "Amodei was an early Stripe employee (recruiting, then risk) from 2013 to 2018.",
+      "start_year": 2013,
+      "end_year": 2018,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://stripe.com/us/newsroom/stories/anthropic-interview", "title": "Daniela Amodei of Anthropic — Stripe newsroom" }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "slug": "sam-altman",
+      "relationship_type": "employer",
+      "description": "Amodei worked at Altman's OpenAI from 2018, rising to vice president of safety and policy, then left to co-found rival Anthropic.",
+      "start_year": 2018,
+      "end_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://fortune.com/ranking/most-powerful-women/2024/daniela-amodei", "title": "Daniela Amodei — Fortune Most Powerful Women" }
+      ]
+    }
+  ],
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2024,
+        "total_usd": 6600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=AMODEI%2C+DANIELA&two_year_transaction_period=2024", "title": "FEC itemized receipts: AMODEI, DANIELA, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 6600,
+            "fec_usd": 6600,
+            "fec_ids": ["C00703975", "C00744946"],
+            "description": "Per FEC filings: Harris for President $3,300; Harris Victory Fund $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=AMODEI%2C+DANIELA&committee_id=C00703975&two_year_transaction_period=2024", "title": "FEC receipts: AMODEI, DANIELA to Harris for President, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=AMODEI%2C+DANIELA&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: AMODEI, DANIELA to Harris Victory Fund, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 5800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=AMODEI%2C+DANIELA&two_year_transaction_period=2022", "title": "FEC itemized receipts: AMODEI, DANIELA, 2022 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 21200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=AMODEI%2C+DANIELA&two_year_transaction_period=2020", "title": "FEC itemized receipts: AMODEI, DANIELA, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 2700,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=AMODEI%2C+DANIELA&two_year_transaction_period=2016", "title": "FEC itemized receipts: AMODEI, DANIELA, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  },
+  "lean": [
+    {
+      "value": -1,
+      "start_year": 2016,
+      "end_year": null,
+      "basis": "Worked for Democratic Rep. Matt Cartwright; gives only to Democrats, in small amounts: Hillary Clinton (2016), Joe Biden and several Senate Democrats (2020), Carrick Flynn (2022) and Kamala Harris (2024) (FEC filings).",
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=AMODEI%2C+DANIELA&committee_id=C00703975&two_year_transaction_period=2024", "title": "FEC receipts: AMODEI, DANIELA to Harris for President, 2024 cycle" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=AMODEI%2C+DANIELA&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: AMODEI, DANIELA to Harris Victory Fund, 2024 cycle" },
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Her giving comes from FEC filings. December 2026 news check: updated from web searches restricted to established outlets (news pages could not be opened directly).",
+  "last_researched": "2026-12-04"
+}

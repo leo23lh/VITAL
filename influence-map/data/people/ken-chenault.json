@@ -1,0 +1,130 @@
+{
+  "name": "Ken Chenault",
+  "aliases": ["Kenneth Chenault", "Kenneth Irvine Chenault"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": 2024,
+      "end_year": null,
+      "basis": "Spoke at the 2024 Democratic National Convention for Kamala Harris.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kenneth_Chenault", "title": "Kenneth Chenault — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "ken-chenault.jpg",
+    "credit": "USEmbassyMEX",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Kenneth_Chenault.jpg", "title": "File:Kenneth Chenault.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Chairman and managing director of General Catalyst; former CEO of American Express",
+  "summary": "Ken Chenault ran American Express from 2001 to 2018, becoming the third Black CEO of a Fortune 500 company, and has been chairman of General Catalyst since 2018. He sits on Berkshire Hathaway's board and spoke for Kamala Harris at the 2024 Democratic National Convention.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Kenneth_Chenault", "title": "Kenneth Chenault — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2001,
+      "end_year": 2018,
+      "role": "Chairman and CEO",
+      "org": "American Express",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kenneth_Chenault", "title": "Kenneth Chenault — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2018,
+      "end_year": null,
+      "role": "Chairman and managing director",
+      "org": "General Catalyst",
+      "sources": [
+        { "url": "https://www.generalcatalyst.com/team/ken-chenault", "title": "Ken Chenault. Chairman & Managing Director. Investment Team." }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "General Catalyst",
+      "slug": "general-catalyst",
+      "relationship_type": "employer",
+      "description": "Chairman and managing director since 2018.",
+      "start_year": 2018,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.generalcatalyst.com/team/ken-chenault", "title": "Ken Chenault. Chairman & Managing Director. Investment Team." }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Spoke for her at the 2024 Democratic National Convention.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://chicago.suntimes.com/2024-democratic-national-convention/2024/08/20/dnc-2024-tuesday-second-day-full-speaker-list", "title": "Here's who's scheduled to speak at the DNC on Tuesday — Chicago Sun-Times" },
+        { "url": "https://www.semafor.com/article/10/01/2024/ex-amex-ceo-ken-chenault-is-a-top-candidate-for-jobs-in-a-harris-administration", "title": "Ex-Amex CEO Ken Chenault is a top candidate for jobs in a Harris administration — Semafor" }
+      ]
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "slug": "mark-zuckerberg",
+      "relationship_type": "colleague",
+      "description": "Chenault sat on Facebook's board under Zuckerberg from 2018 to 2020.",
+      "start_year": 2018,
+      "end_year": 2020,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://fortune.com/2018/01/26/kenneth-chenault-named-to-airbnb-all-male-board/", "title": "Kenneth Chenault named to Airbnb board — Fortune" },
+        { "url": "https://en.wikipedia.org/wiki/Ken_Chenault", "title": "Ken Chenault — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Joe Gebbia",
+      "slug": "joe-gebbia",
+      "relationship_type": "colleague",
+      "description": "Chenault joined Airbnb's board in 2018, Gebbia's company, and became its lead independent director.",
+      "start_year": 2018,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://techcrunch.com/2018/01/25/airbnb-american-express-ceo-to-board-of-directors/", "title": "Airbnb adds former American Express CEO to board — TechCrunch" },
+        { "url": "https://fortune.com/2018/01/26/kenneth-chenault-named-to-airbnb-all-male-board/", "title": "Kenneth Chenault named to Airbnb board — Fortune" }
+      ]
+    },
+    {
+      "name": "Ken Frazier",
+      "slug": "ken-frazier",
+      "relationship_type": "co-founder",
+      "description": "Co-founded OneTen with Chenault in December 2020 to hire a million Black Americans in ten years; Frazier co-chairs it.",
+      "start_year": 2020,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2020/12/top-business-leaders-launch-oneten--will-create-1-million-jobs-f.html", "title": "Bank of America: Top business leaders launch OneTen" },
+        { "url": "https://www.cnbc.com/2020/12/10/ken-frazier-ginni-rometty-pledge-to-hire-1-million-black-workers.html", "title": "CNBC: Frazier and Rometty pledge to hire 1 million Black workers" }
+      ]
+    },
+    {
+      "name": "Joel Cutler",
+      "slug": "joel-cutler",
+      "relationship_type": "colleague",
+      "description": "Co-founder of General Catalyst, which Chenault joined as chairman and a managing director in January 2018.",
+      "start_year": 2018,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.generalcatalyst.com/gcamplified/ken-chenault-to-join-general-catalyst", "title": "General Catalyst: Ken Chenault to join General Catalyst" },
+        { "url": "https://techcrunch.com/2018/01/30/ken-chenault-general-catalyst/", "title": "TechCrunch: Ken Chenault joins General Catalyst" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

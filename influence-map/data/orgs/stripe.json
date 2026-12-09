@@ -1,0 +1,163 @@
+{
+  "name": "Stripe",
+  "aliases": ["Stripe, Inc."],
+  "kind": "company",
+  "founded": 2010,
+  "groups": [],
+  "summary": "The payments company founded in 2010 by brothers Patrick and John Collison, the largest privately held fintech, valued at about $159 billion. Its 2011 seed round came from Peter Thiel, Elon Musk, Sequoia and Andreessen Horowitz; later backers include Thrive, General Catalyst and Tiger Global. OpenAI president Greg Brockman was its first CTO.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" }
+  ],
+  "connections": [
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "donor",
+      "description": "Took part of its 2011 seed money from Andreessen Horowitz.",
+      "start_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://www.thetimes.com/business-money/technology/article/stripe-was-smart-spot-for-irish-tycoon-liam-casey-xc5tg6zmk", "title": "Stripe was smart spot for Irish tycoon Liam Casey — The Times" }
+      ]
+    },
+    {
+      "name": "Sequoia Capital",
+      "slug": "sequoia-capital",
+      "relationship_type": "donor",
+      "description": "Has had Sequoia as an investor since its 2011 seed round.",
+      "start_year": 2011,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.thetimes.com/business-money/technology/article/stripe-was-smart-spot-for-irish-tycoon-liam-casey-xc5tg6zmk", "title": "Stripe was smart spot for Irish tycoon Liam Casey — The Times" },
+        { "url": "https://techcrunch.com/2024/07/15/major-stripe-investor-sequoia-confirms-70b-valuation-offers-its-investors-a-payday/", "title": "Major Stripe investor Sequoia confirms $70B valuation, offers its investors a payday — TechCrunch" }
+      ]
+    },
+    {
+      "name": "Tiger Global Management",
+      "slug": "tiger-global-management",
+      "relationship_type": "donor",
+      "description": "Raised $245 million in a 2018 round led by Tiger Global.",
+      "start_year": 2018,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://techcrunch.com/2018/09/26/stripe-is-now-valued-at-20b-after-raising-another-245m-led-by-tiger-global/", "title": "Stripe is now valued at $20B after raising another $245M led by Tiger Global — TechCrunch" },
+        { "url": "https://www.tigerglobal.com/ourstory", "title": "Our Story — Tiger Global" }
+      ]
+    },
+    {
+      "name": "Thrive Capital",
+      "slug": "thrive-capital",
+      "relationship_type": "donor",
+      "description": "Took a large investment from Thrive Capital in 2023.",
+      "start_year": 2023,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.wsj.com/tech/ai/thrive-capital-raises-5-billion-for-venture-funds-on-heels-of-openai-bet-19434d03", "title": "Thrive Capital Raises $5 Billion for Venture Funds on Heels of OpenAI Bet — The Wall Street Journal" },
+        { "url": "https://fortune.com/2023/12/07/joshua-kushner-thrive-openai-stripe-skims-warby-parker-kkr/", "title": "Joshua Kushner, Thrive, OpenAI and Stripe — Fortune" }
+      ]
+    },
+    {
+      "name": "General Catalyst",
+      "slug": "general-catalyst",
+      "relationship_type": "donor",
+      "description": "Counts General Catalyst among its investors.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/General_Catalyst", "title": "General Catalyst — Wikipedia" },
+        { "url": "https://www.forbes.com/profile/hemant-taneja/", "title": "Hemant Taneja — Forbes" }
+      ]
+    },
+    {
+      "name": "Patrick Collison",
+      "slug": "patrick-collison",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (2010) and chief executive.",
+      "start_year": 2010,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://stripe.com/newsroom/information", "title": "Stripe Newsroom &#124; Information and assets" },
+        { "url": "https://en.wikipedia.org/wiki/Patrick_Collison", "title": "Patrick Collison — Wikipedia" }
+      ]
+    },
+    {
+      "name": "John Collison",
+      "slug": "john-collison",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (2010) and president.",
+      "start_year": 2010,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://stripe.com/newsroom/information", "title": "Stripe Newsroom &#124; Information and assets" },
+        { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Greg Brockman",
+      "slug": "greg-brockman",
+      "relationship_type": "employee",
+      "description": "Early engineer and its first CTO (2013–2015) before co-founding OpenAI.",
+      "start_year": 2010,
+      "end_year": 2015,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Greg_Brockman", "title": "Greg Brockman — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "donor",
+      "description": "Invested in its 2011 seed round.",
+      "start_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://www.thetimes.com/business-money/technology/article/stripe-was-smart-spot-for-irish-tycoon-liam-casey-xc5tg6zmk", "title": "Stripe was smart spot for Irish tycoon Liam Casey — The Times" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "donor",
+      "description": "Invested in its 2011 seed round.",
+      "start_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://www.thetimes.com/business-money/technology/article/stripe-was-smart-spot-for-irish-tycoon-liam-casey-xc5tg6zmk", "title": "Stripe was smart spot for Irish tycoon Liam Casey — The Times" }
+      ]
+    },
+    {
+      "name": "Daniela Amodei",
+      "slug": "daniela-amodei",
+      "relationship_type": "employee",
+      "description": "An early employee (2013–2018) before OpenAI and Anthropic.",
+      "start_year": 2013,
+      "end_year": 2018,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://www.businessinsider.com/anthropic-cofounder-daniela-amodei-trust-safety-generative-artificial-intelligence-2023-4", "title": "How Anthropic cofounder Daniela Amodei plans to turn trust and safety into a feature, not a bug — Business Insider" }
+      ]
+    },
+    {
+      "name": "Hemant Taneja",
+      "slug": "hemant-taneja",
+      "relationship_type": "donor",
+      "description": "Investment: Taneja led Stripe's 2012 Series B for General Catalyst.",
+      "start_year": 2012,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.newcomer.co/p/general-catalysts-secret-ceo", "title": "Newcomer: General Catalyst's secret CEO" },
+        { "url": "https://generalcatalyst.com/team/hemant-taneja", "title": "General Catalyst: Hemant Taneja" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,98 @@
+{
+  "name": "Chris Dixon",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["tech-right"],
+  "photo": {
+    "file": "chris-dixon.jpg",
+    "credit": "TechCrunch",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Chris_Dixon_TechCrunch_Disrupt_2022_(cropped).jpg", "title": "File:Chris Dixon TechCrunch Disrupt 2022 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "General partner at Andreessen Horowitz; head of a16z crypto",
+  "summary": "Chris Dixon co-founded Hunch, sold to eBay, and joined Andreessen Horowitz in 2012, where he built its crypto practice: the firm led Coinbase's 2013 round and its crypto funds have backed many blockchain start-ups. He is one of the industry's loudest advocates in Washington: his firm is a main funder of the crypto super PAC Fairshake, and he welcomed the Trump administration's turn away from the SEC's enforcement-led approach.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Chris_Dixon", "title": "Chris Dixon — Wikipedia" },
+    { "url": "https://thedefiant.io/news/regulation/a16z-predicts-bright-future-for-crypto-under-trump", "title": "A16z predicts bright future for crypto under Trump — The Defiant" }
+  ],
+  "timeline": [
+    {
+      "year": 2012,
+      "end_year": null,
+      "role": "General partner; leads a16z crypto",
+      "org": "Andreessen Horowitz",
+      "sources": [
+        { "url": "http://bits.blogs.nytimes.com/2012/11/19/andreessen-horowitz-hires-chris-dixon-away-from-ebay/", "title": "Andreessen Horowitz Hires Chris Dixon Away From EBay — The New York Times" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "employer",
+      "description": "General partner since 2012; runs its crypto funds.",
+      "start_year": 2012,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chris_Dixon", "title": "Chris Dixon — Wikipedia" },
+        { "url": "http://bits.blogs.nytimes.com/2012/11/19/andreessen-horowitz-hires-chris-dixon-away-from-ebay/", "title": "Andreessen Horowitz Hires Chris Dixon Away From EBay — The New York Times" }
+      ]
+    },
+    {
+      "name": "Marc Andreessen",
+      "slug": "marc-andreessen",
+      "relationship_type": "colleague",
+      "description": "Partner at Andreessen's firm since 2012; the two co-host its crypto-policy podcasts.",
+      "start_year": 2012,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://a16z.com/podcast/marc-andreessen-and-chris-dixon-whats-at-stake-in-crypto-regulation/", "title": "Marc Andreessen and Chris Dixon: what's at stake in crypto regulation — a16z" },
+        { "url": "http://bits.blogs.nytimes.com/2012/11/19/andreessen-horowitz-hires-chris-dixon-away-from-ebay/", "title": "Andreessen Horowitz Hires Chris Dixon Away From EBay — The New York Times" }
+      ]
+    },
+    {
+      "name": "Brian Armstrong",
+      "slug": "brian-armstrong",
+      "relationship_type": "colleague",
+      "description": "Dixon, an early Coinbase investor through Andreessen Horowitz, sat in on Coinbase's board and executive meetings as an observer for seven years until 2020.",
+      "start_year": 2013,
+      "end_year": 2020,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://medium.com/@coinbaseblog/2caf390ab3bc", "title": "Welcoming Marc Andreessen and Gokul Rajaram to the Coinbase boardroom — Coinbase" },
+        { "url": "https://www.theblock.co/news/markets/2020-08-31-andreessen-coinbase-board-observer-76446", "title": "Marc Andreessen added as observer to Coinbase's board — The Block" }
+      ]
+    },
+    {
+      "name": "Caterina Fake",
+      "slug": "caterina-fake",
+      "relationship_type": "co-founder",
+      "description": "Flickr co-founder who co-founded the recommendation site Hunch with Dixon; eBay bought it in 2011.",
+      "start_year": 2009,
+      "end_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hunch_(website)", "title": "Wikipedia: Hunch (website)" },
+        { "url": "https://techcrunch.com/?p=167079", "title": "TechCrunch: A conversation with Hunch co-founder Caterina Fake" }
+      ]
+    },
+    {
+      "name": "Fairshake",
+      "slug": "fairshake",
+      "relationship_type": "ally",
+      "description": "Pro-crypto super PAC; Dixon announced a16z's $25 million gift in May 2024 (funded by Marc Andreessen and Ben Horowitz) and pledged more than $23 million more for the 2026 midterms.",
+      "start_year": 2024,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://fortune.com/crypto/2024/05/30/a16z-chris-dixon-25-million-fairshake-crypto-political-donations-biden-trump/", "title": "Fortune: a16z's Chris Dixon and $25 million to Fairshake" },
+        { "url": "https://www.theblock.co/post/324327/a16z-crypto-pledges-23-million-to-fairshake-pac-for-2026-us-midterm-pro-crypto-candidates", "title": "The Block: a16z crypto pledges $23 million to Fairshake" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

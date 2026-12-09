@@ -1,0 +1,82 @@
+{
+  "name": "JPMorgan Chase",
+  "aliases": [
+    "J.P. Morgan",
+    "JPMorganChase"
+  ],
+  "kind": "company",
+  "founded": 2000,
+  "groups": [],
+  "summary": "JPMorgan Chase is the largest U.S. bank, run by Jamie Dimon since 2005. It banked Jeffrey Epstein until 2013, with Jes Staley as his main contact, despite internal objections; in 2023 it paid $290 million to settle a lawsuit by Epstein's victims and $75 million to the U.S. Virgin Islands, without admitting liability. Weeks after Epstein's death it filed a suspicious-activity report on about $1 billion in Epstein-linked transactions.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase",
+      "title": "JPMorgan Chase — Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein",
+      "title": "Jeffrey Epstein — Wikipedia"
+    }
+  ],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "colleague",
+      "description": "Was Epstein's bank until 2013 despite internal objections; paid $290 million to his victims in 2023 without admitting liability.",
+      "start_year": 1998,
+      "end_year": 2013,
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2023/11/09/business/jeffrey-epstein-settlement-approved.html",
+          "title": "Judge Approves JPMorgan's $290 Million Settlement With Epstein Victims — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Jamie Dimon",
+      "slug": "jamie-dimon",
+      "relationship_type": "employee",
+      "description": "Run by Jamie Dimon as chairman and CEO since 2005.",
+      "start_year": 2004,
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase",
+          "title": "JPMorgan Chase — Wikipedia"
+        }
+      ]
+    },
+    {
+      "name": "Jes Staley",
+      "slug": "jes-staley",
+      "relationship_type": "employee",
+      "description": "Employed Jes Staley for 34 years; he was Epstein's main banker there.",
+      "start_year": 1979,
+      "end_year": 2013,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jes_Staley",
+          "title": "Jes Staley — Wikipedia"
+        }
+      ]
+    },
+    {
+      "name": "Glenn Dubin",
+      "slug": "glenn-dubin",
+      "relationship_type": "employee",
+      "description": "Bought a majority of Dubin's Highbridge Capital in 2004 and the rest in 2009; Dubin ran it as CEO until 2013, then chairman.",
+      "start_year": 2004,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Highbridge_Capital_Management", "title": "Wikipedia: Highbridge Capital Management" },
+        { "url": "https://en.wikipedia.org/wiki/Glenn_Dubin", "title": "Wikipedia: Glenn Dubin" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia articles and the sources they cite. Only its Epstein-related ties and its leadership are recorded so far.",
+  "last_researched": "2026-12-02"
+}

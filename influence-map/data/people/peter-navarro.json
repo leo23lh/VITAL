@@ -1,0 +1,170 @@
+{
+  "name": "Peter Navarro",
+  "aliases": ["Peter Kent Navarro"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["trump-circle"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": 2015,
+      "basis": "Ran for office in San Diego five times, mostly as a Democrat; endorsed by Hillary Clinton in 1996 and spoke at that year's Democratic convention. Registered Democrat until 2018.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Navarro", "title": "Peter Navarro — Wikipedia" },
+        { "url": "https://www.politico.com/news/2020/04/08/trump-adviser-peter-navarro-california-170105", "title": "Navarro left a trail of political wreckage in California — Politico" },
+        { "url": "https://www.sandiegouniontribune.com/opinion/the-conversation/sd-peter-navarro-ties-to-san-diego-20161221-htmlstory.html", "title": "How many San Diego elections did Trump trade adviser Peter Navarro lose? — The San Diego Union-Tribune" }
+      ]
+    },
+    {
+      "value": 2,
+      "start_year": 2016,
+      "end_year": null,
+      "basis": "Trump's trade adviser in both terms and co-author of Project 2025's trade chapter.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Navarro", "title": "Peter Navarro — Wikipedia" },
+        { "url": "https://static.project2025.org/2025_MandateForLeadership_FULL.pdf", "title": "Mandate for Leadership: The Conservative Promise — The Heritage Foundation" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senior Counselor to the President for Trade and Manufacturing",
+    "unit": "white-house",
+    "rank": 3,
+    "reports_to": "stephen-miller",
+    "since": "2025-01",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Peter_Navarro", "title": "Peter Navarro — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "peter-navarro.jpg",
+    "credit": "White House under the Donald Trump administration",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Peter_Navarro_official_photo.jpg", "title": "File:Peter Navarro official photo.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Senior Counselor to the President for Trade and Manufacturing (since January 2025)",
+  "summary": "Peter Navarro, a UC Irvine economist and longtime China hawk, ran Trump's trade council in the first term. He served four months in prison in 2024 for contempt of Congress after defying the January 6 committee, and returned in 2025 as Trump's senior counselor for trade, a principal architect of the tariffs; Elon Musk publicly attacked him over them in April 2025.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Peter_Navarro", "title": "Peter Navarro — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2017,
+      "end_year": 2021,
+      "role": "Director, National Trade Council, then Office of Trade and Manufacturing Policy",
+      "org": "White House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Navarro", "title": "Peter Navarro — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Senior Counselor for Trade and Manufacturing",
+      "org": "White House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Navarro", "title": "Peter Navarro — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's trade adviser in his first term (2017–2021) and senior counselor for trade and manufacturing since 2025.",
+      "start_year": 2017,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Navarro", "title": "Peter Navarro — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Stephen Miller",
+      "slug": "stephen-miller",
+      "relationship_type": "ally",
+      "description": "An early ally in Trump's first White House; Miller recruited him to shape a 2016 trade speech.",
+      "start_year": 2016,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/2025/04/26/peter-navarro-tariffs-trump-china/", "title": "How Peter Navarro went from Democrat to inmate to Trump's tariff guru — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Steve Bannon",
+      "slug": "steve-bannon",
+      "relationship_type": "ally",
+      "description": "Bannon had read Navarro's books on China and used his influence with Trump to advance Navarro's views.",
+      "start_year": 2016,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/2025/04/26/peter-navarro-tariffs-trump-china/", "title": "How Peter Navarro went from Democrat to inmate to Trump's tariff guru — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Heritage Foundation",
+      "slug": "heritage-foundation",
+      "relationship_type": "ally",
+      "description": "Co-wrote the trade chapter of Heritage's Project 2025 \"Mandate for Leadership\".",
+      "start_year": 2023,
+      "end_year": 2023,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://static.project2025.org/2025_MandateForLeadership_FULL.pdf", "title": "Mandate for Leadership: The Conservative Promise — The Heritage Foundation" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "enemy",
+      "description": "Musk publicly insulted Navarro over the April 2025 tariffs; Navarro kept Trump's ear.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Navarro", "title": "Peter Navarro — Wikipedia" },
+        { "url": "https://www.theguardian.com/us-news/2025/apr/21/peter-navarro-the-economist-who-has-outsmarted-elon-musk-and-has-the-ear-of-donald-trump", "title": "Peter Navarro: the economist who has outsmarted Elon Musk and has the ear of Donald Trump — The Guardian" }
+      ]
+    },
+    {
+      "name": "Jamieson Greer",
+      "slug": "jamieson-greer",
+      "relationship_type": "colleague",
+      "description": "Fellow trade official; Navarro's rising sway in early 2025 added urgency to Greer's confirmation.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.wsj.com/politics/policy/peter-navarro-trump-administration-tariffs-c7242b2a", "title": "Republican Senators Try to Curb Influence of Trump Tariff Hawk — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "ally",
+      "description": "Clinton, then First Lady, endorsed his 1996 House run as a Democrat.",
+      "start_year": 1996,
+      "end_year": 1996,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.politico.com/news/2020/04/08/trump-adviser-peter-navarro-california-170105", "title": "Navarro left a trail of political wreckage in California — Politico" },
+        { "url": "https://www.sandiegouniontribune.com/opinion/the-conversation/sd-peter-navarro-ties-to-san-diego-20161221-htmlstory.html", "title": "How many San Diego elections did Trump trade adviser Peter Navarro lose? — The San Diego Union-Tribune" }
+      ]
+    },
+    {
+      "name": "Steve Mnuchin",
+      "slug": "steve-mnuchin",
+      "relationship_type": "rival",
+      "description": "Clashed often with Treasury Secretary Steve Mnuchin over China.",
+      "start_year": 2017,
+      "end_year": 2021,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/2025/04/26/peter-navarro-tariffs-trump-china/", "title": "How Peter Navarro went from Democrat to inmate to Trump's tariff guru — The Washington Post" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

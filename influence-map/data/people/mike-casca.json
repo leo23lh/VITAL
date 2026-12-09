@@ -1,0 +1,120 @@
+{
+  "name": "Mike Casca",
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["2028-race"],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Progressive Democratic staffer for Sanders and Ocasio-Cortez.",
+      "sources": [
+        { "url": "https://www.axios.com/2026/08/28/aoc-staff-changes-2028-decision", "title": "Axios: AOC shakes up team ahead of 2028 decision" }
+      ]
+    }
+  ],
+  "race_2028": {
+    "role": "camp",
+    "contenders": ["alexandria-ocasio-cortez"],
+    "basis": "Her chief of staff, whose portfolio was expanded in 2026 ahead of her 2028 decision.",
+    "sources": [
+      { "url": "https://www.axios.com/2026/08/28/aoc-staff-changes-2028-decision", "title": "Axios: AOC shakes up team ahead of 2028 decision" }
+    ]
+  },
+  "current_role": "Chief of staff to Rep. Alexandria Ocasio-Cortez (since late 2023)",
+  "summary": "Mike Casca was a senior communications adviser on Bernie Sanders's 2020 presidential campaign and deputy chief of staff in Sanders's Senate office before becoming Alexandria Ocasio-Cortez's chief of staff in late 2023; his portfolio was expanded in 2026 as she weighs a 2028 run.",
+  "sources": [
+    { "url": "https://www.axios.com/2026/08/28/aoc-staff-changes-2028-decision", "title": "Axios: AOC shakes up team ahead of 2028 decision" },
+    { "url": "https://punchbowl.news/article/washington/alexandria-ocasio-cortez-gets-new-chief-of-staff-mike-casca", "title": "Punchbowl News" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": 2023,
+      "role": "Senior communications adviser (2020 campaign), then deputy chief of staff",
+      "org": "Sen. Bernie Sanders",
+      "sources": [
+        { "url": "https://www.axios.com/2026/08/28/aoc-staff-changes-2028-decision", "title": "Axios: AOC shakes up team ahead of 2028 decision" }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_year": null,
+      "role": "Chief of staff",
+      "org": "Office of Rep. Alexandria Ocasio-Cortez",
+      "sources": [
+        { "url": "https://www.axios.com/2026/08/28/aoc-staff-changes-2028-decision", "title": "Axios: AOC shakes up team ahead of 2028 decision" }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "name": "Alexandria Ocasio-Cortez",
+      "slug": "alexandria-ocasio-cortez",
+      "relationship_type": "employer",
+      "description": "Her chief of staff since late 2023.",
+      "start_year": 2023,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.axios.com/2026/08/28/aoc-staff-changes-2028-decision", "title": "Axios: AOC shakes up team ahead of 2028 decision" }
+      ]
+    },
+    {
+      "name": "Bernie Sanders",
+      "slug": "bernie-sanders",
+      "relationship_type": "employer",
+      "description": "Senior communications adviser on Sanders's 2020 campaign and deputy chief of staff in his Senate office.",
+      "start_year": 2019,
+      "end_year": 2023,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.axios.com/2026/08/28/aoc-staff-changes-2028-decision", "title": "Axios: AOC shakes up team ahead of 2028 decision" }
+      ]
+    },
+    {
+      "name": "Faiz Shakir",
+      "slug": "faiz-shakir",
+      "relationship_type": "colleague",
+      "description": "Campaign manager of Bernie Sanders's 2020 presidential campaign, on which Casca was a senior communications adviser.",
+      "start_year": 2019,
+      "end_year": 2020,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://punchbowl.news/article/washington/alexandria-ocasio-cortez-gets-new-chief-of-staff-mike-casca", "title": "Punchbowl News: AOC gets new chief of staff Mike Casca" },
+        { "url": "https://ballotpedia.org/Bernie_Sanders_presidential_campaign_staff,_2020", "title": "Ballotpedia: Sanders 2020 campaign staff" }
+      ]
+    },
+    {
+      "name": "Bill de Blasio",
+      "slug": "bill-de-blasio",
+      "relationship_type": "employer",
+      "description": "Appointed communications director under New York Mayor de Blasio, after serving as Sanders's deputy communications director and director of rapid response for his presidential campaign (per a city press release).",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://a860-gpp.nyc.gov/downloads/hm50tv512?locale=en", "title": "NYC: press release on Michael Casca appointment" },
+        { "url": "https://punchbowl.news/article/washington/alexandria-ocasio-cortez-gets-new-chief-of-staff-mike-casca", "title": "Punchbowl: AOC gets new chief of staff Mike Casca" }
+      ]
+    },
+    {
+      "name": "Keith Ellison",
+      "slug": "keith-ellison",
+      "relationship_type": "employer",
+      "description": "Started as a press intern in Rep. Keith Ellison's House office and rose to communications director.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://thehill.com/business-a-lobbying/451205-bernie-2016-aides-launch-consulting-firm/", "title": "The Hill: Former Sanders aides launch consulting firm" },
+        { "url": "https://www.consulting.us/news/2499/former-bernie-sanders-campaign-staff-launch-consulting-firm", "title": "Consulting.us: Former Bernie Sanders campaign staff launch consulting firm" }
+      ]
+    }
+  ],
+  "aliases": [],
+  "affiliations": [],
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

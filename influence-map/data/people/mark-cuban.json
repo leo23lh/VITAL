@@ -1,0 +1,128 @@
+{
+  "name": "Mark Cuban",
+  "aliases": ["Mark Cuban"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Independent who endorsed Hillary Clinton (2016), Joe Biden (2020) and Kamala Harris (2024).",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mark_Cuban", "title": "Mark Cuban — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "mark-cuban.jpg",
+    "credit": "The White House",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:P20260518JB-0644_(3x4_cropped_on_Cuban).jpg", "title": "File:P20260518JB-0644 (3x4 cropped on Cuban).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Investor; minority owner of the Dallas Mavericks; Shark Tank investor 2012–2025",
+  "summary": "Mark Cuban made his fortune with Broadcast.com, bought the Dallas Mavericks in 2000 and sold control to the Adelson family in 2023, and was a \"shark\" on ABC's Shark Tank. A long-time Trump critic, he endorsed Clinton, Biden and Harris, and in 2024 co-founded Business Leaders for Harris with Reid Hoffman, campaigning as Harris's answer to Elon Musk.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Mark_Cuban", "title": "Mark Cuban — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2000,
+      "end_year": 2023,
+      "role": "Principal owner (minority owner since)",
+      "org": "Dallas Mavericks",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mark_Cuban", "title": "Mark Cuban — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2012,
+      "end_year": 2025,
+      "role": "Investor (a \"shark\")",
+      "org": "Shark Tank (ABC)",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mark_Cuban", "title": "Mark Cuban — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Endorsed and campaigned for Harris in 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mark_Cuban", "title": "Mark Cuban — Wikipedia" },
+        { "url": "https://www.businessinsider.com/mark-cuban-kamala-harris-only-candidate-in-founder-mode-2024-9", "title": "Mark Cuban says Kamala Harris is the only candidate in founder mode — Business Insider" }
+      ]
+    },
+    {
+      "name": "Reid Hoffman",
+      "slug": "reid-hoffman",
+      "relationship_type": "ally",
+      "description": "Launched \"Business Leaders for Harris\" with Hoffman in 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mark_Cuban", "title": "Mark Cuban — Wikipedia" },
+        { "url": "https://thehill.com/homenews/administration/4915645-cuban-hoffman-business-leaders-harris/", "title": "Cuban, Hoffman launch Business Leaders for Harris — The Hill" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "ally",
+      "description": "Endorsed Clinton at a July 2016 rally in Pittsburgh.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mark_Cuban", "title": "Mark Cuban — Wikipedia" },
+        { "url": "https://www.politico.com/story/2016/07/mark-cuban-hillary-clinton-donald-trump-226472", "title": "Mark Cuban endorses Hillary Clinton — Politico" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "A long-running Trump critic; they have feuded publicly since 2012.",
+      "start_year": 2012,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/kerryadolan/2012/11/05/donald-trump-and-mark-cuban-duke-it-out-on-twitter/", "title": "Donald Trump And Mark Cuban Duke It Out On Twitter — Forbes" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "rival",
+      "description": "Harris deployed Cuban as her business surrogate while Musk stumped for Trump in 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nbcnews.com/politics/2024-election/harris-deploys-mark-cuban-elon-musk-stumps-trump-rcna175930", "title": "Battle of the billionaires: Harris deploys Mark Cuban as Elon Musk stumps for Trump — NBC News" }
+      ]
+    },
+    {
+      "name": "Miriam Adelson",
+      "slug": "miriam-adelson",
+      "relationship_type": "colleague",
+      "description": "Cuban sold the Adelson-Dumont family a majority stake in the Dallas Mavericks in December 2023 and kept a minority stake.",
+      "start_year": 2023,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.upi.com/Sports_News/NBA/2023/11/29/bcus-Miriam-Adelson-buys-2-billion-stake-in-NBA-Dallas-Mavericks/5141701234190/", "title": "Miriam Adelson buys $2 billion stake in NBA's Dallas Mavericks — UPI" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

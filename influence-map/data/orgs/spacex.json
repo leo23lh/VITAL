@@ -1,0 +1,137 @@
+{
+  "name": "SpaceX",
+  "aliases": ["Space Exploration Technologies Corp.", "xAI", "SpaceX Super Intelligence"],
+  "kind": "company",
+  "founded": 2002,
+  "groups": ["tech-right", "ai-race", "defense-tech"],
+  "summary": "The rocket and Starlink satellite company Elon Musk founded in 2002. It absorbed Musk's AI company xAI (which owns X) in February 2026 and went public on June 12, 2026 in the largest IPO by valuation. Founders Fund was its first institutional investor in 2008; Andreessen Horowitz, Sequoia, Valor, Thrive and Lightspeed are among its other backers.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/SpaceX", "title": "SpaceX — Wikipedia" },
+    { "url": "https://fortune.com/2026/06/12/founders-fund-andreessen-horowitz-valor-and-the-biggest-vc-winners-from-spacexs-ipo/", "title": "Founders Fund, Andreessen Horowitz, Valor and the biggest VC winners from SpaceX's IPO — Fortune" },
+    { "url": "https://www.cnbc.com/2026/02/03/musk-xai-spacex-biggest-merger-ever.html", "title": "Musk merges xAI into SpaceX in biggest merger ever — CNBC" }
+  ],
+  "connections": [
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "donor",
+      "description": "Has Andreessen Horowitz as an investor since 2023, including in xAI.",
+      "start_year": 2023,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://fortune.com/2026/06/12/founders-fund-andreessen-horowitz-valor-and-the-biggest-vc-winners-from-spacexs-ipo/", "title": "Founders Fund, Andreessen Horowitz, Valor, and the biggest VC winners from SpaceX’s IPO — Fortune" },
+        { "url": "https://www.ft.com/content/0b6f634e-dbf0-4238-a319-1dc1bbc0b62e", "title": "Elon Musk's xAI secures new backing from Andreessen, Lightspeed, Sequoia and Tribe — Financial Times" }
+      ]
+    },
+    {
+      "name": "Sequoia Capital",
+      "slug": "sequoia-capital",
+      "relationship_type": "donor",
+      "description": "Counts Sequoia among its investors, including in xAI.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sequoia_Capital", "title": "Sequoia Capital — Wikipedia" },
+        { "url": "https://www.nytimes.com/2024/12/24/technology/elon-musk-xai-funding.html", "title": "Elon Musk's xAI Raises $6 Billion in New Funding — The New York Times" }
+      ]
+    },
+    {
+      "name": "Thrive Capital",
+      "slug": "thrive-capital",
+      "relationship_type": "donor",
+      "description": "Counts Thrive Capital among its investors.",
+      "start_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/giacomotognini/2026/08/23/josh-kushners-fortune-tripled-this-year-thanks-to-stakes-in-openai-spacex-and-more/", "title": "Josh Kushner's Fortune Tripled This Year Thanks To Stakes In OpenAI, SpaceX And More — Forbes" },
+        { "url": "https://fortune.com/2026/06/12/founders-fund-andreessen-horowitz-valor-and-the-biggest-vc-winners-from-spacexs-ipo/", "title": "Founders Fund, Andreessen Horowitz, Valor and the biggest VC winners from SpaceX's IPO — Fortune" }
+      ]
+    },
+    {
+      "name": "Lightspeed Venture Partners",
+      "slug": "lightspeed-venture-partners",
+      "relationship_type": "donor",
+      "description": "Counts Lightspeed among the early backers of xAI, now part of SpaceX.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.ft.com/content/0b6f634e-dbf0-4238-a319-1dc1bbc0b62e", "title": "Elon Musk's xAI secures new backing from Andreessen, Lightspeed, Sequoia and Tribe — Financial Times" },
+        { "url": "https://en.wikipedia.org/wiki/Lightspeed_Venture_Partners", "title": "Lightspeed Venture Partners — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Founders Fund",
+      "slug": "founders-fund",
+      "relationship_type": "donor",
+      "description": "Took $20 million from Founders Fund in 2008, its first institutional money.",
+      "start_year": 2008,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Founders_Fund", "title": "Founders Fund — Wikipedia" },
+        { "url": "https://fortune.com/2026/06/12/founders-fund-andreessen-horowitz-valor-and-the-biggest-vc-winners-from-spacexs-ipo/", "title": "Founders Fund, Andreessen Horowitz, Valor and the biggest VC winners from SpaceX's IPO — Fortune" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "co-founder",
+      "description": "Founder (2002), CEO and largest shareholder.",
+      "start_year": 2002,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/SpaceX", "title": "SpaceX — Wikipedia" },
+        { "url": "https://www.britannica.com/money/Elon-Musk", "title": "Elon Musk — Britannica" }
+      ]
+    },
+    {
+      "name": "Gwynne Shotwell",
+      "slug": "gwynne-shotwell",
+      "relationship_type": "employee",
+      "description": "Joined in 2002 to run business development; president and chief operating officer since 2008.",
+      "start_year": 2002,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.nasaspaceflight.com/2009/01/planetspace-officially-protest-nasas-crs-selection/", "title": "Planetspace officially protest NASA's CRS selection — NASASpaceflight" },
+        { "url": "https://en.wikipedia.org/wiki/Gwynne_Shotwell", "title": "Gwynne Shotwell — Wikipedia" },
+        { "url": "https://fortune.com/2026/06/15/gwynne-shotwell-spacex-engineer-mars-nasa-ipo/", "title": "Gwynne Shotwell, the SpaceX engineer behind Mars, NASA and the IPO — Fortune" }
+      ]
+    },
+    {
+      "name": "Roelof Botha",
+      "slug": "roelof-botha",
+      "relationship_type": "employee",
+      "description": "Board member since 2026.",
+      "start_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://fortune.com/2026/06/17/paypal-mafia-member-and-ex-sequoia-steward-roelof-botha-joins-spacex-board-reuniting-with-elon-musk-after-decades/", "title": "PayPal mafia member and ex-Sequoia steward Roelof Botha joins SpaceX board — Fortune" }
+      ]
+    },
+    {
+      "name": "Luke Nosek",
+      "slug": "luke-nosek",
+      "relationship_type": "employee",
+      "description": "Board member since leading Founders Fund's 2008 investment.",
+      "start_year": 2008,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Luke_Nosek", "title": "Luke Nosek — Wikipedia" },
+        { "url": "https://fortune.com/2026/06/12/founders-fund-andreessen-horowitz-valor-and-the-biggest-vc-winners-from-spacexs-ipo/", "title": "Founders Fund, Andreessen Horowitz, Valor, and the biggest VC winners from SpaceX's IPO — Fortune" }
+      ]
+    },
+    {
+      "name": "Antonio Gracias",
+      "slug": "antonio-gracias",
+      "relationship_type": "donor",
+      "description": "His Valor Equity Partners is a longtime SpaceX investor and one of the biggest winners from its IPO.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://fortune.com/2026/06/12/founders-fund-andreessen-horowitz-valor-and-the-biggest-vc-winners-from-spacexs-ipo/", "title": "Founders Fund, Andreessen Horowitz, Valor and the biggest VC winners from SpaceX's IPO — Fortune" },
+        { "url": "https://en.wikipedia.org/wiki/Antonio_Gracias", "title": "Antonio Gracias — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

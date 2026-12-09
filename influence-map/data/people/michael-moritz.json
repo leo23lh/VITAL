@@ -1,0 +1,109 @@
+{
+  "name": "Michael Moritz",
+  "aliases": ["Sir Michael Moritz"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["critics"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Calls himself a Democrat; funded the anti-Trump Lincoln Project and attacked Trump in the Financial Times, while backing moderates in San Francisco politics.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Moritz", "title": "Michael Moritz — Wikipedia" },
+        { "url": "https://fortune.com/2016/06/16/michael-moritz-trump/", "title": "Silicon Valley Investor Michael Moritz Calls Trump A 'Loser' — Fortune" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "michael-moritz.jpg",
+    "credit": "TechCrunch",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Michael_Moritz_2013.jpg", "title": "File:Michael Moritz 2013.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Partner at Sequoia Capital; San Francisco political funder",
+  "summary": "Michael Moritz, a Welsh-born former Time journalist, joined Sequoia Capital in 1986, backed Google, PayPal, YouTube and Stripe, and ran the firm with Doug Leone from 1996 until stepping back in 2012. He is an outspoken Trump critic: he called Trump a \"loser\" in a 2016 Financial Times column, gave to the Lincoln Project, and in 2024 wrote that Trump's tech backers were making a big mistake. He has spent hundreds of millions on San Francisco causes, including the San Francisco Standard news site and moderate candidates, and in 2026 gave $2 million to fight a proposed California billionaire tax.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Michael_Moritz", "title": "Michael Moritz — Wikipedia" },
+    { "url": "https://www.bloomberg.com/news/articles/2023-11-15/sequoia-s-moritz-bets-300-million-on-reshaping-san-francisco", "title": "Sequoia's Moritz bets $300 million on reshaping San Francisco — Bloomberg" }
+  ],
+  "timeline": [
+    {
+      "year": 1986,
+      "end_year": null,
+      "role": "Partner; co-leader with Doug Leone 1996–2012",
+      "org": "Sequoia Capital",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Moritz", "title": "Michael Moritz — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Sequoia Capital",
+      "slug": "sequoia-capital",
+      "relationship_type": "employer",
+      "description": "Partner from 1986; co-led it with Doug Leone 1996–2012.",
+      "start_year": 1986,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.nytimes.com/2019/10/25/obituaries/don-valentine-sequoia-capital.html", "title": "Don Valentine, Founder of Sequoia Capital, Is Dead at 87 — The New York Times" },
+        { "url": "https://en.wikipedia.org/wiki/Michael_Moritz", "title": "Michael Moritz — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Called Trump a \"loser\" in a 2016 Financial Times column, gave to the anti-Trump Lincoln Project, and in 2024 wrote that Trump's tech backers were making a big mistake.",
+      "start_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://fortune.com/2016/06/16/michael-moritz-trump/", "title": "Silicon Valley Investor Michael Moritz Calls Trump A 'Loser' — Fortune" },
+        { "url": "https://www.nbcnewyork.com/news/business/money-report/trumps-tech-backers-are-making-a-big-mistake-sequoias-mike-moritz-says/5672876/", "title": "Trump's tech backers are making a big mistake, Sequoia's Mike Moritz says — CNBC" }
+      ]
+    },
+    {
+      "name": "Doug Leone",
+      "slug": "doug-leone",
+      "relationship_type": "colleague",
+      "description": "Co-led Sequoia with Leone from 1996 to 2012; the two later split publicly over Trump.",
+      "start_year": 1988,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.nytimes.com/2019/10/25/obituaries/don-valentine-sequoia-capital.html", "title": "Don Valentine, Founder of Sequoia Capital, Is Dead at 87 — The New York Times" },
+        { "url": "https://techcrunch.com/2025/10/27/roelof-botha-explains-why-sequoia-supports-shaun-maguire-after-coo-quit/", "title": "Roelof Botha explains why Sequoia supports Shaun Maguire after COO quit — TechCrunch" }
+      ]
+    },
+    {
+      "name": "John Collison",
+      "slug": "john-collison",
+      "relationship_type": "donor",
+      "description": "Investment: Moritz backed Stripe early, with Sequoia, and sat on its board.",
+      "start_year": 2010,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.irishtimes.com/business/technology/patrick-and-john-collison-stripe-s-30-something-billionaires-1.4515057", "title": "Irish Times: Patrick and John Collison" },
+        { "url": "https://techcrunch.com/2011/09/30/sequoia-backed-stripe-launches-to-disrupt-the-online-payments-industry-with-a-developer-friendly-platform", "title": "TechCrunch: Sequoia-backed Stripe launches" }
+      ]
+    },
+    {
+      "name": "Sergey Brin",
+      "slug": "sergey-brin",
+      "relationship_type": "funded_by",
+      "description": "Investment: Moritz's Sequoia Capital co-led Google's $25 million 1999 venture round with Kleiner Perkins, and Moritz sat on Google's board from 1999 until 2007.",
+      "start_year": 1999,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.internetnews.com/it-management/google-gets-backing-from-heavy-hitters", "title": "InternetNews: Google gets backing from heavy hitters" },
+        { "url": "https://searchengineland.com/google-board-of-directors-member-michael-moritz-stepping-down-10795", "title": "Search Engine Land: Moritz stepping down from Google board" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

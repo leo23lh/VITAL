@@ -1,0 +1,107 @@
+{
+  "name": "Demis Hassabis",
+  "aliases": ["Sir Demis Hassabis"],
+  "public_figure": true,
+  "sector": "ai-defense",
+  "groups": ["ai-race"],
+  "lean": [],
+  "photo": {
+    "file": "demis-hassabis.jpg",
+    "credit": "John Sears",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg", "title": "File:Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry 7 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Chairman and co-founder of Google DeepMind and chief scientist of Alphabet (since 2026); CEO of Isomorphic Labs",
+  "summary": "Demis Hassabis co-founded DeepMind in 2010 with Shane Legg and Mustafa Suleyman and ran it as CEO after Google bought it, until he became Alphabet's chief scientist in 2026. He shared the 2024 Nobel Prize in Chemistry for AI protein-structure prediction and advises the UK government on AI.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2010,
+      "end_year": null,
+      "role": "Co-founder; CEO until 2026, now chairman",
+      "org": "Google DeepMind",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": null,
+      "role": "Chief scientist",
+      "org": "Alphabet",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" },
+        { "url": "https://www.cnbc.com/2026/08/05/google-chief-scientist-jeff-dean-leaving-company-after-27-years.html", "title": "Google's AI reshuffle: Chief scientist Jeff Dean exits and Demis Hassabis steps down as DeepMind CEO — CNBC" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Mustafa Suleyman",
+      "slug": "mustafa-suleyman",
+      "relationship_type": "co-founder",
+      "description": "Co-founded DeepMind with Suleyman and Shane Legg in 2010; they met through Hassabis's younger brother.",
+      "start_year": 2010,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Mustafa_Suleyman", "title": "Mustafa Suleyman — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Sundar Pichai",
+      "slug": "sundar-pichai",
+      "relationship_type": "employer",
+      "description": "DeepMind has been part of Google, run by Pichai, since Google bought it in 2014.",
+      "start_year": 2014,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "title": "Demis Hassabis — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "donor",
+      "description": "Thiel's Founders Fund was DeepMind's first major investor, putting in about $2.3 million in 2010 after Hassabis pitched him on chess.",
+      "start_year": 2010,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.cnbc.com/2020/12/07/deepminds-demis-hassabis-used-chess-to-get-peter-thiels-attention.html", "title": "DeepMind's Demis Hassabis used chess to get Peter Thiel's attention — CNBC" },
+        { "url": "https://en.wikipedia.org/wiki/Google_DeepMind", "title": "Google DeepMind — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "donor",
+      "description": "Musk invested in DeepMind after Hassabis told him AI could threaten even a Mars colony; Musk later co-founded rival OpenAI.",
+      "start_year": 2012,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://ca.news.yahoo.com/elon-musk-invested-deep-mind-031751253.html", "title": "Elon Musk invested in DeepMind after its founder told him AI could destroy human colonies on Mars — Business Insider via Yahoo (NYT)" },
+        { "url": "https://en.wikipedia.org/wiki/Google_DeepMind", "title": "Google DeepMind — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Shane Legg",
+      "slug": "shane-legg",
+      "relationship_type": "co-founder",
+      "description": "Co-founded DeepMind with Hassabis and Mustafa Suleyman in 2010; the two met at UCL's Gatsby Computational Neuroscience Unit. Legg became chief scientist.",
+      "start_year": 2010,
+      "end_year": null,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://deepmind.google/discover/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind/", "title": "Google DeepMind: Entering our tenth year" },
+        { "url": "https://en.wikipedia.org/wiki/DeepMind", "title": "Wikipedia: Google DeepMind" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: no U.S. partisan record found as of 2026-12-02. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

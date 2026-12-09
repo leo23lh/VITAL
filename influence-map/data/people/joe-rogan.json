@@ -1,0 +1,125 @@
+{
+  "name": "Joe Rogan",
+  "aliases": ["Joseph James Rogan"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": 2019,
+      "end_year": 2020,
+      "basis": "Endorsed Bernie Sanders for president in January 2020.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Rogan", "title": "Joe Rogan — Wikipedia" },
+        { "url": "https://www.nytimes.com/2020/01/24/us/politics/bernie-sanders-endorsement-joe-rogan.html", "title": "Joe Rogan Endorses Bernie Sanders — The New York Times" }
+      ]
+    },
+    {
+      "value": 1,
+      "start_year": 2022,
+      "end_year": null,
+      "basis": "Praised Ron DeSantis in 2022 and endorsed Trump in 2024, though he later criticized some Trump policies.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Rogan", "title": "Joe Rogan — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "joe-rogan.jpg",
+    "credit": "The White House",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:2026_Joe_Rogan_at_the_White_House_(cropped).jpg", "title": "File:2026 Joe Rogan at the White House (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Host of The Joe Rogan Experience; UFC commentator",
+  "summary": "Joe Rogan hosts The Joe Rogan Experience, one of the world's most popular podcasts. A heterodox voice who endorsed Bernie Sanders in 2020, he endorsed Trump on the eve of the 2024 election after an interview with Elon Musk, then criticized the administration over ICE raids and the Epstein files in 2025 and urged Texas Democrat James Talarico to run for president.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Joe_Rogan", "title": "Joe Rogan — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1997,
+      "end_year": null,
+      "role": "Commentator",
+      "org": "UFC",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Rogan", "title": "Joe Rogan — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2009,
+      "end_year": null,
+      "role": "Host",
+      "org": "The Joe Rogan Experience",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Joe_Rogan", "title": "Joe Rogan — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Endorsed Trump in November 2024, though he later criticized some of his policies, including ICE raids and the handling of the Epstein files.",
+      "start_year": 2024,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://thehill.com/homenews/administration/5383761-trump-ice-worksite-raids-reaction/", "title": "Joe Rogan on ICE raids, arrests under Trump: ‘It’s insane’ — The Hill" },
+        { "url": "https://thehill.com/policy/international/5846565-rogan-questions-trump-middle-east/", "title": "Rogan blasts Trump’s Iran strategy after extending ceasefire: ‘Doesn’t make sense’ — The Hill" }
+      ]
+    },
+    {
+      "name": "Bernie Sanders",
+      "slug": "bernie-sanders",
+      "relationship_type": "ally",
+      "description": "Endorsed Sanders in January 2020.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.nytimes.com/2020/01/24/us/politics/bernie-sanders-endorsement-joe-rogan.html", "title": "Joe Rogan Endorses Bernie Sanders — The New York Times" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "ally",
+      "description": "Said Musk made \"the most compelling case for Trump\" just before he endorsed Trump.",
+      "start_year": 2024,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.bbc.co.uk/news/articles/cp9z2p3vr48o", "title": "Joe Rogan gives backing to Donald Trump in US election — BBC News" }
+      ]
+    },
+    {
+      "name": "James Talarico",
+      "slug": "james-talarico",
+      "relationship_type": "ally",
+      "description": "Urged Talarico to run for president in July 2025, calling him \"a good person\".",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://time.com/7304119/joe-rogan-james-talarico/", "title": "A Joe Rogan-Backed Democrat: James Talarico Draws National Attention — TIME" },
+        { "url": "https://www.fox8tv.com/joe-rogan-urges-progressive-texas-democrat-to-run-for-president-calling-him-a-good-person/", "title": "Joe Rogan urges progressive Texas Democrat to run for president, calling him a 'good person' — FOX8" }
+      ]
+    },
+    {
+      "name": "Glenn Greenwald",
+      "slug": "glenn-greenwald",
+      "relationship_type": "ally",
+      "description": "Rogan hosted Greenwald on The Joe Rogan Experience (#1556, October 2020); Greenwald defended Rogan in February 2022 against calls for Spotify to drop him.",
+      "start_year": 2020,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://podcastmentions.com/jre-episode-list/1556-glenn-greenwald/", "title": "Joe Rogan Experience #1556 — Glenn Greenwald" },
+        { "url": "https://www.dailywire.com/news/dissent-free-zones-glenn-greenwald-says-mainstream-media-spreads-more-misinformation-than-rogan-and-they-apologize-less", "title": "Glenn Greenwald says mainstream media spreads more misinformation than Rogan — Daily Wire" },
+        { "url": "https://www.foxnews.com/media/media-reckoning-glenn-greenwald-power-joe-rogan", "title": "Media's double standards are becoming 'repulsive:' Greenwald — Fox News" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

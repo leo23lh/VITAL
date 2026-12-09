@@ -1,0 +1,123 @@
+{
+  "name": "Michael Milken",
+  "aliases": ["Michael Robert Milken"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [],
+  "photo": {
+    "file": "michael-milken.jpg",
+    "credit": "Maryland GovPics",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Announcement_of_Recipient_of_$25,000_Milken_National_Educator_Award_(cropped).jpg", "title": "File:Announcement of Recipient of $25,000 Milken National Educator Award (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Chairman of the Milken Institute",
+  "summary": "Michael Milken built the junk-bond market at Drexel Burnham Lambert in the 1980s, financing takeovers and projects such as Steve Wynn's Mirage, before pleading guilty to securities violations in 1990 and serving prison time. Trump pardoned him in February 2020 after lobbying by Trump allies. He now chairs the Milken Institute, whose annual Global Conference is a major gathering of finance and political power.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Michael Milken — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1970,
+      "end_year": 1989,
+      "role": "Head of high-yield bond department",
+      "org": "Drexel Burnham Lambert",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Michael Milken — Wikipedia" }
+      ]
+    },
+    {
+      "year": 1991,
+      "end_year": null,
+      "role": "Founder and chairman",
+      "org": "Milken Institute",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Michael Milken — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Pardoned by Trump in February 2020 after supporters including Rupert Murdoch and Rudy Giuliani pushed for it.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Michael Milken — Wikipedia" },
+        { "url": "https://www.cnbc.com/2020/02/18/trump-pardons-michael-milken-face-of-1980s-financial-scandals.html", "title": "Trump pardons Michael Milken, face of 1980s financial scandals — CNBC" }
+      ]
+    },
+    {
+      "name": "Steve Wynn",
+      "slug": "steve-wynn",
+      "relationship_type": "donor",
+      "description": "Financed the $630 million Mirage largely with junk bonds issued by Milken.",
+      "start_year": 1987,
+      "end_year": 1989,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Steve_Wynn", "title": "Steve Wynn — Wikipedia" },
+        { "url": "https://www.chicagotribune.com/news/ct-xpm-1993-07-25-9307250077-story.html", "title": "Circus With An Attitude — Chicago Tribune" }
+      ]
+    },
+    {
+      "name": "Rudy Giuliani",
+      "slug": "rudy-giuliani",
+      "relationship_type": "enemy",
+      "description": "As U.S. attorney in Manhattan, Giuliani indicted Milken on racketeering and securities fraud charges in 1989; Milken pleaded guilty in 1990. Giuliani later supported his 2020 pardon.",
+      "start_year": 1989,
+      "end_year": 1990,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Wikipedia: Michael Milken" },
+        { "url": "https://www.ebsco.com/research-starters/law/financier-michael-milken-indicted-racketeering-and-fraud", "title": "EBSCO: Milken indicted for racketeering and fraud" }
+      ]
+    },
+    {
+      "name": "Lowell Milken",
+      "slug": "lowell-milken",
+      "relationship_type": "family",
+      "description": "Brother; indicted alongside Michael in 1989 (charges dropped in Michael's plea deal) and co-founder with him of Knowledge Universe.",
+      "start_year": 1946,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Wikipedia: Michael Milken" },
+        { "url": "https://csmonitor.com/1989/0410/amilk.html", "title": "Christian Science Monitor: Milken brothers plead innocent" }
+      ],
+      "public_figure_confirmed": true
+    },
+    {
+      "name": "Ivan Boesky",
+      "slug": "ivan-boesky",
+      "relationship_type": "enemy",
+      "description": "Arbitrageur whose 1986 plea deal and cooperation with prosecutors led to Milken's indictment.",
+      "start_year": 1986,
+      "end_year": 1990,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Michael_Milken", "title": "Wikipedia: Michael Milken" },
+        { "url": "https://en.wikipedia.org/wiki/Ivan_Boesky", "title": "Wikipedia: Ivan Boesky" }
+      ]
+    },
+    {
+      "name": "Leon Black",
+      "slug": "leon-black",
+      "relationship_type": "employee",
+      "description": "Headed Drexel Burnham Lambert's M&A group from 1977 to 1990 and worked closely with Milken; Black was described as Milken's right-hand man.",
+      "start_year": 1977,
+      "end_year": 1990,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/1996-07-28/leon-black-wall-streets-dr-dot-no", "title": "Bloomberg: Leon Black, Wall Street's Dr. No" },
+        { "url": "https://en.wikipedia.org/wiki/Leon_Black", "title": "Wikipedia: Leon Black" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Mortimer Zuckerman",
+  "aliases": ["Mort Zuckerman", "Mortimer Benjamin Zuckerman"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": ["media"],
+  "lean": [],
+  "photo": {
+    "file": "mortimer-zuckerman.jpg",
+    "credit": "Metropolitan Transportation Authority of the State of New York",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Mortimer_Zuckerman,_January_2013-1.jpg", "title": "File:Mortimer Zuckerman, January 2013-1.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Owner of U.S. News & World Report; co-founder of Boston Properties",
+  "summary": "Mort Zuckerman co-founded Boston Properties and has owned U.S. News & World Report; he also owned the New York Daily News and The Atlantic. He was Jeffrey Epstein's partner in media ventures, bidding together for New York magazine in 2003 and co-financing the magazine Radar in 2004, and paid Epstein millions for estate planning in 2013–2015, years after Epstein's conviction.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Mortimer_Zuckerman", "title": "Mortimer Zuckerman — Wikipedia" },
+    { "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein", "title": "Jeffrey Epstein — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1970,
+      "end_year": null,
+      "role": "Co-founder and executive chairman",
+      "org": "Boston Properties",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mortimer_Zuckerman", "title": "Mortimer Zuckerman — Wikipedia" }
+      ]
+    },
+    {
+      "year": 1984,
+      "end_year": null,
+      "role": "Owner and editor-in-chief",
+      "org": "U.S. News & World Report",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mortimer_Zuckerman", "title": "Mortimer Zuckerman — Wikipedia" }
+      ]
+    },
+    {
+      "year": 1993,
+      "end_year": 2017,
+      "role": "Owner",
+      "org": "New York Daily News",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mortimer_Zuckerman", "title": "Mortimer Zuckerman — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "colleague",
+      "description": "Equal partner with Epstein in the magazine Radar (2004) and a joint bid for New York magazine (2003); later paid him millions for estate planning in 2013–2015.",
+      "start_year": 2003,
+      "end_year": 2015,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.forbes.com/sites/giacomotognini/2026/02/04/how-jeffrey-epstein-got-so-rich-two-more-billionaire-clients-mortimer-zuckerman-ariane-de-rothschild/", "title": "New Details On How Jeffrey Epstein Got So Rich — Forbes" },
+        { "url": "https://www.nytimes.com/2004/10/19/arts/radar-magazine-lines-up-financing.html", "title": "Radar Magazine Lines Up Financing — The New York Times" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Trump feuded publicly with Zuckerman and his New York Daily News, which ran hostile front pages; the feud faded after Zuckerman sold the paper in 2017.",
+      "start_year": 2011,
+      "end_year": 2017,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.bisnow.com/news/national/commercial-real-estate/real-estate-rivalries-donald-trump-vs-mort-zuckerman-55993", "title": "Real estate rivalries: Trump vs. Zuckerman — Bisnow" },
+        { "url": "https://forward.com/news/333246/donald-trump-blasts-daily-news-owner-mort-zuckerman-for-inferiority-complex/", "title": "Trump blasts Daily News owner Zuckerman — The Forward" },
+        { "url": "https://therealdeal.com/2016/02/12/heres-why-donald-trump-is-furious-at-mort-zuckerman", "title": "Why Trump is furious at Mort Zuckerman — The Real Deal" }
+      ]
+    },
+    {
+      "name": "Rupert Murdoch",
+      "slug": "rupert-murdoch",
+      "relationship_type": "rival",
+      "description": "Owner of the New York Post; Zuckerman's Daily News fought a long circulation and price war with it (and both bid for Newsday in 2008), though the two also discussed sharing business functions.",
+      "start_year": 1993,
+      "end_year": 2017,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.editorandpublisher.com/stories/the-last-great-tabloid-war,102536", "title": "Editor & Publisher: The last great tabloid war" },
+        { "url": "https://money.cnn.com/2008/04/29/news/companies/leonard_news.fortune/index.htm", "title": "Fortune/CNN Money: Zuckerman and Murdoch" }
+      ]
+    },
+    {
+      "name": "Edward Linde",
+      "slug": "edward-linde",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Boston Properties with Zuckerman in 1970 after both worked at Cabot, Cabot & Forbes; Linde ran construction and management while Zuckerman made the deals. Linde died in 2010.",
+      "start_year": 1970,
+      "end_year": 2010,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://news.mit.edu/2010/obit-linde-0111.html", "title": "MIT News: Edward Linde obituary" },
+        { "url": "https://en.wikipedia.org/wiki/Boston_Properties", "title": "Wikipedia: Boston Properties" }
+      ]
+    },
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "ally",
+      "description": "Zuckerman reportedly acted as an informal go-between for Clinton, carrying messages to Benjamin Netanyahu in 1997 and serving as a back channel to Russia's prime minister.",
+      "start_year": 1993,
+      "end_year": 2001,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mortimer_Zuckerman", "title": "Wikipedia: Mortimer Zuckerman" },
+        { "url": "https://forward.com/fast-forward/381815/meet-mort-zuckerman-the-pro-israel-mogul-who-just-sold-the-daily-news/", "title": "Forward: Meet Mort Zuckerman" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,174 @@
+{
+  "name": "John Collison",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "photo": {
+    "file": "john-collison.jpg",
+    "credit": "UK Prime Minister",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:The_Prime_Minister_meets_with_the_Founder_%26_President_of_Stripe_-_52922981984_(cropped).jpg", "title": "File:The Prime Minister meets with the Founder & President of Stripe - 52922981984 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-founder and president, Stripe",
+  "summary": "John Collison co-founded Stripe with his older brother Patrick in 2010 and is its president; in 2016 they became the world's youngest self-made billionaires. Stripe's seed investors included Elon Musk, Peter Thiel, Sequoia and Andreessen Horowitz. The brothers called Trump's 2017 travel ban \"morally wrong\" and raised money against it, and in 2025 he wrote a widely debated Irish Times essay on Ireland's housing and infrastructure failures.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" },
+    { "url": "https://www.irishtimes.com/tags/aclu/", "title": "Trump's travel ban 'morally wrong', Collison brothers say — The Irish Times" },
+    { "url": "https://www.limerickleader.ie/news/home/232978/limerick-billionaires-drive-220k-fundraising-blitz-to-fight-trump-s-travel-ban", "title": "Limerick billionaires drive $220k fundraising blitz to fight Trump's travel ban — Limerick Leader" }
+  ],
+  "timeline": [
+    {
+      "year": 2010,
+      "end_year": null,
+      "role": "Co-founder and president",
+      "org": "Stripe",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "relationship_type": "co-founder",
+      "description": "Co-founded it with his brother Patrick in 2010; president.",
+      "start_year": 2010,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Patrick Collison",
+      "slug": "patrick-collison",
+      "relationship_type": "family",
+      "description": "Brothers; they founded Shuppa (later Auctomatic) together as teenagers and Stripe in 2010.",
+      "start_year": 1990,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Patrick_Collison", "title": "Patrick Collison — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Patrick Collison",
+      "slug": "patrick-collison",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Shuppa (merged into Auctomatic, sold in 2008) and then Stripe in 2010.",
+      "start_year": 2007,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "http://www.rte.ie/news/2008/0327/collison.html?rss", "title": "Limerick brothers sell company for millions — RTÉ" },
+        { "url": "https://en.wikipedia.org/wiki/John_Collison", "title": "John Collison — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "donor",
+      "description": "Thiel was an early Stripe investor, in its roughly $2 million 2011 round and again in 2012.",
+      "start_year": 2011,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://techcrunch.com/2012/07/09/sexy-payments-startup-stripe-swipes-20m-from-general-catalyst-sequoia-thiel-and-more", "title": "Stripe raises $20M from General Catalyst, Sequoia, Thiel — TechCrunch" },
+        { "url": "https://fortune.com/2013/11/21/the-new-power-player-in-online-payments/", "title": "The new power player in online payments — Fortune" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "donor",
+      "description": "Musk was among the early investors in Stripe's roughly $2 million 2011 round.",
+      "start_year": 2011,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.", "title": "Stripe, Inc. — Wikipedia" },
+        { "url": "https://www.startupgrind.com/blog/the-collison-brothers-and-story-behind-the-founding-of-stripe", "title": "The Collison brothers and the story behind Stripe — Startup Grind" }
+      ]
+    },
+    {
+      "name": "Michael Moritz",
+      "slug": "michael-moritz",
+      "relationship_type": "funded_by",
+      "description": "Investment: Moritz invested in Stripe's 2010 seed round with Sequoia and joined its board.",
+      "start_year": 2010,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.irishtimes.com/business/technology/patrick-and-john-collison-stripe-s-30-something-billionaires-1.4515057", "title": "Irish Times: Patrick and John Collison" },
+        { "url": "https://techcrunch.com/2011/09/30/sequoia-backed-stripe-launches-to-disrupt-the-online-payments-industry-with-a-developer-friendly-platform", "title": "TechCrunch: Sequoia-backed Stripe launches" }
+      ]
+    },
+    {
+      "name": "Hemant Taneja",
+      "slug": "hemant-taneja",
+      "relationship_type": "donor",
+      "description": "Investment: Taneja led Stripe's 2012 Series B for General Catalyst.",
+      "start_year": 2012,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.newcomer.co/p/general-catalysts-secret-ceo", "title": "Newcomer: General Catalyst's secret CEO" },
+        { "url": "https://generalcatalyst.com/team/hemant-taneja", "title": "General Catalyst: Hemant Taneja" }
+      ]
+    }
+  ],
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2016,
+        "total_usd": 485600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+JOHN&two_year_transaction_period=2016", "title": "FEC itemized receipts: COLLISON, JOHN, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Hillary Victory Fund",
+            "kind": "pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00586537"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+JOHN&committee_id=C00586537&two_year_transaction_period=2016", "title": "FEC receipts: COLLISON, JOHN to Hillary Victory Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+JOHN&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: COLLISON, JOHN to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "lean": [
+    {
+      "value": -1,
+      "start_year": 2016,
+      "end_year": null,
+      "basis": "His only large federal gifts on record are $250,000 to the Hillary Victory Fund and $33,400 to the DNC in 2016 (FEC filings); criticized Trump's 2017 travel ban with his brother.",
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+JOHN&committee_id=C00586537&two_year_transaction_period=2016", "title": "FEC receipts: COLLISON, JOHN to Hillary Victory Fund, 2016 cycle" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=COLLISON%2C+JOHN&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: COLLISON, JOHN to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" },
+        { "url": "https://www.irishtimes.com/tags/aclu/", "title": "Trump's travel ban 'morally wrong', Collison brothers say — The Irish Times" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,131 @@
+{
+  "name": "Charlie Kirk",
+  "aliases": ["Charles James Kirk"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Right-wing activist; founder of Turning Point USA and a leading voice of the MAGA movement.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Charlie_Kirk", "title": "Charlie Kirk — Wikipedia" }
+      ]
+    }
+  ],
+  "died": 2025,
+  "photo": {
+    "file": "charlie-kirk.jpg",
+    "credit": "Gage Skidmore from Surprise, AZ, United States of America",
+    "license": "CC BY-SA 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Charlie_Kirk_(53952923573)_(headshot_cropped).jpg", "title": "File:Charlie Kirk (53952923573) (headshot cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Founder of Turning Point USA; assassinated September 10, 2025",
+  "summary": "Charlie Kirk co-founded the conservative student group Turning Point USA in 2012 and led it until he was assassinated at Utah Valley University in September 2025. A key Trump ally and host of The Charlie Kirk Show, he was an early backer of JD Vance; his widow Erika Kirk now runs the organization.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Charlie_Kirk", "title": "Charlie Kirk — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2012,
+      "end_year": 2025,
+      "role": "Co-founder and executive director",
+      "org": "Turning Point USA",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Charlie_Kirk", "title": "Charlie Kirk — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Turning Point USA",
+      "slug": "turning-point-usa",
+      "relationship_type": "co-founder",
+      "description": "Co-founded it in 2012 and led it until his assassination in 2025.",
+      "start_year": 2012,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Charlie_Kirk", "title": "Charlie Kirk — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Erika Kirk",
+      "slug": "erika-kirk",
+      "relationship_type": "family",
+      "description": "Wife (married 2021); succeeded him as Turning Point's CEO.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Charlie_Kirk", "title": "Charlie Kirk — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "A key Trump ally and one of the most prominent voices of the MAGA movement.",
+      "start_year": 2016,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Charlie_Kirk", "title": "Charlie Kirk — Wikipedia" }
+      ]
+    },
+    {
+      "name": "JD Vance",
+      "slug": "jd-vance",
+      "relationship_type": "ally",
+      "description": "Reached out to Vance in 2017, before Vance entered politics, and became one of his earliest backers.",
+      "start_year": 2017,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Charlie_Kirk", "title": "Charlie Kirk — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump Jr.",
+      "slug": "donald-trump-jr",
+      "relationship_type": "ally",
+      "description": "Handled travel and media for Trump Jr. during the 2016 campaign.",
+      "start_year": 2016,
+      "end_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.nytimes.com/2020/04/19/us/politics/charlie-kirk-conservatives-coronavirus.html", "title": "For Charlie Kirk, Conservative Activist, the Virus Is a Cudgel — The New York Times" },
+        { "url": "https://www.chronicle.com/article/Inside-a-Stealth-Plan-for/240008", "title": "Inside a Stealth Plan for Political Influence — The Chronicle of Higher Education" }
+      ]
+    },
+    {
+      "name": "Nick Fuentes",
+      "slug": "nick-fuentes",
+      "relationship_type": "enemy",
+      "description": "Fuentes's Groypers disrupted Turning Point campus events in late 2019.",
+      "start_year": 2019,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Charlie_Kirk", "title": "Charlie Kirk — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Candace Owens",
+      "slug": "candace-owens",
+      "relationship_type": "colleague",
+      "description": "Candace Owens worked under him at Turning Point (2017–2019) and later pushed conspiracy theories about his killing.",
+      "start_year": 2017,
+      "end_year": 2019,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Candace_Owens", "title": "Candace Owens — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

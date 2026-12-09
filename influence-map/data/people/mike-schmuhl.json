@@ -1,0 +1,113 @@
+{
+  "name": "Mike Schmuhl",
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["2028-race"],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democratic operative from Indiana.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pete_Buttigieg_2020_presidential_campaign", "title": "Wikipedia: Pete Buttigieg 2020 presidential campaign" }
+      ]
+    }
+  ],
+  "race_2028": {
+    "role": "camp",
+    "contenders": ["pete-buttigieg"],
+    "basis": "Longtime Buttigieg aide who managed his 2020 presidential campaign; no 2028 role reported yet.",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Pete_Buttigieg_2020_presidential_campaign", "title": "Wikipedia: Pete Buttigieg 2020 presidential campaign" }
+    ]
+  },
+  "current_role": "Democratic operative in Indiana",
+  "summary": "Mike Schmuhl, a longtime aide to Pete Buttigieg from South Bend, managed Buttigieg's 2020 presidential campaign.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Pete_Buttigieg_2020_presidential_campaign", "title": "Wikipedia: Pete Buttigieg 2020 presidential campaign" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": 2020,
+      "role": "Campaign manager",
+      "org": "Pete for America",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pete_Buttigieg_2020_presidential_campaign", "title": "Wikipedia: Pete Buttigieg 2020 presidential campaign" }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "name": "Pete Buttigieg",
+      "slug": "pete-buttigieg",
+      "relationship_type": "employer",
+      "description": "Schmuhl managed his 2020 presidential campaign.",
+      "start_year": 2019,
+      "end_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pete_Buttigieg_2020_presidential_campaign", "title": "Wikipedia: Pete Buttigieg 2020 presidential campaign" },
+        { "url": "https://www.pbs.org/newshour/politics/buttigieg-scrambles-to-turn-2020-buzz-into-momentum", "title": "Buttigieg scrambles to turn 2020 buzz into momentum — AP via PBS NewsHour" },
+        { "url": "https://ballotpedia.org/Mike_Schmuhl", "title": "Mike Schmuhl — Ballotpedia" }
+      ]
+    },
+    {
+      "name": "Joe Donnelly",
+      "slug": "joe-donnelly",
+      "relationship_type": "employer",
+      "description": "Schmuhl managed Joe Donnelly's successful 2010 U.S. House re-election campaign before running Buttigieg's campaigns.",
+      "start_year": 2010,
+      "end_year": 2010,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://ballotpedia.org/Mike_Schmuhl", "title": "Mike Schmuhl — Ballotpedia" },
+        { "url": "https://www.ibj.com/articles/schmuhl-elected-indiana-democrats-party-chair", "title": "Schmuhl elected chairman for Indiana Democratic Party — Indianapolis Business Journal" }
+      ]
+    },
+    {
+      "name": "Lis Smith",
+      "slug": "lis-smith",
+      "relationship_type": "colleague",
+      "description": "Communications chief on Pete Buttigieg's 2020 presidential campaign, which Schmuhl managed.",
+      "start_year": 2019,
+      "end_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://ballotpedia.org/Pete_Buttigieg_presidential_campaign_staff,_2020", "title": "Ballotpedia: Buttigieg 2020 campaign staff" },
+        { "url": "https://en.wikipedia.org/wiki/Mike_Schmuhl", "title": "Wikipedia: Mike Schmuhl" }
+      ]
+    },
+    {
+      "name": "Mike Braun",
+      "slug": "mike-braun",
+      "relationship_type": "enemy",
+      "description": "As Indiana Democratic chair Schmuhl repeatedly attacked Braun, calling his 2022 remark that interracial marriage should have been left to the states \"un-American\" and accusing his 2018 campaign of breaking finance laws.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://indems.org/press-release/indems-statement-on-mike-braun-claiming-scotus-ruled-interracial-marriage-wrongly/", "title": "Indiana Democrats: statement on Mike Braun and interracial marriage" },
+        { "url": "https://indems.org/press-release/indems-statement-on-mike-brauns-campaign-for-indiana-governor/", "title": "Indiana Democrats: statement on Braun's campaign for governor" }
+      ]
+    },
+    {
+      "name": "Todd Rokita",
+      "slug": "todd-rokita",
+      "relationship_type": "enemy",
+      "description": "As Indiana Democratic chair Schmuhl said Attorney General Rokita used his office for personal ambition and that his pursuit of Dr. Caitlin Bernard brought \"shame and ridicule\" on Indiana.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://indems.org/press-release/indems-statement-on-ag-rokita-disciplinary-complaint/", "title": "Indiana Democrats: statement on AG Rokita disciplinary complaint" },
+        { "url": "https://indems.org/press-release/republicans-for-governor-attack-each-other-indianas-track-record-in-latest-debate/", "title": "Indiana Democrats: Republicans for governor attack each other" }
+      ]
+    }
+  ],
+  "aliases": [],
+  "affiliations": [],
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

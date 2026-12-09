@@ -1,0 +1,119 @@
+{
+  "name": "Chasten Buttigieg",
+  "aliases": ["Chasten Glezman"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["2028-race"],
+  "race_2028": {
+    "role": "camp",
+    "contenders": ["pete-buttigieg"],
+    "basis": "His husband, who served as a spokesperson and adviser on the 2020 campaign.",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Chasten_Buttigieg", "title": "Wikipedia: Chasten Buttigieg" }
+    ]
+  },
+  "photo": {
+    "file": "chasten-buttigieg.jpg",
+    "credit": "MyCatIsAChonk",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Chasten_Buttigieg_at_Books_in_Bloom_2023_(cropped).jpg", "title": "File:Chasten Buttigieg at Books in Bloom 2023 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Author and LGBTQ activist",
+  "summary": "Chasten Buttigieg is a former teacher and the author of the bestselling memoir I Have Something to Tell You. He took leave to serve as a spokesperson and adviser on his husband Pete Buttigieg's 2020 campaign, and later joined the Democratic communications firm KNP Communications.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Chasten_Buttigieg", "title": "Wikipedia: Chasten Buttigieg" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": 2020,
+      "role": "Spokesperson and adviser",
+      "org": "Pete for America",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chasten_Buttigieg", "title": "Wikipedia: Chasten Buttigieg" }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "name": "Pete Buttigieg",
+      "slug": "pete-buttigieg",
+      "relationship_type": "family",
+      "description": "His husband.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.99,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chasten_Buttigieg", "title": "Wikipedia: Chasten Buttigieg" },
+        { "url": "https://www.npr.org/2019/05/20/725132053/love-that-motivates-pete-buttigieg-on-marriage-and-faith", "title": "'Love that motivates': Pete Buttigieg on marriage and faith — NPR" }
+      ]
+    },
+    {
+      "name": "Rush Limbaugh",
+      "slug": "rush-limbaugh",
+      "relationship_type": "enemy",
+      "description": "Radio host who said in 2020 voters would not elect a gay president who kissed his husband on stage; Chasten replied he had been \"dealing with the likes of Rush Limbaugh my entire life.\" Limbaugh died in 2021.",
+      "start_year": 2020,
+      "end_year": 2021,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.pbs.org/newshour/politics/limbaugh-draws-criticism-for-remarks-about-buttigieg-kissing-his-husband", "title": "PBS NewsHour: Limbaugh remarks about Buttigieg" },
+        { "url": "https://news.yahoo.com/chasten-buttigieg-ive-dealing-likes-225051005.html", "title": "The Hill via Yahoo: Chasten Buttigieg on Limbaugh" }
+      ]
+    },
+    {
+      "name": "Mike Pence",
+      "slug": "mike-pence",
+      "relationship_type": "enemy",
+      "description": "Former vice president whose 2023 Gridiron Dinner joke about Pete Buttigieg's paternity leave Chasten publicly rebuked, noting their premature newborn had been on a ventilator.",
+      "start_year": 2023,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://salon.com/2023/03/14/chasten-buttigieg-back-at-mike-pence-for-homophobic-joke-about-their-children", "title": "Salon: Chasten Buttigieg fires back at Pence" },
+        { "url": "https://www.aol.com/chasten-buttigieg-responds-pence-paternity-193536693.html", "title": "AOL: Chasten Buttigieg responds to Pence joke" }
+      ]
+    },
+    {
+      "name": "Ellen DeGeneres",
+      "slug": "ellen-degeneres",
+      "relationship_type": "friend",
+      "description": "Buttigieg's memoir says DeGeneres was the only LGBTQ+ person he knew of growing up, and recounts her introducing him on her show as her friend; Pete Buttigieg also defended her against Rush Limbaugh on that show.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.simonandschuster.ca/books/I-Have-Something-to-Tell-You/Chasten-Buttigieg/9781982138141", "title": "Simon & Schuster: I Have Something to Tell You" },
+        { "url": "https://ca.news.yahoo.com/pete-buttigieg-ellen-show-appearance-031252796.html", "title": "Yahoo: Pete Buttigieg, in Ellen Show appearance, again responds to Rush Limbaugh" }
+      ],
+      "public_figure_confirmed": true
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Campaigned for the Harris–Walz ticket in 2024, rallying volunteers in Madison during the convention and canvassers in Michigan's Upper Peninsula in October.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://wzmq19.com/news/340267/chasten-buttigieg-speaks-with-canvassers-in-support-of-the-harris-walz-campaign", "title": "WZMQ 19: Chasten Buttigieg speaks with canvassers in support of the Harris–Walz campaign" },
+        { "url": "https://www.mininggazette.com/news/local-news/2024/10/chasten-buttigieg-rallies-houghton-county-democrats/", "title": "Mining Gazette: Chasten Buttigieg rallies Houghton County Democrats" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "lean": [
+    {
+      "value": -2,
+      "start_year": 2019,
+      "end_year": null,
+      "basis": "Spokesperson and adviser on Pete Buttigieg's 2020 Democratic presidential campaign; later joined a Democratic communications firm.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Chasten_Buttigieg", "title": "Wikipedia: Chasten Buttigieg" }
+      ]
+    }
+  ]
+}

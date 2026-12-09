@@ -1,0 +1,130 @@
+{
+  "name": "Premal Shah",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["paypal-mafia"],
+  "photo": {
+    "file": "premal-shah.jpg",
+    "credit": "Kivafan",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Premal_Shah_picture.jpg", "title": "File:Premal Shah picture.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-founder and former president of Kiva",
+  "summary": "Premal Shah joined PayPal in 2000 as one of its first 50 employees and worked there as a product manager before leaving to help build Kiva, the microlending nonprofit, which he led as president. He appeared in Fortune's 2007 PayPal Mafia photo.",
+  "sources": [
+    { "url": "https://carnegie.org/great-immigrants/premal-shah/", "title": "Premal Shah — Carnegie Corporation Great Immigrants" },
+    { "url": "https://weforum.org/people/premal-shah", "title": "Premal Shah — World Economic Forum" }
+  ],
+  "timeline": [
+    {
+      "year": 2000,
+      "end_year": 2006,
+      "role": "Product manager (one of the first 50 employees)",
+      "org": "PayPal",
+      "sources": [
+        { "url": "https://carnegie.org/great-immigrants/premal-shah/", "title": "Premal Shah — Carnegie Corporation Great Immigrants" }
+      ]
+    },
+    {
+      "year": null,
+      "role": "Co-founder and president",
+      "org": "Kiva",
+      "sources": [
+        { "url": "https://carnegie.org/great-immigrants/premal-shah/", "title": "Premal Shah — Carnegie Corporation Great Immigrants" },
+        { "url": "https://weforum.org/people/premal-shah", "title": "Premal Shah — World Economic Forum" }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "name": "PayPal Mafia",
+      "role": "Member; in Fortune's 2007 group photo (then president of Kiva)",
+      "start_year": 2007,
+      "sources": [
+        { "url": "https://fortune.com/article/paypal-mafia/", "title": "The PayPal Mafia — Fortune" }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "colleague",
+      "description": "Shah worked at PayPal from 2000 while Thiel was CEO, and both posed in Fortune's 2007 PayPal Mafia photo. No source found documents direct work together; this link is based on the shared employer.",
+      "start_year": 2000,
+      "end_year": 2002,
+      "confidence": 0.4,
+      "sources": [
+        { "url": "https://carnegie.org/great-immigrants/premal-shah/", "title": "Premal Shah — Carnegie Corporation Great Immigrants" },
+        { "url": "https://fortune.com/article/paypal-mafia/", "title": "The PayPal Mafia — Fortune" }
+      ]
+    },
+    {
+      "name": "PayPal",
+      "slug": "paypal",
+      "relationship_type": "employer",
+      "description": "At PayPal: Product manager, one of the first 50 employees.",
+      "start_year": 2000,
+      "end_year": 2006,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://carnegie.org/great-immigrants/premal-shah/", "title": "Premal Shah — Carnegie Corporation Great Immigrants" },
+        { "url": "https://fortune.com/article/paypal-mafia/", "title": "The PayPal Mafia — Fortune" }
+      ]
+    },
+    {
+      "name": "Matt Flannery",
+      "slug": "matt-flannery",
+      "relationship_type": "co-founder",
+      "description": "Kiva co-founder and longtime CEO; Shah joined him and Jessica Jackley in launching Kiva and served as its president until 2019. Sources disagree on whether Shah joined in 2005 or 2006.",
+      "start_year": 2005,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kiva_(organization)", "title": "Wikipedia: Kiva (organization)" },
+        { "url": "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/kiva-improving-peoples-lives-one-small-loan-at-a-time/", "title": "Knowledge at Wharton: Kiva" }
+      ]
+    },
+    {
+      "name": "Jessica Jackley",
+      "slug": "jessica-jackley",
+      "relationship_type": "co-founder",
+      "description": "Kiva co-founder; Kiva lists Shah, Jackley and Matt Flannery as founders of the microlending nonprofit launched in October 2005.",
+      "start_year": 2005,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kiva_(organization)", "title": "Wikipedia: Kiva (organization)" },
+        { "url": "https://skoll.org/?p=145840", "title": "Skoll Foundation: Premal Shah" }
+      ]
+    },
+    {
+      "name": "Reid Hoffman",
+      "slug": "reid-hoffman",
+      "relationship_type": "colleague",
+      "description": "Hoffman joined the board of Kiva, the microlending nonprofit Shah co-founded and led as president.",
+      "start_year": 2006,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://kiva.org/blog/kivaorg-announces-the-addition-of-reid-hoffman-to-the-board-of-directors", "title": "Kiva: Reid Hoffman joins the board of directors" },
+        { "url": "https://pages.kiva.org/about/history", "title": "Kiva: history" },
+        { "url": "https://www.media.mit.edu/people/rhoffman/overview/", "title": "MIT Media Lab: Reid Hoffman" }
+      ]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "topic": "Shah's current role at Kiva",
+      "details": "A CB Insights profile lists him as Kiva's current president; a 2019 interview describes him as its former president.",
+      "sources": [
+        { "url": "https://www.cbinsights.com/company/kivaorg/people", "title": "Kiva people — CB Insights" },
+        { "url": "https://carnegie.org/great-immigrants/premal-shah/", "title": "Premal Shah — Carnegie Corporation Great Immigrants" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox that could run web searches but not open pages; facts were checked against search results tied to each cited URL. Kiva's founding year and Shah's exact start there were not confirmed. Lean left empty on purpose: no partisan record found in FEC filings (2016–2026 cycles) or news coverage as of 2026-11-20. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "lean": []
+}

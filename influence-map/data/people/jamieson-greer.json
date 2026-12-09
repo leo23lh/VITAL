@@ -1,0 +1,129 @@
+{
+  "name": "Jamieson Greer",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["trump-circle"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Trump's trade representative, a protectionist who served as chief of staff to Robert Lighthizer in Trump's first term.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamieson_Greer", "title": "Jamieson Greer — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "U.S. Trade Representative (also acting U.S. Special Counsel)",
+    "unit": "eop",
+    "rank": 1,
+    "reports_to": "donald-trump",
+    "since": "2025-02",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Jamieson_Greer", "title": "Jamieson Greer — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "jamieson-greer.jpg",
+    "credit": "Office of the United States Trade Representative",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_U.S._Trade_Representative_Jamieson_Greer_(cropped_2).jpg", "title": "File:Official portrait of U.S. Trade Representative Jamieson Greer (cropped 2).jpg — Wikimedia Commons" }
+  },
+  "current_role": "U.S. Trade Representative (since February 2025) and acting U.S. Special Counsel",
+  "summary": "Jamieson Greer, a trade lawyer and former Air Force officer, was chief of staff to Trade Representative Robert Lighthizer in Trump's first term. As trade representative since February 2025 he is one of the officials running Trump's tariffs, and he has also been acting head of the Office of Special Counsel since March 2025.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jamieson_Greer", "title": "Jamieson Greer — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2017,
+      "end_year": 2020,
+      "role": "Chief of staff to the U.S. Trade Representative",
+      "org": "Office of the U.S. Trade Representative",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamieson_Greer", "title": "Jamieson Greer — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "U.S. Trade Representative",
+      "org": "Office of the U.S. Trade Representative",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamieson_Greer", "title": "Jamieson Greer — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Acting Special Counsel",
+      "org": "U.S. Office of Special Counsel",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamieson_Greer", "title": "Jamieson Greer — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's trade representative since February 2025.",
+      "start_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jamieson_Greer", "title": "Jamieson Greer — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Jared Kushner",
+      "slug": "jared-kushner",
+      "relationship_type": "ally",
+      "description": "Kushner supported his selection as trade representative in November 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.nytimes.com/2026/02/16/business/economy/jamieson-greer-trump-trade.html", "title": "The Quiet Architect of Trump's Global Trade War — The New York Times" }
+      ]
+    },
+    {
+      "name": "Howard Lutnick",
+      "slug": "howard-lutnick",
+      "relationship_type": "colleague",
+      "description": "Fellow tariff official; Trump gave Commerce Secretary Lutnick \"direct responsibility\" over trade alongside the trade representative.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://subscriber.politicopro.com/article/2024/12/trump-team-still-wont-say-if-ustr-will-stay-in-the-cabinet-00193058", "title": "Why demoting USTR could be bad for Trump's trade agenda — Politico Pro" }
+      ]
+    },
+    {
+      "name": "Scott Bessent",
+      "slug": "scott-bessent",
+      "relationship_type": "colleague",
+      "description": "Part of Trump's trade team; reporting cast Greer among the protectionists and Bessent among the cautious.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.politico.com/news/2025/01/24/trump-tariffs-trade-policy-00006551", "title": "Trump promised some tariffs immediately. They're not here — yet. — Politico" }
+      ]
+    },
+    {
+      "name": "Peter Navarro",
+      "slug": "peter-navarro",
+      "relationship_type": "colleague",
+      "description": "Fellow trade official; Navarro's rising sway in early 2025 added urgency to Greer's confirmation.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.wsj.com/politics/policy/peter-navarro-trump-administration-tariffs-c7242b2a", "title": "Republican Senators Try to Curb Influence of Trump Tariff Hawk — The Wall Street Journal" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,413 @@
+{
+  "name": "Ron Conway",
+  "aliases": ["Ronald Conway"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["critics"],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A Democratic donor and outspoken Trump critic; spent more than $1 million on 2018 midterm races.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Conway", "title": "Ron Conway — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "ron-conway.jpg",
+    "credit": "Joi Ito from Inbamura, Japan",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Ron_Conway_1_(cropped).jpg", "title": "File:Ron Conway 1 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-founder of SV Angel",
+  "summary": "Ron Conway is a San Francisco \"super angel\" investor whose funds backed Google, PayPal, Facebook and Airbnb. A Democratic donor and harsh critic of Trump on guns and immigration, he gave $500,000 to the crypto super PAC Fairshake in 2024 before quitting over its support for Republican Bernie Moreno, and in 2025 left the Salesforce Foundation board after Marc Benioff urged Trump to send the National Guard to San Francisco.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Ron_Conway", "title": "Ron Conway — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2009,
+      "end_year": null,
+      "role": "Co-founder",
+      "org": "SV Angel",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Conway", "title": "Ron Conway — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "A harsh critic of Trump on guns and immigration who spent heavily against Republicans in 2018.",
+      "start_year": 2016,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Conway", "title": "Ron Conway — Wikipedia" },
+        { "url": "https://www.recode.net/2018/8/20/17693048/silicon-valley-tech-donors-midterms-2018-democrats-donald-trump-list", "title": "Ten big Silicon Valley money players behind this November's U.S. midterm elections — Recode" }
+      ]
+    },
+    {
+      "name": "Fairshake",
+      "slug": "fairshake",
+      "relationship_type": "funded_by",
+      "description": "Gave $500,000 to Fairshake in 2024, then left over its backing of Bernie Moreno.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.politico.com/news/2024/08/19/dem-megadonor-crypto-super-pacs-00174663", "title": "‘Short-sighted and stupid’: Dem megadonor abandons crypto super PACs — POLITICO" },
+        { "url": "https://theintercept.com/2026/05/18/super-pac-election-spending-midterms-aipac-ai-crypto/", "title": "Who’s Spending in Your Congressional Election? We Tracked the Front Groups Fueling the 2026 Midterms. — The Intercept" }
+      ]
+    },
+    {
+      "name": "Marc Benioff",
+      "slug": "marc-benioff",
+      "relationship_type": "rival",
+      "description": "Quit the Salesforce Foundation board after Benioff urged Trump to send troops to San Francisco.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Conway", "title": "Ron Conway — Wikipedia" },
+        { "url": "https://www.sfexaminer.com/news/the-city/ron-conway-quits-salesforce-foundation-over-marc-benioff/article_ee3063a0-08b7-4f93-9e67-3aac87ffbe70.html", "title": "Ron Conway quits Salesforce Foundation — San Francisco Examiner" }
+      ]
+    },
+    {
+      "name": "Reid Hoffman",
+      "slug": "reid-hoffman",
+      "relationship_type": "ally",
+      "description": "With fellow Airbnb investor Hoffman, gave $685,000 to defend Airbnb in San Francisco.",
+      "start_year": 2014,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Conway", "title": "Ron Conway — Wikipedia" },
+        { "url": "http://www.sfweekly.com/thesnitch/2015/07/27/pro-airbnb-campaign-racks-up-political-endorsements", "title": "Pro-Airbnb Campaign Racks Up Political Endorsements — SF Weekly" }
+      ]
+    },
+    {
+      "name": "Senate Majority PAC",
+      "slug": "senate-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $535,000 from Ron Conway to SMP in 3 cycles (2018–2022).",
+      "start_year": 2018,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00484642&two_year_transaction_period=2022", "title": "FEC receipts: CONWAY, RON to SMP" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 393600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&two_year_transaction_period=2026", "title": "FEC itemized receipts: CONWAY, RON, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Zinc Collective PAC",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00679191"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00679191&two_year_transaction_period=2026", "title": "FEC receipts: CONWAY, RON to Zinc Collective PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Resolute Courage PAC",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00866640"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00866640&two_year_transaction_period=2026", "title": "FEC receipts: CONWAY, RON to Resolute Courage PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "New York Majority Fund",
+            "kind": "pac",
+            "amount_usd": 37000,
+            "fec_usd": 37000,
+            "fec_ids": ["C00831164"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00831164&two_year_transaction_period=2026", "title": "FEC receipts: CONWAY, RON to New York Majority Fund, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 1619214,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&two_year_transaction_period=2024", "title": "FEC itemized receipts: CONWAY, RON, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Harris Victory Fund",
+            "kind": "pac",
+            "amount_usd": 440000,
+            "fec_usd": 440000,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: CONWAY, RON to Harris Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Forward Majority Action",
+            "kind": "super-pac",
+            "amount_usd": 350000,
+            "fec_usd": 350000,
+            "fec_ids": ["C00631549"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00631549&two_year_transaction_period=2024", "title": "FEC receipts: CONWAY, RON to Forward Majority Action, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Digidems PAC",
+            "kind": "super-pac",
+            "amount_usd": 300000,
+            "fec_usd": 300000,
+            "fec_ids": ["C00679191"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00679191&two_year_transaction_period=2024", "title": "FEC receipts: CONWAY, RON to Digidems PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Resolute Courage PAC",
+            "kind": "super-pac",
+            "amount_usd": 120000,
+            "fec_usd": 120000,
+            "fec_ids": ["C00866640"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00866640&two_year_transaction_period=2024", "title": "FEC receipts: CONWAY, RON to Resolute Courage PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Equality Project PAC",
+            "kind": "super-pac",
+            "amount_usd": 55000,
+            "fec_usd": 55000,
+            "fec_ids": ["C00785899"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00785899&two_year_transaction_period=2024", "title": "FEC receipts: CONWAY, RON to Equality Project PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 41300,
+            "fec_usd": 41300,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00010603&two_year_transaction_period=2024", "title": "FEC receipts: CONWAY, RON to DNC Services Corp / Democratic National Committee, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 744383,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&two_year_transaction_period=2022", "title": "FEC itemized receipts: CONWAY, RON, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 450000,
+            "fec_usd": 450000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $450,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00484642&two_year_transaction_period=2022", "title": "FEC receipts: CONWAY, RON to SMP, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Digidems PAC",
+            "kind": "super-pac",
+            "amount_usd": 125000,
+            "fec_usd": 125000,
+            "fec_ids": ["C00679191"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00679191&two_year_transaction_period=2022", "title": "FEC receipts: CONWAY, RON to Digidems PAC, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 725061,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&two_year_transaction_period=2020", "title": "FEC itemized receipts: CONWAY, RON, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "The Lincoln Project",
+            "kind": "super-pac",
+            "amount_usd": 110000,
+            "fec_usd": 110000,
+            "fec_ids": ["C00725820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00725820&two_year_transaction_period=2020", "title": "FEC receipts: CONWAY, RON to The Lincoln Project, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Indivisible Action",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00678839"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00678839&two_year_transaction_period=2020", "title": "FEC receipts: CONWAY, RON to Indivisible Action, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Civic Innovation USA Inc",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00550566"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00550566&two_year_transaction_period=2020", "title": "FEC receipts: CONWAY, RON to Civic Innovation USA Inc, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Schiff Hold the House 2020",
+            "kind": "candidate",
+            "amount_usd": 78400,
+            "fec_usd": 78400,
+            "fec_ids": ["C00706002"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00706002&two_year_transaction_period=2020", "title": "FEC receipts: CONWAY, RON to Schiff Hold the House 2020, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 60000,
+            "fec_usd": 60000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $60,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00484642&two_year_transaction_period=2020", "title": "FEC receipts: CONWAY, RON to SMP, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Biden Victory Fund",
+            "kind": "pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00744946&two_year_transaction_period=2020", "title": "FEC receipts: CONWAY, RON to Biden Victory Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Black Men Vote",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00528950"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00528950&two_year_transaction_period=2020", "title": "FEC receipts: CONWAY, RON to Black Men Vote, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 2200,
+            "fec_usd": 2200,
+            "fec_ids": ["C00571919"],
+            "description": "Per FEC filings: Kamala Harris for Senate $2,200.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00571919&two_year_transaction_period=2020", "title": "FEC receipts: CONWAY, RON to Kamala Harris for Senate, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 242808,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&two_year_transaction_period=2018", "title": "FEC itemized receipts: CONWAY, RON, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Digidems Committee",
+            "kind": "pac",
+            "amount_usd": 75000,
+            "fec_usd": 75000,
+            "fec_ids": ["C00679209"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00679209&two_year_transaction_period=2018", "title": "FEC receipts: CONWAY, RON to Digidems Committee, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Indivisible Action",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00678839"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00678839&two_year_transaction_period=2018", "title": "FEC receipts: CONWAY, RON to Indivisible Action, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $25,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00484642&two_year_transaction_period=2018", "title": "FEC receipts: CONWAY, RON to SMP, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 71400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&two_year_transaction_period=2016", "title": "FEC itemized receipts: CONWAY, RON, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Californians for Opportunity",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00621391"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=CONWAY%2C+RON&committee_id=C00621391&two_year_transaction_period=2016", "title": "FEC receipts: CONWAY, RON to Californians for Opportunity, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "name": "Tim Cook",
+  "aliases": ["Timothy Donald Cook"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Gave to Barack Obama in 2008, raised money for Hillary Clinton in 2016 and gave to Democratic senators; later cultivated Trump.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Cook", "title": "Tim Cook — Wikipedia" },
+        { "url": "http://fortune.com/2016/08/24/apple-tim-cook-fundraiser-clinton/", "title": "Apple CEO Tim Cook Is Hosting a Fundraiser for Hillary Clinton — www.fortune.com" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "tim-cook.jpg",
+    "credit": "Dati Bendo / European Union",
+    "license": "CC BY 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Tim_Cook_in_New_York_City_-_2026_(cropped).jpg", "title": "File:Tim Cook in New York City - 2026 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Executive chairman of Apple (since September 2026); CEO 2011–2026",
+  "summary": "Tim Cook ran Apple's operations under Steve Jobs and was its CEO from 2011 to August 2026, when he became executive chairman. A Democratic donor who raised money for Hillary Clinton in 2016 and criticized Trump's 2017 DACA decision, he has since cultivated Trump, attending his 2025 inauguration; in November 2026 Trump said Cook was the only man to take Jensen Huang's place at Nvidia.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Tim_Cook", "title": "Tim Cook — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1998,
+      "end_year": 2011,
+      "role": "Senior vice president, then COO",
+      "org": "Apple",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Cook", "title": "Tim Cook — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2011,
+      "end_year": 2026,
+      "role": "CEO",
+      "org": "Apple",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Cook", "title": "Tim Cook — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_year": null,
+      "role": "Executive chairman",
+      "org": "Apple",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Cook", "title": "Tim Cook — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "funded_by",
+      "description": "Raised money for her 2016 presidential campaign.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "http://fortune.com/2016/08/24/apple-tim-cook-fundraiser-clinton/", "title": "Apple CEO Tim Cook Is Hosting a Fundraiser for Hillary Clinton — www.fortune.com" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "funded_by",
+      "description": "Gave to his 2008 primary campaign.",
+      "start_year": 2008,
+      "end_year": 2008,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.npr.org/sections/alltechconsidered/2013/12/16/251787365/um-chaddickerson-how-did-you-get-an-invite-to-the-white-house", "title": "Almost All Tech Execs At White House Supported Obama Campaign — NPR" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "funded_by",
+      "description": "Said in 2015 he had given to Schumer over e-book pricing.",
+      "start_year": 2015,
+      "end_year": 2015,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.politico.com/story/2016/06/tim-cook-apple-paul-ryan-fundraiser-224554", "title": "Apple's Cook to host Paul Ryan fundraiser amid Trump woes — Politico" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Attended Trump's 2025 inauguration; Trump said in November 2026 that Cook was \"the only man\" to replace Jensen Huang at Nvidia.",
+      "start_year": 2025,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nytimes.com/interactive/2025/01/20/us/politics/trump-inauguration-attendees.html", "title": "A Closer Look At Who Attended Trump's Second Inauguration — The New York Times" }
+      ]
+    },
+    {
+      "name": "Steve Jobs",
+      "slug": "steve-jobs",
+      "relationship_type": "mentor",
+      "description": "Recruited Cook from Compaq in 1998, made him COO and interim CEO during his medical leaves, and named him successor in August 2011, weeks before he died.",
+      "start_year": 1998,
+      "end_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tim_Cook", "title": "Wikipedia: Tim Cook" },
+        { "url": "https://appleinsider.com/articles/20/08/24/tim-cook-took-charge-of-apple-on-this-day-in-2011", "title": "AppleInsider: Tim Cook took charge of Apple in 2011" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

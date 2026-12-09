@@ -1,0 +1,547 @@
+{
+  "name": "Hillary Clinton",
+  "aliases": ["Hillary Rodham Clinton", "Hillary Diane Rodham Clinton"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["critics"],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democratic U.S. senator from New York (2001–2009), Secretary of State under Obama and the 2016 Democratic presidential nominee.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "hillary-clinton.jpg",
+    "credit": "U.S. Department of State",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Former_United_States_Secretary_of_State_Hillary_Rodham_Clinton_at_the_U.S._Department_of_State_on_September_26,_2023_in_Washington,_D.C._14_(cropped).jpg", "title": "File:Former United States Secretary of State Hillary Rodham Clinton at the U.S. Department of State on September 26, 2023 in Washington, D.C. 14 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Former Secretary of State (2009–2013) and 2016 Democratic presidential nominee",
+  "summary": "Hillary Clinton was first lady (1993–2001), a U.S. senator from New York (2001–2009) and Barack Obama's secretary of state (2009–2013). She lost the 2008 Democratic primary to Obama and, as the 2016 Democratic nominee, won the popular vote but lost the Electoral College to Donald Trump. She endorsed Biden in 2020 and Harris in 2024.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2001,
+      "end_year": 2009,
+      "role": "U.S. senator from New York",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2009,
+      "end_year": 2013,
+      "role": "67th Secretary of State",
+      "org": "U.S. Department of State",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2016,
+      "role": "Democratic nominee for president; lost the Electoral College to Donald Trump",
+      "org": "Hillary for America",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "rival",
+      "description": "Clinton lost a close 2008 Democratic primary to Obama, then endorsed him at the convention.",
+      "start_year": 2007,
+      "end_year": 2008,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "employer",
+      "description": "Clinton served as Obama's Secretary of State from 2009 to 2013.",
+      "start_year": 2009,
+      "end_year": 2013,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" },
+        { "url": "https://history.state.gov/departmenthistory/people/clinton-hillary-rodham", "title": "Biographies of the Secretaries of State: Hillary Rodham Clinton — Office of the Historian, U.S. Department of State" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "rival",
+      "description": "Trump beat Clinton in the 2016 presidential election; she won the popular vote but lost the Electoral College.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Trump's campaigns led \"lock her up\" chants against Clinton; in March 2025 his memo barred her, Harris, Liz Cheney and others from classified information and secure facilities.",
+      "start_year": 2016,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nbcwashington.com/news/national-international/trump-revokes-access-to-classified-material-for-kamala-harris-hillary-clinton-and-biden-officials/3873990/", "title": "Trump revokes access to classified material for Kamala Harris, Hillary Clinton and Biden officials — NBC News" },
+        { "url": "https://www.foxnews.com/politics/trump-revokes-security-clearances-former-opponents-kamala-harris-hillary-clinton", "title": "Trump revokes security clearances of former opponents Kamala Harris, Hillary Clinton — Fox News" },
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Bernie Sanders",
+      "slug": "bernie-sanders",
+      "relationship_type": "rival",
+      "description": "Sanders challenged Clinton for the 2016 Democratic nomination; he endorsed her in July 2016.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Joe Biden",
+      "slug": "joe-biden",
+      "relationship_type": "ally",
+      "description": "Cabinet colleagues in the Obama administration; Clinton endorsed Biden for president on April 28, 2020 and spoke at that year's convention.",
+      "start_year": 2009,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "ally",
+      "description": "Bill and Hillary Clinton endorsed Harris on July 21, 2024, the day Biden withdrew.",
+      "start_year": 2024,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" },
+        { "url": "https://www.hawaiinewsnow.com/2024/07/21/sen-joe-manchin-democrat-turned-independent-urges-biden-withdraw-2024-race/", "title": "Biden ends his 2024 presidential campaign, endorses Harris — AP via Hawaii News Now" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "colleague",
+      "description": "New York's two senators from 2001 to 2009; together they secured $21 billion for rebuilding the World Trade Center site.",
+      "start_year": 2001,
+      "end_year": 2009,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" },
+        { "url": "https://www.senate.gov/states/NY/senators.shtml", "title": "Senators from New York — U.S. Senate" },
+        { "url": "https://www.foxnews.com/us/once-rivals-and-allies-clinton-schumer-eye-new-partnership", "title": "Once rivals and allies, Clinton, Schumer eye new partnership — Fox News (AP)" }
+      ]
+    },
+    {
+      "name": "Elizabeth Warren",
+      "slug": "elizabeth-warren",
+      "relationship_type": "ally",
+      "description": "Warren endorsed Clinton in June 2016 and campaigned for her.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Elizabeth_Warren", "title": "Elizabeth Warren — Wikipedia" }
+      ]
+    },
+    {
+      "name": "JB Pritzker",
+      "slug": "jb-pritzker",
+      "relationship_type": "ally",
+      "description": "Pritzker was a national co-chair of Clinton's 2008 presidential campaign.",
+      "start_year": 2007,
+      "end_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/JB_Pritzker", "title": "JB Pritzker — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "family",
+      "description": "Husband, married 1975; 42nd President of the United States (1993–2001).",
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hillary_Clinton", "title": "Hillary Clinton — Wikipedia" },
+        { "url": "https://www.history.com/this-day-in-history/october-11/bill-clinton-marries-hillary-rodham", "title": "Bill Clinton marries Hillary Rodham — HISTORY" },
+        { "url": "https://www.cbsnews.com/amp/news/bill-and-hillary-clinton-celebrate-40-years-of-marriage/", "title": "Bill and Hillary Clinton celebrate 40 years of marriage — CBS News" },
+        { "url": "https://en.wikipedia.org/wiki/Bill_Clinton", "title": "Bill Clinton — Wikipedia" }
+      ],
+      "public_figure_confirmed": true
+    },
+    {
+      "name": "Alex Soros",
+      "slug": "alex-soros",
+      "relationship_type": "friend",
+      "description": "The Clintons attended Alex Soros's June 2025 wedding to Huma Abedin, Hillary Clinton's longtime aide.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://digital-release.newsnationnow.com/?p=3418428", "title": "Clintons, Harris attend Hamptons wedding of Huma Abedin, Alex Soros — NewsNation" },
+        { "url": "https://www.nysun.com/article/democratic-royalty-descend-on-hamptons-for-marriage-of-george-soross-son-and-clinton-aide-huma-abedin", "title": "Democratic royalty descend on Hamptons for marriage of George Soros's son and Clinton aide Huma Abedin — New York Sun" }
+      ]
+    },
+    {
+      "name": "Tom Steyer",
+      "slug": "tom-steyer",
+      "relationship_type": "donor",
+      "description": "Steyer was an early supporter of Clinton's 2008 campaign.",
+      "start_year": 2007,
+      "end_year": 2008,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tom_Steyer", "title": "Tom Steyer — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Laurene Powell Jobs",
+      "slug": "laurene-powell-jobs",
+      "relationship_type": "donor",
+      "description": "Powell Jobs gave $2 million to back Clinton in 2016 and raised another $4 million.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Laurene_Powell_Jobs", "title": "Laurene Powell Jobs — Wikipedia" }
+      ]
+    },
+    {
+      "name": "David Plouffe",
+      "slug": "david-plouffe",
+      "relationship_type": "rival",
+      "description": "Plouffe ran the Obama campaign strategy that beat Clinton in the 2008 primaries; he later advised her 2016 run.",
+      "start_year": 2007,
+      "end_year": 2008,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/David_Plouffe", "title": "David Plouffe — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Rahm Emanuel",
+      "slug": "rahm-emanuel",
+      "relationship_type": "ally",
+      "description": "Emanuel, a Bill Clinton White House aide, said in 2006 he would back Hillary Clinton for president and stayed close to her.",
+      "start_year": 1993,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Rahm_Emanuel", "title": "Rahm Emanuel — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Ron Klain",
+      "slug": "ron-klain",
+      "relationship_type": "employee",
+      "description": "Klain helped prepare her for the 2016 primary and general-election debates.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ron_Klain", "title": "Ron Klain — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Tulsi Gabbard",
+      "slug": "tulsi-gabbard",
+      "relationship_type": "enemy",
+      "description": "Clinton suggested in 2019 that Gabbard was a \"Russian asset\"; Gabbard had accused the DNC of favoring Clinton in 2016.",
+      "start_year": 2019,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.theguardian.com/us-news/2019/oct/18/hillary-clinton-hints-russia-is-grooming-tulsi-gabbard-as-third-party-candidate", "title": "Hillary Clinton hints Russia is grooming Tulsi Gabbard as third-party candidate — The Guardian" },
+        { "url": "https://podcasts.apple.com/us/podcast/campaign-hq-with-david-plouffe/id1479487160?i=1000519270959&r=2134", "title": "From Campaign HQ with David Plouffe: Hillary Clinton — Campaign HQ with David Plouffe" }
+      ]
+    },
+    {
+      "name": "Peter Navarro",
+      "slug": "peter-navarro",
+      "relationship_type": "ally",
+      "description": "As First Lady endorsed Peter Navarro's 1996 House run as a Democrat.",
+      "start_year": 1996,
+      "end_year": 1996,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.politico.com/news/2020/04/08/trump-adviser-peter-navarro-california-170105", "title": "Navarro left a trail of political wreckage in California — Politico" },
+        { "url": "https://www.sandiegouniontribune.com/opinion/the-conversation/sd-peter-navarro-ties-to-san-diego-20161221-htmlstory.html", "title": "How many San Diego elections did Trump trade adviser Peter Navarro lose? — The San Diego Union-Tribune" }
+      ]
+    },
+    {
+      "name": "James Comer",
+      "slug": "james-comer",
+      "relationship_type": "enemy",
+      "description": "James Comer's Oversight Committee compelled her February 2026 Epstein deposition.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://oversight.house.gov/release/chairman-comer-announces-the-clintons-caved-will-appear-for-depositions", "title": "Chairman Comer announces the Clintons caved, will appear for depositions — House Oversight Committee" },
+        { "url": "https://www.npr.org/2026/03/02/nx-s1-5732871/bill-clinton-hillary-clinton-depositions-epstein-files", "title": "Bill and Hillary Clinton depositions in the Epstein files probe — NPR" }
+      ]
+    },
+    {
+      "name": "Tim Cook",
+      "slug": "tim-cook",
+      "relationship_type": "donor",
+      "description": "Tim Cook raised money for her 2016 campaign.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "http://fortune.com/2016/08/24/apple-tim-cook-fundraiser-clinton/", "title": "Apple CEO Tim Cook Is Hosting a Fundraiser for Hillary Clinton — www.fortune.com" }
+      ]
+    },
+    {
+      "name": "Larry Fink",
+      "slug": "larry-fink",
+      "relationship_type": "ally",
+      "description": "Larry Fink hoped to be her Treasury secretary in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.foxbusiness.com/features/blackrocks-fink-hoping-hillary-is-ticket-to-treasury-post", "title": "BlackRock's Fink Hoping Hillary is Ticket to Treasury Post — FOXBusiness" }
+      ]
+    },
+    {
+      "name": "Diane Hendricks",
+      "slug": "diane-hendricks",
+      "relationship_type": "enemy",
+      "description": "Diane Hendricks gave over $5 million to a super PAC opposing her in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "http://www.jsonline.com/story/news/investigations/daniel-bice/2016/10/25/bice-5-donors-pump-17-million-into-pro-johnson-pac/92733812/", "title": "Bice: 5 donors pump $1.7 million into pro-Johnson PAC — Milwaukee Journal-Sentinel" }
+      ]
+    },
+    {
+      "name": "Haim Saban",
+      "slug": "haim-saban",
+      "relationship_type": "friend",
+      "description": "Called Haim Saban \"a very good friend, supporter and adviser\"; he gave heavily to her campaigns.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nytimes.com/2004/09/05/business/yourmoney/05sab.html?ei=5088&en=9eb8c2a72c2b5e7d&ex=1252123200&partner=rssnyt&pagewanted=print&position", "title": "Schlepping to Moguldom — The New York Times" }
+      ]
+    },
+    {
+      "name": "Rupert Murdoch",
+      "slug": "rupert-murdoch",
+      "relationship_type": "donor",
+      "description": "Rupert Murdoch hosted a fundraiser for her 2006 Senate race.",
+      "start_year": 2006,
+      "end_year": 2006,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.ft.com/content/61faabde-deb8-11da-acee-0000779e2340", "title": "Murdoch to host fundraiser for Hillary Clinton — Financial Times" }
+      ]
+    },
+    {
+      "name": "Sean Hannity",
+      "slug": "sean-hannity",
+      "relationship_type": "enemy",
+      "description": "Sean Hannity said in 2018 she \"should be in jail\".",
+      "start_year": 2016,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.vox.com/2019/6/7/18656356/hannity-lock-them-up-pelosi-trump", "title": "Hannity: \"Hillary should be in jail.\" Also Hannity: Locking up Trump would be \"beyond despicable.\" — Vox" }
+      ]
+    },
+    {
+      "name": "Vladimir Putin",
+      "slug": "vladimir-putin",
+      "relationship_type": "enemy",
+      "description": "U.S. intelligence officials said Putin was personally involved in 2016 hacking aimed at her.",
+      "start_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "http://www.cbsnews.com/news/russia-election-hack-vladimir-putin-personally-involved-us-intelligence-officials-say/", "title": "Vladimir Putin likely gave go-ahead for U.S. cyberattack, intelligence officials say — CBS News" }
+      ]
+    },
+    {
+      "name": "Mark Cuban",
+      "slug": "mark-cuban",
+      "relationship_type": "ally",
+      "description": "Endorsed by Mark Cuban at a 2016 rally.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Mark_Cuban", "title": "Mark Cuban — Wikipedia" },
+        { "url": "https://www.politico.com/story/2016/07/mark-cuban-hillary-clinton-donald-trump-226472", "title": "Mark Cuban endorses Hillary Clinton — Politico" }
+      ]
+    },
+    {
+      "name": "John Catsimatidis",
+      "slug": "john-catsimatidis",
+      "relationship_type": "ally",
+      "description": "Had grocer John Catsimatidis on her 2008 finance team.",
+      "start_year": 2007,
+      "end_year": 2008,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/John_Catsimatidis", "title": "John Catsimatidis — Wikipedia" },
+        { "url": "https://www.nytimes.com/2015/08/01/us/politics/super-pacs-spent-millions-before-candidates-announced-filings-show.html", "title": "Super PACs Spent Millions Before Candidates Announced, Filings Show — The New York Times" }
+      ]
+    },
+    {
+      "name": "Donald Sussman",
+      "slug": "donald-sussman",
+      "relationship_type": "donor",
+      "description": "Was backed by Donald Sussman's $21 million to Priorities USA in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/news/post-politics/wp/2016/10/20/hedge-fund-manager-s-donald-sussman-gave-21-million-to-pro-clinton-super-pac-priorities-usa/", "title": "Hedge-fund manager S. Donald Sussman gave $21 million to pro-Clinton super PAC Priorities USA — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Jeffrey Katzenberg",
+      "slug": "jeffrey-katzenberg",
+      "relationship_type": "ally",
+      "description": "Was backed by Hollywood fundraiser Jeffrey Katzenberg.",
+      "start_year": 2007,
+      "end_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.hollywoodreporter.com/news/politics-news/hillary-clinton-2016-jeffrey-katzenberg-651474/", "title": "Jeffrey Katzenberg's Secret Call to Hillary Clinton: Hollywood's 2016 Support Assured — The Hollywood Reporter" }
+      ]
+    },
+    {
+      "name": "Marc Benioff",
+      "slug": "marc-benioff",
+      "relationship_type": "ally",
+      "description": "Was hosted at a 2016 fundraiser by Marc Benioff.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/10/10/us/marc-benioff-san-francisco-guard.html?smid=nytcore-ios-share&referringSource=articleShare", "title": "Salesforce CEO Marc Benioff Says Trump Should Send National Guard to San Francisco — New York Times" }
+      ]
+    },
+    {
+      "name": "Lynn Forester de Rothschild",
+      "slug": "lynn-forester-de-rothschild",
+      "relationship_type": "ally",
+      "description": "Was a major fundraiser for her, though she backed McCain in 2008.",
+      "start_year": 1992,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lynn_Forester_de_Rothschild", "title": "Lynn Forester de Rothschild — Wikipedia" },
+        { "url": "https://www.washingtonpost.com/news/post-politics/wp/2015/11/19/here-are-the-146-donors-who-have-supported-all-six-of-the-clintons-federal-races", "title": "Here are the 146 donors who have supported all six of the Clintons' federal races — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Deven Parekh",
+      "slug": "deven-parekh",
+      "relationship_type": "ally",
+      "description": "Was bundled more than $100,000 by Deven Parekh in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.americanbazaaronline.com/2020/11/02/indian-americans-raise-millions-for-biden-harris-ticket-442950/", "title": "Indian Americans raise millions for Biden-Harris ticket — The American Bazaar" },
+        { "url": "https://www.ndtv.com/indians-abroad/2-indian-americans-raise-us-100-000-each-for-hillary-clintons-presidential-campaign-report-783490", "title": "2 Indian-Americans Raise US $100,000 Each for Hillary Clinton's Presidential Campaign: Report — NDTV.com" }
+      ]
+    },
+    {
+      "name": "Brian Fallon",
+      "slug": "brian-fallon",
+      "relationship_type": "employee",
+      "description": "Brian Fallon was lead press secretary for Clinton's 2016 presidential campaign.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://talkingpointsmemo.com/livewire/hillary-clinton-brian-fallon-press-secretary", "title": "Clinton taps Brian Fallon as press secretary — Talking Points Memo" },
+        { "url": "https://en.wikipedia.org/wiki/Brian_Fallon_(press_secretary)", "title": "Brian Fallon — Wikipedia" },
+        { "url": "https://m.washingtontimes.com/news/2016/jul/25/clinton-spokesman-i-dont-think-there-will-be-proof/", "title": "Clinton spokesman Brian Fallon — Washington Times" }
+      ]
+    },
+    {
+      "name": "Howard Wolfson",
+      "slug": "howard-wolfson",
+      "relationship_type": "employee",
+      "description": "Ran communications for Clinton's Senate campaigns and her 2008 presidential run.",
+      "start_year": 2000,
+      "end_year": 2008,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Howard_Wolfson", "title": "Wikipedia: Howard Wolfson" },
+        { "url": "https://www.influencewatch.org/person/howard-wolfson/", "title": "InfluenceWatch: Howard Wolfson" }
+      ]
+    },
+    {
+      "name": "George Mitchell",
+      "slug": "george-mitchell",
+      "relationship_type": "employee",
+      "description": "Clinton's special envoy for Middle East peace, 2009–2011.",
+      "start_year": 2009,
+      "end_year": 2011,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.npr.org/2009/01/23/99811603/clinton-names-veteran-negotiators-as-emissaries", "title": "NPR: Clinton names veteran negotiators as emissaries" },
+        { "url": "https://www.nbcnews.com/id/wbna43023549", "title": "NBC News: US Mideast envoy George Mitchell resigns" }
+      ]
+    },
+    {
+      "name": "David Tepper",
+      "slug": "david-tepper",
+      "relationship_type": "ally",
+      "description": "Hedge-fund billionaire who said publicly in 2016 that he would vote for her.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.businessinsider.in/hedge-fund-manager-david-tepper-comes-out-in-support-of-hillary-clinton/articleshow/55294894.cms", "title": "Business Insider: Tepper comes out in support of Hillary Clinton" },
+        { "url": "https://www.foxbusiness.com/media/most-influential-names-wall-street-stand-2024-presidential-election", "title": "Fox Business: Wall Street names and the 2024 race" }
+      ]
+    },
+    {
+      "name": "Ace Smith",
+      "slug": "ace-smith",
+      "relationship_type": "employee",
+      "description": "California state director of her 2008 presidential primary campaign, which won California by about nine points.",
+      "start_year": 2008,
+      "end_year": 2008,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.presidency.ucsb.edu/documents/hillary-clinton-campaign-press-release-clinton-announces-california-senior-staff", "title": "American Presidency Project: Clinton announces California senior staff" },
+        { "url": "https://www.presidency.ucsb.edu/documents/hillary-clinton-campaign-press-release-clinton-campaign-names-ace-smith-north-carolina", "title": "American Presidency Project: Clinton names Ace Smith North Carolina state director" }
+      ]
+    }
+  ],
+  "notes": "Researched 2026-11-19 from the Wikipedia article's source text (read directly) and web search results; news pages could not be opened in this environment, so news facts were confirmed through search results tied to each cited URL. Records for Obama, Warren and Pritzker mirror those already in their files. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

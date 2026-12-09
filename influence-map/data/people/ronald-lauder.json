@@ -1,0 +1,609 @@
+{
+  "name": "Ronald Lauder",
+  "aliases": ["Ronald Steven Lauder"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": ["middle-east"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A Republican; Reagan's ambassador to Austria; gave $11 million to Lee Zeldin in 2022 and $5 million to MAGA Inc. in 2025.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ronald_Lauder", "title": "Ronald Lauder — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "ronald-lauder.jpg",
+    "credit": "Michael Thaidigsmann",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Ronald_S_Lauder_-_Rally_against_anti-Semitism_-_Berlin_14_September_2014_-_1_-_c_MichaelThaidigsmann_(cropped).jpg", "title": "File:Ronald S Lauder - Rally against anti-Semitism - Berlin 14 September 2014 - 1 - c MichaelThaidigsmann (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "President of the World Jewish Congress; heir to The Estée Lauder Companies",
+  "summary": "Ronald Lauder, heir to the Estée Lauder fortune, was Reagan's ambassador to Austria and has led the World Jewish Congress since 2007. A Likud supporter with long ties to Benjamin Netanyahu and a college friend of Donald Trump, he suggested the idea of buying Greenland to Trump. He gave $11 million to Lee Zeldin's 2022 race for governor and $5 million to MAGA Inc. in 2025. Files released in 2026 show years of contact with Jeffrey Epstein, who set up a company for him and Leon Black to co-own a $25 million artwork.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Ronald_Lauder", "title": "Ronald Lauder — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1986,
+      "end_year": 1987,
+      "role": "Ambassador to Austria",
+      "org": "U.S. Department of State",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ronald_Lauder", "title": "Ronald Lauder — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2007,
+      "end_year": null,
+      "role": "President",
+      "org": "World Jewish Congress",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ronald_Lauder", "title": "Ronald Lauder — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Suggested to Trump that the U.S. buy Greenland; gave $5 million to MAGA Inc. in 2025.",
+      "start_year": 2019,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.vanityfair.com/news/story/the-deep-state-is-packed-with-patriots-george-stephanopoulos-goes-inside-the-situation-room?srsltid=AfmBOorWiOQ9mp2me9hG0r8pK_Il9sVNDYHbX64ItljozvlS4jE8gYpb", "title": "\"The Deep State Is Packed With Patriots\": George Stephanopoulos Goes Inside the Situation Room. The Good Morning America and This Week anchor talks to Vanity Fair about his new book chronicling a crucial and opaque White House facility, how Donald Trump was a \"radical exception\" to presidents from Kennedy to Biden, and why the 2024 election shouldn't be covered like a \"normal\" race. — Vanity Fair" },
+        { "url": "https://www.joplinglobe.com/news/jason-sullivan-the-situation-room-riveting-alarming/article_a43821c6-8beb-11ef-8868-ff07d8cb9da8.html", "title": "Jason Sullivan: 'The Situation Room' riveting, alarming — The Joplin Globe (www.joplinglobe.com)" }
+      ]
+    },
+    {
+      "name": "MAGA Inc.",
+      "slug": "maga-inc",
+      "relationship_type": "funded_by",
+      "description": "Gave $5 million to MAGA Inc. in 2025. FEC filings show $5,000,000 from Ronald Lauder to MAGA Inc. in the 2026 cycle.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/08/02/us/politics/donor-list-suggests-scale-of-trumps-pay-for-access-operation.html", "title": "Donor List Suggests Scale of Trump's Pay-for-Access Operation — The New York Times" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to MAGA Inc." }
+      ]
+    },
+    {
+      "name": "Lee Zeldin",
+      "slug": "lee-zeldin",
+      "relationship_type": "funded_by",
+      "description": "Gave $11 million to support Zeldin's 2022 run for governor.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nytimes.com/2022/11/06/nyregion/ronald-lauder-zeldin-governor.html", "title": "Ronald Lauder: New York's Billionaire Political Disrupter — The New York Times" }
+      ]
+    },
+    {
+      "name": "Benjamin Netanyahu",
+      "slug": "benjamin-netanyahu",
+      "relationship_type": "ally",
+      "description": "A Likud supporter with long-standing ties to Netanyahu.",
+      "start_year": 1990,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://www.nytimes.com/1993/10/24/nyregion/ronald-lauder-leader-of-term-limit-band.html", "title": "Ronald Lauder, Leader of Term-Limit Band — The New York Times" }
+      ]
+    },
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "colleague",
+      "description": "Files released in 2026 show years of contact; in 2014 Epstein set up a company for Lauder and Leon Black to share a $25 million artwork.",
+      "start_year": 2014,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.thedp.com/article/2026/02/penn-ronald-lauder-jeffrey-epstein-relationship-wharton", "title": "Files show years of communication between former Penn donor Ronald Lauder and Jeffrey Epstein — The Daily Pennsylvanian" },
+        { "url": "https://www.bloomberg.com/news/articles/2026-02-06/epstein-set-up-llc-for-lauder-black-to-hold-25-million-artwork", "title": "Epstein Set Up LLC for Lauder, Black to Hold $25 Million Artwork — Bloomberg" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $205,400 from Ronald Lauder to Trump Victory, Donald J. Trump for President, Inc. in 2 cycles (2018–2020).",
+      "start_year": 2017,
+      "end_year": 2019,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: LAUDER, RONALD to Trump Victory" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00580100&two_year_transaction_period=2020", "title": "FEC receipts: LAUDER, RONALD to Donald J. Trump for President, Inc." }
+      ]
+    },
+    {
+      "name": "Senate Leadership Fund",
+      "slug": "senate-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $5,500,000 from Ronald Lauder to Senate Leadership Fund in 2 cycles (2020–2024).",
+      "start_year": 2020,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00571703&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to Senate Leadership Fund" }
+      ]
+    },
+    {
+      "name": "Congressional Leadership Fund",
+      "slug": "congressional-leadership-fund",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $1,100,000 from Ronald Lauder to Congressional Leadership Fund in 2 cycles (2022–2024).",
+      "start_year": 2022,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00504530&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to Congressional Leadership Fund" }
+      ]
+    },
+    {
+      "name": "John Thune",
+      "slug": "john-thune",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $12,000 from Ronald Lauder to Heartland Values PAC, Friends of John Thune in the 2026 cycle.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00409003&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to Heartland Values PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00409581&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to Friends of John Thune" }
+      ]
+    },
+    {
+      "name": "Ofir Haivry",
+      "slug": "ofir-haivry",
+      "relationship_type": "donor",
+      "description": "Provided early funding for the Shalem Center, which Haivry co-founded in 1994.",
+      "start_year": 1994,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://forward.com/news/160010/circle-of-pro-israel-writers-rises/", "title": "Forward: Circle of pro-Israel writers rises" },
+        { "url": "https://paw.princeton.edu/article/nations-service-0", "title": "Princeton Alumni Weekly: In a nation's service" },
+        { "url": "https://en.wikipedia.org/wiki/Shalem_Center", "title": "Wikipedia: Shalem Center" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 5715000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&two_year_transaction_period=2026", "title": "FEC itemized receipts: LAUDER, RONALD, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "MAGA Inc.",
+            "slug": "donald-trump",
+            "org": "maga-inc",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 5000000,
+            "fec_usd": 5000000,
+            "fec_ids": ["C00892471"],
+            "description": "Per FEC filings: MAGA Inc. $5,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00892471&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to MAGA Inc., 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Security Is Strength PAC",
+            "kind": "super-pac",
+            "amount_usd": 255000,
+            "fec_usd": 255000,
+            "fec_ids": ["C00573733"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00573733&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to Security Is Strength PAC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Grow the Majority",
+            "kind": "pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00858373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00858373&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to Grow the Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "One Team Senate Majority",
+            "kind": "pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00897918"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00897918&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to One Team Senate Majority, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 131000,
+            "fec_usd": 131000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 12000,
+            "fec_usd": 12000,
+            "fec_ids": ["C00409003", "C00409581"],
+            "description": "Per FEC filings: Friends of John Thune $7,000; Heartland Values PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00409581&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to Friends of John Thune, 2026 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00409003&two_year_transaction_period=2026", "title": "FEC receipts: LAUDER, RONALD to Heartland Values PAC, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 4849500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&two_year_transaction_period=2024", "title": "FEC itemized receipts: LAUDER, RONALD, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "National Horizon",
+            "kind": "super-pac",
+            "amount_usd": 1100000,
+            "fec_usd": 1100000,
+            "fec_ids": ["C00519363"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00519363&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to National Horizon, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00504530&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to Congressional Leadership Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Keystone Renewal PAC",
+            "kind": "super-pac",
+            "amount_usd": 850000,
+            "fec_usd": 850000,
+            "fec_ids": ["C00849489"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00849489&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to Keystone Renewal PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00571703&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to Senate Leadership Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Secure Nys PAC",
+            "kind": "super-pac",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00865055"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00865055&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to Secure Nys PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Elise Victory Fund",
+            "kind": "pac",
+            "amount_usd": 300000,
+            "fec_usd": 300000,
+            "fec_ids": ["C00630632"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00630632&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to Elise Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Truth and Courage PAC",
+            "kind": "super-pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00796045"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00796045&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to Truth and Courage PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Empowering Black Americans PAC",
+            "kind": "super-pac",
+            "amount_usd": 150000,
+            "fec_usd": 150000,
+            "fec_ids": ["C00882431"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00882431&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to Empowering Black Americans PAC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "New York Majority Makers",
+            "kind": "pac",
+            "amount_usd": 58000,
+            "fec_usd": 58000,
+            "fec_ids": ["C00833947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00833947&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to New York Majority Makers, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 52000,
+            "fec_usd": 52000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00075820&two_year_transaction_period=2024", "title": "FEC receipts: LAUDER, RONALD to NRCC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 1374600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&two_year_transaction_period=2022", "title": "FEC itemized receipts: LAUDER, RONALD, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Urban Empowerment Action PAC, Inc.",
+            "kind": "super-pac",
+            "amount_usd": 475000,
+            "fec_usd": 475000,
+            "fec_ids": ["C00792408"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00792408&two_year_transaction_period=2022", "title": "FEC receipts: LAUDER, RONALD to Urban Empowerment Action PAC, Inc., 2022 cycle" }
+            ]
+          },
+          {
+            "name": "National Horizon",
+            "kind": "super-pac",
+            "amount_usd": 450000,
+            "fec_usd": 450000,
+            "fec_ids": ["C00519363"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00519363&two_year_transaction_period=2022", "title": "FEC receipts: LAUDER, RONALD to National Horizon, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Stop the Insanity!!!",
+            "kind": "super-pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00824060"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00824060&two_year_transaction_period=2022", "title": "FEC receipts: LAUDER, RONALD to Stop the Insanity!!!, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $100,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00504530&two_year_transaction_period=2022", "title": "FEC receipts: LAUDER, RONALD to Congressional Leadership Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Truth and Courage PAC",
+            "kind": "super-pac",
+            "amount_usd": 39200,
+            "fec_usd": 39200,
+            "fec_ids": ["C00796045"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00796045&two_year_transaction_period=2022", "title": "FEC receipts: LAUDER, RONALD to Truth and Courage PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "JD Vance",
+            "slug": "jd-vance",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2900,
+            "fec_usd": 2900,
+            "fec_ids": ["C00783142"],
+            "description": "Per FEC filings: JD Vance for Senate Inc. $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00783142&two_year_transaction_period=2022", "title": "FEC receipts: LAUDER, RONALD to JD Vance for Senate Inc., 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 5302900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&two_year_transaction_period=2020", "title": "FEC itemized receipts: LAUDER, RONALD, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Leadership Fund",
+            "org": "senate-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 5000000,
+            "fec_usd": 5000000,
+            "fec_ids": ["C00571703"],
+            "description": "Per FEC filings: Senate Leadership Fund $5,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: LAUDER, RONALD to Senate Leadership Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00618389"],
+            "description": "Per FEC filings: Trump Victory $100,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: LAUDER, RONALD to Trump Victory, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 95000,
+            "fec_usd": 95000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00075820&two_year_transaction_period=2020", "title": "FEC receipts: LAUDER, RONALD to NRCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 64300,
+            "fec_usd": 64300,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: LAUDER, RONALD to Republican National Committee, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 2018500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&two_year_transaction_period=2018", "title": "FEC itemized receipts: LAUDER, RONALD, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "National Horizon",
+            "kind": "super-pac",
+            "amount_usd": 1600000,
+            "fec_usd": 1600000,
+            "fec_ids": ["C00519363"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00519363&two_year_transaction_period=2018", "title": "FEC receipts: LAUDER, RONALD to National Horizon, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 105400,
+            "fec_usd": 105400,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $100,000; Donald J. Trump for President, Inc. $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00618389&two_year_transaction_period=2018", "title": "FEC receipts: LAUDER, RONALD to Trump Victory, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00580100&two_year_transaction_period=2018", "title": "FEC receipts: LAUDER, RONALD to Donald J. Trump for President, Inc., 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Fight for Tomorrow",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00549279"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00549279&two_year_transaction_period=2018", "title": "FEC receipts: LAUDER, RONALD to Fight for Tomorrow, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 95000,
+            "fec_usd": 95000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00075820&two_year_transaction_period=2018", "title": "FEC receipts: LAUDER, RONALD to NRCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 60700,
+            "fec_usd": 60700,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00003418&two_year_transaction_period=2018", "title": "FEC receipts: LAUDER, RONALD to Republican National Committee, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 746400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&two_year_transaction_period=2016", "title": "FEC itemized receipts: LAUDER, RONALD, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "National Horizon",
+            "kind": "super-pac",
+            "amount_usd": 700000,
+            "fec_usd": 700000,
+            "fec_ids": ["C00519363"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00519363&two_year_transaction_period=2016", "title": "FEC receipts: LAUDER, RONALD to National Horizon, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=LAUDER%2C+RONALD&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: LAUDER, RONALD to NRCC, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

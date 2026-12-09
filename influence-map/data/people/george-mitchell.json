@@ -1,0 +1,130 @@
+{
+  "name": "George Mitchell",
+  "aliases": ["George J. Mitchell"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democratic Senate Majority Leader, 1989–1995.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/George_J._Mitchell", "title": "George J. Mitchell — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "george-mitchell.jpg",
+    "credit": "Unknown",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:George_John_Mitchell.jpg", "title": "File:George John Mitchell.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Former Senate Majority Leader; Northern Ireland peace envoy",
+  "summary": "George Mitchell, a Democratic senator from Maine and Senate Majority Leader from 1989 to 1995, brokered the 1998 Good Friday Agreement and was Obama's Middle East envoy. In Jeffrey Epstein's 2003 birthday book he called their friendship \"a blessing\", and files released in 2026 showed it continued after Epstein's 2008 conviction, prompting Queen's University Belfast to drop his name. Virginia Giuffre named him in a deposition; he denies ever meeting her.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/George_J._Mitchell", "title": "George J. Mitchell — Wikipedia" },
+    { "url": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files", "title": "List of people named in the Epstein files — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1980,
+      "end_year": 1995,
+      "role": "U.S. Senator from Maine (Majority Leader 1989–1995)",
+      "org": "U.S. Senate",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/George_J._Mitchell", "title": "George J. Mitchell — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2009,
+      "end_year": 2011,
+      "role": "Special Envoy for Middle East Peace",
+      "org": "U.S. Department of State",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/George_J._Mitchell", "title": "George J. Mitchell — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "Called the friendship \"a blessing\" in Epstein's 2003 birthday book and kept in touch after his 2008 conviction.",
+      "start_year": 2003,
+      "end_year": 2013,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.bbc.com/news/articles/cz081ne3g25o", "title": "University urged to suspend links with 'known associates' of Epstein — BBC News" },
+        { "url": "https://www.bbc.com/news/articles/cvgdypxje6xo", "title": "George Mitchell Scholarship renamed over Epstein links — BBC News" },
+        { "url": "https://www.irishtimes.com/ireland/education/2026/02/02/george-mitchells-name-removed-from-us-ireland-scholarship-after-epstein-files-release/", "title": "Queen's University Belfast cuts ties with George Mitchell, denaming research centre — The Irish Times" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "employer",
+      "description": "Obama's special envoy for Middle East peace, 2009–2011.",
+      "start_year": 2009,
+      "end_year": 2011,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/George_J._Mitchell", "title": "George J. Mitchell — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "employer",
+      "description": "Clinton made Mitchell his special envoy for Northern Ireland; Mitchell chaired the talks that produced the 1998 Good Friday Agreement.",
+      "start_year": 1995,
+      "end_year": 2001,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/George_J._Mitchell", "title": "George J. Mitchell — Wikipedia" },
+        { "url": "https://clintonwhitehouse6.archives.gov/1995/11/1995-11-28-press-briefing-by-sen-mitchell-on-af.html", "title": "Press briefing by Senator Mitchell — Clinton White House archives" },
+        { "url": "https://www.britannica.com/biography/George-Mitchell", "title": "George Mitchell — Britannica" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "employer",
+      "description": "As secretary of state, Clinton named Mitchell special envoy for Middle East peace in January 2009; he resigned in May 2011.",
+      "start_year": 2009,
+      "end_year": 2011,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.npr.org/2009/01/23/99811603/clinton-names-veteran-negotiators-as-emissaries", "title": "NPR: Clinton names veteran negotiators as emissaries" },
+        { "url": "https://www.nbcnews.com/id/wbna43023549", "title": "NBC News: US Mideast envoy George Mitchell resigns" }
+      ]
+    },
+    {
+      "name": "Tony Blair",
+      "slug": "tony-blair",
+      "relationship_type": "colleague",
+      "description": "British prime minister during the Northern Ireland talks Mitchell chaired; Mitchell's April 1998 letter credited Blair's \"leadership of a rare and high quality\" for the Good Friday Agreement, and Blair later praised Mitchell's chairing.",
+      "start_year": 1997,
+      "end_year": 1998,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.nationalarchives.gov.uk/education/resources/the-belfast-good-friday-agreement-1998/34-u-s-senator-george-mitchell-writes-to-pm-tony-blair/", "title": "National Archives: Mitchell writes to PM Tony Blair" },
+        { "url": "https://www.britannica.com/biography/George-Mitchell", "title": "Britannica: George Mitchell" }
+      ]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "topic": "Giuffre allegation",
+      "details": "Virginia Giuffre named Mitchell in a 2016 deposition; Mitchell says he never met or spoke to her and that it was a case of mistaken identity.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/George_J._Mitchell", "title": "George J. Mitchell — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

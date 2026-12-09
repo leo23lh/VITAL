@@ -1,0 +1,127 @@
+{
+  "name": "Peter Mandelson",
+  "aliases": ["Lord Mandelson", "Baron Mandelson"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "An architect of New Labour and a minister in the Blair and Brown governments.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Mandelson", "title": "Peter Mandelson — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "peter-mandelson.jpg",
+    "credit": "UKinUSA from Washington, D.C., USA",
+    "license": "CC BY-SA 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Lord_Mandelson_official_headshot_1_(54367603918)_(cropped).jpg", "title": "File:Lord Mandelson official headshot 1 (54367603918) (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Former British Ambassador to the United States (Feb–Sept 2025)",
+  "summary": "Peter Mandelson, an architect of Tony Blair's New Labour and a cabinet minister under Blair and Gordon Brown, became Keir Starmer's ambassador to Washington in February 2025 and was dismissed that September over his continued friendship with Jeffrey Epstein after Epstein's conviction. Files released in 2026 indicated Epstein paid him or his partner about £55,000 in 2003–04 and that Mandelson passed sensitive government information to Epstein in 2009–10. He left the House of Lords and was arrested in February 2026 on suspicion of misconduct in public office; he says he has no recollection of payments.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Peter_Mandelson", "title": "Peter Mandelson — Wikipedia" },
+    { "url": "https://www.npr.org/2026/02/23/g-s1-111196/uk-peter-mandelson-epstein-misconduct-investigation", "title": "U.K. arrests ex-ambassador to the U.S. on suspicion of misconduct over Epstein ties — NPR" }
+  ],
+  "timeline": [
+    {
+      "year": 1992,
+      "end_year": 2004,
+      "role": "Member of Parliament for Hartlepool",
+      "org": "UK Parliament",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Mandelson", "title": "Peter Mandelson — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2008,
+      "end_year": 2010,
+      "role": "Business Secretary, later First Secretary of State",
+      "org": "UK government",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Mandelson", "title": "Peter Mandelson — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2025,
+      "role": "Ambassador to the United States",
+      "org": "United Kingdom",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Mandelson", "title": "Peter Mandelson — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "A friend who kept up the relationship after Epstein's conviction; 2026 files indicate Epstein paid him or his partner about £55,000 and that he passed Epstein sensitive UK government information. Fired as ambassador in 2025 and arrested in 2026.",
+      "start_year": 2002,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://news.sky.com/story/what-do-the-epstein-files-say-about-lord-peter-mandelson-13503651", "title": "What do the Epstein files say about Lord Peter Mandelson? — Sky News" },
+        { "url": "https://www.independent.co.uk/bulletin/news/mandelson-epstein-gordon-brown-government-labour-b2915727.html", "title": "Gordon Brown makes Mandelson admission amid Epstein controversy — The Independent" },
+        { "url": "https://www.npr.org/2026/02/23/g-s1-111196/uk-peter-mandelson-epstein-misconduct-investigation", "title": "U.K. arrests ex-ambassador to the U.S. on suspicion of misconduct over Epstein ties — NPR" }
+      ]
+    },
+    {
+      "name": "Tony Blair",
+      "slug": "tony-blair",
+      "relationship_type": "colleague",
+      "description": "A chief architect of Blair's New Labour and a minister in his cabinets.",
+      "start_year": 1994,
+      "end_year": 2007,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Peter_Mandelson", "title": "Peter Mandelson — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Sultan Ahmed bin Sulayem",
+      "slug": "sultan-bin-sulayem",
+      "relationship_type": "colleague",
+      "description": "Lobbied Business Secretary Mandelson over the London Gateway port in 2009 with Epstein's help.",
+      "start_year": 2009,
+      "end_year": 2014,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sultan_Ahmed_bin_Sulayem", "title": "Sultan Ahmed bin Sulayem — Wikipedia" },
+        { "url": "https://www.telegraph.co.uk/business/2026/02/02/epstein-helped-dubai-businessman-lobby-mandelson/", "title": "Epstein helped Dubai businessman lobby Mandelson — The Telegraph" }
+      ]
+    },
+    {
+      "name": "Lynn Forester de Rothschild",
+      "slug": "lynn-forester-de-rothschild",
+      "relationship_type": "friend",
+      "description": "Mandelson met Epstein at her Martha's Vineyard house.",
+      "start_year": 2002,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.theguardian.com/politics/2026/feb/02/how-vivid-new-epstein-emails-sealed-mandelson-fate", "title": "'Where r u? I miss you': how vivid new Epstein emails sealed Mandelson's fate — The Guardian" }
+      ]
+    },
+    {
+      "name": "Keir Starmer",
+      "slug": "keir-starmer",
+      "relationship_type": "employer",
+      "description": "Named Mandelson ambassador to the U.S. in December 2024 and sacked him on 11 September 2025 after emails showed the depth of his relationship with Epstein.",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.pbs.org/newshour/world/u-k-fires-ambassador-to-the-u-s-peter-mandelson-after-publication-of-supportive-emails-to-jeffrey-epstein", "title": "AP via PBS: UK fires ambassador Peter Mandelson" },
+        { "url": "https://fortune.com/2025/09/11/keir-starmer-fires-prince-of-darkness-peter-mandelson-ambassador-jeffrey-epstein-emails", "title": "Fortune: Starmer fires Mandelson" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

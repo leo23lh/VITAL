@@ -1,0 +1,141 @@
+{
+  "name": "Kathryn Ruemmler",
+  "aliases": ["Kathy Ruemmler"],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democrat; White House Counsel to Barack Obama.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kathryn_Ruemmler", "title": "Kathryn Ruemmler — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "kathryn-ruemmler.jpg",
+    "credit": "Pete Souza",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Kathryn_Ruemmler.jpg", "title": "File:Kathryn Ruemmler.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Chief Legal Officer of Goldman Sachs (leaving June 2026); White House Counsel 2011–2014",
+  "summary": "Kathryn Ruemmler was Barack Obama's White House Counsel and became Goldman Sachs's top lawyer in 2020. After leaving the White House she grew close to Jeffrey Epstein, meeting him dozens of times between 2014 and 2019, calling him \"Uncle Jeffrey\", accepting gifts and appearing as a backup executor in his 2019 will. She resigned from Goldman in February 2026 after the files release, effective June. She has said she regrets ever knowing him.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Kathryn_Ruemmler", "title": "Kathryn Ruemmler — Wikipedia" },
+    { "url": "https://www.cnbc.com/2026/02/15/epstein-files-fallout-goldman-ruemmler-harvard-yale.html", "title": "Epstein files fallout: Goldman's Ruemmler, Harvard's Summers — CNBC" }
+  ],
+  "timeline": [
+    {
+      "year": 2011,
+      "end_year": 2014,
+      "role": "White House Counsel",
+      "org": "Obama White House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kathryn_Ruemmler", "title": "Kathryn Ruemmler — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2014,
+      "end_year": 2020,
+      "role": "Partner",
+      "org": "Latham & Watkins",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kathryn_Ruemmler", "title": "Kathryn Ruemmler — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2020,
+      "end_year": 2026,
+      "role": "Chief Legal Officer",
+      "org": "Goldman Sachs",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kathryn_Ruemmler", "title": "Kathryn Ruemmler — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "friend",
+      "description": "Met Epstein dozens of times in 2014–2019, took gifts and was named a backup executor of his 2019 will; resigned from Goldman Sachs in 2026 over the ties.",
+      "start_year": 2014,
+      "end_year": 2019,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.wsj.com/finance/epstein-once-listed-goldmans-general-counsel-as-an-executor-on-his-will-23d219d8?mod=hp_lead_pos3", "title": "Epstein Once Listed Goldman's General Counsel as an Executor on His Will — The Wall Street Journal" },
+        { "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00367495.pdf", "title": "June 23, 2014 meeting with Jeffrey Epstein email" },
+        { "url": "https://www.cnn.com/2025/12/11/politics/kfile-kathy-ruemmler-epstein-emails-epstein-files-invs-vis", "title": "Former Obama White House attorney dismissed report on abuse allegations and advised Epstein media strategy — CNN" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "employer",
+      "description": "Obama's principal deputy and then White House Counsel, 2011–2014.",
+      "start_year": 2010,
+      "end_year": 2014,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kathryn_Ruemmler", "title": "Kathryn Ruemmler — Wikipedia" }
+      ]
+    },
+    {
+      "name": "David Solomon",
+      "slug": "david-solomon",
+      "relationship_type": "employer",
+      "description": "Goldman Sachs CEO who hired Ruemmler as general counsel in 2020, backed her through Epstein reporting, and accepted her resignation in February 2026.",
+      "start_year": 2020,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/kathryn-ruemmler-resigning-from-goldman-sachs-epstein-files/", "title": "CBS News: Ruemmler resigning from Goldman Sachs" },
+        { "url": "https://www.npr.org/2026/02/13/nx-s1-5713309/goldman-sachs-epstein-ties-resignation", "title": "NPR: Goldman lawyer resigns over Epstein ties" }
+      ]
+    },
+    {
+      "name": "Jeffrey Skilling",
+      "slug": "jeffrey-skilling",
+      "relationship_type": "enemy",
+      "description": "Former Enron CEO whom Ruemmler, as deputy director of the Enron Task Force, prosecuted with Ken Lay; she gave the government's 2006 closing argument, and both were convicted.",
+      "start_year": 2003,
+      "end_year": 2006,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.justice.gov/archive/opa/pr/2005/July/05_crm_379.htm", "title": "DOJ: Enron Task Force leadership (2005)" },
+        { "url": "https://www.justice.gov/archive/enron/pdf/layskillingverdictstatementvydagmcnulty.pdf", "title": "DOJ: Statement on Lay and Skilling verdict" }
+      ]
+    },
+    {
+      "name": "Kenneth Lay",
+      "slug": "kenneth-lay",
+      "relationship_type": "enemy",
+      "description": "Enron founder and chairman whom Ruemmler co-prosecuted with Jeffrey Skilling in 2006; convicted, he died before sentencing.",
+      "start_year": 2003,
+      "end_year": 2006,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.justice.gov/archive/opa/pr/2005/July/05_crm_379.htm", "title": "DOJ: Enron Task Force leadership (2005)" },
+        { "url": "https://www.wusf.org/2006-05-16/prosecution-lambastes-enron-defendants-in-closing-arguments", "title": "NPR via WUSF: Prosecution lambastes Enron defendants" }
+      ]
+    },
+    {
+      "name": "Andrew Weissmann",
+      "slug": "andrew-weissmann",
+      "relationship_type": "colleague",
+      "description": "Directed the Enron Task Force until 2005, when Sean Berkowitz succeeded him and Ruemmler became deputy director.",
+      "start_year": 2003,
+      "end_year": 2005,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.justice.gov/archive/opa/pr/2005/July/05_crm_379.htm", "title": "DOJ: Enron Task Force leadership (2005)" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

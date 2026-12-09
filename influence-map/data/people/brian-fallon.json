@@ -1,0 +1,124 @@
+{
+  "name": "Brian Fallon",
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["2028-race"],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democratic communications strategist: Justice Department spokesman, Hillary Clinton's 2016 press secretary, Demand Justice founder and Harris's communications director.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brian_Fallon_(press_secretary)", "title": "Wikipedia: Brian Fallon (press secretary)" }
+      ]
+    }
+  ],
+  "race_2028": {
+    "role": "camp",
+    "contenders": ["kamala-harris"],
+    "basis": "Reported to be running her Fight for the People PAC.",
+    "sources": [
+      { "url": "https://thedonorclass.substack.com/p/exclusive-the-team-kamala-harris", "title": "The Donor Class: The team Kamala Harris is building" }
+    ]
+  },
+  "current_role": "Democratic strategist; reported head of Kamala Harris's Fight for the People PAC",
+  "summary": "Brian Fallon was a Justice Department spokesman and Hillary Clinton's 2016 national press secretary, founded the progressive judicial group Demand Justice, and joined Kamala Harris as communications director in 2023, becoming a senior adviser on her 2024 campaign. He is reported to run her Fight for the People PAC.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Brian_Fallon_(press_secretary)", "title": "Wikipedia: Brian Fallon (press secretary)" },
+    { "url": "https://thedonorclass.substack.com/p/exclusive-the-team-kamala-harris", "title": "The Donor Class: The team Kamala Harris is building" }
+  ],
+  "timeline": [
+    {
+      "year": 2023,
+      "end_year": 2024,
+      "role": "Communications director, then senior communications adviser to Harris",
+      "org": "Biden–Harris / Harris campaign",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brian_Fallon_(press_secretary)", "title": "Wikipedia: Brian Fallon (press secretary)" }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "employer",
+      "description": "Fallon was her campaign communications director (2023–2024) and is reported to run her Fight for the People PAC.",
+      "start_year": 2023,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://thedonorclass.substack.com/p/exclusive-the-team-kamala-harris", "title": "The Donor Class: The team Kamala Harris is building" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "employer",
+      "description": "Fallon was Schumer's chief spokesman before moving to the Justice Department.",
+      "start_year": null,
+      "end_year": 2013,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Brian_Fallon_(press_secretary)", "title": "Brian Fallon — Wikipedia" },
+        { "url": "https://rollcall.com/2015/03/17/former-schumer-aide-expected-to-join-clinton-camp/", "title": "Former Schumer aide expected to join Clinton camp — Roll Call" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "employer",
+      "description": "Fallon was lead press secretary for Clinton's 2016 presidential campaign.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://talkingpointsmemo.com/livewire/hillary-clinton-brian-fallon-press-secretary", "title": "Clinton taps Brian Fallon as press secretary — Talking Points Memo" },
+        { "url": "https://en.wikipedia.org/wiki/Brian_Fallon_(press_secretary)", "title": "Brian Fallon — Wikipedia" },
+        { "url": "https://m.washingtontimes.com/news/2016/jul/25/clinton-spokesman-i-dont-think-there-will-be-proof/", "title": "Clinton spokesman Brian Fallon — Washington Times" }
+      ]
+    },
+    {
+      "name": "Eric Holder",
+      "slug": "eric-holder",
+      "relationship_type": "employer",
+      "description": "Attorney general for whom Fallon was Justice Department spokesman before joining Hillary Clinton's 2016 campaign.",
+      "start_year": 2014,
+      "end_year": 2015,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.denvergazette.com/2023/07/28/democratic-operative-behind-dark-money-court-packing-group-to-step-down-35828a16-45cb-535d-b9aa-a5e90f99472a/", "title": "Denver Gazette: Fallon to step down from Demand Justice" }
+      ]
+    },
+    {
+      "name": "Brett Kavanaugh",
+      "slug": "brett-kavanaugh",
+      "relationship_type": "enemy",
+      "description": "Supreme Court justice whose 2018 confirmation Fallon's Demand Justice fought with ads and lobbying; the group later pushed George Mason University to drop him as a teacher.",
+      "start_year": 2018,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.axios.com/2018/07/20/brett-kavanaugh-confirmation-hearing-supreme-court-letter", "title": "Axios: How the left is mobilizing against Kavanaugh" },
+        { "url": "https://www.foxnews.com/politics/clinton-official-george-mason-kavanaugh-allegations", "title": "Fox News: Clinton official backs George Mason effort on Kavanaugh" }
+      ]
+    },
+    {
+      "name": "Christopher Kang",
+      "slug": "christopher-kang",
+      "relationship_type": "co-founder",
+      "description": "Former Obama White House lawyer who co-founded Demand Justice with Fallon in 2018.",
+      "start_year": 2018,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Demand_Justice", "title": "Wikipedia: Demand Justice" }
+      ]
+    }
+  ],
+  "aliases": [],
+  "affiliations": [],
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,121 @@
+{
+  "name": "Curtis Yarvin",
+  "aliases": ["Mencius Moldbug"],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["tech-right"],
+  "lean": [
+    {
+      "value": 3,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Widely described as a far-right, anti-democratic \"neoreactionary\" writer who advocates replacing democracy with an accountable monarchy.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Curtis_Yarvin", "title": "Curtis Yarvin — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "curtis-yarvin.jpg",
+    "credit": "Elekes Andor",
+    "license": "CC BY 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Curtis_Yarvin_(4).jpg", "title": "File:Curtis Yarvin (4).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Writer (Gray Mirror newsletter); founder of Urbit / Tlon",
+  "summary": "Curtis Yarvin, writing as Mencius Moldbug, co-founded the anti-democratic \"Dark Enlightenment\" movement and argues America should be run by a CEO-like monarch. He founded Tlon to build Urbit with Founders Fund money and has influenced Peter Thiel, JD Vance, Michael Anton and Marc Andreessen, with appearances on Tucker Carlson's and Charlie Kirk's shows.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Curtis_Yarvin", "title": "Curtis Yarvin — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2007,
+      "end_year": 2014,
+      "role": "Author",
+      "org": "Unqualified Reservations (blog)",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Curtis_Yarvin", "title": "Curtis Yarvin — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2013,
+      "end_year": 2019,
+      "role": "Founder",
+      "org": "Tlon (Urbit)",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Curtis_Yarvin", "title": "Curtis Yarvin — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2020,
+      "end_year": null,
+      "role": "Author",
+      "org": "Gray Mirror (newsletter)",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Curtis_Yarvin", "title": "Curtis Yarvin — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "ally",
+      "description": "Thiel backed his company Tlon through Founders Fund and is among the figures his ideas have influenced.",
+      "start_year": 2013,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Curtis_Yarvin", "title": "Curtis Yarvin — Wikipedia" },
+        { "url": "https://thebaffler.com/latest/the-moldbug-variations-pein", "title": "The Moldbug Variations {{! — The Baffler" }
+      ]
+    },
+    {
+      "name": "Founders Fund",
+      "slug": "founders-fund",
+      "relationship_type": "donor",
+      "description": "Founders Fund funded his company Tlon to build Urbit.",
+      "start_year": 2013,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://thebaffler.com/latest/the-moldbug-variations-pein", "title": "The Moldbug Variations {{! — The Baffler" }
+      ]
+    },
+    {
+      "name": "JD Vance",
+      "slug": "jd-vance",
+      "relationship_type": "ally",
+      "description": "Has influenced Vance, who has cited his ideas.",
+      "start_year": 2021,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.nytimes.com/2024/10/18/magazine/trump-donors-silicon-valley.html", "title": "How Tech Billionaires Became the G.O.P.'s New Donor Class — The New York Times" },
+        { "url": "https://www.vox.com/policy-and-politics/23373795/curtis-yarvin-neoreaction-redpill-moldbug", "title": "Curtis Yarvin wants American democracy toppled. He has some prominent Republican fans — Vox" }
+      ]
+    },
+    {
+      "name": "Marc Andreessen",
+      "slug": "marc-andreessen",
+      "relationship_type": "ally",
+      "description": "Andreessen has spoken approvingly of him.",
+      "start_year": 2024,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/01/18/magazine/curtis-yarvin-interview.html", "title": "Curtis Yarvin Says Democracy Is Done. Powerful Conservatives Are Listening. — The New York Times" }
+      ]
+    },
+    {
+      "name": "Michael Anton",
+      "slug": "michael-anton",
+      "relationship_type": "ally",
+      "description": "Anton is among those his ideas have influenced.",
+      "start_year": null,
+      "confidence": 0.45,
+      "sources": [
+        { "url": "https://www.nytimes.com/2024/10/18/magazine/trump-donors-silicon-valley.html", "title": "How Tech Billionaires Became the G.O.P.'s New Donor Class — The New York Times" },
+        { "url": "https://www.vox.com/policy-and-politics/23373795/curtis-yarvin-neoreaction-redpill-moldbug", "title": "Curtis Yarvin wants American democracy toppled. He has some prominent Republican fans — Vox" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

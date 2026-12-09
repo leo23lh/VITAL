@@ -1,0 +1,170 @@
+{
+  "name": "Andrew McCormack",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["paypal-mafia"],
+  "current_role": "Co-founder and managing partner of Valar Ventures",
+  "summary": "Andrew McCormack joined PayPal in 2001 and worked closely with Peter Thiel there and later at Clarium Capital and Thiel Capital. In 2010 he co-founded the venture firm Valar Ventures with Thiel and James Fitzgerald, which he runs with Fitzgerald. He appeared in Fortune's 2007 PayPal Mafia photo.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Valar_Ventures", "title": "Valar Ventures — Wikipedia" },
+    { "url": "https://www.institutionalinvestor.com/index%2ephp/article/2bsvd7mvbvru9jvmqyxhc/portfolio/the-2015-fintech-finance-35-andrew-mccormack-valar-ventures-management", "title": "The 2015 Fintech Finance 35: Andrew McCormack — Institutional Investor" }
+  ],
+  "timeline": [
+    {
+      "year": 2001,
+      "end_year": 2002,
+      "role": "Worked closely with Peter Thiel (some sources say as his assistant)",
+      "org": "PayPal",
+      "sources": [
+        { "url": "https://www.institutionalinvestor.com/index%2ephp/article/2bsvd7mvbvru9jvmqyxhc/portfolio/the-2015-fintech-finance-35-andrew-mccormack-valar-ventures-management", "title": "The 2015 Fintech Finance 35: Andrew McCormack — Institutional Investor" }
+      ]
+    },
+    {
+      "year": 2010,
+      "end_year": null,
+      "role": "Co-founder and managing partner",
+      "org": "Valar Ventures",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Valar_Ventures", "title": "Valar Ventures — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "name": "PayPal Mafia",
+      "role": "Member; in Fortune's 2007 group photo",
+      "start_year": 2007,
+      "sources": [
+        { "url": "https://fortune.com/article/paypal-mafia/", "title": "The PayPal Mafia — Fortune" }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Valar Ventures with Thiel and James Fitzgerald in 2010; Thiel remains a close adviser but has largely left the firm to McCormack and Fitzgerald.",
+      "start_year": 2010,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Valar_Ventures", "title": "Valar Ventures — Wikipedia" },
+        { "url": "https://www.institutionalinvestor.com/index%2ephp/article/2bsvd7mvbvru9jvmqyxhc/portfolio/the-2015-fintech-finance-35-andrew-mccormack-valar-ventures-management", "title": "The 2015 Fintech Finance 35: Andrew McCormack — Institutional Investor" }
+      ]
+    },
+    {
+      "name": "Peter Thiel",
+      "slug": "peter-thiel",
+      "relationship_type": "employer",
+      "description": "McCormack worked closely with Thiel at PayPal from 2001, then at Thiel's Clarium Capital and Thiel Capital.",
+      "start_year": 2001,
+      "end_year": 2010,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.institutionalinvestor.com/index%2ephp/article/2bsvd7mvbvru9jvmqyxhc/portfolio/the-2015-fintech-finance-35-andrew-mccormack-valar-ventures-management", "title": "The 2015 Fintech Finance 35: Andrew McCormack — Institutional Investor" },
+        { "url": "https://littlesis.org/person/448217-Andrew_McCormack", "title": "Andrew McCormack — LittleSis" }
+      ]
+    },
+    {
+      "name": "James Fitzgerald",
+      "slug": "james-fitzgerald",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Valar Ventures together in 2010 and run it as managing partners.",
+      "start_year": 2010,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Valar_Ventures", "title": "Valar Ventures — Wikipedia" }
+      ]
+    },
+    {
+      "name": "PayPal",
+      "slug": "paypal",
+      "relationship_type": "employer",
+      "description": "At PayPal: Worked closely with Peter Thiel.",
+      "start_year": 2001,
+      "end_year": 2002,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.institutionalinvestor.com/index%2ephp/article/2bsvd7mvbvru9jvmqyxhc/portfolio/the-2015-fintech-finance-35-andrew-mccormack-valar-ventures-management", "title": "The 2015 Fintech Finance 35: Andrew McCormack — Institutional Investor" },
+        { "url": "https://fortune.com/article/paypal-mafia/", "title": "The PayPal Mafia — Fortune" }
+      ]
+    },
+    {
+      "name": "Valentin Stalf",
+      "slug": "valentin-stalf",
+      "relationship_type": "funded_by",
+      "description": "Investment: McCormack's Valar Ventures led the €10 million 2015 Series A of N26 (then Number26), the Berlin digital bank Stalf co-founded and ran as CEO; Valar remained a major shareholder.",
+      "start_year": 2015,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.finextra.com/newsarticle/27235/number-26-gets-eur10m-in-funding-from-peter-thiels-valar-ventures", "title": "Finextra: Number26 gets €10m from Peter Thiel's Valar Ventures" },
+        { "url": "https://techcrunch.com/2015/04/16/number26-grabs-10-6-million-to-bring-its-bank-of-the-future-to-everyone", "title": "TechCrunch: Number26 grabs $10.6 million" }
+      ]
+    },
+    {
+      "name": "Kristo Käärmann",
+      "slug": "kristo-kaarmann",
+      "relationship_type": "funded_by",
+      "description": "Investment: McCormack's Valar Ventures led the Series A (2013) and Series B (2014) of TransferWise, now Wise, which Käärmann co-founded and runs as CEO; Bloomberg reported early backers made about 35,000%.",
+      "start_year": 2013,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Valar_Ventures", "title": "Wikipedia: Valar Ventures" },
+        { "url": "https://www.bloomberg.com/news/articles/2022-02-11/wise-founder-looks-to-build-another-firm-with-35-000-returns", "title": "Bloomberg: Wise founder looks to build another firm with 35,000% returns" }
+      ]
+    },
+    {
+      "name": "Taavet Hinrikus",
+      "slug": "taavet-hinrikus",
+      "relationship_type": "funded_by",
+      "description": "Investment: Valar Ventures led TransferWise's 2013 Series A and 2014 Series B; Hinrikus co-founded the company with Kristo Käärmann.",
+      "start_year": 2013,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Valar_Ventures", "title": "Wikipedia: Valar Ventures" },
+        { "url": "https://www.bloomberg.com/news/articles/2022-02-11/wise-founder-looks-to-build-another-firm-with-35-000-returns", "title": "Bloomberg: Wise founder looks to build another firm with 35,000% returns" }
+      ]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "topic": "Valar Ventures founding",
+      "details": "Wikipedia names McCormack, James Fitzgerald and Peter Thiel as founders in 2010; some profiles call Thiel the sole founder, and one copy of the article gives 2012.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Valar_Ventures", "title": "Valar Ventures — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox that could run web searches but not open pages; facts were checked against search results tied to each cited URL. Fortune's 2007 caption listed him as managing partner of a restaurant, Laiola. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2022,
+        "total_usd": 5800,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MCCORMACK%2C+ANDREW&two_year_transaction_period=2022", "title": "FEC itemized receipts: MCCORMACK, ANDREW, 2022 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  },
+  "lean": [
+    {
+      "value": 1,
+      "start_year": null,
+      "end_year": null,
+      "basis": "His one itemized gift listing Valar Ventures as employer is $5,800 to Blake Masters, Peter Thiel's protégé, in the 2022 Republican Senate race. A thin record.",
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MCCORMACK%2C+ANDREW&two_year_transaction_period=2022", "title": "FEC itemized receipts: MCCORMACK, ANDREW, 2022 cycle" }
+      ]
+    }
+  ]
+}

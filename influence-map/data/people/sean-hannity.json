@@ -1,0 +1,104 @@
+{
+  "name": "Sean Hannity",
+  "aliases": ["Sean Patrick Hannity"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Conservative Fox News host and Trump confidant.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sean_Hannity", "title": "Sean Hannity — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "sean-hannity.jpg",
+    "credit": "The White House from Washington, DC",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Sean_Hannity_2020.jpg", "title": "File:Sean Hannity 2020.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Host of Hannity (Fox News) and The Sean Hannity Show (radio)",
+  "summary": "Sean Hannity has been at Fox News since its 1996 launch and hosts its prime-time show Hannity and a syndicated radio show. One of Trump's closest media confidants, he joined a November 2020 call about challenging the election results with Larry Ellison and others; Trump and Melania Trump hosted his October 2026 rehearsal dinner at Mar-a-Lago before his wedding to Fox host Ainsley Earhardt.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Sean_Hannity", "title": "Sean Hannity — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1996,
+      "end_year": null,
+      "role": "Host (Hannity & Colmes, then Hannity)",
+      "org": "Fox News",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sean_Hannity", "title": "Sean Hannity — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "friend",
+      "description": "A close confidant; Trump and Melania Trump hosted his October 2026 pre-wedding events at Mar-a-Lago.",
+      "start_year": 2015,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sean_Hannity", "title": "Sean Hannity — Wikipedia" },
+        { "url": "https://www.cnn.com/2026/10/23/politics/sean-hannity-ainsley-earhardt-wedding-trump", "title": "Fox News’ Sean Hannity and Ainsley Earhardt celebrate with Trump at Mar-a-Lago ahead of wedding — CNN" }
+      ]
+    },
+    {
+      "name": "Fox News",
+      "slug": "fox-news",
+      "relationship_type": "employer",
+      "description": "At Fox News since its 1996 launch; hosts Hannity since 2009.",
+      "start_year": 1996,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sean_Hannity", "title": "Sean Hannity — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Larry Ellison",
+      "slug": "larry-ellison",
+      "relationship_type": "colleague",
+      "description": "Joined a November 2020 call with Ellison and others about challenging the election results.",
+      "start_year": 2020,
+      "end_year": 2020,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.washingtonpost.com/politics/2022/05/20/larry-ellison-oracle-trump-election-challenges/", "title": "Oracle's Larry Ellison joined Nov. 2020 call about contesting Trump's loss — The Washington Post" }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "enemy",
+      "description": "Said in 2018 that \"Hillary should be in jail.\"",
+      "start_year": 2016,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.vox.com/2019/6/7/18656356/hannity-lock-them-up-pelosi-trump", "title": "Hannity: \"Hillary should be in jail.\" Also Hannity: Locking up Trump would be \"beyond despicable.\" — Vox" }
+      ]
+    },
+    {
+      "name": "Alan Colmes",
+      "slug": "alan-colmes",
+      "relationship_type": "colleague",
+      "description": "Liberal co-host of Fox News's Hannity & Colmes from 1996 to 2009; died 2017.",
+      "start_year": 1996,
+      "end_year": 2009,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Hannity_%26_Colmes", "title": "Wikipedia: Hannity & Colmes" },
+        { "url": "https://en.wikipedia.org/wiki/Alan_Colmes", "title": "Wikipedia: Alan Colmes" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

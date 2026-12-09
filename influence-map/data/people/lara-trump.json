@@ -1,0 +1,112 @@
+{
+  "name": "Lara Trump",
+  "aliases": ["Lara Yunaska", "Lara Lea Trump"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican; co-chair of the Republican National Committee (2024–2025).",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "lara-trump.jpg",
+    "credit": "U.S. Department of Education",
+    "license": "CC BY 2.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Lara_Trump_2025_(cropped).jpg", "title": "File:Lara Trump 2025 (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Host of \"My View with Lara Trump\" on Fox News (since February 2025)",
+  "summary": "Lara Trump, married to Eric Trump, was a senior adviser to Trump's 2020 campaign and co-chaired the Republican National Committee from March 2024 to January 2025. She stepped down amid talk that she would be appointed to Marco Rubio's Senate seat, and since February 2025 hosts a weekend show on Fox News.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2024,
+      "end_year": 2025,
+      "role": "Co-chair",
+      "org": "Republican National Committee",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Host, My View with Lara Trump",
+      "org": "Fox News",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Eric Trump",
+      "slug": "eric-trump",
+      "relationship_type": "family",
+      "description": "Husband; married in 2014.",
+      "start_year": 2014,
+      "confidence": 0.98,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "family",
+      "description": "Father-in-law; she co-chaired his RNC in 2024.",
+      "start_year": 2014,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Fox News",
+      "slug": "fox-news",
+      "relationship_type": "employer",
+      "description": "Hosts \"My View with Lara Trump\" since February 2025.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Lara Trump — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Michael Whatley",
+      "slug": "michael-whatley",
+      "relationship_type": "colleague",
+      "description": "Elected RNC chair alongside Lara Trump as co-chair in March 2024, both picked by Donald Trump.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/rnc-donald-trump-michael-whatley-lara-trump/", "title": "CBS News: RNC elects Whatley and Lara Trump" },
+        { "url": "https://www.washingtontimes.com/news/2024/mar/8/new-leadership-team-takes-over-rnc/", "title": "Washington Times: New leadership team takes over RNC" }
+      ]
+    },
+    {
+      "name": "Donald Trump Jr.",
+      "slug": "donald-trump-jr",
+      "relationship_type": "family",
+      "description": "Brother-in-law; Lara married his brother Eric Trump in 2014.",
+      "start_year": 2014,
+      "end_year": null,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lara_Trump", "title": "Wikipedia: Lara Trump" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

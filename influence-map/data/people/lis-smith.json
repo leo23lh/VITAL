@@ -1,0 +1,134 @@
+{
+  "name": "Lis Smith",
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["2028-race"],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democratic communications strategist.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lis_Smith", "title": "Wikipedia: Lis Smith" }
+      ]
+    }
+  ],
+  "race_2028": {
+    "role": "camp",
+    "contenders": ["pete-buttigieg"],
+    "basis": "His 2020 senior adviser, who says publicly he is gaining traction and has said she wants to see him become president.",
+    "sources": [
+      { "url": "https://thehill.com/homenews/campaign/5910837-buttigieg-democratic-party-counterweight-trump/", "title": "The Hill: Buttigieg, untethered, acts as Trump counterweight" },
+      { "url": "https://en.wikipedia.org/wiki/Lis_Smith", "title": "Wikipedia: Lis Smith" }
+    ]
+  },
+  "photo": {
+    "file": "lis-smith.jpg",
+    "credit": "CarlMarks51",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Lis_Smith_Headshot_(3x4a).jpg", "title": "File:Lis Smith Headshot (3x4a).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Democratic strategist",
+  "summary": "Lis Smith is a Democratic strategist who was Pete Buttigieg's senior adviser on his 2020 presidential campaign and remains one of his most visible champions for 2028.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Lis_Smith", "title": "Wikipedia: Lis Smith" },
+    { "url": "https://thehill.com/homenews/campaign/5910837-buttigieg-democratic-party-counterweight-trump/", "title": "The Hill: Buttigieg, untethered, acts as Trump counterweight" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": 2020,
+      "role": "Senior adviser",
+      "org": "Pete for America",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lis_Smith", "title": "Wikipedia: Lis Smith" }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "name": "Pete Buttigieg",
+      "slug": "pete-buttigieg",
+      "relationship_type": "employer",
+      "description": "Senior adviser on his 2020 campaign and a public champion of a 2028 run.",
+      "start_year": 2019,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lis_Smith", "title": "Wikipedia: Lis Smith" },
+        { "url": "https://thehill.com/homenews/campaign/5910837-buttigieg-democratic-party-counterweight-trump/", "title": "The Hill: Buttigieg, untethered, acts as Trump counterweight" }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "employer",
+      "description": "Smith was director of rapid response for Obama's 2012 re-election campaign.",
+      "start_year": 2012,
+      "end_year": 2012,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lis_Smith", "title": "Lis Smith — Wikipedia" },
+        { "url": "https://ballotpedia.org/Lis_Smith", "title": "Lis Smith — Ballotpedia" }
+      ]
+    },
+    {
+      "name": "Andrew Cuomo",
+      "slug": "andrew-cuomo",
+      "relationship_type": "ally",
+      "description": "Smith advised Cuomo on his response to the 2021 sexual-harassment allegations, per texts released by the New York attorney general; she later said her \"loyalty had been abused\".",
+      "start_year": 2021,
+      "end_year": 2021,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.foxnews.com/media/democrat-strategist-helping-andrew-cuomo-sexual-assault-allegations-loyalty-had-been-abused", "title": "Democrat strategist who helped Cuomo says her loyalty had been abused — Fox News" },
+        { "url": "https://www.thenation.com/article/politics/lis-smith-cuomo-harassment", "title": "Let's hear from the women Lis Smith smeared — The Nation" },
+        { "url": "https://ag.ny.gov/sites/default/files/2021.07.05_lis_smith_cleary_11.18.2021_0.pdf", "title": "Lis Smith testimony transcript — New York Attorney General" }
+      ]
+    },
+    {
+      "name": "Martin O'Malley",
+      "slug": "martin-omalley",
+      "relationship_type": "employer",
+      "description": "Smith was deputy campaign manager of O'Malley's 2016 presidential campaign.",
+      "start_year": 2015,
+      "end_year": 2016,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lis_Smith", "title": "Wikipedia: Lis Smith" },
+        { "url": "https://ballotpedia.org/Martin_O%27Malley_presidential_campaign_key_staff_and_advisors,_2016", "title": "Ballotpedia: O'Malley 2016 key staff" }
+      ]
+    },
+    {
+      "name": "Claire McCaskill",
+      "slug": "claire-mccaskill",
+      "relationship_type": "employer",
+      "description": "Smith was press secretary of McCaskill's 2006 Senate campaign.",
+      "start_year": 2006,
+      "end_year": 2006,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lis_Smith", "title": "Wikipedia: Lis Smith" },
+        { "url": "https://democracyinaction.us/2020/buttigieg/buttigiegorg.html", "title": "Democracy in Action: Buttigieg 2020 staff bios" }
+      ]
+    },
+    {
+      "name": "Mike Schmuhl",
+      "slug": "mike-schmuhl",
+      "relationship_type": "colleague",
+      "description": "Managed Pete Buttigieg's 2020 presidential campaign while she ran its communications.",
+      "start_year": 2019,
+      "end_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://ballotpedia.org/Pete_Buttigieg_presidential_campaign_staff,_2020", "title": "Ballotpedia: Buttigieg 2020 campaign staff" },
+        { "url": "https://en.wikipedia.org/wiki/Mike_Schmuhl", "title": "Wikipedia: Mike Schmuhl" }
+      ]
+    }
+  ],
+  "aliases": [],
+  "affiliations": [],
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,134 @@
+{
+  "name": "Massad Boulos",
+  "aliases": ["Massad Fares Boulos"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["middle-east"],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican; campaigned for Trump among Arab Americans in 2024 and serves as his senior adviser.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Massad_Boulos", "title": "Massad Boulos — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Senior Advisor to the President for Arab and Middle Eastern Affairs; Senior Advisor for Africa (State Department)",
+    "unit": "state",
+    "rank": 3,
+    "reports_to": "marco-rubio",
+    "since": "2025-04",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Massad_Boulos", "title": "Massad Boulos — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "massad-boulos.jpg",
+    "credit": "U.S. Department of State",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:2026_Massad_Boulos_(cropped).jpg", "title": "File:2026 Massad Boulos (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Senior adviser to Trump on Arab and Middle Eastern affairs and State Department senior adviser for Africa (since 2025)",
+  "summary": "Massad Boulos, a Lebanese-born businessman who runs a trucking company in Nigeria, is the father of Michael Boulos, Tiffany Trump's husband. He campaigned for Trump among Arab Americans in Michigan in 2024, and in the second term serves as Trump's senior adviser on Arab and Middle Eastern affairs and the State Department's senior adviser for Africa.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Massad_Boulos", "title": "Massad Boulos — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Senior Advisor to the President on Arab and Middle Eastern Affairs",
+      "org": "White House",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Massad_Boulos", "title": "Massad Boulos — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Senior Advisor for Africa",
+      "org": "U.S. Department of State",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Massad_Boulos", "title": "Massad Boulos — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "family",
+      "description": "In-law: his son Michael Boulos married Trump's daughter Tiffany.",
+      "start_year": 2022,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Massad_Boulos", "title": "Massad Boulos — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's senior adviser on Arab and Middle Eastern affairs since January 2025, after campaigning for him among Arab Americans in 2024.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Massad_Boulos", "title": "Massad Boulos — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Marco Rubio",
+      "slug": "marco-rubio",
+      "relationship_type": "employer",
+      "description": "Senior adviser for Africa at Rubio's State Department since April 2025.",
+      "start_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Massad_Boulos", "title": "Massad Boulos — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Richard Grenell",
+      "slug": "richard-grenell",
+      "relationship_type": "ally",
+      "description": "Campaigned with Grenell for Trump in Muslim and Arab American communities in 2024.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://today.lorientlejour.com/article/1435080/lebanons-massad-boulos-trumps-new-middle-east-insider.html", "title": "Lebanon's Massad Boulos: Trump's new Middle East insider? — L'Orient Today" }
+      ]
+    },
+    {
+      "name": "Ron Dermer",
+      "slug": "ron-dermer",
+      "relationship_type": "colleague",
+      "description": "U.S. counterpart to Israel's Ron Dermer on Lebanon in 2026.",
+      "start_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.axios.com/2026/03/14/israel-lebanon-ground-invasion-hezbollah", "title": "Israel planning massive ground invasion of Lebanon, officials say — Axios" }
+      ]
+    },
+    {
+      "name": "Tiffany Trump",
+      "slug": "tiffany-trump",
+      "relationship_type": "family",
+      "description": "Daughter-in-law: Tiffany Trump married Boulos's son Michael at Mar-a-Lago in November 2022.",
+      "start_year": 2022,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.upi.com/Top_News/US/2022/11/12/tiffany-trump-marries-michael-boulous-mar-a-lago/5681668304433/", "title": "UPI: Tiffany Trump marries Michael Boulos" },
+        { "url": "https://www.boston.com/culture/lifestyle/2022/11/14/tiffany-trump-mar-a-lago-wedding/", "title": "Boston.com: Tiffany Trump's Mar-a-Lago wedding" }
+      ],
+      "public_figure_confirmed": true
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,674 @@
+{
+  "name": "Tilman Fertitta",
+  "aliases": ["Tilman Joseph Fertitta"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 0,
+      "start_year": null,
+      "end_year": 2024,
+      "basis": "Supported both parties: Bill Clinton and the Bushes, Trump and Biden in 2020, Harris in 2024.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tilman_Fertitta", "title": "Tilman Fertitta — Wikipedia" }
+      ]
+    },
+    {
+      "value": 2,
+      "start_year": 2025,
+      "end_year": null,
+      "basis": "Gave to Trump's 2025 inauguration and serves as his ambassador to Italy.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tilman_Fertitta", "title": "Tilman Fertitta — Wikipedia" }
+      ]
+    }
+  ],
+  "office": {
+    "title": "Ambassador to Italy and San Marino",
+    "unit": "envoys",
+    "rank": 4,
+    "reports_to": "marco-rubio",
+    "since": "2025-05",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Tilman_Fertitta", "title": "Tilman Fertitta — Wikipedia" }
+    ]
+  },
+  "photo": {
+    "file": "tilman-fertitta.jpg",
+    "credit": "US State Department",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:United_States_Ambassador_to_Italy_and_San_Marino_Tilman_Joseph_Fertitta.jpg", "title": "File:United States Ambassador to Italy and San Marino Tilman Joseph Fertitta.jpg — Wikimedia Commons" }
+  },
+  "current_role": "U.S. Ambassador to Italy and San Marino (since May 2025); owner of Landry's and the Houston Rockets",
+  "summary": "Tilman Fertitta owns the restaurant and casino company Landry's and the Houston Rockets and starred in CNBC's Billion Dollar Buyer. Long a donor to both parties, he gave to Trump and Biden in 2020 and to Harris in 2024, then gave to Trump's 2025 inauguration and became his ambassador to Italy. He is a friend of Senator Mark Kelly and Gabby Giffords.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Tilman_Fertitta", "title": "Tilman Fertitta — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1980,
+      "end_year": null,
+      "role": "Owner, chairman and CEO",
+      "org": "Landry's",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tilman_Fertitta", "title": "Tilman Fertitta — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2017,
+      "end_year": null,
+      "role": "Owner",
+      "org": "Houston Rockets",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tilman_Fertitta", "title": "Tilman Fertitta — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Ambassador to Italy and San Marino",
+      "org": "U.S. Department of State",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tilman_Fertitta", "title": "Tilman Fertitta — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Named ambassador to Italy by Trump; gave to Trump's 2020 campaign and 2025 inauguration.",
+      "start_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tilman_Fertitta", "title": "Tilman Fertitta — Wikipedia" },
+        { "url": "https://frontofficesports.com/trump-inauguration-sports-donations/", "title": "Major Sports Figures Gave $15 Million to Trump Inauguration — Front Office Sports" },
+        { "url": "https://www.opensecrets.org/donor-lookup/results?name=tilman+fertitta&order=desc&sort=D", "title": "Donor Lookup: FERTITTA, TILMAN J — OpenSecrets" }
+      ]
+    },
+    {
+      "name": "Mark Kelly",
+      "slug": "mark-kelly",
+      "relationship_type": "friend",
+      "description": "A friend of Kelly and Gabby Giffords, according to the Houston Chronicle.",
+      "start_year": 2011,
+      "confidence": 0.5,
+      "sources": [
+        { "url": "https://www.chron.com/news/houston-texas/article/Restaurant-tycoon-Fertitta-goes-the-extra-mile-2079698.php", "title": "Restaurant tycoon Fertitta goes the extra mile for friends — www.chron.com" }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "funded_by",
+      "description": "Gave $13,200 to Harris's 2024 campaign.",
+      "start_year": 2024,
+      "end_year": 2024,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.nytimes.com/2026/07/18/world/europe/tilman-fertitta-superyacht-italy-ambassador.html", "title": "As Trump Scraps With Meloni, His Envoy to Italy Is at Sea — The New York Times" },
+        { "url": "https://frontofficesports.com/trump-inauguration-sports-donations/", "title": "Major Sports Figures Gave $15 Million to Trump Inauguration — Front Office Sports" }
+      ]
+    },
+    {
+      "name": "Marco Rubio",
+      "slug": "marco-rubio",
+      "relationship_type": "employee",
+      "description": "Reports to Rubio as ambassador to Italy.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Tilman_Fertitta", "title": "Tilman Fertitta — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $622,700 from Tilman Fertitta to Trump Victory, Donald J. Trump for President, Inc., Trump 47 Committee, Inc. and others in 3 cycles (2018–2024).",
+      "start_year": 2018,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00618389&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Trump Victory" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00580100&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Donald J. Trump for President, Inc." },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Trump 47 Committee, Inc." }
+      ]
+    },
+    {
+      "name": "Ted Cruz",
+      "slug": "ted-cruz",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $16,800 from Tilman Fertitta to Ted Cruz for Senate in 2 cycles (2018–2024).",
+      "start_year": 2017,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Ted Cruz for Senate" }
+      ]
+    },
+    {
+      "name": "Mike Johnson",
+      "slug": "mike-johnson",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $10,300 from Tilman Fertitta to Mike Johnson for Louisiana in 2 cycles (2024–2026).",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00608695&two_year_transaction_period=2026", "title": "FEC receipts: FERTITTA, TILMAN to Mike Johnson for Louisiana" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 267882,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&two_year_transaction_period=2026", "title": "FEC itemized receipts: FERTITTA, TILMAN, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00003418&two_year_transaction_period=2026", "title": "FEC receipts: FERTITTA, TILMAN to Republican National Committee, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 41300,
+            "fec_usd": 41300,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00075820&two_year_transaction_period=2026", "title": "FEC receipts: FERTITTA, TILMAN to NRCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Mike Johnson",
+            "slug": "mike-johnson",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 7000,
+            "fec_usd": 7000,
+            "fec_ids": ["C00608695"],
+            "description": "Per FEC filings: Mike Johnson for Louisiana $7,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00608695&two_year_transaction_period=2026", "title": "FEC receipts: FERTITTA, TILMAN to Mike Johnson for Louisiana, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 1363314,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&two_year_transaction_period=2024", "title": "FEC itemized receipts: FERTITTA, TILMAN, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 512100,
+            "fec_usd": 512100,
+            "fec_ids": ["C00762591", "C00770941", "C00828541", "C00867937"],
+            "description": "Per FEC filings: Trump 47 Committee, Inc. $487,300; Never Surrender, Inc. $9,900; Save America $8,300; Trump Save America Joint Fundraising Committee $6,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00867937&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Trump 47 Committee, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00828541&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Never Surrender, Inc., 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00762591&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Save America, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 379882,
+            "fec_usd": 379882,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00003418&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Republican National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Grow the Majority",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00858373"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00858373&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Grow the Majority, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 45000,
+            "fec_usd": 45000,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00075820&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to NRCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Battleground Victory 2024",
+            "kind": "pac",
+            "amount_usd": 32191,
+            "fec_usd": 32191,
+            "fec_ids": ["C00888503"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00888503&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Battleground Victory 2024, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Congressional Leadership Fund",
+            "org": "congressional-leadership-fund",
+            "kind": "super-pac",
+            "side": "R",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00504530"],
+            "description": "Per FEC filings: Congressional Leadership Fund $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00504530&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Congressional Leadership Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3300,
+            "fec_usd": 3300,
+            "fec_ids": ["C00492785"],
+            "description": "Per FEC filings: Ted Cruz for Senate $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00492785&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Ted Cruz for Senate, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Mike Johnson",
+            "slug": "mike-johnson",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3300,
+            "fec_usd": 3300,
+            "fec_ids": ["C00608695"],
+            "description": "Per FEC filings: Mike Johnson for Louisiana $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00608695&two_year_transaction_period=2024", "title": "FEC receipts: FERTITTA, TILMAN to Mike Johnson for Louisiana, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 374833,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&two_year_transaction_period=2022", "title": "FEC itemized receipts: FERTITTA, TILMAN, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Cornyn Victory Committee",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00770180"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00770180&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to Cornyn Victory Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Scalise Leadership Fund",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00568162"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00568162&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to Scalise Leadership Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 39200,
+            "fec_usd": 39200,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00075820&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to NRCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Marco Rubio",
+            "slug": "marco-rubio",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5133,
+            "fec_usd": 5133,
+            "fec_ids": ["C00620518"],
+            "description": "Per FEC filings: Marco Rubio for Senate $5,133.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00620518&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to Marco Rubio for Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Rand Paul",
+            "slug": "rand-paul",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5133,
+            "fec_usd": 5133,
+            "fec_ids": ["C00496075"],
+            "description": "Per FEC filings: Rand Paul for US Senate $5,133.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00496075&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to Rand Paul for US Senate, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "JD Vance",
+            "slug": "jd-vance",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5133,
+            "fec_usd": 5133,
+            "fec_ids": ["C00772947", "C00783142"],
+            "description": "Per FEC filings: JD Vance for Senate Inc. $2,900; Vance for Oh Senate Republican Nominee Fund 2022 $2,233.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00783142&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to JD Vance for Senate Inc., 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00772947&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to Vance for Oh Senate Republican Nominee Fund 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Mehmet Oz",
+            "slug": "mehmet-oz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5133,
+            "fec_usd": 5133,
+            "fec_ids": ["C00772871", "C00795930"],
+            "description": "Per FEC filings: Doctor Oz for Senate $2,900; Oz for Pa Senate Republican Nominee Fund 2022 $2,233.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00795930&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to Doctor Oz for Senate, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00772871&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to Oz for Pa Senate Republican Nominee Fund 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2900,
+            "fec_usd": 2900,
+            "fec_ids": ["C00409581"],
+            "description": "Per FEC filings: Friends of John Thune $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00409581&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to Friends of John Thune, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Eric Schmitt",
+            "slug": "eric-schmitt",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2233,
+            "fec_usd": 2233,
+            "fec_ids": ["C00773184"],
+            "description": "Per FEC filings: Schmitt for Mo Senate Republican Nominee Fund 2022 $2,233.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00773184&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to Schmitt for Mo Senate Republican Nominee Fund 2022, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Markwayne Mullin",
+            "slug": "markwayne-mullin",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 2233,
+            "fec_usd": 2233,
+            "fec_ids": ["C00498345"],
+            "description": "Per FEC filings: Mullin for America $2,233.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00498345&two_year_transaction_period=2022", "title": "FEC receipts: FERTITTA, TILMAN to Mullin for America, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 642500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&two_year_transaction_period=2020", "title": "FEC itemized receipts: FERTITTA, TILMAN, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 123300,
+            "fec_usd": 123300,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00075820&two_year_transaction_period=2020", "title": "FEC receipts: FERTITTA, TILMAN to NRCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Scalise Leadership Fund",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00568162"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00568162&two_year_transaction_period=2020", "title": "FEC receipts: FERTITTA, TILMAN to Scalise Leadership Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Republican National Committee",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 99400,
+            "fec_usd": 99400,
+            "fec_ids": ["C00003418"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00003418&two_year_transaction_period=2020", "title": "FEC receipts: FERTITTA, TILMAN to Republican National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 72700,
+            "fec_usd": 72700,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00027466&two_year_transaction_period=2020", "title": "FEC receipts: FERTITTA, TILMAN to NRSC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 70200,
+            "fec_usd": 70200,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $70,000; Donald J. Trump for President, Inc. $200.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00618389&two_year_transaction_period=2020", "title": "FEC receipts: FERTITTA, TILMAN to Trump Victory, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00580100&two_year_transaction_period=2020", "title": "FEC receipts: FERTITTA, TILMAN to Donald J. Trump for President, Inc., 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Majority Texas",
+            "kind": "pac",
+            "amount_usd": 65000,
+            "fec_usd": 65000,
+            "fec_ids": ["C00697730"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00697730&two_year_transaction_period=2020", "title": "FEC receipts: FERTITTA, TILMAN to Cornyn Majority Texas, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Majority Committee",
+            "kind": "pac",
+            "amount_usd": 40700,
+            "fec_usd": 40700,
+            "fec_ids": ["C00460378"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00460378&two_year_transaction_period=2020", "title": "FEC receipts: FERTITTA, TILMAN to Cornyn Majority Committee, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 307600,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&two_year_transaction_period=2018", "title": "FEC itemized receipts: FERTITTA, TILMAN, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Scalise Leadership Fund",
+            "kind": "pac",
+            "amount_usd": 110000,
+            "fec_usd": 110000,
+            "fec_ids": ["C00568162"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00568162&two_year_transaction_period=2018", "title": "FEC receipts: FERTITTA, TILMAN to Scalise Leadership Fund, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 42700,
+            "fec_usd": 42700,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00027466&two_year_transaction_period=2018", "title": "FEC receipts: FERTITTA, TILMAN to NRSC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Donald Trump",
+            "slug": "donald-trump",
+            "kind": "pac",
+            "side": "R",
+            "amount_usd": 40400,
+            "fec_usd": 40400,
+            "fec_ids": ["C00580100", "C00618389"],
+            "description": "Per FEC filings: Trump Victory $35,000; Donald J. Trump for President, Inc. $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00618389&two_year_transaction_period=2018", "title": "FEC receipts: FERTITTA, TILMAN to Trump Victory, 2018 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00580100&two_year_transaction_period=2018", "title": "FEC receipts: FERTITTA, TILMAN to Donald J. Trump for President, Inc., 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Majority Committee",
+            "kind": "pac",
+            "amount_usd": 38900,
+            "fec_usd": 38900,
+            "fec_ids": ["C00460378"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00460378&two_year_transaction_period=2018", "title": "FEC receipts: FERTITTA, TILMAN to Cornyn Majority Committee, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Keep the Senate Red 2018",
+            "kind": "party",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00683029"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00683029&two_year_transaction_period=2018", "title": "FEC receipts: FERTITTA, TILMAN to Keep the Senate Red 2018, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Ted Cruz",
+            "slug": "ted-cruz",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 13500,
+            "fec_usd": 13500,
+            "fec_ids": ["C00492785"],
+            "description": "Per FEC filings: Ted Cruz for Senate $13,500.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00492785&two_year_transaction_period=2018", "title": "FEC receipts: FERTITTA, TILMAN to Ted Cruz for Senate, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 341950,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&two_year_transaction_period=2016", "title": "FEC itemized receipts: FERTITTA, TILMAN, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Team Ryan",
+            "kind": "pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00545947"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00545947&two_year_transaction_period=2016", "title": "FEC receipts: FERTITTA, TILMAN to Team Ryan, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRCC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 89600,
+            "fec_usd": 89600,
+            "fec_ids": ["C00075820"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00075820&two_year_transaction_period=2016", "title": "FEC receipts: FERTITTA, TILMAN to NRCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Cornyn Majority Committee",
+            "kind": "pac",
+            "amount_usd": 43800,
+            "fec_usd": 43800,
+            "fec_ids": ["C00460378"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00460378&two_year_transaction_period=2016", "title": "FEC receipts: FERTITTA, TILMAN to Cornyn Majority Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "NRSC",
+            "kind": "party",
+            "side": "R",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00027466"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=FERTITTA%2C+TILMAN&committee_id=C00027466&two_year_transaction_period=2016", "title": "FEC receipts: FERTITTA, TILMAN to NRSC, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

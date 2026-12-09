@@ -1,0 +1,142 @@
+{
+  "name": "Leon Black",
+  "aliases": [
+    "Leon David Black"
+  ],
+  "public_figure": true,
+  "sector": "business",
+  "groups": [],
+  "lean": [],
+  "current_role": "Co-founder and former CEO of Apollo Global Management",
+  "summary": "Leon Black co-founded the private-equity giant Apollo Global Management with Marc Rowan and Josh Harris and chaired the Museum of Modern Art. He paid Jeffrey Epstein $170 million between 2012 and 2017 for tax and estate advice, by the Senate Finance Committee's count, met him more than 100 times and made him a trustee of his foundation in 1997. He left Apollo in 2021 after an outside review of those payments. Senator Ron Wyden referred his findings to the House Oversight Committee in June 2026, and Apollo shareholders sued Black and Rowan in March 2026. Black says he regrets the relationship and knew nothing of Epstein's crimes.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Leon_Black",
+      "title": "Leon Black — Wikipedia"
+    },
+    {
+      "url": "https://www.finance.senate.gov/ranking-members-news/wyden-releases-new-information-on-financing-of-jeffrey-epsteins-operations-by-billionaire-leon-black-seeks-documents-from-trump-administration",
+      "title": "Wyden Releases New Information on Financing of Jeffrey Epstein's Operations by Billionaire Leon Black, Seeks Documents from Trump Administration — U.S. Senate Finance Committee"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1990,
+      "end_year": 2021,
+      "role": "Co-founder, CEO and chairman",
+      "org": "Apollo Global Management",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leon_Black",
+          "title": "Leon Black — Wikipedia"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "end_year": 2021,
+      "role": "Chairman",
+      "org": "Museum of Modern Art",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leon_Black",
+          "title": "Leon Black — Wikipedia"
+        }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Jeffrey Epstein",
+      "slug": "jeffrey-epstein",
+      "relationship_type": "funded_by",
+      "description": "Paid Epstein $170 million in 2012–2017 for tax and estate advice (Senate Finance Committee figure), made him a trustee of his foundation in 1997 and met him more than 100 times. Black says he regrets the relationship.",
+      "start_year": 1997,
+      "end_year": 2018,
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://www.finance.senate.gov/ranking-members-news/wyden-releases-new-information-on-financing-of-jeffrey-epsteins-operations-by-billionaire-leon-black-seeks-documents-from-trump-administration",
+          "title": "Wyden Releases New Information on Financing of Jeffrey Epstein's Operations by Billionaire Leon Black, Seeks Documents from Trump Administration — U.S. Senate Finance Committee"
+        },
+        {
+          "url": "https://www.nytimes.com/2020/10/12/business/leon-black-jeffrey-epstein.html",
+          "title": "The Billionaire Who Stood by Jeffrey Epstein — The New York Times"
+        }
+      ]
+    },
+    {
+      "name": "Marc Rowan",
+      "slug": "marc-rowan",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Apollo with Rowan and Josh Harris in 1990; shareholders sued both in 2026 over Epstein disclosures.",
+      "start_year": 1990,
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leon_Black",
+          "title": "Leon Black — Wikipedia"
+        },
+        {
+          "url": "https://www.reuters.com/sustainability/boards-policy-regulation/apollo-leon-black-sued-allegedly-concealing-epstein-business-ties-shareholders-2026-03-03/",
+          "title": "Apollo, Leon Black sued for allegedly concealing Epstein business ties from shareholders — Reuters"
+        }
+      ]
+    },
+    {
+      "name": "Ron Wyden",
+      "slug": "ron-wyden",
+      "relationship_type": "enemy",
+      "description": "As Senate Finance chair and then ranking member, Wyden has investigated Black's $158–170 million in payments to Epstein and pressed the IRS and DOJ to act; Black says the payments were for tax advice.",
+      "start_year": 2022,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.finance.senate.gov/chairmans-news/wyden-unveils-ongoing-investigation-into-private-equity-billionaire-leon-blacks-tax-planning-and-financial-ties-with-jeffrey-epstein", "title": "Senate Finance: Wyden unveils investigation into Leon Black" },
+        { "url": "https://www.cbsnews.com/news/sen-ron-wyden-leon-black-paid-epstein-170-million-tax-planning/", "title": "CBS News: Wyden wants to know why Black paid Epstein $170 million" }
+      ]
+    },
+    {
+      "name": "Josh Harris",
+      "slug": "josh-harris",
+      "relationship_type": "co-founder",
+      "description": "Apollo co-founder per the firm's securities filings; Black's 2022 court filing disputed this, saying Harris joined soon after as a junior employee.",
+      "start_year": 1990,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.inquirer.com/business/josh-harris-76ers-apollo-leon-black-rowan-ceo-20210206.html", "title": "Philadelphia Inquirer: Josh Harris, Apollo, Black and Rowan" },
+        { "url": "https://www.axios.com/2022/01/24/wall-streets-billionaire-soap-opera-gets-messier", "title": "Axios: Wall Street's billionaire soap opera gets messier" }
+      ]
+    },
+    {
+      "name": "Josh Harris",
+      "slug": "josh-harris",
+      "relationship_type": "enemy",
+      "description": "Pressed Black to give up Apollo's top roles over his Epstein payments in 2021; in a 2022 court filing Black accused Harris of a \"coup\" and \"malicious campaign,\" which Harris's side denied.",
+      "start_year": 2021,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2021-04-30/apollo-apo-billionaire-founders-brawl-shunting-aside-josh-harris", "title": "Bloomberg: Apollo founders' brawl" },
+        { "url": "https://www.foxbusiness.com/business-leaders/dispute-between-apollo-co-founders-black-harris-boils-over", "title": "Fox Business: Dispute between Apollo co-founders boils over" }
+      ]
+    },
+    {
+      "name": "Michael Milken",
+      "slug": "michael-milken",
+      "relationship_type": "employer",
+      "description": "Drexel Burnham Lambert's junk-bond chief; Black, who headed Drexel's M&A group, worked closely with him and was described as his right-hand man until the firm collapsed in 1990.",
+      "start_year": 1977,
+      "end_year": 1990,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/1996-07-28/leon-black-wall-streets-dr-dot-no", "title": "Bloomberg: Leon Black, Wall Street's Dr. No" },
+        { "url": "https://en.wikipedia.org/wiki/Leon_Black", "title": "Wikipedia: Leon Black" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

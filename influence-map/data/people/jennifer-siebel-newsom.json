@@ -1,0 +1,123 @@
+{
+  "name": "Jennifer Siebel Newsom",
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["2028-race"],
+  "race_2028": {
+    "role": "camp",
+    "contenders": ["gavin-newsom"],
+    "basis": "His wife and First Partner of California.",
+    "sources": [
+      { "url": "https://en.wikipedia.org/wiki/Jennifer_Siebel_Newsom", "title": "Wikipedia: Jennifer Siebel Newsom" }
+    ]
+  },
+  "photo": {
+    "file": "jennifer-siebel-newsom.png",
+    "credit": "Cali gov",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:JSN-Headshots-2021-Bio_(cropped).png", "title": "File:JSN-Headshots-2021-Bio (cropped).png — Wikimedia Commons" }
+  },
+  "current_role": "First Partner of California (since 2019); documentary filmmaker",
+  "summary": "Jennifer Siebel Newsom is a documentary filmmaker (The Mask You Live In) who has been First Partner of California since 2019, after serving as second lady of California and first lady of San Francisco. On June 15, 2026 Gavin Newsom said the Justice Department was investigating him and his wife, with records subpoenaed from their businesses and nonprofits; he called it a politically motivated \"fishing expedition.\" Reports differ on the target: a source told CNN only Siebel Newsom was under investigation, and ABC reported the probe was looking at her taxes. No charges had been reported.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jennifer_Siebel_Newsom", "title": "Wikipedia: Jennifer Siebel Newsom" },
+    { "url": "https://www.cbsnews.com/news/gavin-newsom-justice-department-investigation/", "title": "CBS News: Gavin Newsom says Justice Department is investigating him and his wife (June 15, 2026)" },
+    { "url": "https://wtop.com/national/2026/06/california-gov-gavin-newsom-says-trumps-justice-department-is-investigating-him-and-his-wife/", "title": "WTOP (AP): California Gov. Gavin Newsom says Trump's Justice Department is investigating him and his wife (June 2026)" },
+    { "url": "https://m.washingtontimes.com/news/2026/jun/15/gavin-newsom-fumes-doj-investigating-wife-calls-trump-political/", "title": "Washington Times: Gavin Newsom fumes as DOJ investigates wife, calls it political (June 15, 2026)" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": null,
+      "role": "First Partner of California",
+      "org": "State of California",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jennifer_Siebel_Newsom", "title": "Wikipedia: Jennifer Siebel Newsom" }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "name": "Gavin Newsom",
+      "slug": "gavin-newsom",
+      "relationship_type": "family",
+      "description": "Her husband.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.99,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jennifer_Siebel_Newsom", "title": "Wikipedia: Jennifer Siebel Newsom" },
+        { "url": "https://www.gov.ca.gov/about/first-partner/about-first-partner/", "title": "Jennifer Siebel Newsom, First Partner — Office of the Governor of California" }
+      ]
+    },
+    {
+      "name": "Harvey Weinstein",
+      "slug": "harvey-weinstein",
+      "relationship_type": "enemy",
+      "description": "Film producer she testified in November 2022, as \"Jane Doe 4\" in his Los Angeles trial, had raped her in 2005; his lawyer attacked her credibility.",
+      "start_year": 2022,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.npr.org/2022/11/15/1136856763/harvey-weinstein-rape-trial-jennifer-siebel-newsom-california-gavin", "title": "NPR: Siebel Newsom testifies at Weinstein trial" },
+        { "url": "https://www.cnbc.com/2022/11/15/jennifer-siebel-newsom-breaks-down-in-tears-at-harvey-weinstein-trial.html", "title": "CNBC: Siebel Newsom at Weinstein trial" }
+      ]
+    },
+    {
+      "name": "Tom Siebel",
+      "slug": "tom-siebel",
+      "relationship_type": "family",
+      "description": "Second cousin once removed (per the Los Angeles Times); the C3.ai founder and billionaire Trump donor hosted a 2024 Trump fundraiser in Woodside.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.scmp.com/magazines/style/entertainment/article/3295797/meet-jennifer-siebel-newsoms-trump-loving-billionaire-cousin-tom-siebel-relative-california-governor", "title": "SCMP: Meet Jennifer Siebel Newsom's Trump-loving billionaire cousin Tom Siebel" },
+        { "url": "https://sfist.com/2024/09/10/jennifer-siebel-newsoms-cousin-hosting-trump-fundraiser-in-woodside", "title": "SFist: Siebel Newsom's cousin hosting Trump fundraiser" }
+      ],
+      "public_figure_confirmed": true
+    },
+    {
+      "name": "Reese Witherspoon",
+      "slug": "reese-witherspoon",
+      "relationship_type": "colleague",
+      "description": "Siebel Newsom made the 2022 documentary Fair Play with Witherspoon's production company Hello Sunshine.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://news.yahoo.com/moms-unequal-topic-california-first-080000517.html", "title": "Yahoo News: Moms' unequal work is topic of Siebel Newsom's new film" },
+        { "url": "https://therepproject.org/fair-play-film-screening/", "title": "The Representation Project: Fair Play screening" }
+      ]
+    },
+    {
+      "name": "Eve Rodsky",
+      "slug": "eve-rodsky",
+      "relationship_type": "colleague",
+      "description": "Siebel Newsom's 2022 documentary Fair Play was based on Rodsky's bestselling book of the same name.",
+      "start_year": 2022,
+      "end_year": 2022,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://fairplaylife.com/documentary", "title": "Fair Play: the documentary" },
+        { "url": "https://therepproject.org/fair-play-film-screening/", "title": "The Representation Project: Fair Play screening" }
+      ]
+    }
+  ],
+  "aliases": [],
+  "affiliations": [],
+  "notes": "Researched in a sandbox that could run web searches but not open most pages; facts were checked against search results tied to each cited URL. Lean sources were confirmed through web search results rather than opened pages (2026-11-20). December 2026 news check: updated from web searches restricted to established outlets (news pages could not be opened directly).",
+  "last_researched": "2026-12-04",
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Democrat; First Partner of California, married to Democratic governor Gavin Newsom; endorsed Elizabeth Warren for president in 2020.",
+      "sources": [
+        { "url": "https://preview-prod.w.sfchronicle.com/politics/article/Jennifer-Siebel-Newsom-endorses-Elizabeth-Warren-15093393.php", "title": "Jennifer Siebel Newsom endorses Elizabeth Warren — San Francisco Chronicle" },
+        { "url": "https://www.democracyinaction.us/2020/warren/warrencaendorse.html", "title": "Elizabeth Warren California endorsements — Democracy in Action" }
+      ]
+    }
+  ]
+}

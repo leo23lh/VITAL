@@ -1,0 +1,136 @@
+{
+  "name": "Casey DeSantis",
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["2028-race"],
+  "race_2028": {
+    "role": "camp",
+    "contenders": ["ron-desantis"],
+    "basis": "Widely described as her husband's closest confidant, with more sway than any other adviser.",
+    "sources": [
+      { "url": "https://www.yahoo.com/entertainment/meet-ron-desantis-inner-circle-093000673.html", "title": "Yahoo News: Meet Ron DeSantis' inner circle" }
+    ]
+  },
+  "photo": {
+    "file": "casey-desantis.jpg",
+    "credit": "State of Florida, office of the governor",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Casey_DeSantis,_first_lady_of_Florida_(cropped).jpg", "title": "File:Casey DeSantis, first lady of Florida (cropped).jpg — Wikimedia Commons" }
+  },
+  "current_role": "First Lady of Florida (since 2019)",
+  "summary": "Casey DeSantis, a former television journalist, has been first lady of Florida since 2019 and is described as Ron DeSantis's most influential adviser. She weighed running to succeed him in 2026, which donors encouraged, amid controversy over her Hope Florida initiative.",
+  "sources": [
+    { "url": "https://www.yahoo.com/entertainment/meet-ron-desantis-inner-circle-093000673.html", "title": "Yahoo News: Meet Ron DeSantis' inner circle" },
+    { "url": "https://www.yahoo.com/news/casey-desantis-considers-running-florida-032348519.html", "title": "NBC News via Yahoo: Casey DeSantis considers running for Florida governor" }
+  ],
+  "timeline": [
+    {
+      "year": 2019,
+      "end_year": null,
+      "role": "First Lady of Florida",
+      "org": "State of Florida",
+      "sources": [
+        { "url": "https://www.yahoo.com/entertainment/meet-ron-desantis-inner-circle-093000673.html", "title": "Yahoo News: Meet Ron DeSantis' inner circle" }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "name": "Ron DeSantis",
+      "slug": "ron-desantis",
+      "relationship_type": "family",
+      "description": "Her husband; she is his closest adviser.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.99,
+      "sources": [
+        { "url": "https://www.yahoo.com/entertainment/meet-ron-desantis-inner-circle-093000673.html", "title": "Yahoo News: Meet Ron DeSantis' inner circle" },
+        { "url": "https://www.foxnews.com/politics/who-casey-desantis-get-know-first-lady-florida", "title": "Who is Casey DeSantis? Get to know the First Lady of Florida — Fox News" },
+        { "url": "https://floridapolitics.com/archives/722987-as-ron-desantis-talks-up-his-wife-as-next-governor-heres-what-to-know-about-casey-desantis/", "title": "As Ron DeSantis talks up his wife as next Governor, here's what to know about Casey DeSantis — Florida Politics" }
+      ]
+    },
+    {
+      "name": "Byron Donalds",
+      "slug": "byron-donalds",
+      "relationship_type": "rival",
+      "description": "Polled as a likely rival to Trump-endorsed Donalds for Florida governor in 2026; she never entered the race.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.yahoo.com/news/articles/unf-poll-casey-desantis-now-090604231.html", "title": "UNF poll: Casey DeSantis vs Byron Donalds — Yahoo News" },
+        { "url": "https://www.yahoo.com/news/desantis-slams-trump-choice-next-211100125.html", "title": "DeSantis slams Trump choice for next governor — Yahoo News" },
+        { "url": "https://www.wlrn.org/light/government-politics/2026-08-06/gop-gubernatorial-primary-election-seems-a-foregone-conclusion", "title": "GOP gubernatorial primary seems a foregone conclusion — WLRN" }
+      ]
+    },
+    {
+      "name": "James Uthmeier",
+      "slug": "james-uthmeier",
+      "relationship_type": "ally",
+      "description": "Named in a grand jury report on the $10 million Hope Florida settlement diversion; no charges, and the report was later expunged. Contested.",
+      "start_year": 2024,
+      "end_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/grand-jury-report-hope-florida/", "title": "CBS News: Grand jury report on Hope Florida" },
+        { "url": "https://wusf.org/politics-issues/2026-10-08/appeals-court-expunges-hope-florida-grand-jury-report", "title": "WUSF: Appeals court expunges Hope Florida grand jury report" }
+      ]
+    },
+    {
+      "name": "Alex Andrade",
+      "slug": "alex-andrade",
+      "relationship_type": "enemy",
+      "description": "Republican Florida House member who in 2025 led the legislative probe of the $10 million Centene settlement payment to the Hope Florida Foundation, her signature initiative, and referred findings to prosecutors; the DeSantises deny wrongdoing.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.axios.com/local/miami/2025/04/11/hope-florida-casey-desantis-donation", "title": "Axios: The Hope Florida controversy, explained" },
+        { "url": "https://wusf.org/text/politics-issues/2025-04-28/hope-florida-timeline-how-desantis-backed-state-charity-accused-wrongdoing", "title": "WUSF: Hope Florida timeline" }
+      ]
+    },
+    {
+      "name": "Jay Collins",
+      "slug": "jay-collins",
+      "relationship_type": "ally",
+      "description": "Lt. Gov. Jay Collins, appointed by Ron DeSantis in 2025, publicly backed Hope Florida, the program she spearheaded, and said he was considering asking her to be his running mate for governor.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://floridapolitics.com/archives/749963-amid-lg-chatter-and-2026-speculation-jay-collins-praises-hope-florida-at-gop-event", "title": "Florida Politics: Jay Collins praises Hope Florida at GOP event" },
+        { "url": "https://gazette.com/?p=1546173", "title": "Gazette: Florida Lt. Gov. would consider Casey DeSantis as running mate" }
+      ]
+    },
+    {
+      "name": "Susie Wiles",
+      "slug": "susie-wiles",
+      "relationship_type": "enemy",
+      "description": "Reported to be among the top DeSantis advisers suspicious of Wiles after the 2019 donor-memo leak that led to Wiles's ouster, and faulted with driving a wedge between the 2024 DeSantis campaign and Wiles. Wiles has since said the feud is behind her.",
+      "start_year": 2019,
+      "end_year": null,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.yahoo.com/news/casey-desantis-x-factor-florida-160100049.html", "title": "Yahoo/Politico: Casey DeSantis, the X-factor in the governor's inner circle" },
+        { "url": "https://www.yahoo.com/news/florida-republicans-thrilled-susie-wiles-210000120.html", "title": "Yahoo: Florida Republicans are thrilled about Susie Wiles — with one big exception" },
+        { "url": "https://www.aol.com/susie-wiles-says-her-nasty-100000868.html", "title": "AOL: Susie Wiles says her nasty spat with DeSantis is in the rearview mirror" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox that could run web searches but not open most pages. Whether she entered the 2026 governor's race could not be confirmed from the sources found, so it is left out. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "aliases": [],
+  "affiliations": [],
+  "last_researched": "2026-12-04",
+  "lean": [
+    {
+      "value": 2,
+      "start_year": 2019,
+      "end_year": null,
+      "basis": "Republican first lady of Florida, described as Ron DeSantis's most influential adviser; weighed a 2026 Republican run for governor with donor encouragement.",
+      "sources": [
+        { "url": "https://www.yahoo.com/entertainment/meet-ron-desantis-inner-circle-093000673.html", "title": "Yahoo News: Meet Ron DeSantis' inner circle" },
+        { "url": "https://www.yahoo.com/news/casey-desantis-considers-running-florida-032348519.html", "title": "NBC News via Yahoo: Casey DeSantis considers running for Florida governor" }
+      ]
+    }
+  ]
+}

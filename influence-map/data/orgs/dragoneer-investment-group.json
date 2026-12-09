@@ -1,0 +1,65 @@
+{
+  "name": "Dragoneer Investment Group",
+  "aliases": ["Dragoneer"],
+  "kind": "investment-firm",
+  "founded": 2012,
+  "groups": ["ai-race"],
+  "summary": "A San Francisco growth investor founded in 2012 by Marc Stad, formerly of TPG and McKinsey, that buys into late-stage technology companies and public stocks. It wrote a $2.8 billion check to lead OpenAI's $8.3 billion round in August 2025 and co-led two of Anthropic's 2026 rounds; earlier bets include Airbnb, Databricks, Snowflake and Uber. Dealroom puts its regulatory assets at about $37 billion.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Dragoneer_Investment_Group", "title": "Dragoneer Investment Group — Wikipedia" },
+    { "url": "https://dealroom.net/blog/top-venture-capital-firms", "title": "Top Venture Capital Firms 2026: 18 Largest by AUM, Exits — Dealroom" },
+    { "url": "https://fortune.com/2025/08/01/openai-funding-oversubscribed-early-investors-new-partners-dragoneer/", "title": "OpenAI funding oversubscribed as Dragoneer leads — Fortune" }
+  ],
+  "connections": [
+    {
+      "name": "Marc Stad",
+      "slug": "marc-stad",
+      "relationship_type": "co-founder",
+      "description": "Founder (2012).",
+      "start_year": 2012,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dragoneer_Investment_Group", "title": "Dragoneer Investment Group — Wikipedia" },
+        { "url": "https://fortune.com/40-under-40/2018/marc-stad/", "title": "Marc Stad — Fortune 40 Under 40 (2018)" },
+        { "url": "https://www.si.com/nba/timberwolves/what-to-know-about-marc-stad", "title": "What to Know About Marc Stad, the New Majority Owner of the Timberwolves — Sports Illustrated" }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "relationship_type": "funded_by",
+      "description": "Led OpenAI's $8.3 billion round in August 2025 with a $2.8 billion check.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://fortune.com/2025/08/01/openai-funding-oversubscribed-early-investors-new-partners-dragoneer/", "title": "OpenAI funding oversubscribed as Dragoneer leads — Fortune" },
+        { "url": "https://siliconangle.com/2025/08/01/openai-reportedly-raises-8-3b-funding-annualized-revenue-tops-13b/", "title": "OpenAI reportedly raises $8.3B as annualized revenue tops $13B — SiliconANGLE" }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "relationship_type": "funded_by",
+      "description": "Co-led Anthropic's $30 billion round in February 2026 and was one of four leads of its $65 billion round that May.",
+      "start_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation", "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation — Anthropic" },
+        { "url": "https://the-decoder.com/anthropic-raises-30-billion-pushing-valuation-to-380-billion/", "title": "Anthropic raises $30 billion, pushing valuation to $380 billion — The Decoder" }
+      ]
+    },
+    {
+      "name": "Databricks",
+      "slug": "databricks",
+      "relationship_type": "funded_by",
+      "description": "A Databricks investor since 2019.",
+      "start_year": 2019,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dragoneer_Investment_Group", "title": "Dragoneer Investment Group — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

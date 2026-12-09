@@ -1,0 +1,871 @@
+{
+  "name": "Haim Saban",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "business",
+  "groups": ["middle-east"],
+  "lean": [
+    {
+      "value": -2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "A major donor to the Democratic Party and the Clintons; called Trump \"a danger to America\" in 2016.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "haim-saban.jpg",
+    "credit": "U.S. Department of State from United States",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Haim_Saban.jpg", "title": "File:Haim Saban.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Media investor; chairman of Saban Capital Group; major Democratic and pro-Israel donor",
+  "summary": "Haim Saban made his fortune with Power Rangers and later bought into Univision and ProSiebenSat.1. One of the Democratic Party's biggest donors, he is a close friend and backer of the Clintons, gave $7 million to the pro-Clinton super PAC in 2016, and is an outspoken supporter of Israel who called Bernie Sanders \"an anti-Israel person\".",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 1988,
+      "end_year": 2002,
+      "role": "Founder",
+      "org": "Saban Entertainment",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2001,
+      "end_year": null,
+      "role": "Chairman",
+      "org": "Saban Capital Group",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Hillary Clinton",
+      "slug": "hillary-clinton",
+      "relationship_type": "friend",
+      "description": "Clinton called him \"a very good friend, supporter and adviser\"; he gave $7 million to the pro-Clinton super PAC in 2016.",
+      "start_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.nytimes.com/2004/09/05/business/yourmoney/05sab.html?ei=5088&en=9eb8c2a72c2b5e7d&ex=1252123200&partner=rssnyt&pagewanted=print&position", "title": "Schlepping to Moguldom — The New York Times" }
+      ]
+    },
+    {
+      "name": "Bill Clinton",
+      "slug": "bill-clinton",
+      "relationship_type": "funded_by",
+      "description": "A major Clinton-era donor who served on the President's Export Council.",
+      "start_year": 1992,
+      "end_year": 2001,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Called Trump \"a danger to America\" in 2016.",
+      "start_year": 2016,
+      "end_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "http://www.jewishjournal.com/danielle_berrin/article/sabans_confidence_in_hillary_clinton", "title": "Haim Saban's confidence in Hillary Clinton — The Jewish Journal of Greater Los Angeles" }
+      ]
+    },
+    {
+      "name": "Bernie Sanders",
+      "slug": "bernie-sanders",
+      "relationship_type": "enemy",
+      "description": "Called Sanders \"an anti-Israel person\".",
+      "start_year": 2016,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Haim_Saban", "title": "Haim Saban — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Senate Majority PAC",
+      "slug": "senate-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $5,610,852 from Haim Saban to SMP in 5 cycles (2016–2024).",
+      "start_year": 2016,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00484642&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to SMP" }
+      ]
+    },
+    {
+      "name": "Chuck Schumer",
+      "slug": "chuck-schumer",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $11,200 from Haim Saban to Friends of Schumer in 2 cycles (2016–2022).",
+      "start_year": 2015,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to Friends of Schumer" }
+      ]
+    },
+    {
+      "name": "Kamala Harris",
+      "slug": "kamala-harris",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $929,350 from Haim Saban to Kamala Harris for Senate, Fearless for the People PAC, Harris Victory Fund in 3 cycles (2016–2024).",
+      "start_year": 2016,
+      "end_year": 2024,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00571919&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Kamala Harris for Senate" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00629071&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Fearless for the People PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Harris Victory Fund" }
+      ]
+    },
+    {
+      "name": "House Majority PAC",
+      "slug": "house-majority-pac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $4,600,000 from Haim Saban to HMP in 5 cycles (2018–2026).",
+      "start_year": 2018,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00495028&two_year_transaction_period=2026", "title": "FEC receipts: SABAN, HAIM to HMP" }
+      ]
+    },
+    {
+      "name": "Nancy Pelosi",
+      "slug": "nancy-pelosi",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $286,900 from Haim Saban to PAC to the Future, Nancy Pelosi for Congress, Nancy Pelosi Victory Fund in 2 cycles (2020–2022).",
+      "start_year": 2019,
+      "end_year": 2021,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00344234&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to PAC to the Future" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00213512&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to Nancy Pelosi for Congress" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00492421&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to Nancy Pelosi Victory Fund" }
+      ]
+    },
+    {
+      "name": "Hakeem Jeffries",
+      "slug": "hakeem-jeffries",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $33,000 from Haim Saban to Jobs, Education, & Families First  Jeff PAC, Jeffries for Congress in 3 cycles (2020–2024).",
+      "start_year": 2019,
+      "end_year": 2023,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00617803&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Jobs, Education, & Families First  Jeff PAC" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00503052&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Jeffries for Congress" }
+      ]
+    },
+    {
+      "name": "AIPAC",
+      "slug": "aipac",
+      "relationship_type": "funded_by",
+      "description": "FEC filings show $5,000,000 from Haim Saban to United Democracy Project ('UDP') in 3 cycles (2022–2026).",
+      "start_year": 2022,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00799031&two_year_transaction_period=2026", "title": "FEC receipts: SABAN, HAIM to United Democracy Project ('UDP')" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04",
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 2805000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&two_year_transaction_period=2026", "title": "FEC itemized receipts: SABAN, HAIM, 2026 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "AIPAC",
+            "org": "aipac",
+            "kind": "super-pac",
+            "side": "both",
+            "amount_usd": 2000000,
+            "fec_usd": 2000000,
+            "fec_ids": ["C00799031"],
+            "description": "Per FEC filings: United Democracy Project ('UDP') $2,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00799031&two_year_transaction_period=2026", "title": "FEC receipts: SABAN, HAIM to United Democracy Project ('UDP'), 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Duty and Country",
+            "kind": "super-pac",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00666388"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00666388&two_year_transaction_period=2026", "title": "FEC receipts: SABAN, HAIM to Duty and Country, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: HMP $250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00495028&two_year_transaction_period=2026", "title": "FEC receipts: SABAN, HAIM to HMP, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00000935&two_year_transaction_period=2026", "title": "FEC receipts: SABAN, HAIM to DCCC, 2026 cycle" }
+            ]
+          },
+          {
+            "name": "Jeffries Victory Fund",
+            "kind": "pac",
+            "amount_usd": 70000,
+            "fec_usd": 70000,
+            "fec_ids": ["C00768200"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00768200&two_year_transaction_period=2026", "title": "FEC receipts: SABAN, HAIM to Jeffries Victory Fund, 2026 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 6619599,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&two_year_transaction_period=2024", "title": "FEC itemized receipts: SABAN, HAIM, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "AIPAC",
+            "org": "aipac",
+            "kind": "super-pac",
+            "side": "both",
+            "amount_usd": 2000000,
+            "fec_usd": 2000000,
+            "fec_ids": ["C00799031"],
+            "description": "Per FEC filings: United Democracy Project ('UDP') $2,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00799031&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to United Democracy Project ('UDP'), 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Harris Victory Fund",
+            "kind": "pac",
+            "amount_usd": 923000,
+            "fec_usd": 923000,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00744946&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Harris Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 578200,
+            "fec_usd": 578200,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00010603&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to DNC Services Corp / Democratic National Committee, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 350000,
+            "fec_usd": 350000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: HMP $350,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00495028&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to HMP, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00484642&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to SMP, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Jeffries Victory Fund",
+            "kind": "pac",
+            "amount_usd": 200000,
+            "fec_usd": 200000,
+            "fec_ids": ["C00768200"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00768200&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Jeffries Victory Fund, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 188400,
+            "fec_usd": 188400,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00000935&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to DCCC, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Newsom for California Governor 2022",
+            "kind": "super-pac",
+            "amount_usd": 50000,
+            "fec_usd": 50000,
+            "fec_ids": ["C00836353"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00836353&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Newsom for California Governor 2022, 2024 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 11600,
+            "fec_usd": 11600,
+            "fec_ids": ["C00503052", "C00617803"],
+            "description": "Per FEC filings: Jeffries for Congress $6,600; Jobs, Education, & Families First  Jeff PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00503052&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Jeffries for Congress, 2024 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00617803&two_year_transaction_period=2024", "title": "FEC receipts: SABAN, HAIM to Jobs, Education, & Families First  Jeff PAC, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 3947400,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&two_year_transaction_period=2022", "title": "FEC itemized receipts: SABAN, HAIM, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "AIPAC",
+            "org": "aipac",
+            "kind": "super-pac",
+            "side": "both",
+            "amount_usd": 1000000,
+            "fec_usd": 1000000,
+            "fec_ids": ["C00799031"],
+            "description": "Per FEC filings: United Democracy Project (UDP) $1,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00799031&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to United Democracy Project (UDP), 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00484642&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to SMP, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Democratic Grassroots Victory Fund",
+            "kind": "pac",
+            "amount_usd": 500000,
+            "fec_usd": 500000,
+            "fec_ids": ["C00658476"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00658476&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to Democratic Grassroots Victory Fund, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Nancy Pelosi",
+            "slug": "nancy-pelosi",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 271300,
+            "fec_usd": 271300,
+            "fec_ids": ["C00213512", "C00344234", "C00492421"],
+            "description": "Per FEC filings: Nancy Pelosi Victory Fund $263,400; PAC to the Future $5,000; Nancy Pelosi for Congress $2,900.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00492421&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to Nancy Pelosi Victory Fund, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00344234&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to PAC to the Future, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00213512&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to Nancy Pelosi for Congress, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 255500,
+            "fec_usd": 255500,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00000935&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to DCCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 255500,
+            "fec_usd": 255500,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00042366&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to DSCC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 250000,
+            "fec_usd": 250000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: House Majority PAC $250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00495028&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to House Majority PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 249500,
+            "fec_usd": 249500,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00010603&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to DNC Services Corp / Democratic National Committee, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 10800,
+            "fec_usd": 10800,
+            "fec_ids": ["C00503052", "C00617803"],
+            "description": "Per FEC filings: Jeffries for Congress $5,800; Jobs, Education, & Families First  Jeff PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00503052&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to Jeffries for Congress, 2022 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00617803&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to Jobs, Education, & Families First  Jeff PAC, 2022 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5800,
+            "fec_usd": 5800,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,800.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00346312&two_year_transaction_period=2022", "title": "FEC receipts: SABAN, HAIM to Friends of Schumer, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 5872752,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&two_year_transaction_period=2020", "title": "FEC itemized receipts: SABAN, HAIM, 2020 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 2500000,
+            "fec_usd": 2500000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: House Majority PAC $2,500,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00495028&two_year_transaction_period=2020", "title": "FEC receipts: SABAN, HAIM to House Majority PAC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1510852,
+            "fec_usd": 1510852,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $1,510,852.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00484642&two_year_transaction_period=2020", "title": "FEC receipts: SABAN, HAIM to SMP, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Biden Victory Fund",
+            "kind": "pac",
+            "amount_usd": 725000,
+            "fec_usd": 725000,
+            "fec_ids": ["C00744946"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00744946&two_year_transaction_period=2020", "title": "FEC receipts: SABAN, HAIM to Biden Victory Fund, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 248500,
+            "fec_usd": 248500,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00042366&two_year_transaction_period=2020", "title": "FEC receipts: SABAN, HAIM to DSCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp / Democratic National Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 167000,
+            "fec_usd": 167000,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00010603&two_year_transaction_period=2020", "title": "FEC receipts: SABAN, HAIM to DNC Services Corp / Democratic National Committee, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Impact 2020",
+            "kind": "pac",
+            "amount_usd": 52300,
+            "fec_usd": 52300,
+            "fec_ids": ["C00698548"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00698548&two_year_transaction_period=2020", "title": "FEC receipts: SABAN, HAIM to Senate Impact 2020, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 35500,
+            "fec_usd": 35500,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00000935&two_year_transaction_period=2020", "title": "FEC receipts: SABAN, HAIM to DCCC, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Nancy Pelosi",
+            "slug": "nancy-pelosi",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 15600,
+            "fec_usd": 15600,
+            "fec_ids": ["C00213512", "C00344234"],
+            "description": "Per FEC filings: PAC to the Future $10,000; Nancy Pelosi for Congress $5,600.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00344234&two_year_transaction_period=2020", "title": "FEC receipts: SABAN, HAIM to PAC to the Future, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00213512&two_year_transaction_period=2020", "title": "FEC receipts: SABAN, HAIM to Nancy Pelosi for Congress, 2020 cycle" }
+            ]
+          },
+          {
+            "name": "Hakeem Jeffries",
+            "slug": "hakeem-jeffries",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 10600,
+            "fec_usd": 10600,
+            "fec_ids": ["C00503052", "C00617803"],
+            "description": "Per FEC filings: Jeffries for Congress $5,600; Jobs, Education, & Families First - Jeff PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00503052&two_year_transaction_period=2020", "title": "FEC receipts: SABAN, HAIM to Jeffries for Congress, 2020 cycle" },
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00617803&two_year_transaction_period=2020", "title": "FEC receipts: SABAN, HAIM to Jobs, Education, & Families First - Jeff PAC, 2020 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 4339900,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&two_year_transaction_period=2018", "title": "FEC itemized receipts: SABAN, HAIM, 2018 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 2000000,
+            "fec_usd": 2000000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: SMP $2,000,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00484642&two_year_transaction_period=2018", "title": "FEC receipts: SABAN, HAIM to SMP, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "House Majority PAC",
+            "org": "house-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1250000,
+            "fec_usd": 1250000,
+            "fec_ids": ["C00495028"],
+            "description": "Per FEC filings: House Majority PAC $1,250,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00495028&two_year_transaction_period=2018", "title": "FEC receipts: SABAN, HAIM to House Majority PAC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 474600,
+            "fec_usd": 474600,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00000935&two_year_transaction_period=2018", "title": "FEC receipts: SABAN, HAIM to DCCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "McCaskill 2018 Victory",
+            "kind": "pac",
+            "amount_usd": 60000,
+            "fec_usd": 60000,
+            "fec_ids": ["C00667337"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00667337&two_year_transaction_period=2018", "title": "FEC receipts: SABAN, HAIM to McCaskill 2018 Victory, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Red to Blue Victory Fund",
+            "kind": "pac",
+            "amount_usd": 40500,
+            "fec_usd": 40500,
+            "fec_ids": ["C00686535"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00686535&two_year_transaction_period=2018", "title": "FEC receipts: SABAN, HAIM to Red to Blue Victory Fund, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33900,
+            "fec_usd": 33900,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00042366&two_year_transaction_period=2018", "title": "FEC receipts: SABAN, HAIM to DSCC, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "American Bridge 21St Century",
+            "kind": "super-pac",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00492140"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00492140&two_year_transaction_period=2018", "title": "FEC receipts: SABAN, HAIM to American Bridge 21St Century, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "PAC for a Change",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 25000,
+            "fec_usd": 25000,
+            "fec_ids": ["C00342048"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00342048&two_year_transaction_period=2018", "title": "FEC receipts: SABAN, HAIM to PAC for a Change, 2018 cycle" }
+            ]
+          },
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "pac",
+            "side": "D",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00629071"],
+            "description": "Per FEC filings: Fearless for the People PAC $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00629071&two_year_transaction_period=2018", "title": "FEC receipts: SABAN, HAIM to Fearless for the People PAC, 2018 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 9765551,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&two_year_transaction_period=2016", "title": "FEC itemized receipts: SABAN, HAIM, 2016 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Priorities USA Action",
+            "kind": "super-pac",
+            "amount_usd": 6115001,
+            "fec_usd": 6115001,
+            "fec_ids": ["C00495861"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00495861&two_year_transaction_period=2016", "title": "FEC receipts: SABAN, HAIM to Priorities USA Action, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Senate Majority PAC",
+            "org": "senate-majority-pac",
+            "kind": "super-pac",
+            "side": "D",
+            "amount_usd": 1350000,
+            "fec_usd": 1350000,
+            "fec_ids": ["C00484642"],
+            "description": "Per FEC filings: Senate Majority PAC $1,350,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00484642&two_year_transaction_period=2016", "title": "FEC receipts: SABAN, HAIM to Senate Majority PAC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Hillary Victory Fund",
+            "kind": "pac",
+            "amount_usd": 759500,
+            "fec_usd": 759500,
+            "fec_ids": ["C00586537"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00586537&two_year_transaction_period=2016", "title": "FEC receipts: SABAN, HAIM to Hillary Victory Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DNC Services Corp./dem. Nat'l Committee",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 264500,
+            "fec_usd": 264500,
+            "fec_ids": ["C00010603"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00010603&two_year_transaction_period=2016", "title": "FEC receipts: SABAN, HAIM to DNC Services Corp./dem. Nat'l Committee, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Hillary Action Fund",
+            "kind": "pac",
+            "amount_usd": 200400,
+            "fec_usd": 200400,
+            "fec_ids": ["C00619411"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00619411&two_year_transaction_period=2016", "title": "FEC receipts: SABAN, HAIM to Hillary Action Fund, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DCCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 116800,
+            "fec_usd": 116800,
+            "fec_ids": ["C00000935"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00000935&two_year_transaction_period=2016", "title": "FEC receipts: SABAN, HAIM to DCCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Committee for Maryland's Progress",
+            "kind": "super-pac",
+            "amount_usd": 100000,
+            "fec_usd": 100000,
+            "fec_ids": ["C00592683"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00592683&two_year_transaction_period=2016", "title": "FEC receipts: SABAN, HAIM to Committee for Maryland's Progress, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "DSCC",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 33400,
+            "fec_usd": 33400,
+            "fec_ids": ["C00042366"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00042366&two_year_transaction_period=2016", "title": "FEC receipts: SABAN, HAIM to DSCC, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Democratic Party of South Carolina",
+            "kind": "party",
+            "side": "D",
+            "amount_usd": 30000,
+            "fec_usd": 30000,
+            "fec_ids": ["C00007658"],
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00007658&two_year_transaction_period=2016", "title": "FEC receipts: SABAN, HAIM to Democratic Party of South Carolina, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Chuck Schumer",
+            "slug": "chuck-schumer",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 5400,
+            "fec_usd": 5400,
+            "fec_ids": ["C00346312"],
+            "description": "Per FEC filings: Friends of Schumer $5,400.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00346312&two_year_transaction_period=2016", "title": "FEC receipts: SABAN, HAIM to Friends of Schumer, 2016 cycle" }
+            ]
+          },
+          {
+            "name": "Kamala Harris",
+            "slug": "kamala-harris",
+            "kind": "candidate",
+            "side": "D",
+            "amount_usd": 1350,
+            "fec_usd": 1350,
+            "fec_ids": ["C00571919"],
+            "description": "Per FEC filings: Kamala Harris for Senate $1,350.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SABAN%2C+HAIM&committee_id=C00571919&two_year_transaction_period=2016", "title": "FEC receipts: SABAN, HAIM to Kamala Harris for Senate, 2016 cycle" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

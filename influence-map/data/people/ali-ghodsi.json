@@ -1,0 +1,100 @@
+{
+  "name": "Ali Ghodsi",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": [],
+  "photo": {
+    "file": "ali-ghodsi.jpg",
+    "credit": "DKP415",
+    "license": "CC BY-SA 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Databricks_Ali_Ghodsi_26.jpg", "title": "File:Databricks Ali Ghodsi 26.jpg — Wikimedia Commons" }
+  },
+  "current_role": "Co-founder and chief executive, Databricks",
+  "summary": "Ali Ghodsi, a Swedish-Iranian computer scientist, helped build the Apache Spark and Mesos projects at UC Berkeley and in 2013 co-founded Databricks, the data and AI company that sells Spark; he has been chief executive since 2016. In August 2026 he raised $5 billion at a $190 billion valuation in a round led by Coatue. Andreessen Horowitz led Databricks' first round, and Insight, Tiger Global, Thrive and Dragoneer are also investors.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Ali_Ghodsi", "title": "Ali Ghodsi — Wikipedia" },
+    { "url": "https://en.wikipedia.org/wiki/Databricks", "title": "Databricks — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2013,
+      "end_year": null,
+      "role": "Co-founder; chief executive since 2016",
+      "org": "Databricks",
+      "sources": [
+        { "url": "https://www.sics.se/media/news/former-sics-researcher-ali-ghodsi-new-ceo-of-databricks", "title": "Former SICS-researcher Ali Ghodsi new CEO of Databricks — RISE web site" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Databricks",
+      "slug": "databricks",
+      "relationship_type": "co-founder",
+      "description": "Co-founded it in 2013; chief executive since 2016.",
+      "start_year": 2013,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ali_Ghodsi", "title": "Ali Ghodsi — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Databricks", "title": "Databricks — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Ben Horowitz",
+      "slug": "ben-horowitz",
+      "relationship_type": "donor",
+      "description": "Horowitz's firm led Databricks' $14 million Series A in 2013 and he sits on its board; he backed making Ghodsi CEO.",
+      "start_year": 2013,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://fortune.com/2023/03/02/databricks-ben-horowitz-data-cloud-startup/", "title": "Databricks and Ben Horowitz — Fortune" },
+        { "url": "https://a16z.com/podcast/ben-horowitz-and-ali-ghodsi-how-to-run-a-billion-dollar-business/", "title": "Ben Horowitz and Ali Ghodsi: how to run a billion-dollar business — a16z" }
+      ]
+    },
+    {
+      "name": "Ion Stoica",
+      "slug": "ion-stoica",
+      "relationship_type": "co-founder",
+      "description": "Berkeley professor and fellow Databricks co-founder; first CEO and later executive chairman.",
+      "start_year": 2013,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ali_Ghodsi", "title": "Wikipedia: Ali Ghodsi" },
+        { "url": "https://www.pressreader.com/usa/forbes/20210615/281517934043379", "title": "Forbes: The Accidental Billionaire" }
+      ]
+    },
+    {
+      "name": "Matei Zaharia",
+      "slug": "matei-zaharia",
+      "relationship_type": "co-founder",
+      "description": "Creator of Apache Spark and fellow Databricks co-founder (chief technologist).",
+      "start_year": 2013,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ali_Ghodsi", "title": "Wikipedia: Ali Ghodsi" },
+        { "url": "https://www.pressreader.com/usa/forbes/20210615/281517934043379", "title": "Forbes: The Accidental Billionaire" }
+      ]
+    },
+    {
+      "name": "Naveen Rao",
+      "slug": "naveen-rao",
+      "relationship_type": "employee",
+      "description": "Co-founder and CEO of MosaicML, which Databricks bought for $1.3 billion in 2023; Rao then led generative AI at Databricks.",
+      "start_year": 2023,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/MosaicML", "title": "Wikipedia: MosaicML" },
+        { "url": "https://techcrunch.com/2023/06/26/databricks-picks-up-mosaicml-an-openai-competitor-for-1-3b/", "title": "TechCrunch: Databricks picks up MosaicML for $1.3B" }
+      ]
+    }
+  ],
+  "lean": [],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. No federal political gifts under his name were found in FEC filings or reporting (filings under the same name belong to someone at another company), so lean is left empty.",
+  "last_researched": "2026-12-04"
+}

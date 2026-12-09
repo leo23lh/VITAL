@@ -1,0 +1,102 @@
+{
+  "name": "Kirill Dmitriev",
+  "aliases": ["Kirill Aleksandrovich Dmitriev"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [],
+  "photo": {
+    "file": "kirill-dmitriev.jpg",
+    "credit": "kremlin.ru",
+    "license": "CC BY 4.0",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Kirill_Dmitriev_2026.jpg", "title": "File:Kirill Dmitriev 2026.jpg — Wikimedia Commons" }
+  },
+  "current_role": "CEO of the Russian Direct Investment Fund; Putin's special envoy on foreign investment and economic cooperation (since February 2025)",
+  "summary": "Kirill Dmitriev, educated at Stanford and Harvard and a former Goldman Sachs banker, runs Russia's sovereign wealth fund and is close to Putin's family. He had contacts with Jared Kushner's circle in Trump's first term, and since 2025 has been Putin's hand-picked negotiator with Trump's team, especially Steve Witkoff, on ending the Ukraine war.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Kirill_Dmitriev", "title": "Kirill Dmitriev — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": 2011,
+      "end_year": null,
+      "role": "CEO",
+      "org": "Russian Direct Investment Fund",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kirill_Dmitriev", "title": "Kirill Dmitriev — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": null,
+      "role": "Special Presidential Envoy on Foreign Investment and Economic Cooperation",
+      "org": "Russian Federation",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Kirill_Dmitriev", "title": "Kirill Dmitriev — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Steve Witkoff",
+      "slug": "steve-witkoff",
+      "relationship_type": "colleague",
+      "description": "Witkoff is his main counterpart in Ukraine peace talks.",
+      "start_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.ft.com/content/1138c633-7664-4a0b-af7e-8b343201ced1", "title": "The ex-Goldman banker who became Vladimir Putin's dealmaker — Financial Times" },
+        { "url": "https://www.reuters.com/world/europe/putins-investment-envoy-dmitriev-may-visit-washington-kremlin-says-2025-04-02/", "title": "Putin envoy Dmitriev, Trump envoy Witkoff meet in Washington — Reuters" }
+      ]
+    },
+    {
+      "name": "Jared Kushner",
+      "slug": "jared-kushner",
+      "relationship_type": "colleague",
+      "description": "Had contact with Kushner during Trump's first term.",
+      "start_year": 2016,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.ft.com/content/1138c633-7664-4a0b-af7e-8b343201ced1", "title": "The ex-Goldman banker who became Vladimir Putin's dealmaker — Financial Times" },
+        { "url": "https://www.reuters.com/world/europe/putins-investment-envoy-dmitriev-may-visit-washington-kremlin-says-2025-04-02/", "title": "Putin envoy Dmitriev, Trump envoy Witkoff meet in Washington — Reuters" }
+      ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "colleague",
+      "description": "Hand-picked by Putin to negotiate with the Trump administration on ending the war in Ukraine.",
+      "start_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.wsj.com/world/russia/russia-u-s-peace-business-ties-4db9b290", "title": "Make Money Not War: Trump's Real Plan for Peace in Ukraine — The Wall Street Journal" }
+      ]
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "slug": "volodymyr-zelenskyy",
+      "relationship_type": "enemy",
+      "description": "A 2025 \"U.S. peace plan\" was reported to be a recycled Russian document largely written by Dmitriev.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://theins.ru/en/politics/287159", "title": "Made in Moscow: The \"U.S. peace plan\" for Ukraine was substantially formulated months ago by Kremlin operative Kirill Dmitriev — The Insider" }
+      ]
+    },
+    {
+      "name": "Vladimir Putin",
+      "slug": "vladimir-putin",
+      "relationship_type": "employer",
+      "description": "Dmitriev runs his sovereign wealth fund and is his special envoy for economic cooperation and Ukraine talks with the U.S.",
+      "start_year": 2011,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Vladimir_Putin", "title": "Vladimir Putin — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Kirill_Dmitriev", "title": "Kirill Dmitriev — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Lean left empty on purpose: an autocratic foreign leader whose politics do not map onto the U.S. left–right scale. Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,98 @@
+{
+  "name": "Laura Loomer",
+  "aliases": ["Laura Elizabeth Loomer"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": ["media"],
+  "lean": [
+    {
+      "value": 3,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Widely described as a far-right activist; calls herself a \"pro-white nationalist\" and \"proud Islamophobe\".",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Laura_Loomer", "title": "Laura Loomer — Wikipedia" }
+      ]
+    }
+  ],
+  "current_role": "Far-right activist and host of Loomer Unleashed (Rumble); informal Trump adviser",
+  "summary": "Laura Loomer, a former Project Veritas and Infowars activist and twice-failed House candidate, has become an influential outside voice with Trump, who sought to hire her in 2023 and brought her on his campaign plane to the September 2024 debate. Marjorie Taylor Greene condemned her racist remarks about Kamala Harris; Donald Trump Jr. has praised her.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Laura_Loomer", "title": "Laura Loomer — Wikipedia" }
+  ],
+  "timeline": [
+    {
+      "year": null,
+      "end_year": null,
+      "role": "Host",
+      "org": "Loomer Unleashed (Rumble)",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Laura_Loomer", "title": "Laura Loomer — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "ally",
+      "description": "Trump sought to hire her for his 2024 campaign and she traveled with him to the September 2024 debate; she has pushed for staff firings in his administration.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Laura_Loomer", "title": "Laura Loomer — Wikipedia" },
+        { "url": "https://www.nytimes.com/2023/04/07/us/politics/trump-laura-loomer.html", "title": "Trump sought to hire Laura Loomer — The New York Times" },
+        { "url": "https://www.npr.org/2024/09/10/nx-s1-5107932/laura-loomer-presidential-debate-donald-trump-2024", "title": "Who is Laura Loomer, the far-right activist traveling with Trump? — NPR" }
+      ]
+    },
+    {
+      "name": "Marjorie Taylor Greene",
+      "slug": "marjorie-taylor-greene",
+      "relationship_type": "enemy",
+      "description": "Greene condemned her 2024 remarks about Kamala Harris as \"appalling\".",
+      "start_year": 2024,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.cnn.com/2024/09/12/politics/laura-loomer-donald-trump-influence/index.html", "title": "Laura Loomer, far-right provocateur who spread 9/11 conspiracy theory, influencing Trump as he searches for a message — CNN" }
+      ]
+    },
+    {
+      "name": "Donald Trump Jr.",
+      "slug": "donald-trump-jr",
+      "relationship_type": "ally",
+      "description": "Trump Jr. said in 2023 he would love to see her as press secretary.",
+      "start_year": 2023,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.yahoo.com/entertainment/donald-trump-jr-already-angling-153800786.html", "title": "Donald Trump Jr. Is Already Angling to Get This Controversial Internet Personality to Be Father's Donald's Press Secretary — SheKnows" }
+      ]
+    },
+    {
+      "name": "Zohran Mamdani",
+      "slug": "zohran-mamdani",
+      "relationship_type": "enemy",
+      "description": "Spread false claims linking Mamdani to a July 2025 shooting.",
+      "start_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.nytimes.com/2025/07/29/nyregion/nyc-shooting-anti-muslim-disinformation.html", "title": "After NYC shooting, anti-Muslim disinformation spreads — The New York Times" }
+      ]
+    },
+    {
+      "name": "Mike Waltz",
+      "slug": "mike-waltz",
+      "relationship_type": "enemy",
+      "description": "Loomer campaigned against national security adviser Waltz and his staff; after her April 2025 Oval Office meeting several NSC officials were fired, and when Waltz was moved out weeks later she texted \"Loomered.\"",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.axios.com/2025/04/03/trump-laura-loomer-fire-national-security-council", "title": "Axios: NSC firings after Loomer visit" },
+        { "url": "https://thedailybeast.com/laura-loomer-takes-victory-lap-after-waltzs-ouster-and-calls-for-more-blood", "title": "Daily Beast: Loomer takes victory lap after Waltz's ouster" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

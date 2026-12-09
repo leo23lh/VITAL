@@ -1,0 +1,221 @@
+{
+  "name": "OpenAI",
+  "aliases": [],
+  "kind": "company",
+  "founded": 2015,
+  "groups": ["ai-race"],
+  "summary": "OpenAI was founded as a nonprofit AI lab in December 2015, with Sam Altman and Elon Musk as co-chairs and Greg Brockman and Ilya Sutskever among the founders. It added a for-profit arm in 2019 and in October 2025 reorganized as OpenAI Group PBC, with the nonprofit holding about 26%; Altman is CEO.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/OpenAI", "title": "OpenAI — Wikipedia" },
+    { "url": "https://openai.com/index/introducing-openai/", "title": "OpenAI: Introducing OpenAI (2015)" }
+  ],
+  "connections": [
+    {
+      "name": "Sam Altman",
+      "slug": "sam-altman",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (2015); chief executive since 2019, briefly removed in November 2023.",
+      "start_year": 2015,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://openai.com/index/introducing-openai/", "title": "Introducing OpenAI — OpenAI" },
+        { "url": "https://en.wikipedia.org/wiki/OpenAI", "title": "OpenAI — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Sam_Altman", "title": "Sam Altman — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI", "title": "Removal of Sam Altman from OpenAI — Wikipedia" },
+        { "url": "https://www.cbsnews.com/news/trump-announces-private-sector-ai-infrastructure-investment", "title": "Trump announces private-sector AI infrastructure investment — CBS News" },
+        { "url": "https://www.aljazeera.com/news/2025/1/22/trump-announces-500bn-stargate-venture-to-build-up-ai-infrastucture", "title": "Trump announces $500bn 'Stargate' venture to build up AI infrastructure — Al Jazeera" },
+        { "url": "https://en.wikipedia.org/wiki/OpenAI", "title": "OpenAI — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Greg Brockman",
+      "slug": "greg-brockman",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (2015); CTO, then president.",
+      "start_year": 2015,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Greg_Brockman", "title": "Greg Brockman — Wikipedia" },
+        { "url": "https://openai.com/index/introducing-openai/", "title": "Introducing OpenAI — OpenAI" },
+        { "url": "https://en.wikipedia.org/wiki/OpenAI", "title": "OpenAI — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "co-founder",
+      "description": "Co-founder and co-chair (2015); left the board in February 2018.",
+      "start_year": 2015,
+      "end_year": 2018,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://openai.com/index/introducing-openai/", "title": "Introducing OpenAI — OpenAI" },
+        { "url": "https://openai.com/index/openai-elon-musk/", "title": "OpenAI and Elon Musk — OpenAI" },
+        { "url": "https://en.wikipedia.org/wiki/OpenAI", "title": "OpenAI — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "enemy",
+      "description": "Musk sued OpenAI in 2024 over its for-profit shift; a jury found his claims time-barred in May 2026.",
+      "start_year": 2024,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Musk_v._Altman", "title": "Musk v. Altman — Wikipedia" },
+        { "url": "https://www.npr.org/2026/05/18/nx-s1-5822366/musk-altman-openai-jury-verdict-claims-dismissed", "title": "Jury dismisses all claims in Elon Musk's lawsuit against OpenAI CEO Sam Altman — NPR" },
+        { "url": "https://www.axios.com/2026/05/18/musk-loses-ai-trial-openai-altman", "title": "Elon Musk loses lawsuit against OpenAI, Sam Altman — Axios" }
+      ]
+    },
+    {
+      "name": "Dario Amodei",
+      "slug": "dario-amodei",
+      "relationship_type": "employee",
+      "description": "Researcher, later vice president of research (2016–2020); left to found Anthropic.",
+      "start_year": 2016,
+      "end_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Dario_Amodei", "title": "Dario Amodei — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/OpenAI", "title": "OpenAI — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Reid Hoffman",
+      "slug": "reid-hoffman",
+      "relationship_type": "employee",
+      "description": "Early donor; board member until March 2023.",
+      "start_year": null,
+      "end_year": 2023,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Reid_Hoffman", "title": "Reid Hoffman — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Masayoshi Son",
+      "slug": "masayoshi-son",
+      "relationship_type": "ally",
+      "description": "Partner in Stargate, the AI-infrastructure venture formed with SoftBank, Oracle and MGX in January 2025.",
+      "start_year": 2025,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://www.theregister.com/2025/01/22/openai_stargate_ai_datacenter_company/", "title": "OpenAI to blow through $500B on AI infrastructure for itself with help from pals — The Register" }
+      ]
+    },
+    {
+      "name": "Vinod Khosla",
+      "slug": "vinod-khosla",
+      "relationship_type": "donor",
+      "description": "Had Khosla Ventures as its first venture investor.",
+      "start_year": 2018,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://mastersofscale.com/investing-in-the-age-of-ai-part-1/", "title": "Investing in the age of AI, part 1, with Vinod Khosla — Masters of Scale" }
+      ]
+    },
+    {
+      "name": "Larry Summers",
+      "slug": "larry-summers",
+      "relationship_type": "employee",
+      "description": "Had Larry Summers on its board, 2023–2025.",
+      "start_year": 2023,
+      "end_year": 2025,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/larry-summers-resigns-openai-board-jeffrey-epstein-emails", "title": "Larry Summers resigns from OpenAI board and other roles after Epstein emails released — CBS News" }
+      ]
+    },
+    {
+      "name": "Andreessen Horowitz",
+      "slug": "andreessen-horowitz",
+      "relationship_type": "donor",
+      "description": "Counts Andreessen Horowitz among its investors.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://techfundingnews.com/a16z-expands-growth-fund-to-8-5b-after-backing-databricks-openai-spacex-and-others/", "title": "a16z expands growth fund to $8.5B after backing Databricks, OpenAI, SpaceX and others — Tech Funding News" },
+        { "url": "https://www.notboring.co/a16z-the-power-brokers", "title": "a16z: The Power Brokers — Not Boring" }
+      ]
+    },
+    {
+      "name": "Sequoia Capital",
+      "slug": "sequoia-capital",
+      "relationship_type": "donor",
+      "description": "Counts Sequoia among its investors.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Sequoia_Capital", "title": "Sequoia Capital — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Insight Partners",
+      "slug": "insight-partners",
+      "relationship_type": "donor",
+      "description": "Counts Insight Partners among its investors.",
+      "start_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Insight_Partners", "title": "Insight Partners — Wikipedia" },
+        { "url": "https://insightpartners.com/sectors/cybersecurity/", "title": "Insight Partners" }
+      ]
+    },
+    {
+      "name": "Thrive Capital",
+      "slug": "thrive-capital",
+      "relationship_type": "donor",
+      "description": "Took $130 million from Thrive Capital at a $29 billion valuation, then the only offer it had, and counts Thrive among its biggest backers.",
+      "start_year": 2022,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://joincolossus.com/article/joshua-kushner-thrive-new-world/", "title": "Josh Kushner, Thrive, and the New World — Colossus" },
+        { "url": "https://fortune.com/2024/11/12/joshua-kushner-why-bet-on-open-ai/", "title": "Joshua Kushner on why he bet on OpenAI — Fortune" }
+      ]
+    },
+    {
+      "name": "Dragoneer Investment Group",
+      "slug": "dragoneer-investment-group",
+      "relationship_type": "donor",
+      "description": "Raised $8.3 billion in August 2025 in a round led by Dragoneer.",
+      "start_year": 2025,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://fortune.com/2025/08/01/openai-funding-oversubscribed-early-investors-new-partners-dragoneer/", "title": "OpenAI funding oversubscribed as Dragoneer leads — Fortune" },
+        { "url": "https://siliconangle.com/2025/08/01/openai-reportedly-raises-8-3b-funding-annualized-revenue-tops-13b/", "title": "OpenAI reportedly raises $8.3B as annualized revenue tops $13B — SiliconANGLE" }
+      ]
+    },
+    {
+      "name": "Daniela Amodei",
+      "slug": "daniela-amodei",
+      "relationship_type": "employee",
+      "description": "Vice president of safety and policy (2018–2020) before co-founding Anthropic.",
+      "start_year": 2018,
+      "end_year": 2020,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Daniela_Amodei", "title": "Daniela Amodei — Wikipedia" },
+        { "url": "https://www.wired.com/story/anthropic-benevolent-artificial-intelligence/", "title": "If Anthropic Succeeds, a Nation of Benevolent AI Geniuses Could Be Born — [[Wired (magazine)" }
+      ]
+    },
+    {
+      "name": "Pat Grady",
+      "slug": "pat-grady",
+      "relationship_type": "donor",
+      "description": "Investment: Sequoia partner on its 2021 OpenAI investment.",
+      "start_year": 2021,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://sequoiacap.com/companies/openai", "title": "Sequoia: OpenAI" },
+        { "url": "https://www.bloomberg.com/news/articles/2025-11-06/sequoia-plans-for-more-ai-less-partisanship-under-grady-and-lin", "title": "Bloomberg: Sequoia plans for more AI under Grady and Lin" }
+      ]
+    }
+  ],
+  "source_conflicts": [],
+  "notes": "Facts confirmed through search results for the cited pages. Links come from each person’s own sourced timeline entries and existing records.",
+  "last_researched": "2026-11-08"
+}

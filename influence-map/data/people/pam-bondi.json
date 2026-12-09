@@ -1,0 +1,180 @@
+{
+  "name": "Pam Bondi",
+  "aliases": ["Pamela Jo Bondi"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": -1,
+      "start_year": null,
+      "end_year": 1999,
+      "basis": "Registered as a Democrat from 1984 until she switched to Republican in 2000.",
+      "sources": [
+        { "url": "https://www.tampabay.com/archive/2010/07/14/gop-candidate-bondi-has-roots-as-a-democrat/", "title": "GOP attorney general candidate Pam Bondi has Democratic roots — St. Petersburg Times" }
+      ]
+    },
+    {
+      "value": 2,
+      "start_year": 2000,
+      "end_year": null,
+      "basis": "Republican Florida attorney general (2011–2019), defended Trump at his first impeachment trial, and was his attorney general (2025–2026).",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "pam-bondi.jpg",
+    "credit": "U.S. Department of Justice",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Pam_Bondi_official_portrait_(cropped)(2).jpg", "title": "File:Pam Bondi official portrait (cropped)(2).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Former U.S. Attorney General (February 2025 – April 2026); fired by Trump",
+  "summary": "Pam Bondi was Florida's attorney general from 2011 to 2019 and part of Trump's defense team at his first impeachment trial. Trump made her attorney general in February 2025 after Matt Gaetz withdrew, then fired her on April 2, 2026, reportedly over failed prosecutions of his opponents and her handling of the Epstein files; Todd Blanche replaced her.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" },
+    { "url": "https://www.nytimes.com/2026/04/02/us/politics/trump-fires-bondi-attorney-general.html", "title": "Trump Fires Pam Bondi as Attorney General — The New York Times" },
+    { "url": "https://www.nbcnews.com/politics/justice-department/todd-blanche-says-americans-happy-trump-deeply-involved-doj-rcna331691", "title": "Todd Blanche says Americans should be 'happy' Trump is deeply involved in DOJ — NBC News" }
+  ],
+  "timeline": [
+    {
+      "year": 1994,
+      "end_year": 2009,
+      "role": "Assistant state attorney",
+      "org": "Hillsborough County, Florida",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2011,
+      "end_year": 2019,
+      "role": "Attorney General",
+      "org": "State of Florida",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_year": 2026,
+      "role": "Attorney General (fired April 2, 2026)",
+      "org": "U.S. Department of Justice",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/04/02/us/politics/trump-fires-bondi-attorney-general.html", "title": "Trump Fires Pam Bondi as Attorney General — The New York Times" },
+        { "url": "https://www.nbcnews.com/politics/justice-department/todd-blanche-says-americans-happy-trump-deeply-involved-doj-rcna331691", "title": "Todd Blanche says Americans should be 'happy' Trump is deeply involved in DOJ — NBC News" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "employer",
+      "description": "Trump's attorney general from February 2025 until he fired her on April 2, 2026, reportedly over failed prosecutions of his opponents and the Epstein files.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/04/02/us/politics/trump-fires-bondi-attorney-general.html", "title": "Trump Fires Pam Bondi as Attorney General — The New York Times" },
+        { "url": "https://www.nbcnews.com/politics/justice-department/todd-blanche-says-americans-happy-trump-deeply-involved-doj-rcna331691", "title": "Todd Blanche says Americans should be 'happy' Trump is deeply involved in DOJ — NBC News" }
+      ]
+    },
+    {
+      "name": "Todd Blanche",
+      "slug": "todd-blanche",
+      "relationship_type": "employee",
+      "description": "Blanche was her deputy attorney general and replaced her when Trump fired her in April 2026.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" },
+        { "url": "https://www.nytimes.com/2026/04/02/us/politics/trump-fires-bondi-attorney-general.html", "title": "Trump Fires Pam Bondi as Attorney General — The New York Times" },
+        { "url": "https://www.nbcnews.com/politics/justice-department/todd-blanche-says-americans-happy-trump-deeply-involved-doj-rcna331691", "title": "Todd Blanche says Americans should be 'happy' Trump is deeply involved in DOJ — NBC News" }
+      ]
+    },
+    {
+      "name": "Kash Patel",
+      "slug": "kash-patel",
+      "relationship_type": "colleague",
+      "description": "Patel ran the FBI under her Justice Department; they appeared together at Trump's August 2025 crime press conference.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" },
+        { "url": "https://abcnews.com/US/ag-bondi-faces-heat-white-house-trump-allies/story?id=119435303", "title": "AG Bondi faces heat from White House, Trump allies over Epstein files release — ABC News" },
+        { "url": "https://www.msnbc.com/top-stories/latest/jeffrey-epstein-files-pam-bondi-documents-release-rcna195177", "title": "Attorney General Pam Bondi seeks a do-over after dud of Epstein doc dump — MSNBC.com" }
+      ]
+    },
+    {
+      "slug": "rick-scott",
+      "relationship_type": "colleague",
+      "description": "Served as Florida attorney general while Scott was governor.",
+      "start_year": 2011,
+      "end_year": 2015,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Pam_Bondi", "title": "Pam Bondi — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/Rick_Scott", "title": "Rick Scott — Wikipedia" }
+      ],
+      "name": "Rick Scott"
+    },
+    {
+      "name": "Dan Bongino",
+      "slug": "dan-bongino",
+      "relationship_type": "rival",
+      "description": "Bongino weighed resigning in July 2025 after a heated clash with Bondi over the Epstein files.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://www.cnn.com/2025/07/11/politics/bongino-consider-resigning-epstein-files", "title": "Deputy FBI Director Bongino has told people he is considering resigning amid Epstein files fallout — CNN" }
+      ]
+    },
+    {
+      "name": "Ed Martin",
+      "slug": "ed-martin",
+      "relationship_type": "employee",
+      "description": "Ed Martin served in her Justice Department as pardon attorney and weaponization chief.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.65,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Ed_Martin_(Missouri_politician)", "title": "Ed Martin (Missouri politician) — Wikipedia" }
+      ]
+    },
+    {
+      "name": "John Fetterman",
+      "slug": "john-fetterman",
+      "relationship_type": "ally",
+      "description": "John Fetterman was the only Democrat to vote to confirm her.",
+      "start_year": 2025,
+      "end_year": 2025,
+      "confidence": 0.55,
+      "sources": [
+        { "url": "https://www.newsweek.com/john-fetterman-backlash-breaking-democratic-colleagues-2026348", "title": "John Fetterman faces backlash after breaking with Democratic colleagues — Newsweek" },
+        { "url": "https://www.cnn.com/2025/02/04/politics/pam-bondi-confirmed-attorney-general/", "title": "Senate votes to confirm Pam Bondi as attorney general — CNN" }
+      ]
+    },
+    {
+      "name": "Kathy Hochul",
+      "slug": "kathy-hochul",
+      "relationship_type": "enemy",
+      "description": "Sued Governor Hochul over immigration in February 2025.",
+      "start_year": 2025,
+      "end_year": 2026,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://www.newsweek.com/bondi-ny-immigration-lawsuit-letitia-james-hochul-2030311", "title": "Pam Bondi Announces Lawsuit Against New York Over Immigration—'You're Next' — Newsweek" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

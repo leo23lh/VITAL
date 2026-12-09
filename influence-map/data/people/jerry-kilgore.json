@@ -1,0 +1,121 @@
+{
+  "name": "Jerry Kilgore",
+  "aliases": ["Jerry Walter Kilgore"],
+  "public_figure": true,
+  "sector": "politics",
+  "groups": [],
+  "lean": [
+    {
+      "value": 2,
+      "start_year": null,
+      "end_year": null,
+      "basis": "Republican Attorney General of Virginia and 2005 Republican nominee for governor; finance chair of the Republican Party of Virginia.",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jerry_Kilgore_(politician)", "title": "Jerry Kilgore (politician) — Wikipedia" }
+      ]
+    }
+  ],
+  "photo": {
+    "file": "jerry-kilgore.jpg",
+    "credit": "Office of Congressman Frank Wolf",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Jerry_Kilgore_(2004).jpg", "title": "File:Jerry Kilgore (2004).jpg — Wikimedia Commons" }
+  },
+  "current_role": "Partner at Cozen O'Connor; finance chair of the Republican Party of Virginia",
+  "summary": "Jerry Kilgore was Virginia's Republican attorney general from 2002 to 2005 and lost the 2005 governor's race to Tim Kaine. He is a partner in Cozen O'Connor's state attorneys-general practice in Washington and finance chair of the Virginia Republican Party. His daughter Kelsey married Tucker Carlson's son Buckley in 2023, making him Carlson's in-law.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Jerry_Kilgore_(politician)", "title": "Jerry Kilgore (politician) — Wikipedia" },
+    { "url": "https://www.newsweek.com/who-buckley-carlson-tucker-carlson-jd-vance-press-secretary-2022043", "title": "Who is Buckley Carlson? Tucker Carlson's Son Lands White House Job — Newsweek" },
+    { "url": "https://virginiasports.com/player/kelsey-kilgore/", "title": "Kelsey Kilgore — Virginia Cavaliers Official Athletic Site" }
+  ],
+  "timeline": [
+    {
+      "year": 2002,
+      "end_year": 2005,
+      "role": "Attorney General",
+      "org": "Commonwealth of Virginia",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jerry_Kilgore_(politician)", "title": "Jerry Kilgore (politician) — Wikipedia" }
+      ]
+    },
+    {
+      "year": 2005,
+      "end_year": 2005,
+      "role": "Republican nominee for Governor",
+      "org": "Virginia",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jerry_Kilgore_(politician)", "title": "Jerry Kilgore (politician) — Wikipedia" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Tucker Carlson",
+      "slug": "tucker-carlson",
+      "relationship_type": "family",
+      "description": "In-laws: his daughter Kelsey married Carlson's son Buckley in May 2023.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.newsweek.com/who-buckley-carlson-tucker-carlson-jd-vance-press-secretary-2022043", "title": "Who is Buckley Carlson? Tucker Carlson's Son Lands White House Job — Newsweek" },
+        { "url": "https://virginiasports.com/player/kelsey-kilgore/", "title": "Kelsey Kilgore — Virginia Cavaliers Official Athletic Site" }
+      ]
+    },
+    {
+      "name": "Tim Kaine",
+      "slug": "tim-kaine",
+      "relationship_type": "rival",
+      "description": "Kilgore, then Virginia's attorney general, lost the 2005 governor's race to Democrat Tim Kaine.",
+      "start_year": 2005,
+      "end_year": 2005,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jerry_Kilgore", "title": "Jerry Kilgore — Wikipedia" },
+        { "url": "https://en.wikipedia.org/wiki/2005_Virginia_gubernatorial_election", "title": "2005 Virginia gubernatorial election — Wikipedia" }
+      ]
+    },
+    {
+      "name": "Terry Kilgore",
+      "slug": "terry-kilgore",
+      "relationship_type": "family",
+      "description": "Twin brother; Republican leader of the Virginia House of Delegates.",
+      "start_year": 1961,
+      "end_year": null,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Terry_Kilgore", "title": "Wikipedia: Terry Kilgore" },
+        { "url": "https://virginiamercury.com/2025/09/02/virginias-nice-negotiator-terry-kilgore-leads-gop-in-trumps-shadow/", "title": "Virginia Mercury: Terry Kilgore leads GOP" }
+      ],
+      "public_figure_confirmed": true
+    },
+    {
+      "name": "Jason Miyares",
+      "slug": "jason-miyares",
+      "relationship_type": "ally",
+      "description": "Kilgore chaired Attorney General-elect Miyares's 2021 transition team.",
+      "start_year": 2021,
+      "end_year": 2022,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.wavy.com/news/politics/virginia-politics/attorney-general-elect-jason-miyares-lays-out-transition-team/amp/", "title": "WAVY: Miyares lays out transition team" },
+        { "url": "https://en.wikipedia.org/wiki/Jerry_Kilgore_(politician)", "title": "Wikipedia: Jerry Kilgore" }
+      ]
+    },
+    {
+      "name": "George Allen",
+      "slug": "george-allen",
+      "relationship_type": "employer",
+      "description": "Served as Virginia Secretary of Public Safety in Gov. George Allen's administration.",
+      "start_year": 1994,
+      "end_year": 1998,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Jerry_Kilgore_(politician)", "title": "Wikipedia: Jerry Kilgore" },
+        { "url": "https://en.wikipedia.org/wiki/Virginia_Secretary_of_Public_Safety", "title": "Wikipedia: Virginia Secretary of Public Safety" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
+  "last_researched": "2026-12-04"
+}

@@ -1,0 +1,222 @@
+{
+  "name": "Gwynne Shotwell",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "ai-defense",
+  "groups": ["defense-tech"],
+  "photo": {
+    "file": "gwynne-shotwell.jpg",
+    "credit": "Bill Ingalls",
+    "license": "Public domain",
+    "source": { "url": "https://commons.wikimedia.org/wiki/File:Gwynne_Shotwell_at_2018_Commercial_Crew_announcement.jpg", "title": "File:Gwynne Shotwell at 2018 Commercial Crew announcement.jpg — Wikimedia Commons" }
+  },
+  "current_role": "President and chief operating officer, SpaceX",
+  "summary": "Gwynne Shotwell joined Elon Musk's SpaceX in 2002 as its business-development chief and has been president since 2008, running day-to-day operations and its government business: NASA crew and cargo flights, Starlink for Ukraine and national-security launches. During Musk's 2025 feud with Trump she defended SpaceX's roughly $22 billion in government contracts as won on price, and in June 2026 she rang in SpaceX's record IPO, which raised about $75 billion.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Gwynne_Shotwell", "title": "Gwynne Shotwell — Wikipedia" },
+    { "url": "https://fortune.com/2026/06/15/gwynne-shotwell-spacex-engineer-mars-nasa-ipo/", "title": "Gwynne Shotwell, the SpaceX engineer behind Mars, NASA and the IPO — Fortune" },
+    { "url": "https://www.npr.org/2025/06/06/nx-s1-5425348/what-the-musk-trump-feud-means-for-spacex", "title": "What the Musk-Trump feud means for SpaceX — NPR" }
+  ],
+  "timeline": [
+    {
+      "year": 1988,
+      "end_year": 1998,
+      "role": "Engineer",
+      "org": "The Aerospace Corporation",
+      "sources": [
+        { "url": "http://www.latimes.com/business/la-fi-himi-spacex-20130609,0,2428179.story", "title": "How I Made It: SpaceX exec Gwynne Shotwell — Los Angeles Times" }
+      ]
+    },
+    {
+      "year": 2002,
+      "end_year": 2008,
+      "role": "Vice president of business development",
+      "org": "SpaceX",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gwynne_Shotwell", "title": "Gwynne Shotwell — Wikipedia" },
+        { "url": "https://fortune.com/2026/06/15/gwynne-shotwell-spacex-engineer-mars-nasa-ipo/", "title": "Gwynne Shotwell, the SpaceX engineer behind Mars, NASA and the IPO — Fortune" }
+      ]
+    },
+    {
+      "year": 2008,
+      "end_year": null,
+      "role": "President and chief operating officer",
+      "org": "SpaceX",
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gwynne_Shotwell", "title": "Gwynne Shotwell — Wikipedia" },
+        { "url": "https://fortune.com/2026/06/15/gwynne-shotwell-spacex-engineer-mars-nasa-ipo/", "title": "Gwynne Shotwell, the SpaceX engineer behind Mars, NASA and the IPO — Fortune" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "SpaceX",
+      "slug": "spacex",
+      "relationship_type": "employer",
+      "description": "Joined in 2002; president since 2008 and on its board.",
+      "start_year": 2002,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gwynne_Shotwell", "title": "Gwynne Shotwell — Wikipedia" },
+        { "url": "https://fortune.com/2026/06/15/gwynne-shotwell-spacex-engineer-mars-nasa-ipo/", "title": "Gwynne Shotwell, the SpaceX engineer behind Mars, NASA and the IPO — Fortune" },
+        { "url": "https://www.nasaspaceflight.com/2009/01/planetspace-officially-protest-nasas-crs-selection/", "title": "Planetspace officially protest NASA's CRS selection — NASASpaceflight" },
+        { "url": "https://en.wikipedia.org/wiki/Gwynne_Shotwell", "title": "Gwynne Shotwell — Wikipedia" },
+        { "url": "https://fortune.com/2026/06/15/gwynne-shotwell-spacex-engineer-mars-nasa-ipo/", "title": "Gwynne Shotwell, the SpaceX engineer behind Mars, NASA and the IPO — Fortune" }
+      ]
+    },
+    {
+      "name": "Elon Musk",
+      "slug": "elon-musk",
+      "relationship_type": "employer",
+      "description": "Musk hired her in 2002 and made her president in 2008; she runs SpaceX day to day.",
+      "start_year": 2002,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gwynne_Shotwell", "title": "Gwynne Shotwell — Wikipedia" },
+        { "url": "https://fortune.com/2026/06/15/gwynne-shotwell-spacex-engineer-mars-nasa-ipo/", "title": "Gwynne Shotwell, the SpaceX engineer behind Mars, NASA and the IPO — Fortune" },
+        { "url": "https://fortune.com/2026/06/15/gwynne-shotwell-spacex-engineer-mars-nasa-ipo/", "title": "Gwynne Shotwell, the SpaceX engineer behind Mars, NASA and the IPO — Fortune" },
+        { "url": "https://www.npr.org/2025/06/06/nx-s1-5425348/what-the-musk-trump-feud-means-for-spacex", "title": "What the Musk-Trump feud means for SpaceX — NPR" }
+      ]
+    },
+    {
+      "name": "Bill Nelson",
+      "slug": "bill-nelson",
+      "relationship_type": "ally",
+      "description": "NASA administrator (2021–2025) who publicly said he trusted SpaceX because of Shotwell, calling Musk's choice of her as president one of his most important decisions.",
+      "start_year": 2021,
+      "end_year": 2025,
+      "confidence": 0.6,
+      "sources": [
+        { "url": "https://futurism.com/the-byte/nasa-head-trusts-spacex-shotwell", "title": "Futurism: NASA head trusts SpaceX because of Shotwell" }
+      ]
+    },
+    {
+      "name": "Kathy Lueders",
+      "slug": "kathy-lueders",
+      "relationship_type": "employee",
+      "description": "The former NASA human spaceflight chief joined SpaceX in May 2023 as Starbase general manager, reporting directly to Shotwell, and retired in May 2025.",
+      "start_year": 2023,
+      "end_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.space.com/spacex-hires-nasa-human-spaceflight-chief-kathy-lueders", "title": "Space.com: SpaceX hires former NASA human spaceflight chief Kathy Lueders" },
+        { "url": "https://en.wikipedia.org/wiki/Kathy_Lueders", "title": "Wikipedia: Kathy Lueders" }
+      ]
+    },
+    {
+      "name": "Hans Koenigsmann",
+      "slug": "hans-koenigsmann",
+      "relationship_type": "colleague",
+      "description": "A former colleague at Microcosm, Koenigsmann had moved to SpaceX and introduced Shotwell to Musk in 2002, leading to her hiring.",
+      "start_year": null,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Gwynne_Shotwell", "title": "Wikipedia: Gwynne Shotwell" },
+        { "url": "https://marieclaire.com/career-advice/a28837/gwynne-shotwell-spacex-people-going-to-mars", "title": "Marie Claire: Gwynne Shotwell on getting people to Mars" }
+      ]
+    }
+  ],
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2026,
+        "total_usd": 13448,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHOTWELL%2C+GWYNNE&two_year_transaction_period=2026", "title": "FEC itemized receipts: SHOTWELL, GWYNNE, 2026 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2024,
+        "total_usd": 35200,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHOTWELL%2C+GWYNNE&two_year_transaction_period=2024", "title": "FEC itemized receipts: SHOTWELL, GWYNNE, 2024 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "Eric Schmitt",
+            "slug": "eric-schmitt",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 3300,
+            "fec_usd": 3300,
+            "fec_ids": ["C00775015"],
+            "description": "Per FEC filings: Schmitt for Senate $3,300.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHOTWELL%2C+GWYNNE&committee_id=C00775015&two_year_transaction_period=2024", "title": "FEC receipts: SHOTWELL, GWYNNE to Schmitt for Senate, 2024 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2022,
+        "total_usd": 32500,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHOTWELL%2C+GWYNNE&two_year_transaction_period=2022", "title": "FEC itemized receipts: SHOTWELL, GWYNNE, 2022 cycle" }
+        ],
+        "recipients": [
+          {
+            "name": "John Thune",
+            "slug": "john-thune",
+            "kind": "candidate",
+            "side": "R",
+            "amount_usd": 5000,
+            "fec_usd": 5000,
+            "fec_ids": ["C00409581"],
+            "description": "Per FEC filings: Friends of John Thune $5,000.",
+            "sources": [
+              { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHOTWELL%2C+GWYNNE&committee_id=C00409581&two_year_transaction_period=2022", "title": "FEC receipts: SHOTWELL, GWYNNE to Friends of John Thune, 2022 cycle" }
+            ]
+          }
+        ]
+      },
+      {
+        "cycle": 2020,
+        "total_usd": 31092,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHOTWELL%2C+GWYNNE&two_year_transaction_period=2020", "title": "FEC itemized receipts: SHOTWELL, GWYNNE, 2020 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2018,
+        "total_usd": 37692,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHOTWELL%2C+GWYNNE&two_year_transaction_period=2018", "title": "FEC itemized receipts: SHOTWELL, GWYNNE, 2018 cycle" }
+        ],
+        "recipients": []
+      },
+      {
+        "cycle": 2016,
+        "total_usd": 40920,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHOTWELL%2C+GWYNNE&two_year_transaction_period=2016", "title": "FEC itemized receipts: SHOTWELL, GWYNNE, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  },
+  "lean": [
+    {
+      "value": 0,
+      "start_year": 2016,
+      "end_year": null,
+      "basis": "Gives to both parties: mostly to SpaceX's company PAC, plus senators and House members of both parties who oversee space and defense (Democrats Maria Cantwell, Martin Heinrich, Gary Peters and Adam Smith; Republicans Eric Schmitt, Ken Calvert, Todd Young and Bill Hagerty) (FEC filings).",
+      "sources": [
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHOTWELL%2C+GWYNNE&two_year_transaction_period=2026", "title": "FEC itemized receipts: SHOTWELL, GWYNNE, 2026 cycle" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHOTWELL%2C+GWYNNE&committee_id=C00775015&two_year_transaction_period=2024", "title": "FEC receipts: SHOTWELL, GWYNNE to Schmitt for Senate, 2024 cycle" },
+        { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SHOTWELL%2C+GWYNNE&two_year_transaction_period=2024", "title": "FEC itemized receipts: SHOTWELL, GWYNNE, 2024 cycle" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Her giving comes from FEC filings (the import matched gifts under SpaceX's corporate name).",
+  "last_researched": "2026-12-04"
+}

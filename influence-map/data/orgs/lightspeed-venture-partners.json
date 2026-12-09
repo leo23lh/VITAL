@@ -1,0 +1,54 @@
+{
+  "name": "Lightspeed Venture Partners",
+  "aliases": ["Lightspeed"],
+  "kind": "investment-firm",
+  "founded": 2000,
+  "groups": ["ai-race"],
+  "summary": "A Menlo Park venture firm founded in 2000 by Barry Eggers, Christopher Schaepe, Ravi Mhatre and Peter Nieh. It was Snap's first venture investor, seeded Mistral AI, backed xAI and led Anthropic's $3.5 billion round in March 2025. It raised a record $9 billion in December 2025, and Dealroom puts its regulatory assets at about $50 billion.",
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/Lightspeed_Venture_Partners", "title": "Lightspeed Venture Partners — Wikipedia" },
+    { "url": "https://dealroom.net/blog/top-venture-capital-firms", "title": "Top Venture Capital Firms 2026: 18 Largest by AUM, Exits — Dealroom" },
+    { "url": "https://techcrunch.com/2025/12/15/lightspeed-raises-record-9b-in-fresh-capital/", "title": "Lightspeed raises record $9B in fresh capital — TechCrunch" }
+  ],
+  "connections": [
+    {
+      "name": "Ravi Mhatre",
+      "slug": "ravi-mhatre",
+      "relationship_type": "co-founder",
+      "description": "Co-founder (2000) and managing director.",
+      "start_year": 2000,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lightspeed_Venture_Partners", "title": "Lightspeed Venture Partners — Wikipedia" },
+        { "url": "https://lsvp.com/team/ravi-mhatre/", "title": "Ravi Mhatre — Lightspeed" },
+        { "url": "https://milkeninstitute.org/events/global-conference-2024/speakers/ravi-mhatre", "title": "Ravi Mhatre — Milken Institute" }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "relationship_type": "funded_by",
+      "description": "Led Anthropic's $3.5 billion round in March 2025, co-led its $13 billion round that September and joined the $30 billion round in February 2026.",
+      "start_year": 2025,
+      "confidence": 0.95,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation", "title": "Anthropic raises Series E at $61.5B post-money valuation — Anthropic" },
+        { "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation", "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation — Anthropic" }
+      ]
+    },
+    {
+      "name": "SpaceX",
+      "slug": "spacex",
+      "relationship_type": "funded_by",
+      "description": "Backed Musk's xAI from its first round; SpaceX absorbed xAI in February 2026.",
+      "start_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.ft.com/content/0b6f634e-dbf0-4238-a319-1dc1bbc0b62e", "title": "Elon Musk's xAI secures new backing from Andreessen, Lightspeed, Sequoia and Tribe — Financial Times" },
+        { "url": "https://en.wikipedia.org/wiki/Lightspeed_Venture_Partners", "title": "Lightspeed Venture Partners — Wikipedia" }
+      ]
+    }
+  ],
+  "notes": "Researched in a sandbox where most news pages could not be opened; facts come from the current Wikipedia article and the sources it cites, with figures and recent rounds confirmed by web searches restricted to the cited outlet. Assets under management are SEC regulatory AUM as compiled by Dealroom (2026), which counts uncalled commitments and runs higher than fund sizes; Dealroom's page could not be opened, so its figures were confirmed with searches restricted to dealroom.net.",
+  "last_researched": "2026-12-04"
+}

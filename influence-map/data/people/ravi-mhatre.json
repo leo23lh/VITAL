@@ -1,0 +1,122 @@
+{
+  "name": "Ravi Mhatre",
+  "aliases": [],
+  "public_figure": true,
+  "sector": "tech",
+  "groups": ["ai-race"],
+  "current_role": "Co-founder and partner, Lightspeed Venture Partners",
+  "summary": "Ravi Mhatre is a co-founder of Lightspeed Venture Partners and invests in cloud infrastructure and software, including Nutanix, Rubrik and Glean. He led Lightspeed's side of Anthropic's $3.5 billion Series E in March 2025, its biggest bet, and the firm has joined Anthropic's later rounds. He holds engineering, economics and MBA degrees from Stanford.",
+  "sources": [
+    { "url": "https://lsvp.com/team/ravi-mhatre/", "title": "Ravi Mhatre — Lightspeed" },
+    { "url": "https://milkeninstitute.org/events/global-conference-2024/speakers/ravi-mhatre", "title": "Ravi Mhatre — Milken Institute" },
+    { "url": "https://lsvp.com/stories/lightspeed-announces-lead-investment-in-anthropics-3-5b-series-e-financing/", "title": "Lightspeed announces lead investment in Anthropic's $3.5B Series E financing — Lightspeed" },
+    { "url": "https://finance.yahoo.com/news/lightspeed-2-billion-anthropic-megadeal-205838603.html", "title": "Lightspeed's $2 Billion Anthropic Megadeal Cements VC Firm's AI Ambitions — Yahoo Finance" }
+  ],
+  "timeline": [
+    {
+      "year": 2000,
+      "end_year": null,
+      "role": "Co-founder and partner",
+      "org": "Lightspeed Venture Partners",
+      "sources": [
+        { "url": "https://lsvp.com/team/ravi-mhatre/", "title": "Ravi Mhatre — Lightspeed" },
+        { "url": "https://milkeninstitute.org/events/global-conference-2024/speakers/ravi-mhatre", "title": "Ravi Mhatre — Milken Institute" }
+      ]
+    }
+  ],
+  "affiliations": [],
+  "connections": [
+    {
+      "name": "Lightspeed Venture Partners",
+      "slug": "lightspeed-venture-partners",
+      "relationship_type": "co-founder",
+      "description": "Co-founder; partner.",
+      "start_year": 2000,
+      "confidence": 0.9,
+      "sources": [
+        { "url": "https://lsvp.com/team/ravi-mhatre/", "title": "Ravi Mhatre — Lightspeed" },
+        { "url": "https://milkeninstitute.org/events/global-conference-2024/speakers/ravi-mhatre", "title": "Ravi Mhatre — Milken Institute" }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "relationship_type": "funded_by",
+      "description": "Led Lightspeed's investment in Anthropic's $3.5 billion Series E in March 2025.",
+      "start_year": 2025,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://lsvp.com/stories/lightspeed-announces-lead-investment-in-anthropics-3-5b-series-e-financing/", "title": "Lightspeed announces lead investment in Anthropic's $3.5B Series E financing — Lightspeed" },
+        { "url": "https://finance.yahoo.com/news/lightspeed-2-billion-anthropic-megadeal-205838603.html", "title": "Lightspeed's $2 Billion Anthropic Megadeal Cements VC Firm's AI Ambitions — Yahoo Finance" }
+      ]
+    },
+    {
+      "name": "Dario Amodei",
+      "slug": "dario-amodei",
+      "relationship_type": "donor",
+      "description": "Mhatre led Lightspeed's investments in Amodei's Anthropic, including its lead role in a $3.5 billion round.",
+      "start_year": 2023,
+      "end_year": null,
+      "confidence": 0.7,
+      "sources": [
+        { "url": "https://lsvp.com/company/anthropic/", "title": "Anthropic — Lightspeed Venture Partners" },
+        { "url": "https://finance.yahoo.com/news/lightspeed-2-billion-anthropic-megadeal-205838603.html", "title": "Lightspeed's $2 billion Anthropic megadeal — Business Insider via Yahoo Finance" }
+      ]
+    },
+    {
+      "name": "Dheeraj Pandey",
+      "slug": "dheeraj-pandey",
+      "relationship_type": "funded_by",
+      "description": "Investment: Lightspeed backed Pandey's Nutanix from before it had a product through its NASDAQ IPO; Mhatre was Lightspeed's investor and sat on Nutanix's board from 2010 (sources differ on when he left).",
+      "start_year": 2010,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://lsvp.com/company/nutanix/", "title": "Lightspeed: Nutanix" },
+        { "url": "https://lsvp.com/stories/learning-from-the-nutanix-ipo-story/", "title": "Lightspeed: Learning from the Nutanix IPO story" }
+      ]
+    },
+    {
+      "name": "Barry Eggers",
+      "slug": "barry-eggers",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Lightspeed Venture Partners in 2000; the founders had worked together at Weiss, Peck & Greer.",
+      "start_year": 2000,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lightspeed_Venture_Partners", "title": "Wikipedia: Lightspeed Venture Partners" },
+        { "url": "https://www.nature.org/en-us/about-us/who-we-are/our-people/barry-eggers", "title": "The Nature Conservancy: Barry Eggers" }
+      ]
+    },
+    {
+      "name": "Peter Nieh",
+      "slug": "peter-nieh",
+      "relationship_type": "co-founder",
+      "description": "Co-founded Lightspeed Venture Partners in 2000.",
+      "start_year": 2000,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://en.wikipedia.org/wiki/Lightspeed_Venture_Partners", "title": "Wikipedia: Lightspeed Venture Partners" },
+        { "url": "https://crunchbase.com/organization/lightspeed-venture-partners", "title": "Crunchbase: Lightspeed Venture Partners" }
+      ]
+    }
+  ],
+  "giving": {
+    "cycles": [
+      {
+        "cycle": 2016,
+        "total_usd": 6000,
+        "ranking": "FEC itemized receipts (federal committees only)",
+        "sources": [
+          { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=MHATRE%2C+RAVI&two_year_transaction_period=2016", "title": "FEC itemized receipts: MHATRE, RAVI, 2016 cycle" }
+        ],
+        "recipients": []
+      }
+    ]
+  },
+  "lean": [],
+  "notes": "Researched in a sandbox where news and company pages could not be opened directly; each fact was confirmed with web searches restricted to the cited page's site, which quoted the statement. Lightspeed's own page calls him \"Partner & Co-Founder\"; others say managing director or managing partner. His only federal gifts on record are $5,000 to the National Venture Capital Association's PAC and $1,000 to John Kasich in 2016 (FEC), too little to place him, so lean is left empty.",
+  "last_researched": "2026-12-04"
+}
