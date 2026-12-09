@@ -71,6 +71,32 @@
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SANKAR%2C+SHYAM&committee_id=C00409003&two_year_transaction_period=2026", "title": "FEC receipts: SANKAR, SHYAM to Heartland Values PAC" },
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=SANKAR%2C+SHYAM&committee_id=C00409581&two_year_transaction_period=2026", "title": "FEC receipts: SANKAR, SHYAM to Friends of John Thune" }
       ]
+    },
+    {
+      "name": "Andrew Bosworth",
+      "slug": "andrew-bosworth",
+      "relationship_type": "colleague",
+      "description": "Meta CTO sworn in with Sankar in June 2025 as an Army Reserve lieutenant colonel in Detachment 201, the Executive Innovation Corps.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.army.mil/article/286317/army_launches_detachment_201_executive_innovation_corps_to_drive_tech_transformation", "title": "U.S. Army: Army launches Detachment 201" },
+        { "url": "https://www.militarytimes.com/land/2025/06/13/tech-execs-enlist-in-army-reserve-for-new-innovation-detachment/", "title": "Military Times: Tech execs enlist in Army Reserve" }
+      ]
+    },
+    {
+      "name": "Kevin Weil",
+      "slug": "kevin-weil",
+      "relationship_type": "colleague",
+      "description": "OpenAI executive sworn in with Sankar in June 2025 as an Army Reserve lieutenant colonel in Detachment 201.",
+      "start_year": 2025,
+      "end_year": null,
+      "confidence": 0.85,
+      "sources": [
+        { "url": "https://www.army.mil/article/286317/army_launches_detachment_201_executive_innovation_corps_to_drive_tech_transformation", "title": "U.S. Army: Army launches Detachment 201" },
+        { "url": "https://www.militarytimes.com/land/2025/06/13/tech-execs-enlist-in-army-reserve-for-new-innovation-detachment/", "title": "Military Times: Tech execs enlist in Army Reserve" }
+      ]
     }
   ],
   "notes": "No Wikipedia article; facts come from the Army's announcement and Military Times, confirmed through web search results. Lean left empty on purpose: no partisan record found as of 2026-12-02. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
