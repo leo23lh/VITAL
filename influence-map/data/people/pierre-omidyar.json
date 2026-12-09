@@ -65,6 +65,20 @@
         { "url": "https://en.wikipedia.org/wiki/Glenn_Greenwald", "title": "Glenn Greenwald — Wikipedia" },
         { "url": "https://www.bloomberg.com/news/articles/2020-10-29/glenn-greenwald-resigns-from-the-intercept-cites-censorship", "title": "Glenn Greenwald Resigns From The Intercept, Cites Censorship — Bloomberg" }
       ]
+    },
+    {
+      "name": "Donald Trump",
+      "slug": "donald-trump",
+      "relationship_type": "enemy",
+      "description": "Omidyar gave to anti-Trump super PACs in 2016 and his Democracy Fund has bankrolled groups fighting the Trump administration, such as Protect Democracy.",
+      "start_year": 2016,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://publicintegrity.org/politics/pierre-omidyar-gives-100000-to-new-anti-trump-super-pac/", "title": "Pierre Omidyar gives $100,000 to new anti-Trump super PAC — Center for Public Integrity" },
+        { "url": "https://www.influencewatch.org/organization/democracy-fund/", "title": "Democracy Fund — InfluenceWatch" },
+        { "url": "https://www.washingtonexaminer.com/?p=3235838", "title": "Billionaire Musk foe bankrolls second Trump resistance — Washington Examiner" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",

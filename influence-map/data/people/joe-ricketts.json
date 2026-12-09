@@ -73,6 +73,20 @@
       "sources": [
         { "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=RICKETTS%2C+JOE&committee_id=C00571703&two_year_transaction_period=2020", "title": "FEC receipts: RICKETTS, JOE to Senate Leadership Fund" }
       ]
+    },
+    {
+      "name": "Barack Obama",
+      "slug": "barack-obama",
+      "relationship_type": "enemy",
+      "description": "Ricketts's super PAC Ending Spending ran ads against Obama in 2012; a pitch to it for a $10 million campaign tying Obama to Jeremiah Wright was reported and then disowned by Ricketts.",
+      "start_year": 2012,
+      "end_year": null,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://www.pbs.org/newshour/politics/new-york-times-gop-super-pac-plans-obama-attack", "title": "NYT: GOP super PAC plans Obama attack — PBS NewsHour" },
+        { "url": "https://cbsnews.com/news/gop-donor-i-dont-support-ad-campaign-tying-obama-to-jeremiah-wright", "title": "GOP donor: I don't support ad campaign tying Obama to Wright — CBS News" },
+        { "url": "https://publicintegrity.org/politics/pac-profile-ending-spending-action-fund/", "title": "PAC profile: Ending Spending Action Fund — Center for Public Integrity" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
