@@ -99,6 +99,32 @@
         { "url": "https://talkingbiznews.com/?p=52626", "title": "Talking Biz News: Bowles leaves Chronicle for Re/code" },
         { "url": "https://en.wikipedia.org/wiki/Nellie_Bowles", "title": "Wikipedia: Nellie Bowles" }
       ]
+    },
+    {
+      "name": "Michael Shellenberger",
+      "slug": "michael-shellenberger",
+      "relationship_type": "colleague",
+      "description": "Fellow Twitter Files reporter at Twitter headquarters in December 2022; co-wrote \"Twitter's Secret Blacklists\" with Bowles, Bari Weiss and Abigail Shrier.",
+      "start_year": 2022,
+      "end_year": 2023,
+      "confidence": 0.8,
+      "sources": [
+        { "url": "https://thefp.com/p/twitters-secret-blacklists", "title": "The Free Press: Twitter's secret blacklists" },
+        { "url": "https://thefp.com/p/the-story-behind-the-twitter-files", "title": "The Free Press: The story behind the Twitter Files" }
+      ]
+    },
+    {
+      "name": "Abigail Shrier",
+      "slug": "abigail-shrier",
+      "relationship_type": "colleague",
+      "description": "Co-wrote the Free Press Twitter Files story \"Twitter's Secret Blacklists\" with Bowles, Weiss and Shellenberger.",
+      "start_year": 2022,
+      "end_year": null,
+      "confidence": 0.75,
+      "sources": [
+        { "url": "https://thefp.com/p/twitters-secret-blacklists", "title": "The Free Press: Twitter's secret blacklists" },
+        { "url": "https://thefp.com/p/the-story-behind-the-twitter-files", "title": "The Free Press: The story behind the Twitter Files" }
+      ]
     }
   ],
   "notes": "Researched in a sandbox where news pages could not be opened; facts were taken from the current Wikipedia article and the sources it cites for each statement. Checked for a partisan record: none found in the sources used. A viral family-tree graphic calls her a distant cousin of Tucker Carlson; no published source confirms it, so no link is recorded. December 2026 news check: web searches found no change to the public role or links since the previous research date.",
